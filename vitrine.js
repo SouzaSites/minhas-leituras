@@ -254,8 +254,8 @@ function telaBuscar() {
     <div id="lista">${procurando ? listaResultados() : ''}</div>
 
     <div id="descobrir">
-      ${recentes.length ? secao('Buscas recentes', '', atalhos(recentes), '<button class="limpar" data-acao="esquecer">Apagar</button>') : ''}
       ${secao('Em alta agora', 'Os e-books mais populares', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
+      ${recentes.length ? secao('Buscas recentes', '', atalhos(recentes), '<button class="limpar" data-acao="esquecer">Apagar</button>') : ''}
       ${secao('Procure por assunto', 'Toque para ver os destaques', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
     </div>
 

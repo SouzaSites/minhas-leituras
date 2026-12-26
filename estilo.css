@@ -419,13 +419,52 @@ dialog{background:#0f1a2b}
 .ficha .item input[type=number]{font-family:'Archivo',system-ui,sans-serif;background:#ffffff0f;border:0;border-radius:10px;text-align:center;padding:7px 4px}
 .ficha .ic{width:32px;height:32px;flex:none;padding:7px;border-radius:10px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* Buscar no celular: o topo fica livre para o eclipse aparecer, e a busca ocupa pouco. */
+/* ---------- Buscar: o eclipse no alto, a busca como ação principal ---------- */
+.busca-tela h1,.busca-tela h2,.busca-tela .popular span{font-family:Fraunces,Georgia,serif;letter-spacing:0}
+#busca{box-shadow:0 10px 30px #0009,inset 0 1px 0 #ffffff0d;transition:border-color .2s,box-shadow .2s}
+#busca:focus-within{border-color:#e9d8a6;box-shadow:0 0 0 3px #e9d8a633,0 10px 30px #0009}
+#busca input::placeholder{color:#b6c0d3}
+#busca button{background:linear-gradient(180deg,#ffd257,#f5ad00);transition:transform .15s,filter .15s}
+.busca-topo button:active,.busca-tela .popular:active{transform:scale(.96)}
+.busca-tela button:focus-visible,nav button:focus-visible{outline:2px solid #e9d8a6;outline-offset:2px}
+
+/* chips em uma linha que desliza; as pontas somem aos poucos, sem corte seco */
+.busca-topo .atalhos{flex-wrap:nowrap;justify-content:safe center;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none;scroll-padding:0 18px;padding:2px 18px;
+  -webkit-mask-image:linear-gradient(90deg,#0000,#000 22px,#000 calc(100% - 22px),#0000);mask-image:linear-gradient(90deg,#0000,#000 22px,#000 calc(100% - 22px),#0000)}
+.busca-topo .atalhos::-webkit-scrollbar{display:none}
+.busca-topo .atalhos button{flex:none;white-space:nowrap;border-color:#e9d8a633;background:#0b1424cc;color:#dfe6f3;transition:border-color .2s,transform .15s}
+.busca-topo .atalhos button:hover{border-color:#e9d8a6}
+
+.busca-topo .surpresa{position:relative;overflow:hidden;background:linear-gradient(180deg,#1c1a12cc,#0d1220cc);border-color:#e9d8a666;box-shadow:0 0 18px #e0a93a2e;transition:transform .15s,box-shadow .3s}
+.busca-topo .surpresa:hover{box-shadow:0 0 26px #e0a93a66}
+.busca-topo .surpresa::after{content:'';position:absolute;top:0;bottom:0;width:40%;left:-50%;background:linear-gradient(100deg,#0000,#ffe9b040,#0000);animation:reflexo 4.5s ease-in-out infinite}
+@keyframes reflexo{0%,60%{left:-50%}100%{left:120%}}
+@media (prefers-reduced-motion:reduce){.busca-topo .surpresa::after{display:none}}
+
 @media (max-width:700px){
-  .busca-tela:not(.procurando) .busca-topo{margin-top:240px}
-  .busca-topo{padding:14px 12px}
-  .busca-topo h1{font-size:20px;margin-bottom:10px}
+  .busca-tela:not(.procurando) .busca-topo{margin-top:142px}
+  .busca-topo{padding:0;border:0;background:none;border-radius:0}
+  .busca-topo h1{font-size:24px;margin-bottom:14px;text-shadow:0 2px 12px #000}
   .busca-topo p{display:none}
-  .busca-topo form + *{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin-top:10px}
-  .busca-topo form + * > *{flex:none;white-space:nowrap}
-  .busca-topo .surpresa{margin-top:10px;font-size:12px}
+  .busca-topo .atalhos{margin:12px -18px 0;justify-content:flex-start}
+  .busca-topo .surpresa{margin-top:12px;font-size:12.5px;padding:10px 16px}
+
+  .busca-tela .secao{margin-top:20px;padding-top:18px;border-top-color:#e9d8a624}
+  .busca-tela .secao h2{font-size:22px}
+  .busca-tela .cabecalho{margin-bottom:12px}
+  .busca-tela .setas{display:none} /* no celular se desliza com o dedo */
+  .busca-tela .fila{grid-auto-columns:42%;gap:14px;margin:0 -18px;padding:0 18px 10px;scroll-padding:0 18px}
+  .busca-tela .popular{background:none;padding:0;border-radius:0;transition:transform .15s}
+  .busca-tela .popular .capa.cheia{border-radius:6px 10px 10px 6px;border:1px solid #ffffff1f;box-shadow:0 12px 24px #000b}
+  .busca-tela .popular em{top:8px;left:8px;width:30px;height:30px;padding:0;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font:700 14px Fraunces,Georgia,serif;color:#f3dc9b;background:#05090fe0;border:1px solid #e9d8a699}
+  .busca-tela .popular span{font-size:15px;line-height:1.3;height:2.6em;margin-top:10px}
+  .busca-tela .popular small{font-weight:500;font-size:12.5px}
 }
+
+/* navegação de baixo: aba ativa marcada e folga para a barra do aparelho */
+nav{border-top-color:#e9d8a62e;box-shadow:0 -10px 28px #0008;padding-bottom:max(env(safe-area-inset-bottom),6px)}
+nav button{position:relative;opacity:.68;padding:9px 0 4px;transition:opacity .2s,color .2s}
+nav button svg{transition:transform .2s}
+nav button.ativo svg{transform:translateY(-1px) scale(1.08);filter:drop-shadow(0 0 6px #ffbe0b80)}
+nav button.ativo::before{content:'';position:absolute;top:0;left:50%;width:28px;height:3px;margin-left:-14px;border-radius:0 0 4px 4px;background:var(--destaque)}

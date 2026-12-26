@@ -686,7 +686,8 @@
       ceu([n(.95, .75, .42, [110, 66, 18], .26, 41), n(.08, .15, .4, [74, 46, 16], .2, 43)]);
       c.fillStyle = 'rgba(3,1,0,.45)'; // céu quase preto, para o dourado saltar
       c.fillRect(0, 0, w, h);
-      eclipse(c, r, w * (largo ? .88 : .72), h * (largo ? .34 : .2), Math.max(36, menor * (largo ? .095 : .13)));
+      const e = buraco(); // o mesmo lugar usado pelas brasas e pelo toque
+      eclipse(c, r, e.x, e.y, e.R);
     } else if (nome === 'terra') {
       ceu([n(.1, .85, .4, [40, 50, 90], .22, 81), n(.92, .1, .4, [30, 60, 110], .2, 83)]);
       c.fillStyle = 'rgba(0,0,3,.55)'; // espaço fundo, quase preto
@@ -734,7 +735,9 @@
   // Onde o buraco negro está na tela (o mesmo lugar usado para pintá-lo).
   const buraco = () => {
     const largo = L > 700;
-    return { x: L * (largo ? .88 : .72), y: A * 1.15 * (largo ? .34 : .2), R: Math.max(36, Math.min(L, A * 1.15) * (largo ? .095 : .13)) };
+    // no celular o eclipse fica pequeno, no alto e no meio, para a busca caber na primeira tela
+    if (!largo) return { x: L * .5, y: 84, R: Math.max(36, L * .105) };
+    return { x: L * .88, y: A * 1.15 * .34, R: Math.max(36, Math.min(L, A * 1.15) * .095) };
   };
 
   // Brasas que se soltam da coroa do eclipse.
