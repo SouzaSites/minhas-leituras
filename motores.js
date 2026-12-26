@@ -183,6 +183,40 @@ async function MotorEpub(palco, buffer, op) {
   };
 }
 
+/* A seleção nativa do iPhone se perde no texto invisível do PDF (pega linhas erradas ou a página toda).
+   Aqui o app mede cada palavra e faz a sua: segurar marca uma, arrastar estende. */
+function medirPalavras(folha) {
+  const pag = folha.getBoundingClientRect(), palavras = [];
+  const faixa = document.createRange();
+  for (const trecho of folha.querySelectorAll('.textLayer span:not(.markedContent)')) {
+    const no = trecho.firstChild;
+    if (no?.nodeType !== 3) continue;
+    for (const m of no.data.matchAll(/\S+/g)) {
+      faixa.setStart(no, m.index); faixa.setEnd(no, m.index + m[0].length);
+      const r = faixa.getBoundingClientRect();
+      if (!r.width) continue;
+      const p = { t: m[0], x: (r.left - pag.left) / pag.width, y: (r.top - pag.top) / pag.height, w: r.width / pag.width, h: r.height / pag.height };
+      const antes = palavras[palavras.length - 1];
+      // palavra que o PDF quebrou em dois pedaços encostados volta a ser uma só
+      if (antes && mesmaLinha(antes, p) && !/^\s/.test(no.data) && m.index === 0 && (p.x - antes.x - antes.w) * pag.width < r.height * .12) {
+        antes.t += p.t; antes.w = p.x + p.w - antes.x;
+      } else palavras.push(p);
+    }
+  }
+  return palavras;
+}
+const mesmaLinha = (a, b) => Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y) > Math.min(a.h, b.h) / 2;
+/* Um retângulo por linha, em frações da página: valem em qualquer zoom. */
+function porLinha(palavras) {
+  const linhas = [];
+  for (const p of palavras) {
+    const l = linhas[linhas.length - 1];
+    if (l && mesmaLinha(l, p) && p.x >= l.x) { const y = Math.min(l.y, p.y); Object.assign(l, { w: p.x + p.w - l.x, h: Math.max(l.y + l.h, p.y + p.h) - y, y }); }
+    else linhas.push({ x: p.x, y: p.y, w: p.w, h: p.h });
+  }
+  return linhas;
+}
+
 /* ================= PDF ================= */
 async function MotorPdf(palco, buffer, op) {
   const pdfjs = await Bibliotecas.pdf();
@@ -195,6 +229,7 @@ async function MotorPdf(palco, buffer, op) {
 
   palco.innerHTML = '<div class="lt-pdf" tabindex="0"><div class="lt-pdf-paginas"></div></div>';
   const caixa = palco.firstChild, pilha = caixa.firstChild;
+  let selecao = null; // { f, a, b }: primeira e última palavra marcadas
   const folhas = [...Array(doc.numPages)].map((_, i) => {
     const el = document.createElement('div');
     el.className = 'lt-pag'; el.dataset.p = i + 1;
@@ -255,7 +290,7 @@ async function MotorPdf(palco, buffer, op) {
       if (f.estado === 'indo') f.estado = '';
     }
   }
-  const soltar = f => { if (!f.estado) return; f.tarefa?.cancel(); f.estado = ''; f.el.innerHTML = ''; };
+  const soltar = f => { if (!f.estado) return; if (selecao?.f === f) largarSelecao(); f.tarefa?.cancel(); f.estado = ''; f.palavras = null; f.el.innerHTML = ''; };
 
   /* Só as páginas perto da tela são desenhadas; as distantes são liberadas. */
   const perto = () => {
@@ -323,34 +358,113 @@ async function MotorPdf(palco, buffer, op) {
     if (Math.abs(fator - 1) > .05) zoomPara(prefs.zoom * fator, meio.x, meio.y);
   });
 
-  // um toque mostra ou esconde as barras; dois toques aproximam e voltam
+  const folhaEm = y => folhas.find(f => f.el.getBoundingClientRect().bottom >= y);
+  /* A palavra sob o ponto; arrastando, a mais próxima. */
+  function palavraEm(f, x, y, perto) {
+    f.palavras ||= medirPalavras(f.el);
+    const pag = f.el.getBoundingClientRect();
+    let melhor = -1, menor = perto ? Infinity : 14;
+    f.palavras.forEach((p, i) => {
+      const dx = Math.max(pag.left + p.x * pag.width - x, 0, x - pag.left - (p.x + p.w) * pag.width);
+      const dy = Math.max(pag.top + p.y * pag.height - y, 0, y - pag.top - (p.y + p.h) * pag.height);
+      const d = dx + dy * 4;
+      if (d < menor) { menor = d; melhor = i; }
+    });
+    return melhor;
+  }
+  const marcadas = () => selecao.f.palavras.slice(selecao.a, selecao.b + 1);
+  function pintarSelecao() {
+    const linhas = porLinha(marcadas()), de = linhas[0], ate = linhas[linhas.length - 1];
+    let camada = selecao.f.el.querySelector('.lt-sel');
+    if (!camada) {
+      camada = document.createElement('div');
+      camada.className = 'lt-sel';
+      camada.innerHTML = '<b data-alca="a" aria-label="Início da seleção"></b><b data-alca="b" aria-label="Fim da seleção"></b>';
+      selecao.f.el.append(camada);
+    }
+    // as alças não são recriadas: o dedo que arrasta uma delas continua preso a ela
+    camada.querySelectorAll('i').forEach(x => x.remove());
+    camada.insertAdjacentHTML('afterbegin', linhas.map(r => `<i style="left:${r.x * 100}%;top:${r.y * 100}%;width:${r.w * 100}%;height:${r.h * 100}%"></i>`).join(''));
+    const [a, b] = camada.querySelectorAll('b');
+    Object.assign(a.style, { left: de.x * 100 + '%', top: (de.y + de.h) * 100 + '%' });
+    Object.assign(b.style, { left: (ate.x + ate.w) * 100 + '%', top: (ate.y + ate.h) * 100 + '%' });
+  }
+  function entregarSelecao() {
+    if (!selecao) return;
+    const linhas = porLinha(marcadas()), pag = selecao.f.el.getBoundingClientRect();
+    op.onSelecao({ pagina: selecao.f.n, texto: marcadas().map(p => p.t).join(' '), pct: posicao().pct,
+      rects: linhas.slice(0, 60).map(r => [r.x, r.y, r.w, r.h].map(v => +v.toFixed(4))),
+      embaixo: pag.top + (linhas[linhas.length - 1].y * pag.height) > innerHeight * .55 });
+  }
+  function largarSelecao() {
+    if (!selecao) return;
+    selecao.f.el.querySelector('.lt-sel')?.remove();
+    selecao = null;
+    op.onSelecao(null);
+  }
+  function comecar(f, i) { largarSelecao(); selecao = { f, a: i, b: i }; pintarSelecao(); }
+  function estender(fixa, x, y) {
+    const i = palavraEm(selecao.f, x, y, true);
+    if (i < 0) return;
+    const a = Math.min(fixa, i), b = Math.max(fixa, i);
+    if (a === selecao.a && b === selecao.b) return;
+    Object.assign(selecao, { a, b }); pintarSelecao();
+  }
+
+  let pressao = 0, inicio = null, fixa = null, marcando = false, semClique = false;
+  const parar = () => { clearTimeout(pressao); pressao = 0; };
+  const apertar = (x, y, alvo, imediato) => {
+    semClique = false;
+    const alca = alvo.closest('[data-alca]');
+    if (alca && selecao) { fixa = alca.dataset.alca === 'a' ? selecao.b : selecao.a; marcando = true; return; }
+    const f = folhaEm(y);
+    if (!f || f.estado !== 'pronta') return;
+    inicio = { x, y, f };
+    if (!imediato) pressao = setTimeout(() => {
+      const i = palavraEm(f, x, y);
+      if (i < 0) return;
+      comecar(f, i); fixa = i; marcando = true;
+    }, 420);
+  };
+  const soltarDedo = () => { parar(); inicio = null; if (marcando) { marcando = false; semClique = true; entregarSelecao(); } };
+
+  caixa.addEventListener('touchstart', e => {
+    if (e.touches.length > 1) { parar(); marcando = false; return; }
+    const t = e.touches[0];
+    apertar(t.clientX, t.clientY, e.target);
+  }, { passive: true });
+  caixa.addEventListener('touchmove', e => {
+    const t = e.touches[0];
+    // na alça o dedo fica abaixo da linha: mira um pouco acima
+    if (marcando) { e.preventDefault(); estender(fixa, t.clientX, t.clientY - (e.target.closest('[data-alca]') ? 18 : 0)); }
+    else if (inicio && Math.hypot(t.clientX - inicio.x, t.clientY - inicio.y) > 9) parar(); // está rolando
+  }, { passive: false });
+  caixa.addEventListener('touchend', soltarDedo);
+  caixa.addEventListener('touchcancel', soltarDedo);
+  caixa.addEventListener('contextmenu', e => e.preventDefault());
+
+  // no computador, arrastar com o mouse marca direto
+  const comMouse = e => e.pointerType === 'mouse' && e.button === 0;
+  caixa.addEventListener('pointerdown', e => { if (comMouse(e)) apertar(e.clientX, e.clientY, e.target, true); });
+  caixa.addEventListener('pointermove', e => {
+    if (e.pointerType !== 'mouse' || !(e.buttons & 1)) return;
+    if (marcando) return estender(fixa, e.clientX, e.clientY);
+    if (!inicio || Math.hypot(e.clientX - inicio.x, e.clientY - inicio.y) < 5) return;
+    const i = palavraEm(inicio.f, inicio.x, inicio.y);
+    if (i >= 0) { comecar(inicio.f, i); fixa = i; marcando = true; }
+  });
+  caixa.addEventListener('pointerup', e => { if (comMouse(e)) soltarDedo(); });
+
+  // um toque desfaz a seleção; dois toques aproximam e voltam
   let toque = 0;
   caixa.addEventListener('click', e => {
+    if (semClique) return void (semClique = false);
+    if (selecao) return largarSelecao();
     const m = e.target.closest('[data-marca]');
     if (m) return op.onAbrirMarca(m.dataset.marca);
-    if (!getSelection().isCollapsed) return;
     if (toque) { clearTimeout(toque); toque = 0; return zoomPara(prefs.zoom > 1.2 ? 1 : 2, e.clientX, e.clientY); }
     toque = setTimeout(() => { toque = 0; if (!morto) op.onToque(); }, 260);
   });
-
-  let espera;
-  const aoSelecionar = () => {
-    clearTimeout(espera);
-    espera = setTimeout(() => {
-      const sel = getSelection();
-      if (sel.isCollapsed) return op.onSelecao(null);
-      const faixa = sel.getRangeAt(0);
-      const f = folhas.find(x => x.el.contains(faixa.startContainer));
-      const texto = sel.toString().trim();
-      if (!f || !texto) return;
-      const caixaPag = f.el.getBoundingClientRect();
-      const rects = [...faixa.getClientRects()]
-        .filter(r => r.width > 1 && r.bottom <= caixaPag.bottom + 2 && r.top >= caixaPag.top - 2)
-        .map(r => [(r.left - caixaPag.left) / caixaPag.width, (r.top - caixaPag.top) / caixaPag.height, r.width / caixaPag.width, r.height / caixaPag.height].map(v => +v.toFixed(4)));
-      op.onSelecao({ pagina: f.n, rects: rects.slice(0, 60), texto, pct: posicao().pct });
-    }, 350);
-  };
-  document.addEventListener('selectionchange', aoSelecionar);
 
   let ajuste, largura = caixa.clientWidth;
   const aoRedimensionar = () => {
@@ -385,12 +499,11 @@ async function MotorPdf(palco, buffer, op) {
       if (redesenhar) refazer();
     },
     marcas(novas) { lista = novas; folhas.filter(f => f.estado === 'pronta').forEach(destacar); },
-    limparSelecao: () => getSelection().removeAllRanges(),
+    limparSelecao: largarSelecao,
     destruir() {
       morto = true;
       folhas.forEach(soltar);
-      clearTimeout(quadro); clearTimeout(ajuste); clearTimeout(espera);
-      document.removeEventListener('selectionchange', aoSelecionar);
+      clearTimeout(quadro); clearTimeout(ajuste); parar(); clearTimeout(toque);
       removeEventListener('resize', aoRedimensionar);
       tarefa.destroy();
     },

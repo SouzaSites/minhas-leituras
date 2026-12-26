@@ -60,7 +60,7 @@ const Leitor = (() => {
       if (d.pos) el.querySelector('.lt-pos').textContent = Digital.texto(d);
       const op = {
         livroId: id, hash: d.hash, posInicial: inicio, marcas: minhasMarcas(),
-        prefs: prefs(), onZoom: z => guardar({ zoom: z }), onPinca: pincarLetra, onPos: aoMover, onToque: alternarBarras, onSelecao: aoSelecionar, onAbrirMarca: folhaMarca, onTecla: aoTeclar, onAviso: avisar,
+        prefs: prefs(), onZoom: z => guardar({ zoom: z }), onPinca: pincarLetra, onPos: aoMover, onToque: mostrarSaida, onSelecao: aoSelecionar, onAbrirMarca: folhaMarca, onTecla: aoTeclar, onAviso: avisar,
       };
       const motor = await (d.formato === 'pdf' ? MotorPdf : MotorEpub)(el.querySelector('.lt-palco'), arquivo.buffer, op);
       if (aberto !== este) return motor.destruir();
@@ -136,6 +136,12 @@ const Leitor = (() => {
     aberto.el.classList.toggle('limpo');
     aberto.motor?.ajustar();
   };
+  /* Um toque na página só traz de volta o botão de sair; entrar e sair da tela cheia é pelos botões. */
+  function mostrarSaida() {
+    const b = aberto?.el.querySelector('.lt-sair');
+    if (!b) return;
+    b.style.animation = 'none'; void b.offsetWidth; b.style.animation = '';
+  }
   /* No EPUB, a pinça muda o tamanho da letra. */
   function pincarLetra(fator) {
     if (!aberto?.motor || Math.abs(fator - 1) < .08) return;
@@ -285,6 +291,7 @@ const Leitor = (() => {
     aberto.sel = sel;
     const el = aberto.el.querySelector('.lt-selecao');
     el.hidden = !sel;
+    el.classList.toggle('acima', !!sel?.embaixo);
     if (!sel) return;
     // fica embaixo, longe do trecho selecionado
     el.innerHTML = `<div class="lt-cores">${Object.entries(CORES_DESTAQUE).map(([k, c]) => `<button data-lt="destacar" data-v="${k}" style="--c:${c}" aria-label="Destacar em ${k}"></button>`).join('')}</div>

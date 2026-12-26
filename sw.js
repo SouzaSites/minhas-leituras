@@ -1,5 +1,5 @@
 // Guarda o app no celular para abrir sem internet (a busca continua precisando dela).
-const CACHE = 'leituras-v123';
+const CACHE = 'leituras-v124';
 // bibliotecas do leitor: versão fixa, então uma vez baixadas valem para sempre (inclusive sem internet)
 const LEITORES = 'leituras-leitores-1';
 const DE_LEITOR = /^https:\/\/cdn\.jsdelivr\.net\/npm\/(pdfjs-dist@4\.10\.38|epubjs@0\.3\.93|jszip@3\.10\.1)\//;

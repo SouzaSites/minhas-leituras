@@ -40,12 +40,19 @@ body.lendo>#abas,body.lendo>#ativa,body.lendo>canvas{display:none!important}
 .lt-pdf{position:absolute;inset:0;overflow:auto;touch-action:pan-x pan-y;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;outline:none}
 .lt-pdf-paginas{display:flex;flex-direction:column;align-items:safe center;gap:10px;padding:8px;width:max-content;min-width:100%;box-sizing:border-box}
 .lt-pag{position:relative;flex:none;background:#fff;box-shadow:var(--shadow-card);overflow:hidden}
-.lt-pag canvas{display:block;width:100%;height:100%}
+/* sem a margem e a borda que o app dá a outros desenhos: a imagem tem que cair exatamente sob o texto */
+.lt-pag canvas{display:block;width:100%;height:100%;margin:0;padding:0;border:0;border-radius:0}
 .lt-pdf.invertido canvas{filter:invert(.92) hue-rotate(180deg)}
 .lt-falha{margin:0;padding:24px;color:#333;font-size:13px}
-/* camada de texto do PDF.js: letras invisíveis sobre a página, só para selecionar */
+/* seleção do próprio app (a do iPhone se perde neste texto) */
+.lt-pdf{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.lt-sel{position:absolute;inset:0;pointer-events:none;z-index:3}
+.lt-sel i{position:absolute;background:#2f7cf655;border-radius:2px}
+.lt-sel b{position:absolute;width:34px;height:34px;margin-left:-17px;pointer-events:auto;touch-action:none}
+.lt-sel b::after{content:'';display:block;width:14px;height:14px;margin:0 auto;border-radius:50%;background:#2f7cf6;box-shadow:0 0 0 2px #fff}
+/* camada de texto do PDF.js: letras invisíveis sobre a página, para medir as palavras */
 .textLayer{position:absolute;inset:0;overflow:hidden;line-height:1;text-align:initial;transform-origin:0 0;-webkit-text-size-adjust:none;forced-color-adjust:none;z-index:1}
-.textLayer :is(span,br){position:absolute;color:transparent;white-space:pre;cursor:text;transform-origin:0 0;-webkit-user-select:text;user-select:text}
+.textLayer :is(span,br){position:absolute;color:transparent;white-space:pre;cursor:text;transform-origin:0 0}
 .textLayer span:not(.markedContent){font-size:calc(var(--scale-factor) * var(--font-height, 10px));transform:rotate(var(--rotate,0deg)) scaleX(var(--scale-x,1))}
 .textLayer .markedContent{display:contents}
 .textLayer ::selection{background:#f5bd3266}
@@ -58,7 +65,11 @@ body.lendo>#abas,body.lendo>#ativa,body.lendo>canvas{display:none!important}
 .lt-aviso:not([hidden]){display:flex;align-items:center;gap:6px;padding:4px 6px 4px 14px;font-size:13px}
 .lt-aviso span{flex:1}
 #leitor .lt-aviso button{color:var(--color-primary)}
-.lt-selecao:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:4px 8px;gap:4px}
+.lt-selecao:not([hidden]){display:flex;flex-direction:column;align-items:stretch;padding:8px;gap:6px}
+.lt-selecao>.lt-cores{justify-content:space-around}
+.lt-selecao>div:last-child{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#leitor .lt-selecao>div:last-child button{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-pill);padding:0 8px;font-size:14px}
+#leitor .lt-selecao.acima{top:8px;bottom:auto}
 .lt-cores{display:flex;gap:2px}
 #leitor .lt-cores button::after,.lt-cores button::after{content:'';display:block;width:24px;height:24px;margin:auto;border-radius:50%;background:var(--c)}
 .lt-cores button{min-width:44px;min-height:44px;background:none;border:0;padding:0}
