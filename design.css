@@ -1,0 +1,115 @@
+/* Design System do Minhas Leituras. Guia em DESIGN.md.
+   Mude a identidade aqui: estilo.css só usa estes nomes. */
+:root{
+  /* cores */
+  --color-background:#070b16;
+  --color-background-2:#0d1525;
+  --color-surface:#101a2ee0;
+  --color-surface-solid:#121d30;
+  --color-surface-elevated:#1a2940;
+  --color-border:#2c3c57;
+  --color-border-field:#44577a;
+  --color-border-accent:#e7c77b59;
+  --color-text:#f5f1e8;
+  --color-text-secondary:#b5c0d1;
+  --color-primary:#f5bd32;
+  --color-primary-soft:#e7c77b;
+  --color-on-primary:#1c1405;
+  --color-blue:#67c7ff;
+  --color-purple:#9b7bff;
+  --color-success:#38b887;
+  --color-danger:#f05a63;
+  --color-track:#2a3853;
+  --gradient-primary:linear-gradient(135deg,#ffe29a,#f5bd32 55%,#d99a14);
+  --gradient-progress:linear-gradient(90deg,#d99a14,#ffe29a);
+  /* tipografia */
+  --font-ui:'Archivo',-apple-system,system-ui,sans-serif;
+  --font-editorial:Fraunces,Georgia,serif;
+  --text-page:800 26px/1.15 var(--font-ui);
+  --text-section:800 19px/1.25 var(--font-ui);
+  /* espaços */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:20px;
+  --space-6:24px; --space-7:32px; --space-8:40px; --space-9:48px;
+  /* cantos */
+  --radius-s:8px; --radius-m:12px; --radius-card:18px; --radius-hero:24px; --radius-pill:999px;
+  /* elevação */
+  --shadow-card:0 8px 22px #0006;
+  --shadow-menu:0 14px 32px #0008;
+  --shadow-modal:0 24px 60px #000b;
+  --overlay:#02040bb8;
+  /* movimento */
+  --time-touch:120ms; --time-ui:200ms; --time-panel:260ms;
+  /* camadas */
+  --layer-nav:10; --layer-toast:20;
+  /* nomes antigos, apontando para os novos */
+  --fundo:var(--color-background); --cartao:var(--color-surface); --texto:var(--color-text);
+  --fraco:var(--color-text-secondary); --destaque:var(--color-primary); --alerta:var(--color-danger);
+}
+
+/* ---------- tipografia ---------- */
+#tela h1:not(.ini h1),#tela .titulo-pagina{font:var(--text-page);letter-spacing:-.01em;color:var(--color-text);text-transform:none}
+#tela .secao h2,#tela .colecao-topo h2,#tela .b-fila h2,dialog:not(#gloria) h2{font:var(--text-section);letter-spacing:0;color:var(--color-text)}
+#tela .popular span,#tela .b-item b,#tela blockquote,#tela .ini-cartao h2{font-family:var(--font-editorial)}
+#tela .popular span{font-weight:700}
+
+/* ---------- botões ---------- */
+#tela .dourado,#tela .botao:not(.sec,.perigo,.contorno,.sair),dialog:not(#gloria) .dourado,dialog:not(#gloria) .botao:not(.sec,.perigo,.contorno,.sair),#tela .ini-play{
+  min-height:48px;border:0;border-radius:var(--radius-pill);background:var(--gradient-primary);color:var(--color-on-primary);font-weight:800;box-shadow:0 6px 16px #f5bd3226}
+#tela .botao.sec,#tela .contorno,#tela .contorno-b,#tela .ini-sec,#tela .secundario,dialog:not(#gloria) .botao.sec,dialog:not(#gloria) .contorno{
+  min-height:48px;border-radius:var(--radius-pill);background:var(--color-surface-elevated);border:1px solid var(--color-border);color:var(--color-text);font-weight:700;box-shadow:none}
+#tela .limpar,#tela .voltar,#tela .cancelar,dialog .cancelar,dialog .limpar{min-height:44px;background:none;border:0;box-shadow:none;color:var(--color-primary-soft)}
+.perigo:not(.l-link),.sair,.excluir{color:var(--color-danger)!important}
+#tela .botao.perigo,dialog .botao.perigo,#tela .sair{min-height:48px;border-radius:var(--radius-pill);background:none;border:1px solid #f05a6366}
+button{transition:transform var(--time-touch),background-color var(--time-ui),border-color var(--time-ui),color var(--time-ui),opacity var(--time-ui);-webkit-tap-highlight-color:transparent}
+button:not(:disabled):active{transform:scale(.97)}
+button:disabled{opacity:.45;cursor:default}
+:is(button,a,input,select,textarea,label.acao,[tabindex]):focus-visible{outline:2px solid var(--color-primary-soft);outline-offset:2px}
+
+/* ---------- campos ---------- */
+input:not([type=checkbox],[type=radio],[type=range],[type=file],[type=color]),select,textarea{
+  background-color:var(--color-background-2);border:1px solid var(--color-border-field);border-radius:var(--radius-m);color:var(--color-text);min-height:46px}
+input:focus,select:focus,textarea:focus{border-color:var(--color-primary-soft)}
+input[type=checkbox],input[type=radio]{accent-color:var(--color-primary)}
+::placeholder{color:#8d99b0}
+[role=alert]:not([hidden]):not(:empty){color:#ff9aa1;font-size:13px}
+[role=alert]:not([hidden]):not(:empty)::before{content:'⚠ '}
+
+/* ---------- cartões ---------- */
+#tela :is(.cartao-ceu,.bloco,.painel,.j-colecao,.ini-meta,.ini-diario>button,.d-dia){
+  background-color:var(--color-surface);background-image:none;border:1px solid var(--color-border);border-radius:var(--radius-card);box-shadow:var(--shadow-card)}
+#tela :is(.j-nivel,.ini-cartao,.retro-porta){border-radius:var(--radius-hero);border-color:var(--color-border-accent)}
+
+/* ---------- progresso ---------- */
+#tela .barra,dialog .barra{height:6px;border-radius:var(--radius-pill);background:var(--color-track);overflow:hidden}
+#tela .barra i,dialog .barra i{display:block;height:100%;border-radius:var(--radius-pill);background:var(--gradient-progress);transition:width var(--time-panel) ease-out}
+
+/* ---------- janelas ---------- */
+dialog:not(#gloria){background:var(--color-surface-solid);border:1px solid var(--color-border);border-radius:var(--radius-hero);box-shadow:var(--shadow-modal);color:var(--color-text)}
+dialog:not(#gloria)::backdrop{background:var(--overlay)}
+/* no celular, escolhas sem digitação sobem de baixo; com campos, a janela fica no meio para o teclado não cobrir */
+@media (max-width:600px){
+  dialog:not(#gloria,:has(input:not([type=checkbox],[type=radio],[type=file]),textarea,select))[open]{
+    margin:auto 0 0;width:100%;max-width:100%;border-radius:var(--radius-hero) var(--radius-hero) 0 0;border-width:1px 0 0;
+    padding-bottom:calc(env(safe-area-inset-bottom) + var(--space-5));animation:sobe var(--time-panel) ease-out}
+}
+@keyframes sobe{from{transform:translateY(24px);opacity:0}}
+
+/* ---------- navegação e avisos ---------- */
+nav#abas,body>nav{background:#0b1222f5;border-top:1px solid var(--color-border);z-index:var(--layer-nav)}
+body>nav button{opacity:1;color:#8f9bb3;min-height:54px}
+body>nav button.ativo{color:var(--color-primary)}
+#salvo{background:var(--color-surface-elevated);border:1px solid var(--color-border-accent);color:var(--color-text);border-radius:var(--radius-pill);box-shadow:var(--shadow-menu);z-index:var(--layer-toast)}
+
+/* ---------- vazio e carregando ---------- */
+#tela .b-vazio,#tela .est-vazio,#tela .cal-agora.vazio{text-align:center;padding:var(--space-6) var(--space-4)}
+.esqueleto{display:flex;gap:var(--space-3);width:100%;overflow:hidden}
+.esqueleto i{flex:0 0 42%;aspect-ratio:2/3;border-radius:var(--radius-m);background:linear-gradient(100deg,#131f36 30%,#1c2b48 50%,#131f36 70%) 0 0/300% 100%;animation:brilho 1.8s linear infinite}
+@keyframes brilho{to{background-position:-300% 0}}
+
+.ico{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.18em;flex:none}
+.capa>.ico{width:40%;height:auto;max-width:42px;color:var(--color-primary-soft);opacity:.7}
+
+/* quem pede menos movimento continua com o universo, parado */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}

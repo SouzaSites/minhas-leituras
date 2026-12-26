@@ -24,7 +24,8 @@ const livro = i => dados.livros.find(l => l.id === i);
 const dia = Tempo.dia;
 const duracao = s => s < 60 ? `${Math.round(s)} s` : s < 3600 ? `${Math.floor(s / 60)} min` : `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min`;
 const relogio = s => [s / 3600, s % 3600 / 60, s % 60].map(n => String(Math.floor(n)).padStart(2, '0')).join(':');
-const capa = (l, extra = '') => `<div class="capa ${extra}">${l.capa ? `<img src="${esc(l.capa)}" alt="" onerror="this.replaceWith('📖')">` : '📖'}</div>`;
+const ICONE_LIVRO = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1.500 6-1 8 1 2-2 5-2.500 8-1v13c-3-1.500-6-1-8 1-2-2-5-2.500-8-1zM12 6v13"/></svg>';
+const capa = (l, extra = '') => `<div class="capa ${extra}">${l.capa ? `<img src="${esc(l.capa)}" alt="" onerror="this.outerHTML=ICONE_LIVRO">` : ICONE_LIVRO}</div>`;
 
 const sequencia = () => Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now()).atual;
 
@@ -253,6 +254,7 @@ document.addEventListener('click', e => {
   if (acao === 'limparBusca') { pedido++; termo = ''; aviso = ''; resultados = []; desenhar(); return; }
   if (acao === 'esquecer') { localStorage.removeItem(CHAVE_BUSCAS); desenhar(); return; }
   if (acao === 'fechar') return folha.close();
+  if (acao === 'recarregar') return desenhar();
   if (acao === 'imagem') return gerarImagem();
   if (acao === 'exportar') return enviar(new File([JSON.stringify({ ...dados, chaveGoogle: undefined })], `leituras-${dia(Date.now())}.json`, { type: 'application/json' }));
   acoes[acao](v);

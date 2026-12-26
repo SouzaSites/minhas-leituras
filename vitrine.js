@@ -56,7 +56,7 @@ async function carregarLista(nome, buscarLista, desenharLista) {
     desenharLista(itens);
   } catch {
     const el = document.getElementById(nome);
-    if (el && !salvo?.itens.length && !el.classList.contains('leque')) el.innerHTML = '<p class="fraco">Não consegui carregar agora. Confira a internet.</p>';
+    if (el && !salvo?.itens.length && !el.classList.contains('leque')) el.innerHTML = '<p class="fraco">Não consegui carregar agora. Confira a internet.</p><button class="limpar" data-acao="recarregar">Tentar de novo</button>';
   }
 }
 
@@ -159,11 +159,11 @@ function telaEstante() {
     ${atalhosInicio()}
     ${diarioInicio()}
 
-    ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Sugestões gerais: escolha gêneros em Ajustes', '<div class="fila destaques" id="escolhas"><p class="fraco">Carregando…</p></div>', setas('rolar', 'escolhas'))}
+    ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Sugestões gerais: escolha gêneros em Ajustes', '<div class="fila destaques" id="escolhas"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'escolhas'))}
     <div class="ini-respiro" aria-hidden="true"></div>
     <div class="ini-baixo">
-    ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
-    ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><p class="fraco">Carregando…</p></div>', setas('girar'))}
+    ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
+    ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('girar'))}
     ${secao('Explore novos mundos', 'Escolha um assunto', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
     ${secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
       <div class="capas">${lista.map(l => `<button data-acao="abrir" data-v="${l.id}">
@@ -225,19 +225,19 @@ function telaBuscar() {
         <button>Buscar</button>
       </form>
       ${atalhos(SUGESTOES)}
-      <button class="surpresa" data-acao="surpresa">✨ Me surpreenda: o eclipse escolhe um livro</button>
+      <button class="surpresa" data-acao="surpresa">✦ Me surpreenda: o eclipse escolhe um livro</button>
     </section>
 
     <div id="lista">${procurando ? listaResultados() : ''}</div>
 
     <div id="descobrir">
-      ${secao('Livros em alta', 'Tem o livro? Adicione e cronometre a leitura', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
+      ${secao('Livros em alta', 'Tem o livro? Adicione e cronometre a leitura', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
       ${recentes.length ? secao('Buscas recentes', '', atalhos(recentes), '<button class="limpar" data-acao="esquecer">Apagar</button>') : ''}
       ${secao('Procure por assunto', 'Toque para ver os destaques', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
     </div>
 
     <section class="manual">
-      <i>✍️</i>
+      <i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg></i>
       <div><h3>Não encontrou o seu livro?</h3><p>Cadastre você mesmo, com a foto da capa do seu exemplar.</p></div>
       <button data-acao="manual">Cadastrar livro</button>
     </section>
