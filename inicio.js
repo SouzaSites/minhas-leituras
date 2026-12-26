@@ -1,0 +1,127 @@
+// As peças da tela inicial: abertura com a saudação, leitura atual, meta, atalhos e diário.
+// As esferas do fundo são de universo.js; aqui só se abre espaço para elas aparecerem.
+const saudacao = (hora = new Date().getHours()) => hora >= 5 && hora < 12 ? 'Bom dia' : hora >= 12 && hora < 18 ? 'Boa tarde' : 'Boa noite';
+const inicio = { livro: '' }; // qual cartão do carrossel está à vista
+
+const traco24 = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const capaInicio = l => `<div class="ini-capa">${l.capa
+  ? `<img src="${esc(l.capa)}" alt="" onerror="this.parentNode.classList.add('vazia');this.remove()">` : ''}<span aria-hidden="true">${esc(l.titulo)}</span></div>`;
+
+function topoInicio() {
+  const o = Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now());
+  const nome = (dados.perfil.nome || '').trim();
+  return `<header class="ini-topo">
+    <button class="mini" data-aba="ajustes" aria-label="Seu perfil">${avatar()}</button>
+    <div class="ini-ola"><h1>${saudacao()}${nome ? `, <span>${esc(nome)}</span>` : ''}</h1>
+      <p>Seu universo de leitura</p>
+      <button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
+        ${o.atual ? `🔥 <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button></div>
+  </header>`;
+}
+
+/* ---------- o cartão principal ---------- */
+function cartaoAtivo(c, l) {
+  const ativa = Tempo.rodando(c);
+  return `<article class="ini-cartao ativo ${ativa ? '' : 'pausado'}">
+    <div class="ini-texto"><p class="ini-rotulo"><i aria-hidden="true"></i>${ativa ? 'Leitura em andamento' : 'Leitura pausada'}</p>
+      <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || '')}</p>
+      <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time></div>
+    ${capaInicio(l)}
+    <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}Voltar ao cronômetro</button>
+  </article>`;
+}
+
+function cartaoLendo(l) {
+  const p = pct(l);
+  return `<article class="ini-cartao" data-livro="${l.id}">
+    <div class="ini-texto"><p class="ini-rotulo">Continue lendo</p>
+      <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || 'Autor não informado')}</p>
+      ${l.paginas ? `<p class="ini-pag">Página ${l.pagina || 0} de ${l.paginas} · ${p}%</p>
+        <div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`
+        : `<p class="ini-pag">Página ${l.pagina || 0}</p>`}</div>
+    <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${capaInicio(l)}</button>
+    <button class="ini-play" data-acao="comecar" data-v="${l.id}">${traco24('M8 5v14l11-7z')}Continuar leitura</button>
+  </article>`;
+}
+
+const vazioInicio = (rotulo, titulo, texto, botoes) => `<article class="ini-cartao vazio">
+  <p class="ini-rotulo">${rotulo}</p><h2>${titulo}</h2><p class="ini-autor">${texto}</p><div class="ini-botoes">${botoes}</div></article>`;
+
+function leituraInicio() {
+  const c = dados.cronometro, ativo = c && livro(c.livro);
+  if (ativo) return cartaoAtivo(c, ativo);
+  const ultima = id => Math.max(0, ...dados.sessoes.filter(s => s.livro === id).map(s => s.inicio));
+  const lendo = dados.livros.filter(l => l.status === 'lendo').sort((a, b) => ultima(b.id) - ultima(a.id));
+  if (lendo.length === 1) return cartaoLendo(lendo[0]);
+  if (lendo.length) return `<section class="ini-carrossel" aria-label="Livros em leitura">
+    <div class="ini-trilho">${lendo.map(cartaoLendo).join('')}</div>
+    <div class="ini-passos"><button data-ini="passo" data-v="-1" aria-label="Livro anterior">‹</button>
+      <span class="ini-pontos" aria-hidden="true">${lendo.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</span>
+      <button data-ini="passo" data-v="1" aria-label="Próximo livro">›</button></div></section>`;
+
+  if (!dados.livros.length) return vazioInicio('Bem-vindo', 'Seu universo literário começa aqui.', 'Adicione um livro à sua estante para registrar suas leituras.',
+    '<button class="ini-play" data-acao="manual">Adicionar primeiro livro</button><button class="ini-sec" data-aba="buscar">Buscar livros</button>');
+  const naFila = dados.livros.some(l => l.status === 'quero');
+  const botao = naFila ? '<button class="ini-play" data-ini="fila">Escolher próxima leitura</button>'
+    : '<button class="ini-play" data-aba="buscar">Escolher próxima leitura</button>';
+  const feito = dados.livros.filter(Estante.jaLido).sort((a, b) => (b.terminado || 0) - (a.terminado || 0))[0];
+  if (feito) return vazioInicio('Última leitura concluída', esc(feito.titulo), esc(feito.autor || ''),
+    `${botao}<button class="ini-sec" data-acao="abrir" data-v="${feito.id}">Ver o livro</button>`);
+  return vazioInicio('Sua estante espera', 'Qual vai ser a próxima leitura?', 'Escolha um dos livros que você já guardou.',
+    '<button class="ini-play" data-ini="estante">Escolher um livro</button>');
+}
+
+/* ---------- meta, atalhos e diário ---------- */
+function metaInicio() {
+  const min = Math.floor(segundosDoDia(Date.now()) / 60), p = Math.min(100, Math.floor(min / dados.meta * 100));
+  const feita = min >= dados.meta;
+  return `<section class="ini-meta hoje-faixa ${feita ? 'feita' : ''}">
+    <div><span>◎ Meta de hoje</span><b>${min} de ${dados.meta} min</b></div>
+    <div class="barra" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>
+    <small>${feita ? '✓ Meta de hoje concluída' : `${p}% da meta`}</small></section>`;
+}
+
+function atalhosInicio() {
+  const quero = dados.livros.filter(l => l.status === 'quero').length;
+  return `<nav class="ini-atalhos" aria-label="Atalhos">
+    <button data-cal>${traco24('M5 5h14v15H5zM5 10h14M9 3v4M15 3v4')}<span>Calendário</span></button>
+    <button data-est>${traco24('M5 20V11M12 20V4M19 20v-6')}<span>Estatísticas</span></button>
+    <button data-l="registrar">${traco24('M12 5v14M5 12h14')}<span>Registrar</span></button>
+    <button data-acao="desejos">${traco24('M6 3h12v18l-6-4-6 4z')}<span>Quero ler${quero ? ` · ${quero}` : ''}</span></button></nav>`;
+}
+
+function diarioInicio() {
+  const n = registrosTodos().length;
+  return `<section class="ini-diario">
+    <button data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">›</i></button>
+    ${n ? cartaoDoDia() : ''}</section>`;
+}
+
+/* ---------- comportamento ---------- */
+const passoDe = t => t.children.length > 1 ? t.children[1].offsetLeft - t.children[0].offsetLeft : t.clientWidth;
+
+function ligarCarrossel() {
+  const trilho = tela.querySelector('.ini-trilho');
+  if (!trilho) return;
+  const pontos = () => {
+    const i = Math.round(trilho.scrollLeft / passoDe(trilho));
+    inicio.livro = trilho.children[i]?.dataset.livro || '';
+    tela.querySelectorAll('.ini-pontos i').forEach((p, j) => p.classList.toggle('on', i === j));
+  };
+  // ao voltar para a tela, o carrossel fica no livro que estava
+  const i = [...trilho.children].findIndex(c => c.dataset.livro === inicio.livro);
+  if (i > 0) { trilho.scrollLeft = i * passoDe(trilho); pontos(); }
+  trilho.addEventListener('scroll', pontos, { passive: true });
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-ini]');
+  if (!b) return;
+  if (b.dataset.ini === 'passo') {
+    const t = tela.querySelector('.ini-trilho');
+    return t.scrollBy({ left: +b.dataset.v * passoDe(t), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  aba = 'minha'; vista = null; livroAberto = null;
+  Object.assign(bib, b.dataset.ini === 'fila' ? { aba: 'fila' } : { aba: 'livros', status: 'todos', colecao: '' });
+  desenhar(); scrollTo(0, 0);
+});

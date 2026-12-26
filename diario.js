@@ -71,11 +71,6 @@ function cartaoDoDia() {
 }
 
 /* Na tela inicial: a citação do dia e, havendo registros, o caminho para o diário. */
-function diarioNoInicio() {
-  const n = registrosTodos().length;
-  return n ? `${cartaoDoDia()}<button class="cartao-ceu cal-atalho" data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>${plural(n, 'registro guardado', 'registros guardados')}</small></span><i aria-hidden="true">›</i></button>` : '';
-}
-
 /* ---------- a tela do diário ---------- */
 function abrirDiario(livroId = '') {
   Object.assign(di, { tipo: 'tudo', livro: livroId, tag: '', favoritas: false, busca: '', ordem: 'recentes', limite: POR_VEZ });

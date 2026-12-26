@@ -1255,9 +1255,6 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .j-detalhe .medalha-arte{width:150px;height:150px;margin:0 auto 12px}
 .j-detalhe .barra{margin-bottom:14px}
 .j-data{color:#f0c35a;font-weight:700}
-.j-inicio{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;margin:10px 0 0;padding:8px 16px;border-radius:30px;background:#0a1124cc;border:1px solid #e9d8a62b;color:inherit;font-size:13px}
-.j-inicio span{flex:1;text-align:right;color:#aab3d0}
-.j-inicio i{font-style:normal;color:#f0c35a}
 .calendario .protegido,.dia.protegido{outline:2px dashed #b48cff;outline-offset:-3px}
 
 /* a revelação: a tela escurece, uma estrela nasce e vira medalha */
@@ -1301,3 +1298,83 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .j-colecao .chips{margin:0 0 4px}
 #gloria{overflow-x:hidden}
 .g-palco{overflow:hidden}
+
+/* ---------- tela inicial ---------- */
+/* a abertura deixa o canto direito livre para a estrela azul (ela fica a cerca de 20% da altura da tela) */
+.ini-topo{display:flex;align-items:flex-start;justify-content:flex-start;gap:12px;margin:0;box-sizing:border-box;
+  min-height:clamp(150px,calc(21vh + 44px - env(safe-area-inset-top)),230px)}
+.ini-topo .mini{flex:none}
+.ini-ola{position:relative;max-width:54%;min-width:0;isolation:isolate}
+.ini-ola::before{content:'';position:absolute;inset:-16px -24px -10px -60px;z-index:-1;background:radial-gradient(closest-side,#000a,#0000)}
+.ini-ola h1{margin:0;font:600 22px/1.2 Fraunces,Georgia,serif;overflow-wrap:anywhere;letter-spacing:0;text-transform:none}
+.ini-ola h1 span{display:block;font-weight:800;font-size:25px;color:#fff3d6}
+.ini-ola p{margin:4px 0 10px;font-size:13px;color:#b7c4e0}
+.ini-fogo{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 14px;border-radius:30px;background:#0a1124b3;border:1px solid #e9d8a63d;color:#f0d999;font-size:13px}
+.ini-cartao{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;box-sizing:border-box;padding:18px;border-radius:22px;
+  background:linear-gradient(160deg,#101c3ad9,#070c1ee6);border:1px solid #e9d8a633;border-top-color:#7fd4ff99;box-shadow:0 -8px 30px -12px #3fb8ff66,0 14px 30px #0009}
+.ini-rotulo{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#e9c873}
+.ini-cartao h2{margin:0;font:700 21px/1.2 Fraunces,Georgia,serif;color:#f8f2e6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.ini-autor{margin:4px 0 0;font-size:13px;color:#aab3d0}
+.ini-pag{margin:14px 0 8px;font-size:13px;color:#d6dcf0}
+.ini-texto{min-width:0}
+.ini-abrir{padding:0;background:none;border:0;align-self:center;color:inherit}
+.ini-capa{position:relative;width:92px;align-self:center;display:grid;place-items:center}
+.ini-capa img{width:100%;height:auto;max-height:150px;object-fit:contain;border-radius:4px 8px 8px 4px;box-shadow:8px 12px 24px #000b;position:relative;z-index:1}
+.ini-capa span{position:absolute;display:none}
+.ini-capa.vazia,.ini-capa:not(:has(img)){height:136px;border-radius:4px 8px 8px 4px;border:1px solid #e9d8a64d;background:linear-gradient(160deg,#1c2b56,#0c1430);text-align:center;padding:8px;box-sizing:border-box}
+.ini-capa.vazia span,.ini-capa:not(:has(img)) span{display:block;position:static;font:600 12px/1.3 Fraunces,Georgia,serif;overflow:hidden;max-height:100%}
+.ini-play{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border:0;border-radius:30px;background:linear-gradient(135deg,#ffe7a1,#f0b82c 60%,#d99a14);color:#241700;font-weight:800;font-size:15px}
+.ini-play svg{width:15px;height:15px;fill:currentColor}
+.ini-play:active,.ini-sec:active,.ini-atalhos button:active{transform:scale(.97)}
+.ini-cartao.ativo{border-top-color:#7fd4ff}
+.ini-rotulo i{width:8px;height:8px;border-radius:50%;background:#6fe3b0;box-shadow:0 0 8px #6fe3b0;animation:ini-pulsa 2s ease-in-out infinite}
+.ini-cartao.pausado .ini-rotulo i{background:#e9c873;box-shadow:none;animation:none;border-radius:2px}
+.ini-tempo{display:block;margin-top:12px;font:700 30px/1 Fraunces,Georgia,serif;font-variant-numeric:tabular-nums;color:#cfeeff}
+.ini-cartao.vazio{display:block;text-align:left}
+.ini-botoes{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.ini-sec{min-height:44px;border-radius:30px;background:none;border:1px solid #e9d8a640;color:#f0e2bc;font-weight:700}
+.ini-trilho{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-top:8px;margin-top:-8px}
+.ini-trilho::-webkit-scrollbar{display:none}
+.ini-trilho .ini-cartao{flex:0 0 100%;scroll-snap-align:start}
+.ini-passos{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:4px}
+.ini-passos button{width:44px;height:36px;background:none;border:0;color:#aab3d0;font-size:20px}
+.ini-pontos{display:flex;gap:6px}
+.ini-pontos i{width:5px;height:5px;border-radius:50%;background:#ffffff33}
+.ini-pontos i.on{background:#e9c873;width:14px;border-radius:4px}
+.ini-meta.hoje-faixa{margin:14px 0 0;padding:14px 16px;border-radius:18px;background:#0a1124b8;border:1px solid #e9d8a62b}
+.ini-meta>div:first-child{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;font-size:14px}
+.ini-meta .barra{height:6px;border-radius:6px;background:#2a3556;overflow:hidden;margin:0}
+.ini-meta .barra i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#d99a14,#ffe39a);transition:width .5s}
+.ini-meta small{display:block;margin-top:6px;color:#aab3d0;font-size:12px}
+.ini-meta.feita small{color:#f0c35a}
+nav.ini-atalhos{position:static;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0 0;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;z-index:auto}
+nav.ini-atalhos button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:64px;padding:8px 2px;opacity:1;border-radius:16px;background:#0a1124a6;border:1px solid #e9d8a624;color:#dfe5f5;font-size:11px;font-weight:600}
+nav.ini-atalhos button::before{content:none}
+nav.ini-atalhos button span{font-size:11px;white-space:nowrap}
+nav.ini-atalhos svg{width:19px;height:19px;fill:none;stroke:#f0c35a;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:none;transform:none}
+body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
+.ini-diario{margin-top:10px}
+.ini-diario>button{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 16px;text-align:left;border-radius:18px;background:#0a1124b8;border:1px solid #e9d8a62b;color:inherit}
+.ini-diario>button>svg{width:22px;height:22px;flex:none;fill:none;stroke:#f0c35a;stroke-width:1.7}
+.ini-diario>button span{flex:1;min-width:0}
+.ini-diario>button b,.ini-diario>button small{display:block}
+.ini-diario>button small{font-size:12px;color:#aab3d0}
+.ini-diario>button i{font-style:normal;color:#f0c35a}
+.ini-diario .d-dia{margin:8px 0 0;padding:12px 16px;background:#0a112480;box-shadow:none}
+.ini-diario .d-dia h2{font-size:12px;margin:0 0 6px}
+.ini-diario .d-dia blockquote{margin:0 0 6px;font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ini .escolha{background:linear-gradient(160deg,#101c3ab3,#070c1ecc)}
+.ini .escolha p{-webkit-line-clamp:2}
+/* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
+.ini-respiro{height:190px}
+.ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
+.ini-baixo{border-top:1px solid #b48cff33;padding-top:4px}
+.ini .popular{background:#0a1124b3}
+.ini .popular em{top:14px;left:14px;min-width:22px;height:22px;padding:0;border-radius:50%;display:grid;place-items:center;background:#070c1ee6;border:1px solid #e9d8a680;color:#f0d999;font-size:11px}
+.ini.chegando>.ini-cartao,.ini.chegando>.ini-carrossel,.ini.chegando>.ini-meta{animation:ini-entra .4s ease-out both}
+@keyframes ini-entra{from{opacity:0;transform:translateY(8px)}}
+@keyframes ini-pulsa{50%{opacity:.35}}
+@media (max-width:340px){.ini-capa{width:76px}.ini-cartao{padding:14px}.ini-ola{max-width:60%}nav.ini-atalhos{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:700px){.ini{max-width:560px}}
+@media (prefers-reduced-motion:reduce){.ini *{animation:none!important;transition:none!important}}
+.ini{margin:0 auto}

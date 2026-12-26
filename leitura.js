@@ -112,12 +112,14 @@ document.body.append(barra);
 
 function pulsarRelogio() {
   const c = cron(), l = c && livro(c.livro);
-  const mostrar = !!l && vista !== 'leitura' && !precisaEntrar() && !carregando && !!dados.perfil;
+  const noCartao = tela.querySelector('[data-tempo-inicio]');
+  const mostrar = !!l && !noCartao && vista !== 'leitura' && !precisaEntrar() && !carregando && !!dados.perfil;
   barra.hidden = !mostrar;
   document.body.classList.toggle('com-sessao', mostrar);
   if (!l) return;
   const agora = Date.now(), seg = Tempo.segundos(c, agora), ativa = Tempo.rodando(c);
 
+  if (noCartao) noCartao.textContent = relogio(seg);
   if (mostrar) {
     const assinatura = `${c.sid}|${ativa}`;
     if (barra.dataset.de !== assinatura) {

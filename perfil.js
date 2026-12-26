@@ -185,7 +185,7 @@ document.addEventListener('keydown', e => {
 
 /* Intercala os mais populares de cada gênero escolhido, sem repetir o que já está na estante. */
 async function escolhas() {
-  const listas = await Promise.all(dados.perfil.generos.map(g => ranking(g)));
+  const listas = await Promise.all((dados.perfil.generos.length ? dados.perfil.generos : [undefined]).map(g => ranking(g)));
   const vistos = new Set(dados.livros.map(l => l.titulo.toLowerCase()));
   const saida = [];
   for (let i = 0; i < 20 && saida.length < 20; i++) {
