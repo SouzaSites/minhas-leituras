@@ -5,7 +5,7 @@ const somaSeg = ss => ss.reduce((a, s) => a + s.segundos, 0);
 const segundosDoDia = d => Tempo.segundosPorDia(dados.sessoes).get(dia(d)) || 0;
 const doLivro = l => dados.sessoes.filter(s => s.livro === l.id);
 const doAno = ano => dados.sessoes.filter(s => new Date(s.inicio).getFullYear() === ano);
-const lidosNoAno = ano => dados.livros.filter(l => l.status === 'lido' && l.terminado && new Date(l.terminado).getFullYear() === ano);
+const lidosNoAno = ano => dados.livros.filter(l => Estante.conclusoes(l).some(t => new Date(t).getFullYear() === ano));
 const horas = s => (s / 3600).toFixed(1).replace('.', ',');
 
 function desenhar() {
@@ -19,6 +19,7 @@ function desenhar() {
   document.body.classList.remove('digitando');
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('ativo', b.dataset.aba === aba));
   if (precisaEntrar() || carregando) {
+    document.body.classList.remove('na-estante');
     document.body.classList.remove('inicio');
     document.body.classList.add('foco');
     window.cenaUniverso?.('entrada');
@@ -33,6 +34,7 @@ function desenhar() {
   const l = livroAberto && livro(livroAberto);
   document.body.classList.toggle('inicio', !vista && !l && (aba === 'estante' || aba === 'buscar' || aba === 'retro'));
   document.body.classList.remove('foco');
+  document.body.classList.toggle('na-estante', !vista && !!(l || aba === 'minha'));
   // cada aba é uma parada no universo
   window.cenaUniverso?.(vista || l ? 'galaxia'
     : { estante: 'magnetar', buscar: 'buraco', minha: 'terra', retro: 'galaxia', ajustes: 'telescopio' }[aba]);
@@ -71,37 +73,6 @@ function destaque() {
   const lendo = dados.livros.filter(l => l.status === 'lendo');
   const ultimo = id => Math.max(0, ...dados.sessoes.filter(s => s.livro === id).map(s => s.inicio));
   return livro(dados.cronometro?.livro) || lendo.sort((a, b) => ultimo(b.id) - ultimo(a.id))[0];
-}
-
-function telaLivro(l) {
-  const c = dados.cronometro;
-  const sessoes = doLivro(l).sort((a, b) => b.inicio - a.inicio);
-  const total = somaSeg(sessoes);
-  const paginas = sessoes.reduce((a, s) => a + s.paginas, 0);
-  const ritmo = total > 60 && paginas ? paginas / (total / 3600) : 0;
-  const falta = ritmo && l.paginas > (l.pagina || 0) ? (l.paginas - (l.pagina || 0)) / ritmo * 3600 : 0;
-
-  tela.innerHTML = `<button class="voltar" data-acao="voltar">‹ Voltar</button>
-    <div class="topo">${l.capa ? `<div class="fundo" style="background-image:url(&quot;${esc(l.capa)}&quot;)"></div>` : ''}${capa(l, 'grande')}</div>
-    <h2 class="centro titulo">${esc(l.titulo)}</h2>
-    <p class="centro fraco">${esc(l.autor)}</p>
-    <div class="trio">
-      <div><b>${l.paginas ? pct(l) + '%' : l.pagina || 0}</b>${l.paginas ? 'lido' : 'página atual'}</div>
-      <div><b>${duracao(total)}</b>de leitura</div>
-      <div><b>${ritmo ? Math.round(ritmo) : '—'}</b>pág. por hora</div>
-    </div>
-    ${falta ? `<p class="centro fraco">Nesse ritmo, faltam cerca de ${duracao(falta)} para terminar.</p>` : ''}
-    ${c && c.livro !== l.id ? '<p class="centro fraco">Há uma leitura em andamento em outro livro. Encerre-a para começar esta.</p>' : ''}
-    <button class="botao" data-l="preparar" data-v="${l.id}">▶ ${c ? 'Voltar ao cronômetro' : 'Iniciar cronômetro'}</button>
-    <button class="botao sec" data-l="registrar" data-v="${l.id}">+ Registrar leitura manualmente</button>
-
-    ${diario(l)}
-    ${exemplar(l)}
-    ${l.descricao ? `<h2>Sinopse</h2><p class="sinopse">${esc(limpar(l.descricao))}</p>` : ''}
-    <h2>Histórico</h2>
-    <div class="historico">${listaPorData(sessoes.slice(0, 5), false) || '<p class="fraco">Nenhuma leitura registrada ainda.</p>'}</div>
-    ${sessoes.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${sessoes.length} sessões</button>` : ''}
-    <button class="botao perigo" data-acao="remover">Remover livro</button>`;
 }
 
 /* ---------- retrospectiva ---------- */
@@ -186,7 +157,7 @@ function nivel() {
 
 function estatisticas() {
   const paginas = dados.sessoes.reduce((a, s) => a + s.paginas, 0);
-  const lidos = dados.livros.filter(l => l.status === 'lido').length;
+  const lidos = dados.livros.filter(Estante.jaLido).length;
   const dias = sequencia();
   return `<div class="metricas">${[
     ['chama', dias, dias === 1 ? 'dia seguido' : 'dias seguidos'],
@@ -222,7 +193,7 @@ function atalhoCalendario() {
 function conquistas() {
   const ss = dados.sessoes;
   const paginas = ss.reduce((a, s) => a + s.paginas, 0);
-  const lidos = dados.livros.filter(l => l.status === 'lido').length;
+  const lidos = dados.livros.filter(Estante.jaLido).length;
   const horasTotais = Math.floor(somaSeg(ss) / 3600);
   const maior = Math.floor(Math.max(0, ...ss.map(s => s.segundos)) / 60);
   const noite = ss.filter(s => !s.semHora).filter(s => { const h = new Date(s.inicio).getHours(); return h >= 22 || h < 5; }).length;
@@ -305,6 +276,12 @@ async function gerarImagem() {
   const fundo = g.createLinearGradient(0, 0, 0, 1600);
   fundo.addColorStop(0, '#3b1d4f'); fundo.addColorStop(1, '#120f1c');
   g.fillStyle = fundo; g.fillRect(0, 0, 900, 1600);
+  const ceuDoAno = Estante.estrelas(r.lidos.map(l => ({ ...l, status: 'lido' })));
+  ceuDoAno.forEach((p, i) => {
+    const x = 40 + p.x * 8.2, y = 20 + p.y * 3.2;
+    if (i) { const a = ceuDoAno[i - 1]; g.strokeStyle = '#e9d8a633'; g.beginPath(); g.moveTo(40 + a.x * 8.2, 20 + a.y * 3.2); g.lineTo(x, y); g.stroke(); }
+    g.fillStyle = p.cor; g.globalAlpha = .55; g.beginPath(); g.arc(x, y, 6, 0, 7); g.fill(); g.globalAlpha = 1;
+  });
   texto('Retrospectiva', 450, 130, 64, '#ffbe0b');
   texto(anoRetro, 450, 300, 180);
 
@@ -337,28 +314,4 @@ async function gerarImagem() {
   botao.onclick = () => enviar(new File([blob], `retrospectiva-${anoRetro}.png`, { type: 'image/png' }));
   document.getElementById('imagem').append(botao);
   cv.scrollIntoView({ behavior: 'smooth' });
-}
-
-/* ---------- aba Estante ---------- */
-const COLECAO = {
-  quero: ['Sua lista de desejos', 'Os livros que você quer ler um dia.', 'Sua lista está vazia. Procure um livro e toque em “Quero ler”.'],
-  lendo: ['Lendo agora', 'Continue de onde parou.', 'Nenhum livro em andamento.'],
-  lido: ['Já lidos', 'Tudo o que você terminou.', 'Os livros que você terminar aparecem aqui.'],
-  abandonado: ['Abandonados', 'Deixados de lado, por enquanto.', 'Nenhum livro abandonado.'],
-};
-
-function telaColecao() {
-  const [titulo, sub, vazio] = COLECAO[filtroColecao];
-  const lista = dados.livros.filter(l => l.status === filtroColecao);
-  tela.innerHTML = `<h1>Minha estante</h1>
-    <button class="cartao-ceu cal-atalho d-atalho" data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>Citações, anotações e reflexões</small></span><i aria-hidden="true">›</i></button>
-    <div class="chips">${['quero', 'lendo', 'lido', 'abandonado'].map(k => `<button class="${k === filtroColecao ? 'ativo' : ''}" data-acao="colecao" data-v="${k}">${STATUS[k]} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
-    <div class="cabecalho"><div><h2>${titulo}</h2><p class="fraco">${sub}</p></div></div>
-    ${lista.length ? `<div class="colecao">${lista.map(l => `<article>
-        <button class="item" data-acao="abrir" data-v="${l.id}">${capa(l)}<div><b>${esc(l.titulo)}</b><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>
-          ${l.status === 'lendo' && l.paginas ? `<div class="barra"><i style="width:${pct(l)}%"></i></div><p class="fraco">${pct(l)}%</p>` : ''}
-          ${l.nota ? `<p class="estrelas">${'★'.repeat(l.nota)}</p>` : ''}</div></button>
-        ${l.status === 'quero' ? `<button class="comecar" data-acao="comecar" data-v="${l.id}">▶ Cronometrar leitura</button>` : ''}
-      </article>`).join('')}</div>` : `<p class="vazio fraco">${vazio}</p>`}
-    <button class="botao sec" data-aba="buscar">＋ Adicionar livro</button>`;
 }

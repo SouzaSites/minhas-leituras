@@ -27,6 +27,7 @@ function revelacoes(ano) {
     ['Você passou lendo', tempo(a.segundos), `em ${a.dias} ${a.dias === 1 ? 'dia' : 'dias'} do ano`],
     a.paginas && ['Você virou', num(a.paginas), a.paginas === 1 ? 'página' : 'páginas'],
     r.lidos.length && ['Você terminou', num(r.lidos.length), r.lidos.length === 1 ? 'livro' : 'livros'],
+    r.lidos.length && ['Sua constelação de ' + ano, '', `${r.lidos.length} ${r.lidos.length === 1 ? 'estrela acesa' : 'estrelas acesas'}`, null, desenhoCeu(Estante.estrelas(r.lidos.map(l => ({ ...l, status: 'lido' }))), null)],
     r.top && ['Seu livro do ano', esc(r.top.titulo), esc(r.top.autor || ''), r.top],
     r.autor && r.autor !== 'Não informado' && ['Quem mais te acompanhou', esc(r.autor), 'seu autor do ano'],
     a.melhorMes !== null && ['Seu mês mais forte', maiuscula(MESES[a.melhorMes]), tempo(a.meses[a.melhorMes].segundos) + ' de leitura'],
@@ -40,10 +41,10 @@ function revelacoes(ano) {
 
 let retroPasso = 0, retroTelas = [];
 function mostrarRevelacao() {
-  const [rotulo, grande, legenda, l] = retroTelas[retroPasso], fim = retroPasso === retroTelas.length - 1;
+  const [rotulo, grande, legenda, l, ceuDoAno] = retroTelas[retroPasso], fim = retroPasso === retroTelas.length - 1;
   abrirFolha(`<div class="revela" role="group" aria-live="polite">
     <div class="revela-passos" aria-label="Tela ${retroPasso + 1} de ${retroTelas.length}">${retroTelas.map((_, i) => `<i class="${i <= retroPasso ? 'on' : ''}"></i>`).join('')}</div>
-    <div class="revela-meio"><p class="rotulo">${rotulo}</p>${l ? capa(l, 'grande') : ''}<b class="${String(grande).length > 14 ? 'longo' : ''}">${grande}</b><p>${legenda}</p></div>
+    <div class="revela-meio"><p class="rotulo">${rotulo}</p>${l ? capa(l, 'grande') : ''}${ceuDoAno || ''}<b class="${String(grande).length > 14 ? 'longo' : ''}">${grande}</b><p>${legenda}</p></div>
     <button class="dourado" data-r="${fim ? 'fim' : 'avancar'}">${fim ? 'Ver meu resumo' : 'Continuar'}</button>
     <div class="revela-baixo"><button data-r="voltar" ${retroPasso ? '' : 'disabled'}>‹ Voltar</button><button data-acao="fechar">Fechar</button></div>
   </div>`);

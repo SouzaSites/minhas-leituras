@@ -3,6 +3,7 @@
 const Metricas = (() => {
   const T = typeof Tempo !== 'undefined' ? Tempo : require('./tempo.js');
   const A = typeof Atividade !== 'undefined' ? Atividade : require('./atividade.js');
+  const E = typeof Estante !== 'undefined' ? Estante : require('./estante.js');
   const data = d => new Date(d + 'T12:00');
   const mais = A.somarDia;
   const tamanho = (de, ate) => Math.round((data(ate) - data(de)) / 86400000) + 1;
@@ -55,8 +56,9 @@ const Metricas = (() => {
   /* Sem base de comparação não há porcentagem. */
   const variacao = (agora, antes) => ({ dif: agora - antes, pct: antes > 0 ? Math.round((agora - antes) / antes * 100) : null });
 
-  const concluidos = (livros, de, ate, livroId) => livros.filter(l => l.status === 'lido' && l.terminado
-    && (!livroId || l.id === livroId) && T.dia(l.terminado) >= de && T.dia(l.terminado) <= ate);
+  /* Cada releitura concluída conta: são ciclos, não cópias. */
+  const concluidos = (livros, de, ate, livroId) => livros.filter(l => !livroId || l.id === livroId)
+    .flatMap(l => E.conclusoes(l).filter(t => T.dia(t) >= de && T.dia(t) <= ate).map(() => l));
 
   function medias(t) {
     const n = t.sessoes.length;

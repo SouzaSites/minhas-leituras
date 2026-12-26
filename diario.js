@@ -263,7 +263,8 @@ function folhaAvaliar(livroId, terminou = false) {
     <div class="nota-estrelas">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-d="estrela" data-v="${n}" class="${n <= notaEscolhida ? 'on' : ''}" aria-pressed="${n === notaEscolhida}" aria-label="${n} ${n === 1 ? 'estrela' : 'estrelas'}">${tracos(ESTRELA)}</button>`).join('')}</div>
     <label>Resenha ou reflexão final (opcional)<textarea id="v-texto" rows="5" placeholder="O que ficou desta leitura?">${esc(l.anotacoes)}</textarea></label>
     <div class="d-salvar"><button class="dourado">Salvar avaliação</button>
-      <button type="button" class="cancelar" data-acao="fechar">Agora não</button></div>
+      <button type="button" class="cancelar" data-acao="fechar">Agora não</button>
+      ${terminou && dados.livros.some(x => x.status === 'quero') ? '<button type="button" class="cancelar" data-b="fila">Ver próximas leituras</button>' : ''}</div>
   </form>`);
 }
 
@@ -386,6 +387,7 @@ document.addEventListener('submit', e => {
     e.preventDefault();
     const l = livro(e.target.dataset.livro);
     l.nota = notaEscolhida;
+    l.avaliadoEm = notaEscolhida ? Date.now() : null;
     l.anotacoes = document.getElementById('v-texto').value.trim();
     salvar(); folha.close(); desenhar(); avisarSalvo('✓ Avaliação salva');
   }
@@ -397,7 +399,7 @@ document.addEventListener('click', async e => {
     const { diario: acao, v } = exemplarBotao.dataset, l = livro(livroAberto), antes = l.status;
     gravarAnotacoes();
     if (acao === 'situacao') mudarStatus(l, v);
-    else l.nota = +v === l.nota ? 0 : +v; // tocar de novo na mesma estrela tira a nota
+    else { l.nota = +v === l.nota ? 0 : +v; l.avaliadoEm = l.nota ? Date.now() : null; } // tocar de novo na mesma estrela tira a nota
     salvar(); desenhar(); avisarSalvo();
     if (acao === 'situacao' && v === 'lido' && antes !== 'lido') folhaAvaliar(l.id, true);
     return;

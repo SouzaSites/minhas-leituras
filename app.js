@@ -6,7 +6,7 @@ const dados = Object.assign(
 );
 const tela = document.getElementById('tela');
 const folha = document.getElementById('folha');
-let aba = 'estante', filtro = 'lendo', filtroColecao = 'quero', livroAberto = null, tique = null;
+let aba = 'estante', filtro = 'lendo', livroAberto = null, tique = null;
 let anoRetro = new Date().getFullYear();
 let resultados = [], termo = '', aviso = '', pedido = 0;
 
@@ -53,12 +53,13 @@ async function buscar(q) {
   const google = json(`https://www.googleapis.com/books/v1/volumes?maxResults=20&printType=books${chave}&q=${encodeURIComponent(ehIsbn ? 'isbn:' + isbn : q)}`)
     .then(j => (j.items || []).map(({ volumeInfo: v }) => ({
       titulo: v.title, autor: (v.authors || []).join(', '), paginas: v.pageCount || 0,
-      descricao: v.description || '', capa: (v.imageLinks?.thumbnail || '').replace('http:', 'https:'),
+      descricao: v.description || '', ano: (v.publishedDate || '').slice(0, 4), editora: v.publisher || '',
+      isbn: (v.industryIdentifiers || []).find(i => i.type === 'ISBN_13')?.identifier || (ehIsbn ? isbn : ''), capa: (v.imageLinks?.thumbnail || '').replace('http:', 'https:'),
     })));
-  const aberta = json(`https://openlibrary.org/search.json?limit=20&fields=key,title,author_name,cover_i,number_of_pages_median&${ehIsbn ? 'isbn=' + isbn : 'q=' + encodeURIComponent(q)}`)
+  const aberta = json(`https://openlibrary.org/search.json?limit=20&fields=key,title,author_name,cover_i,number_of_pages_median,first_publish_year&${ehIsbn ? 'isbn=' + isbn : 'q=' + encodeURIComponent(q)}`)
     .then(j => (j.docs || []).map(d => ({
       titulo: d.title, autor: (d.author_name || []).join(', '), paginas: d.number_of_pages_median || 0,
-      descricao: '', obra: d.key,
+      descricao: '', obra: d.key, ano: d.first_publish_year || '', isbn: ehIsbn ? isbn : '',
       capa: d.cover_i ? `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg` : '',
     })));
 
@@ -77,10 +78,9 @@ async function buscar(q) {
 
 async function verResultado(r) {
   abrirFolha(`${capa(r, 'grande')}<h2 class="centro">${esc(r.titulo)}</h2>
-    <p class="centro fraco">${esc(r.autor)}${r.paginas ? ` · ${r.paginas} páginas` : ''}</p>
+    <p class="centro fraco">${esc(r.autor)}${r.paginas ? ` · ${r.paginas} páginas` : ''}${r.ano ? ` · ${esc(r.ano)}` : ''}${r.editora ? ` · ${esc(r.editora)}` : ''}</p>
     <p id="descricao">${esc(limpar(r.descricao) || (r.obra ? 'Carregando descrição…' : 'Sem descrição no catálogo.'))}</p>
-    <button class="botao" data-acao="adicionar" data-v="lendo">Estou lendo este</button>
-    <button class="botao sec" data-acao="adicionar" data-v="quero">Quero ler</button>
+    <button class="botao" data-b="confirmar">Adicionar à estante</button>
     <button class="botao sec" data-acao="fechar">Voltar</button>
     <p class="centro fraco aviso-livro">O app não traz o texto do livro. Leia no seu exemplar, de papel ou digital, e marque o tempo aqui.</p>`);
   folha.resultado = r;
@@ -203,32 +203,12 @@ function abrirFolha(html) {
   folha.scrollTop = 0;
 }
 
-function folhaManual() {
-  abrirFolha(`<h2>Novo livro</h2><form id="novo">
-    <label>Título<input name="titulo" required></label>
-    <label>Autor<input name="autor"></label>
-    <label>Páginas<input type="number" name="paginas" inputmode="numeric" min="0"></label>
-    <label>Descrição<textarea name="descricao" rows="3"></textarea></label>
-    <label>Foto da capa<input type="file" name="foto" accept="image/*"></label>
-    <button class="botao">Adicionar</button>
-    <button type="button" class="botao sec" data-acao="fechar">Cancelar</button></form>`);
-}
-
 async function reduzirFoto(arquivo) {
   const img = await createImageBitmap(arquivo);
   const cv = document.createElement('canvas');
   cv.width = 240; cv.height = Math.round(img.height * 240 / img.width);
   cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
   return cv.toDataURL('image/jpeg', .75);
-}
-
-function adicionar(base, status) {
-  const { obra, ...campos } = base;
-  const igual = dados.livros.find(l => l.titulo === base.titulo && l.autor === base.autor);
-  const l = igual || { ...campos, id: id(), status, pagina: 0, nota: 0, anotacoes: '' };
-  if (igual) igual.status = status; else dados.livros.unshift(l);
-  salvar(); folha.close();
-  livroAberto = l.id; desenhar(); scrollTo(0, 0);
 }
 
 function mudarStatus(l, status) {
@@ -241,18 +221,8 @@ const acoes = {
   abrir: v => { livroAberto = v; scrollTo(0, 0); },
   voltar: () => { livroAberto = null; },
   filtro: v => { filtro = v; },
-  colecao: v => { filtroColecao = v; },
-  desejos: () => { aba = 'minha'; filtroColecao = 'quero'; scrollTo(0, 0); },
+  desejos: () => { aba = 'minha'; Object.assign(bib, { aba: 'livros', status: 'quero', colecao: '' }); scrollTo(0, 0); },
   ano: v => { anoRetro = +v; },
-  remover: () => {
-    const n = (dados.diario || []).filter(r => r.livro === livroAberto).length;
-    if (!confirm(`Remover o livro e todo o tempo registrado nele?${n ? `\nTambém serão apagados ${n} ${n === 1 ? 'registro' : 'registros'} do diário. Se quiser guardar, exporte o diário antes.` : ''}`)) return;
-    dados.diario = (dados.diario || []).filter(r => r.livro !== livroAberto);
-    dados.livros = dados.livros.filter(l => l.id !== livroAberto);
-    dados.sessoes = dados.sessoes.filter(s => s.livro !== livroAberto);
-    if (dados.cronometro?.livro === livroAberto) dados.cronometro = null;
-    livroAberto = null;
-  },
 };
 
 document.addEventListener('click', e => {
@@ -266,8 +236,7 @@ document.addEventListener('click', e => {
   if (acao === 'genero') return abrirCategoria(+v);
   if (acao === 'girar') return girar(+v);
   if (acao === 'rolar') return rolar(+v, b.dataset.alvo);
-  if (acao === 'adicionar') return adicionar(folha.resultado, v);
-  if (acao === 'manual') return folhaManual();
+  if (acao === 'manual') return folhaLivro();
   if (acao === 'surpresa') return surpresa();
   if (acao === 'sugestao') { buscar(v); desenhar(); return; }
   if (acao === 'limparBusca') { pedido++; termo = ''; aviso = ''; resultados = []; desenhar(); return; }
@@ -280,16 +249,11 @@ document.addEventListener('click', e => {
 });
 
 document.addEventListener('submit', async e => {
-  e.preventDefault();
   const f = e.target, d = new FormData(f);
   if (f.id === 'busca') {
+    e.preventDefault();
     f.q.blur();
     if (d.get('q').trim()) buscar(d.get('q').trim());
-  } else if (f.id === 'novo') {
-    const foto = d.get('foto');
-    let imagem = '';
-    if (foto?.size) try { imagem = await reduzirFoto(foto); } catch { alert('Não consegui ler a foto; o livro ficará sem capa.'); }
-    adicionar({ titulo: d.get('titulo').trim(), autor: d.get('autor').trim(), paginas: +d.get('paginas'), descricao: d.get('descricao'), capa: imagem }, 'quero');
   }
 });
 
@@ -303,7 +267,7 @@ document.addEventListener('change', async e => {
       if (!Array.isArray(copia.livros) || !Array.isArray(copia.sessoes)) throw new Error();
       const arquivo = e.target;
       if (!confirm(`Substituir seus dados atuais (${dados.livros.length} livros) pelos do arquivo (${copia.livros.length} livros)? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
-      Object.assign(dados, { diario: [] }, copia);
+      Object.assign(dados, { diario: [], colecoes: [], fila: [] }, copia);
     } catch { return alert('Este arquivo não é uma cópia válida.'); }
   } else if (campo === 'meta') dados.meta = Math.max(1, +v || 20);
   else if (campo === 'metaLivros') dados.metaLivros = Math.max(1, +v || 12);
