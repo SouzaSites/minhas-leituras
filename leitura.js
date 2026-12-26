@@ -55,7 +55,7 @@ function telaCronometro() {
       <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
       <button class="contorno" data-l="finalizar">${traco('fim')}Finalizar</button>
     </div>
-    <button class="l-bloqueio" role="switch" aria-checked="${player.ligado()}" data-l="bloqueio"><span><b>Mostrar na tela de bloqueio</b><small>Em teste. Usa o áudio do celular, então sua música para.</small></span><i></i></button>
+    <button class="l-bloqueio" role="switch" aria-checked="${player.ligado()}" data-l="bloqueio"><span><b>Mostrar na tela de bloqueio</b><small id="bloqueio-estado">${player.ligado() ? player.situacao() : 'Em teste. Usa o áudio do celular, então sua música para.'}</small></span><i></i></button>
     <button class="l-link perigo" data-l="descartar">Descartar sessão</button>
   </div>`;
   pulsarRelogio();

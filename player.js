@@ -5,7 +5,7 @@ const CHAVE_BLOQUEIO = 'leituras-bloqueio';
 const VOLTA = 3600; // o áudio dura uma hora e recomeça
 
 const player = (() => {
-  let audio = null, correndo = null, metadados = '';
+  let audio = null, correndo = null, metadados = '', falha = '';
   const ligado = () => localStorage.getItem(CHAVE_BLOQUEIO) === '1';
   const sessao = 'mediaSession' in navigator ? navigator.mediaSession : null;
 
@@ -23,9 +23,14 @@ const player = (() => {
 
   function criar() {
     if (audio) return audio;
+    // no iPhone: avisa que é reprodução de mídia, que continua com a tela bloqueada
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* aparelho sem isso */ }
     audio = new Audio(silencio());
     audio.loop = true;
+    audio.preload = 'auto';
     audio.setAttribute('playsinline', '');
+    audio.onerror = () => { falha = 'erro no áudio ' + (audio.error?.code ?? ''); };
+    document.body.append(audio); // alguns iPhones só mostram o player com o áudio na página
     // os botões da tela de bloqueio mandam no cronômetro de verdade
     const comandar = acao => () => {
       const c = cron();
@@ -67,14 +72,24 @@ const player = (() => {
     const anda = Tempo.rodando(c), seg = Tempo.segundos(c, Date.now());
     const mudou = anda !== correndo;
     if (anda && audio.paused && (toque || mudou)) {
-      audio.currentTime = seg % VOLTA;
-      audio.play().catch(() => { correndo = null; });
+      const posicionar = () => { audio.currentTime = seg % VOLTA; };
+      if (audio.readyState) posicionar(); else audio.addEventListener('loadedmetadata', posicionar, { once: true });
+      audio.play().then(() => { falha = ''; descrever(c, l, Tempo.segundos(c, Date.now())); })
+        .catch(e => { correndo = null; falha = e.name; });
     } else if (!anda && !audio.paused) audio.pause();
     correndo = anda;
     if (mudou || toque) descrever(c, l, seg);
   }
 
-  return { ligado, sincronizar, tocando: () => !!audio && !audio.paused, audio: () => audio };
+  /* O que dizer embaixo da opção, para saber o que o aparelho fez. */
+  function situacao() {
+    if (falha) return `O aparelho não deixou o áudio tocar (${falha}).`;
+    if (!audio) return 'Toque em Pausar e Continuar para ligar o player.';
+    if (audio.paused) return 'Player pausado.';
+    return `Áudio tocando há ${Math.floor(audio.currentTime)} s. Bloqueie a tela.`;
+  }
+
+  return { ligado, sincronizar, situacao, tocando: () => !!audio && !audio.paused, audio: () => audio };
 })();
 
 const sincronizarPlayer = toque => player.sincronizar(toque);
@@ -89,4 +104,8 @@ document.addEventListener('click', e => {
   }
   sincronizarPlayer(true);
 });
-document.addEventListener('DOMContentLoaded', () => setInterval(() => sincronizarPlayer(false), 1000));
+document.addEventListener('DOMContentLoaded', () => setInterval(() => {
+  sincronizarPlayer(false);
+  const el = document.getElementById('bloqueio-estado');
+  if (el && player.ligado()) el.textContent = player.situacao();
+}, 500));
