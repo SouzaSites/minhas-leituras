@@ -43,14 +43,19 @@ const player = (() => {
     return audio;
   }
 
+  /* A capa guardada é pequena, boa para as listas; a tela de bloqueio é grande e pede a maior. */
+  const capaGrande = url => /mzstatic\.com/.test(url) ? url.replace(/\/\d+x\d+[a-z-]*\.(jpg|jpeg|png|webp)$/i, '/1200x1200bb.jpg')
+    : /covers\.openlibrary\.org/.test(url) ? url.replace(/-[SM]\.jpg$/, '-L.jpg')
+    : url;
+
   function descrever(c, l, seg) {
     if (!sessao || !window.MediaMetadata) return;
     const inicio = new Date(c.inicio).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
     const texto = `${Tempo.rodando(c) ? 'Lendo' : 'Pausado'} · começou às ${inicio}`;
     if (metadados !== c.sid + texto) {
       metadados = c.sid + texto;
-      const capaDoLivro = l.capa || new URL('icone-512.png', location.href).href;
-      sessao.metadata = new MediaMetadata({ title: l.titulo, artist: texto, album: 'Minhas Leituras', artwork: [{ src: capaDoLivro, sizes: '512x512' }] });
+      const capaDoLivro = l.capa ? capaGrande(l.capa) : new URL('icone-512.png', location.href).href;
+      sessao.metadata = new MediaMetadata({ title: l.titulo, artist: texto, album: 'Minhas Leituras', artwork: [{ src: capaDoLivro, sizes: '1200x1200' }] });
     }
     sessao.playbackState = Tempo.rodando(c) ? 'playing' : 'paused';
     try { sessao.setPositionState({ duration: VOLTA, playbackRate: 1, position: seg % VOLTA }); } catch { /* sem barra de tempo */ }
