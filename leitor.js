@@ -11,6 +11,7 @@ const Leitor = (() => {
   const I = {
     voltar: 'M15 5l-7 7 7 7', frente: 'M9 5l7 7-7 7', sumario: 'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01', menu: 'M5 12h.01M12 12h.01M19 12h.01',
     marca: 'M6 3h12v18l-6-4-6 4z', play: 'M8 5v14l11-7z', pausa: 'M9 5v14M15 5v14', fim: 'M5 12l5 5 9-10', relogio: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 7v5l3 2',
+    cheia: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', sair: 'M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5',
   };
   const botao = (acao, rotulo, conteudo, extra = '') => `<button data-lt="${acao}" aria-label="${rotulo}" title="${rotulo}" ${extra}>${conteudo}</button>`;
 
@@ -32,8 +33,9 @@ const Leitor = (() => {
     el.setAttribute('role', 'region');
     el.setAttribute('aria-label', 'Leitor: ' + l.titulo);
     el.innerHTML = `<header class="lt-topo">${botao('fechar', 'Voltar ao aplicativo', svg(I.voltar))}<h1>${esc(l.titulo)}</h1>
-        ${botao('sumario', 'Sumário', svg(I.sumario))}${botao('aparencia', 'Aparência', '<b aria-hidden="true">Aa</b>')}${botao('menu', 'Marcadores e opções', svg(I.menu))}</header>
+        ${botao('cheia', 'Tela cheia', svg(I.cheia))}${botao('sumario', 'Sumário', svg(I.sumario))}${botao('aparencia', 'Aparência', '<b aria-hidden="true">Aa</b>')}${botao('menu', 'Marcadores e opções', svg(I.menu))}</header>
       <div class="lt-palco"><p class="lt-carregando" role="status">Abrindo o livro…</p></div>
+      ${botao('cheia', 'Sair da tela cheia', svg(I.sair), 'class="lt-sair"')}
       <div class="lt-aviso" role="status" hidden></div>
       <div class="lt-selecao" role="toolbar" aria-label="Trecho selecionado" hidden></div>
       <footer class="lt-base">
@@ -58,7 +60,7 @@ const Leitor = (() => {
       if (d.pos) el.querySelector('.lt-pos').textContent = Digital.texto(d);
       const op = {
         livroId: id, hash: d.hash, posInicial: inicio, marcas: minhasMarcas(),
-        prefs: prefs(), onPos: aoMover, onToque: alternarBarras, onSelecao: aoSelecionar, onAbrirMarca: folhaMarca, onTecla: aoTeclar, onAviso: avisar,
+        prefs: prefs(), onZoom: z => guardar({ zoom: z }), onPinca: pincarLetra, onPos: aoMover, onToque: alternarBarras, onSelecao: aoSelecionar, onAbrirMarca: folhaMarca, onTecla: aoTeclar, onAviso: avisar,
       };
       const motor = await (d.formato === 'pdf' ? MotorPdf : MotorEpub)(el.querySelector('.lt-palco'), arquivo.buffer, op);
       if (aberto !== este) return motor.destruir();
@@ -128,9 +130,16 @@ const Leitor = (() => {
 
   /* ---------- barras, avisos e teclado ---------- */
   const alternarBarras = () => {
-    if (folha.open || aberto?.sel) return;
+    if (folha.open || (aberto?.sel && !aberto.el.classList.contains('limpo'))) return;
     aberto.el.classList.toggle('limpo');
+    aberto.motor?.ajustar();
   };
+  /* No EPUB, a pinça muda o tamanho da letra. */
+  function pincarLetra(fator) {
+    if (!aberto?.motor || Math.abs(fator - 1) < .08) return;
+    guardar({ fonte: Math.min(220, Math.max(80, Math.round(prefs().fonte * fator / 5) * 5)) });
+    aberto.motor.aparencia(prefs());
+  }
   function avisar(texto, acao, fn) {
     if (!aberto) return;
     const el = aberto.el.querySelector('.lt-aviso');
@@ -192,7 +201,7 @@ const Leitor = (() => {
   const passos = (chave, rotulo, valor, menos, mais) => `<fieldset class="lt-escolhas"><legend>${rotulo}</legend>
     <button data-lt="passo" data-chave="${chave}" data-v="${menos}" aria-label="Diminuir ${rotulo.toLowerCase()}">−</button><output>${valor}</output>
     <button data-lt="passo" data-chave="${chave}" data-v="${mais}" aria-label="Aumentar ${rotulo.toLowerCase()}">+</button></fieldset>`;
-  const LIMITES = { fonte: [80, 220], linha: [1.2, 2.4], margem: [4, 56], zoom: [.5, 3] };
+  const LIMITES = { fonte: [80, 220], linha: [1.2, 2.4], margem: [4, 56], zoom: ZOOM_PDF };
   const temas = [['claro', 'Claro'], ['sepia', 'Sépia'], ['escuro', 'Escuro']];
 
   function folhaAparencia() {
@@ -204,7 +213,7 @@ const Leitor = (() => {
         + passos('linha', 'Espaço entre linhas', p.linha.toFixed(1).replace('.', ','), -.2, .2)
         + passos('margem', 'Margens', p.margem, -8, 8)
         + escolhas('alinhar', 'Alinhamento', [['livro', 'Do livro'], ['left', 'À esquerda'], ['justify', 'Justificado']])
-      : passos('zoom', 'Zoom', Math.round(p.zoom * 100) + '%', -.25, .25)
+      : '<p class="fraco">Dica: afaste dois dedos sobre a página, ou toque duas vezes, para dar zoom.</p>' + passos('zoom', 'Zoom', Math.round(p.zoom * 100) + '%', -.25, .25)
         + escolhas('ajuste', 'Ajuste', [['largura', 'À largura'], ['tela', 'Página inteira']])
         + escolhas('fundo', 'Fundo ao redor', temas)
         + escolhas('inverter', 'Cores da página', [[false, 'Originais'], [true, 'Invertidas']]));
@@ -273,7 +282,6 @@ const Leitor = (() => {
     const el = aberto.el.querySelector('.lt-selecao');
     el.hidden = !sel;
     if (!sel) return;
-    aberto.el.classList.remove('limpo');
     // fica embaixo, longe do trecho selecionado
     el.innerHTML = `<div class="lt-cores">${Object.entries(CORES_DESTAQUE).map(([k, c]) => `<button data-lt="destacar" data-v="${k}" style="--c:${c}" aria-label="Destacar em ${k}"></button>`).join('')}</div>
       <div>${botao('anotar', 'Anotar', 'Anotar')}${botao('diario', 'Adicionar ao diário', 'Diário')}${botao('copiar', 'Copiar', 'Copiar')}</div>`;
@@ -303,6 +311,7 @@ const Leitor = (() => {
     const { lt: a, v, chave: k } = b.dataset;
     const fecharFolha = () => { if (folha.open) folha.close(); };
     if (a === 'fechar') return fechar();
+    if (a === 'cheia') return alternarBarras();
     if (a === 'voltar') return aberto.motor?.voltar();
     if (a === 'avancar') return aberto.motor?.avancar();
     if (a === 'sumario') return folhaSumario();

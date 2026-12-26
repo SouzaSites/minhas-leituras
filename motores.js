@@ -8,12 +8,33 @@ const FAMILIAS = { livro: '', serifa: 'Georgia, "Times New Roman", serif', semse
 /* Deslizar o dedo para o lado vira a página. */
 function aoDeslizar(alvo, fn) {
   let x = 0, y = 0, t = 0;
-  alvo.addEventListener('touchstart', e => { x = e.changedTouches[0].screenX; y = e.changedTouches[0].screenY; t = Date.now(); }, { passive: true });
+  alvo.addEventListener('touchstart', e => { x = e.changedTouches[0].screenX; y = e.changedTouches[0].screenY; t = e.touches.length > 1 ? 0 : Date.now(); }, { passive: true });
   alvo.addEventListener('touchend', e => {
     const dx = e.changedTouches[0].screenX - x, dy = e.changedTouches[0].screenY - y;
     if (Date.now() - t < 600 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) fn(dx < 0 ? 1 : -1);
   }, { passive: true });
 }
+
+/* Dois dedos se afastando ou juntando. `mover` acompanha o gesto, `soltar` recebe o fator final. */
+function aoPincar(alvo, mover, soltar) {
+  let inicio = 0, fator = 1, meio = null;
+  const distancia = t => Math.hypot(t[0].screenX - t[1].screenX, t[0].screenY - t[1].screenY);
+  alvo.addEventListener('touchstart', e => {
+    if (e.touches.length !== 2) return;
+    inicio = distancia(e.touches); fator = 1;
+    meio = { x: (e.touches[0].clientX + e.touches[1].clientX) / 2, y: (e.touches[0].clientY + e.touches[1].clientY) / 2 };
+  }, { passive: true });
+  alvo.addEventListener('touchmove', e => {
+    if (!inicio || e.touches.length !== 2) return;
+    e.preventDefault();
+    fator = distancia(e.touches) / inicio;
+    mover(fator, meio);
+  }, { passive: false });
+  const fim = e => { if (inicio && e.touches.length < 2) { inicio = 0; soltar(fator, meio); } };
+  alvo.addEventListener('touchend', fim);
+  alvo.addEventListener('touchcancel', fim);
+}
+const ZOOM_PDF = [.5, 4];
 
 /* ================= EPUB ================= */
 /* O livro é conteúdo de fora: sai tudo o que executa ou busca coisas na internet. */
@@ -76,6 +97,7 @@ async function MotorEpub(palco, buffer, op) {
     vestir(c);
     const d = c.document;
     aoDeslizar(d, passo => passo > 0 ? tela_.next() : tela_.prev());
+    aoPincar(d, () => {}, fator => op.onPinca(fator));
     d.addEventListener('click', e => {
       if (e.target.closest('a[href]') || !c.window.getSelection().isCollapsed) return;
       const x = e.clientX + d.defaultView.frameElement.getBoundingClientRect().left - caixa.getBoundingClientRect().left;
@@ -141,6 +163,7 @@ async function MotorEpub(palco, buffer, op) {
     sumario: async () => toc,
     irDestino: d => tela_.display(d).catch(() => tela_.display(soArquivo(d))),
     aparencia(novas) { prefs = novas; pintar(); tela_.resize(); if (atual?.cfi) tela_.display(atual.cfi); },
+    ajustar() { const cfi = atual?.cfi; tela_.resize(); if (cfi) tela_.display(cfi); },
     marcas: marcar,
     limparSelecao: () => tela_.getContents().forEach(c => c.window.getSelection().removeAllRanges()),
     destruir() { morto = true; removeEventListener('resize', aoRedimensionar); clearTimeout(ajuste); livroEp.destroy(); },
@@ -261,10 +284,40 @@ async function MotorPdf(palco, buffer, op) {
   irPagina(pagina);
   caixa.addEventListener('scroll', aoRolar, { passive: true });
 
+  /* Muda o zoom mantendo no lugar o ponto (x, y) da tela. */
+  function zoomPara(z, x, y) {
+    z = +Math.min(ZOOM_PDF[1], Math.max(ZOOM_PDF[0], z)).toFixed(2);
+    if (z === prefs.zoom) return;
+    const area = caixa.getBoundingClientRect();
+    x ??= area.left + area.width / 2; y ??= area.top + area.height / 2;
+    const f = folhas.find(p => p.el.getBoundingClientRect().bottom >= y) || folhas[folhas.length - 1];
+    const antes = f.el.getBoundingClientRect();
+    const fx = (x - antes.left) / antes.width, fy = (y - antes.top) / antes.height;
+    prefs = { ...prefs, zoom: z };
+    folhas.forEach(p => { soltar(p); medir(p); });
+    const depois = f.el.getBoundingClientRect();
+    caixa.scrollLeft += depois.left + fx * depois.width - x;
+    caixa.scrollTop += depois.top + fy * depois.height - y;
+    perto();
+    op.onZoom(z);
+  }
+  aoPincar(caixa, (fator, meio) => {
+    const area = pilha.getBoundingClientRect();
+    if (!pilha.style.transform) pilha.style.transformOrigin = `${meio.x - area.left}px ${meio.y - area.top}px`;
+    pilha.style.transform = `scale(${Math.min(ZOOM_PDF[1] / prefs.zoom, Math.max(ZOOM_PDF[0] / prefs.zoom, fator))})`;
+  }, (fator, meio) => {
+    pilha.style.transform = '';
+    if (Math.abs(fator - 1) > .05) zoomPara(prefs.zoom * fator, meio.x, meio.y);
+  });
+
+  // um toque mostra ou esconde as barras; dois toques aproximam e voltam
+  let toque = 0;
   caixa.addEventListener('click', e => {
     const m = e.target.closest('[data-marca]');
     if (m) return op.onAbrirMarca(m.dataset.marca);
-    if (getSelection().isCollapsed) op.onToque();
+    if (!getSelection().isCollapsed) return;
+    if (toque) { clearTimeout(toque); toque = 0; return zoomPara(prefs.zoom > 1.2 ? 1 : 2, e.clientX, e.clientY); }
+    toque = setTimeout(() => { toque = 0; if (!morto) op.onToque(); }, 260);
   });
 
   let espera;
@@ -295,6 +348,8 @@ async function MotorPdf(palco, buffer, op) {
 
   return {
     paginas: doc.numPages,
+    ajustar() { prefs.ajuste === 'tela' ? refazer() : perto(); },
+    zoom: zoomPara,
     avancar: () => irPagina(pagina + 1),
     voltar: () => irPagina(pagina - 1),
     ir: pos => irPagina(pos.pagina),
