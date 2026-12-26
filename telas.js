@@ -18,7 +18,7 @@ function desenhar() {
   if (!dados.perfil || dados.refazendo) {
     document.body.classList.remove('inicio');
     document.body.classList.add('foco');
-    window.cenaUniverso?.('entrada');
+    window.cenaUniverso?.('perguntas');
     return telaQuestionario();
   }
   const l = livroAberto && livro(livroAberto);

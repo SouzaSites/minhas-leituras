@@ -708,8 +708,9 @@
       observatorio(c, r, w, h);
     } else {
       ceu([n(.1, .2, .5, [40, 70, 160], .38, 71), n(.9, .9, .4, [90, 40, 140], .34, 73)]);
-      // na entrada o livro fica embaixo do formulário
-      livroCosmico(c, r, w / 2, A * .87, Math.min(w * .72, A * .42));
+      // o livro fica embaixo do formulário só na tela de entrar do computador:
+      // no celular e nas perguntas ele passaria por trás dos botões
+      if (nome === 'entrada' && largo) livroCosmico(c, r, w / 2, A * .87, Math.min(w * .72, A * .42));
     }
 
     // escurece um pouco o meio, onde ficam os textos
