@@ -586,3 +586,4 @@ body.digitando #abas,body.digitando nav{display:none}
 /* escrita em peso normal e, nos cartões, a página numa linha própria para os botões caberem juntos */
 .caderno textarea,.citacao blockquote{font-family:Georgia,'Times New Roman',serif;font-weight:400}
 .citacao footer span{flex-basis:100%;padding-top:8px}
+dialog:focus{outline:none}

@@ -207,6 +207,10 @@ function abrirFolha(html) {
   folha.resultado = null;
   folha.innerHTML = html;
   if (!folha.open) folha.showModal();
+  // o navegador foca o primeiro botão e rola até ele: a janela tem que abrir do começo
+  folha.tabIndex = -1;
+  folha.focus({ preventScroll: true });
+  folha.scrollTop = 0;
 }
 
 function folhaSessao(manual) {
