@@ -76,8 +76,6 @@ function mapaMensal(mapa, emSequencia) {
   const dias = Atividade.diasDoMes(cal.ano, cal.mes), vazios = new Date(cal.ano, cal.mes, 1).getDay();
   const anos = anosComDados(), hoje = new Date();
   const primeiro = cal.ano === anos[0] && cal.mes === 0, ultimo = cal.ano === anos.at(-1) && (cal.mes === 11 || (cal.ano === hoje.getFullYear() && cal.mes >= hoje.getMonth()));
-  const p = Atividade.periodo(mapa, dias[0].slice(0, 7));
-  const terminados = dados.livros.filter(l => l.status === 'lido' && l.terminado && dia(l.terminado).startsWith(dias[0].slice(0, 7)) && (!cal.livro || l.id === cal.livro)).length;
   const noMes = cal.ano === hoje.getFullYear() && cal.mes === hoje.getMonth();
   return `<div class="mes-topo">
       <button data-c="mes" data-v="-1" aria-label="Mês anterior" ${primeiro ? 'disabled' : ''}>‹</button>
@@ -92,9 +90,7 @@ function mapaMensal(mapa, emSequencia) {
         : d.segundos < 3600 ? `${Math.max(1, Math.round(d.segundos / 60))}m` : `${(d.segundos / 3600).toFixed(1).replace('.', ',').replace(',0', '')}h`;
       return `<button class="${classesDia(data, d, emSequencia)}" data-c="dia" data-v="${data}" aria-label="${rotuloDia(data, d)}" aria-pressed="${data === cal.dia}">
         <b>${+data.slice(8)}</b><small>${marca}</small>${Atividade.metaBatida(d, dados.meta) ? '<em aria-hidden="true">✓</em>' : ''}</button>`;
-    }).join('')}</div>
-    <div class="mes-totais"><div><b>${tempoCurto(p.segundos)}</b>de leitura</div><div><b>${p.paginas.toLocaleString('pt-BR')}</b>páginas</div>
-      <div><b>${p.dias}</b>${p.dias === 1 ? 'dia ativo' : 'dias ativos'}</div><div><b>${terminados}</b>${terminados === 1 ? 'concluído' : 'concluídos'}</div></div>`;
+    }).join('')}</div>`;
 }
 
 function legenda() {
@@ -134,7 +130,7 @@ function detalheDia(mapa) {
 
 /* ---------- hoje, ofensiva e hábitos ---------- */
 function hojeEOfensiva(geral) {
-  const agora = Date.now(), atual = Tempo.sequencia(dados.sessoes, agora), recordeGeral = Tempo.recorde(dados.sessoes);
+  const agora = Date.now(), atual = Tempo.sequencia(dados.sessoes, agora);
   const seg = geral.get(dia(agora))?.segundos || 0, meta = dados.meta * 60, p = Math.min(100, Math.round(seg / meta * 100));
   const marco = Atividade.proximoMarco(atual);
   return `<section class="cartao-ceu cal-hoje">
@@ -143,37 +139,18 @@ function hojeEOfensiva(geral) {
     ${seg >= meta ? '<p class="cal-ok">✓ Meta de hoje atingida</p>' : ''}
     <div class="cal-ofensiva">${icone('chama')}<div><b>${!dados.sessoes.length ? 'Registre sua primeira leitura para começar sua ofensiva.'
       : atual > 1 ? `Você leu por ${atual} dias consecutivos.` : atual === 1 ? 'Sua ofensiva está em 1 dia.' : 'Uma leitura hoje começa uma nova ofensiva.'}</b>
-      <small>Recorde: ${plural(recordeGeral, 'dia', 'dias')}${marco && atual ? ` · faltam ${marco - atual} para o marco de ${marco}` : ''}</small></div></div>
+      ${marco && atual ? `<small>Faltam ${marco - atual} para o marco de ${marco}.</small>` : ''}</div></div>
     ${marco && atual ? `<div class="barra fina" aria-hidden="true"><i style="width:${atual / marco * 100}%"></i></div>` : ''}
     <label class="cal-marcar"><input type="checkbox" id="c-seq" ${cal.sequencias ? 'checked' : ''}> Contornar no mapa os dias seguidos</label>
     <p class="cal-nota">A meta do calendário é a atual (${dados.meta} min), também nos dias antigos. Qualquer leitura registrada vale para a ofensiva.</p>
   </section>`;
 }
 
-function habitos(mapa, r) {
-  const frases = [];
-  const metas = r.datas.filter(d => Atividade.metaBatida(mapa.get(d), dados.meta)).length;
-  const metasNoMes = cal.ano === new Date().getFullYear() ? r.datas.filter(d => d.startsWith(dia(Date.now()).slice(0, 7)) && Atividade.metaBatida(mapa.get(d), dados.meta)).length : 0;
-  if (r.dias >= 7 && r.diaFavorito !== null) frases.push(['calendario', `${maiuscula(SEMANA[r.diaFavorito])} é o dia em que você mais lê.`]);
-  if (r.dias >= 7 && r.meses.filter(m => m.segundos > 0).length >= 2) frases.push(['lua', `${maiuscula(MESES[r.melhorMes])} foi seu mês com mais tempo de leitura.`]);
-  if (r.dias) {
-    frases.push(['relogio', `Em um dia com leitura, você lê em média ${tempoCurto(r.segundos / r.dias)}${r.paginas ? ` e ${plural(Math.round(r.paginas / r.dias), 'página', 'páginas')}` : ''}.`]);
-    if (metas) frases.push(['trofeu', `Você atingiu sua meta em ${plural(metas, 'dia', 'dias')} de ${cal.ano}${metasNoMes ? `, ${metasNoMes} neste mês` : ''}.`]);
-    frases.push(['pagina', `Sua maior sessão durou ${tempoCurto(r.maiorSessao)}.`]);
-    frases.push(['chama', `Sua maior sequência em ${cal.ano} foi de ${plural(r.maiorSequencia, 'dia', 'dias')}.`]);
-  }
-  return `<section class="cartao-ceu cal-habitos"><h2>Seus hábitos de leitura</h2>
-    ${frases.map(([i, t]) => `<p>${icone(i)}<span>${t}</span></p>`).join('')}
-    ${r.dias < 7 ? `<p class="cal-nota">${r.dias ? `Com pelo menos 7 dias de leitura aparecem seus dias e meses favoritos. Faltam ${7 - r.dias}.` : 'Seus hábitos aparecem aqui conforme você lê.'}</p>` : ''}
-  </section>`;
-}
-
 /* ---------- a tela ---------- */
 function telaCalendario() {
   const geral = mapaDe(''), mapa = mapaDe(cal.livro);
-  const r = Atividade.ano(geral, cal.ano), anos = anosComDados(), i = anos.indexOf(cal.ano);
+  const anos = anosComDados(), i = anos.indexOf(cal.ano);
   const emSequencia = new Set(Atividade.sequencias(Atividade.ativos(mapa)).filter(s => s.length > 1).flat());
-  const filtrado = cal.livro ? Atividade.ano(mapa, cal.ano) : null;
   const comSessao = dados.livros.filter(l => dados.sessoes.some(s => s.livro === l.id));
   const lista = Atividade.ano(mapa, cal.ano).datas;
   const antes = tela.querySelector('.mapa-rolo');
@@ -188,14 +165,6 @@ function telaCalendario() {
     ${!dados.sessoes.length ? `<div class="cartao-ceu l-vazio"><h2>Seu calendário de leitura começa aqui.</h2>
       <p>Registre sua primeira sessão para começar a preencher seu ano.</p><button class="dourado" data-l="preparar">Iniciar leitura</button></div>` : ''}
 
-    <section class="cartao-ceu cal-resumo" aria-label="Seu ano de leitura em ${cal.ano}">
-      <p class="rotulo">Seu ano de leitura</p>
-      <div>${[['calendario', r.dias, r.dias === 1 ? 'dia com leitura' : 'dias com leitura'], ['relogio', r.segundos >= 36000 ? `${Math.floor(r.segundos / 3600)} h` : r.segundos ? tempoCurto(r.segundos) : '0', 'de leitura'],
-        ['pagina', r.paginas.toLocaleString('pt-BR'), 'páginas'], ['livro', lidosNoAno(cal.ano).length, 'livros concluídos'], ['chama', r.maiorSequencia, 'maior ofensiva']]
-        .map(([ic, v, n]) => `<p>${icone(ic)}<b>${v}</b><span>${n}</span></p>`).join('')}</div>
-      ${!r.dias && dados.sessoes.length ? `<p class="cal-nota">Nenhuma leitura registrada em ${cal.ano}.</p>` : ''}
-    </section>
-
     <div class="cal-colunas">
       <section class="cartao-ceu cal-mapa ${cal.entrou ? '' : 'entrando'}">
         <div class="cal-abas" role="group" aria-label="Ver por">${['ano', 'mes'].map(v => `<button data-c="visao" data-v="${v}" aria-pressed="${cal.visao === v}">${v === 'ano' ? 'Ano' : 'Mês'}</button>`).join('')}</div>
@@ -203,13 +172,12 @@ function telaCalendario() {
           <label>Mostrar<select id="c-metrica">${Object.entries(METRICAS).map(([k, n]) => `<option value="${k}" ${k === cal.metrica ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
           <label>Livro<select id="c-livro"><option value="">Todos os livros</option>${comSessao.map(l => `<option value="${l.id}" ${l.id === cal.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
         </div>
-        ${filtrado ? `<p class="cal-filtrado">Só <b>${esc(livro(cal.livro)?.titulo || '')}</b> em ${cal.ano}: ${plural(filtrado.dias, 'dia', 'dias')} · ${tempoCurto(filtrado.segundos)} · ${plural(filtrado.paginas, 'página', 'páginas')}</p>` : ''}
         ${cal.visao === 'ano' ? mapaAnual(mapa, emSequencia) : mapaMensal(mapa, emSequencia)}
         ${legenda()}
         ${lista.length ? `<details class="cal-texto" ${cal.lista ? 'open' : ''}><summary>Ver os dias de ${cal.ano} em lista</summary>
           <ul>${[...lista].reverse().map(data => `<li><button data-c="dia" data-v="${data}">${dataLonga(data)}<span>${tempoCurto(mapa.get(data).segundos)} · ${mapa.get(data).paginas} pág.</span></button></li>`).join('')}</ul></details>` : ''}
       </section>
-      <div class="cal-lado">${detalheDia(mapa)}${hojeEOfensiva(geral)}${habitos(geral, r)}</div>
+      <div class="cal-lado">${detalheDia(mapa)}${hojeEOfensiva(geral)}</div>
     </div>
   </div>`;
   cal.entrou = true;

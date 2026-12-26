@@ -156,7 +156,7 @@ function banners(atual) {
   lista.push(`<article class="banner amarelo"><div><p class="rotulo">Meta de ${ano}</p><h3>${lidos} de ${meta} livros</h3>
       <p>${lidos >= meta ? 'Meta batida!' : `Faltam ${meta - lidos} para chegar lá.`}</p><button class="pilula" data-aba="ajustes">Ajustar meta</button></div><i>🎯</i></article>`);
   lista.push(`<article class="banner roxo"><div><p class="rotulo">Retrospectiva ${ano}</p><h3>Seu ano em livros</h3>
-      <p>${duracao(somaSeg(doAno(ano)))} de leitura até agora.</p><button class="pilula" data-aba="retro">Ver retrospectiva</button></div><i>🏆</i></article>`);
+      <p>${retroAberta(ano) ? 'Sua retrospectiva está pronta.' : 'Ela abre em dezembro. Continue lendo.'}</p><button class="pilula" data-aba="retro">${retroAberta(ano) ? 'Ver retrospectiva' : 'Ver conquistas'}</button></div><i>🏆</i></article>`);
   return `<div class="banners">${lista.join('')}</div><div class="pontos">${lista.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</div>`;
 }
 

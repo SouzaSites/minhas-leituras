@@ -1,6 +1,6 @@
 // Guarda o app no celular para abrir sem internet (a busca continua precisando dela).
-const CACHE = 'leituras-v104';
-const ARQUIVOS = ['./', 'index.html', 'estilo.css', 'app.js', 'diario.js', 'tempo.js', 'leitura.js', 'player.js', 'atividade.js', 'calendario.js', 'telas.js', 'vitrine.js', 'perfil.js', 'conta.js', 'config.js', 'universo.js', 'terra.jpg', 'anel.jpg', 'manifest.json', 'icone-180.png', 'icone-512.png'];
+const CACHE = 'leituras-v105';
+const ARQUIVOS = ['./', 'index.html', 'estilo.css', 'app.js', 'diario.js', 'tempo.js', 'leitura.js', 'player.js', 'atividade.js', 'calendario.js', 'retrospectiva.js', 'telas.js', 'vitrine.js', 'perfil.js', 'conta.js', 'config.js', 'universo.js', 'terra.jpg', 'anel.jpg', 'manifest.json', 'icone-180.png', 'icone-512.png'];
 
 // Uma versão nova assume na hora, e sempre confere com o servidor: nunca mistura arquivo velho com novo.
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)

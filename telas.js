@@ -207,10 +207,9 @@ function retrospectiva(r, ano) {
 }
 
 /* A porta de entrada do calendário, com um resumo do ano. */
-function atalhoCalendario(ano) {
-  const a = Atividade.ano(mapaDe(''), ano);
+function atalhoCalendario() {
   return `<button class="cartao-ceu cal-atalho" data-cal>${icone('calendario')}<span><b>Calendário de leitura</b>
-    <small>${a.dias ? `${plural(a.dias, 'dia', 'dias')} com leitura em ${ano} · mapa do ano e do mês` : 'Seu ano, dia a dia'}</small></span><i aria-hidden="true">›</i></button>`;
+    <small>Seus dias de leitura, no ano e no mês</small></span><i aria-hidden="true">›</i></button>`;
 }
 
 function conquistas() {
@@ -245,17 +244,18 @@ function conquistas() {
 
 let aneisAntes = 0; // o anel parte de onde estava da última vez
 function telaRetro() {
-  const r = resumo(anoRetro);
+  const r = resumo(anoRetro), revelada = retroRevelada(anoRetro);
   const anos = [...new Set([new Date().getFullYear(), ...dados.sessoes.map(s => new Date(s.inicio).getFullYear())])].sort((a, b) => b - a);
   tela.innerHTML = `<div class="conquistas">
     <h1>Conquistas</h1>
     ${anos.length > 1 ? `<div class="chips">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
-    ${retrospectiva(r, anoRetro)}
-    ${atalhoCalendario(anoRetro)}
+    ${!retroAberta(anoRetro) ? retroFechada(anoRetro) : !r.segundos ? retrospectiva(r, anoRetro) : !revelada ? retroPronta(anoRetro) : retrospectiva(r, anoRetro)}
+    ${atalhoCalendario()}
     ${nivel()}
     ${estatisticas()}
     <button class="botao sec" data-l="historico">Histórico de sessões</button>
-    ${r.segundos ? `
+    ${r.segundos && revelada ? `
+    <button class="botao sec" data-r="abrir">✦ Rever as revelações</button>
     <section class="painel"><div class="linha"><b>Horas por mês</b><span class="fraco">${tempo(r.maior)} na maior sessão</span></div>
       ${graficoBarras(r.meses, 'JFMAMJJASOND', r.iMes)}</section>
     <h2>Seus livros do ano</h2>${r.ranking.slice(0, 3).map(l => cartao(l)).join('')}
