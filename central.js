@@ -1,6 +1,7 @@
 // Central de Estatísticas: o acompanhamento do dia a dia. As revelações do ano ficam na retrospectiva.
 // As contas ficam em metricas.js e atividade.js; aqui é só a tela.
 const CHAVE_ESTIMATIVA = 'leituras-sem-estimativa';
+const MAXIMO_DIAS = 92; // o ano inteiro fica para a retrospectiva
 const est = { tipo: 'mes', ref: dia24(), de: null, ate: null, livro: '', metrica: 'tempo', barra: null, animar: true };
 function dia24() { return Tempo.dia(Date.now()); }
 
@@ -46,10 +47,11 @@ function cabecalho(p) {
   return `<header class="cal-topo"><div class="selo-cal">${iconeGrafico()}${ESTRELINHA}</div>
       <div><h1>Estatísticas de leitura</h1><p>Seu progresso ao longo do tempo.</p></div></header>
     <section class="cartao-ceu est-periodo">
-      <div class="cal-abas" role="group" aria-label="Período">${[['semana', 'Semana'], ['mes', 'Mês'], ['ano', 'Ano'], ['personalizado', 'Datas']]
+      <div class="cal-abas" role="group" aria-label="Período">${[['semana', 'Semana'], ['mes', 'Mês'], ['personalizado', 'Datas']]
         .map(([k, n]) => `<button data-e="tipo" data-v="${k}" aria-pressed="${est.tipo === k}" ${k === 'personalizado' ? 'aria-label="Período personalizado"' : ''}>${n}</button>`).join('')}</div>
       ${est.tipo === 'personalizado'
-        ? `<div class="est-datas"><label>De<input type="date" id="e-de" value="${est.de}" max="${hoje}"></label><label>Até<input type="date" id="e-ate" value="${est.ate}" max="${hoje}"></label></div>`
+        ? `<div class="est-datas"><label>De<input type="date" id="e-de" value="${est.de}" max="${hoje}"></label><label>Até<input type="date" id="e-ate" value="${est.ate}" max="${hoje}"></label></div>
+          <p class="est-intervalo">Até 3 meses de cada vez.</p>`
         : navegador('periodo', textoPeriodo(p), p.de <= primeiro, p.ate >= hoje, ['Período anterior', 'Próximo período'])}
       <p class="est-intervalo" aria-live="polite">${intervaloPorExtenso(p)}</p>
       <div class="est-filtro">${est.livro ? `<button class="cal-filtrado" data-e="limpar" aria-label="Limpar o filtro de livro">Só ${esc(livro(est.livro)?.titulo || 'este livro')} · Limpar filtro ×</button>` : ''}
@@ -269,5 +271,12 @@ document.addEventListener('change', e => {
   const t = e.target;
   if (vista !== 'estatisticas') return;
   if (t.id === 'e-livro') { est.livro = t.value; redesenharCentral(); }
-  else if ((t.id === 'e-de' || t.id === 'e-ate') && t.value) { est[t.id === 'e-de' ? 'de' : 'ate'] = t.value; redesenharCentral(); }
+  else if ((t.id === 'e-de' || t.id === 'e-ate') && t.value) {
+    const campo = t.id === 'e-de' ? 'de' : 'ate';
+    est[campo] = t.value;
+    // passou de 3 meses: a outra ponta acompanha a que a pessoa acabou de escolher
+    if (Math.abs(Metricas.tamanho(est.de, est.ate)) > MAXIMO_DIAS)
+      est[campo === 'de' ? 'ate' : 'de'] = Atividade.somarDia(t.value, (campo === 'de' ? 1 : -1) * (MAXIMO_DIAS - 1));
+    redesenharCentral();
+  }
 });
