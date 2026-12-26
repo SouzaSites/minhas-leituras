@@ -48,7 +48,7 @@ const vazioInicio = (rotulo, titulo, texto, botoes) => `<article class="ini-cart
   <p class="ini-rotulo">${rotulo}</p><h2>${titulo}</h2><p class="ini-autor">${texto}</p><div class="ini-botoes">${botoes}</div></article>`;
 
 function leituraInicio() {
-  const c = dados.cronometro, ativo = c && livro(c.livro);
+  const c = dados.cronometro && cron(), ativo = c && livro(c.livro); // converte o formato antigo
   if (ativo) return cartaoAtivo(c, ativo);
   const ultima = id => Math.max(0, ...dados.sessoes.filter(s => s.livro === id).map(s => s.inicio));
   const lendo = dados.livros.filter(l => l.status === 'lendo').sort((a, b) => ultima(b.id) - ultima(a.id));

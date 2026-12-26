@@ -351,7 +351,9 @@ function salvarRegistro(f) {
   const s = mesmoHorario ? { ...antiga } : { id: sid, livro: l.id, inicio, fim: hora ? inicio + segundos * 1000 : inicio, pausas: [], segundos, semHora: !hora, manual: true };
   s.nota = v('r-nota');
   if (!semPaginas) Object.assign(s, { paginaInicial: pi, paginaFinal: pf, paginas: pf - pi });
-  else s.paginas = antiga?.paginas || 0;
+  // quem apagou as páginas quer zero; sessões antigas, só com o total, continuam com ele
+  else if (antiga && antiga.paginaFinal == null) s.paginas = antiga.paginas || 0;
+  else { delete s.paginaInicial; delete s.paginaFinal; s.paginas = 0; }
 
   if (antiga) dados.sessoes[dados.sessoes.indexOf(antiga)] = s; else dados.sessoes.push(s);
   if (!semPaginas && Tempo.maisRecente(dados.sessoes, s)) l.pagina = pf;

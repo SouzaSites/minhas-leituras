@@ -193,7 +193,15 @@ function folhaLivro(base = {}, livroId = '') {
   </form>`);
 }
 
+let salvandoLivro = false;
+/* Dois toques seguidos (a foto demora a ser lida) não criam dois livros. */
 async function salvarLivro(form, mesmoRepetido = false) {
+  if (salvandoLivro) return;
+  salvandoLivro = true;
+  try { await gravarLivro(form, mesmoRepetido); } finally { salvandoLivro = false; }
+}
+
+async function gravarLivro(form, mesmoRepetido) {
   const d = new FormData(form), t = k => String(d.get(k) || '').trim();
   const titulo = t('titulo'), paginas = +t('paginas').replace(/\D/g, ''), pagina = +t('pagina').replace(/\D/g, '');
   const erro = !titulo ? 'Escreva o título do livro.' : paginas && pagina > paginas ? `A página atual (${pagina}) passa do total (${paginas}). Confira os dois.` : '';
@@ -266,7 +274,8 @@ function folhaRemover(livroId) {
   const notas = (dados.diario || []).filter(r => r.livro === livroId);
   const citacoes = notas.filter(r => r.tipo === 'citacao').length;
   const tem = [sessoes && plural(sessoes, 'sessão de leitura', 'sessões de leitura'), citacoes && plural(citacoes, 'citação', 'citações'),
-    notas.length - citacoes && plural(notas.length - citacoes, 'anotação ou reflexão', 'anotações e reflexões'), (l.nota || l.anotacoes) && 'sua avaliação'].filter(Boolean);
+    notas.length - citacoes && plural(notas.length - citacoes, 'anotação ou reflexão', 'anotações e reflexões'), (l.nota || l.anotacoes) && 'sua avaliação',
+    dados.cronometro?.livro === livroId && 'a leitura que está no cronômetro'].filter(Boolean);
   abrirFolha(`<div class="d-form"><h2>Remover este livro da estante?</h2><p><b>${esc(l.titulo)}</b></p>
     <p class="fraco">${tem.length ? `Também serão apagados: ${tem.join(', ')}. Isso muda suas estatísticas e não pode ser desfeito.` : 'Não há registros ligados a ele.'}</p>
     ${tem.length && l.status !== 'abandonado' ? '<p class="fraco">Para guardar o histórico, você pode marcar como abandonado em vez de excluir.</p><button class="botao sec" data-b="mudar" data-v="abandonado" data-livro="' + l.id + '">Marcar como abandonado</button>' : ''}

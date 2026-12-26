@@ -1,9 +1,15 @@
 const CHAVE = 'minhas-leituras';
 const STATUS = { lendo: 'Lendo', quero: 'Quero ler', lido: 'Lido', abandonado: 'Abandonado' };
-const dados = Object.assign(
-  { livros: [], sessoes: [], cronometro: null, meta: 20 },
-  JSON.parse(localStorage.getItem(CHAVE) || '{}')
-);
+/* Se o que está guardado vier estragado, o app abre mesmo assim e o original fica separado. */
+function lerDoAparelho() {
+  const texto = localStorage.getItem(CHAVE);
+  try { return JSON.parse(texto || '{}') || {}; }
+  catch {
+    try { localStorage.setItem('leituras-ilegivel', texto); } catch { /* sem espaço */ }
+    return {};
+  }
+}
+const dados = Object.assign({ livros: [], sessoes: [], cronometro: null, meta: 20 }, lerDoAparelho());
 const tela = document.getElementById('tela');
 const folha = document.getElementById('folha');
 let aba = 'estante', filtro = 'lendo', livroAberto = null, tique = null;
@@ -11,7 +17,7 @@ let anoRetro = new Date().getFullYear();
 let resultados = [], termo = '', aviso = '', pedido = 0;
 
 function salvar() {
-  dados.atualizado = Date.now();
+  dados.atualizado = Math.max(Date.now(), (dados.atualizado || 0) + 1); // cada mudança é uma versão nova
   agendarEnvio();
   try { localStorage.setItem(CHAVE, JSON.stringify(dados)); }
   catch { alert('Não foi possível salvar: o armazenamento está cheio.'); }
@@ -160,7 +166,7 @@ function telaAjustes() {
       <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar a citação do dia</label>`)}
 
     ${cartaoAjuste('Seus dados', 'M5 6c0-4 14-4 14 0s-14 4-14 0v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0', `
-      <p class="ajuda">${usuario ? 'Tudo fica salvo na sua conta. O arquivo é uma garantia a mais.' : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
+      <p class="ajuda">${usuario ? (Sincronia.pendente(dados) ? 'Há mudanças guardadas neste aparelho que ainda vão para a sua conta.' : 'Tudo fica salvo na sua conta. O arquivo é uma garantia a mais.') : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
       <button class="acao" data-acao="exportar">${acao('Exportar dados', 'Salva um arquivo com livros e leituras', 'M12 4v11m-4-4 4 4 4-4M5 20h14')}</button>
       <label class="acao" tabindex="0">${acao('Importar dados', 'Traz de volta um arquivo exportado', 'M12 16V5m-4 4 4-4 4 4M5 20h14')}<input type="file" accept=".json,application/json" data-muda="importar" hidden></label>`)}
 
@@ -228,6 +234,13 @@ function mudarStatus(l, status) {
   if (status === 'lido') l.terminado ||= Date.now(); else delete l.terminado;
 }
 
+const resumoDe = d => `${d.livros.length} livros, ${d.sessoes.length} leituras`;
+/* Um arquivo com registro pela metade quebraria as telas: é recusado inteiro. */
+const copiaValida = c => Array.isArray(c.livros) && Array.isArray(c.sessoes)
+  && c.livros.every(l => l && l.id && typeof l.titulo === 'string')
+  && c.sessoes.every(s => s && s.id && Number.isFinite(s.inicio) && s.segundos >= 0)
+  && ['diario', 'colecoes', 'fila'].every(k => c[k] === undefined || Array.isArray(c[k]));
+
 /* ---------- eventos ---------- */
 const acoes = {
   abrir: v => { livroAberto = v; scrollTo(0, 0); },
@@ -276,15 +289,16 @@ document.addEventListener('change', async e => {
   const v = e.target.value, l = livro(livroAberto);
   if (campo === 'importar') {
     try {
-      const copia = JSON.parse(await e.target.files[0].text());
-      if (!Array.isArray(copia.livros) || !Array.isArray(copia.sessoes)) throw new Error();
       const arquivo = e.target;
-      if (!confirm(`Substituir seus dados atuais (${dados.livros.length} livros) pelos do arquivo (${copia.livros.length} livros)? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
+      // de quem é a conta e o que já foi enviado são deste aparelho, não do arquivo
+      const { dono, enviado, chaveGoogle, ...copia } = JSON.parse(await arquivo.files[0].text());
+      if (!copiaValida(copia)) throw new Error();
+      if (!confirm(`Substituir seus dados atuais (${resumoDe(dados)}) pelos do arquivo (${resumoDe(copia)})? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
       for (const k of ['conquistas', 'protecoes', 'nivelVisto', 'recordeFestejado', 'metasFestejadas', 'aCelebrar']) delete dados[k];
-      Object.assign(dados, { diario: [], colecoes: [], fila: [] }, copia);
+      Object.assign(dados, { diario: [], colecoes: [], fila: [], cronometro: null }, copia);
     } catch { return alert('Este arquivo não é uma cópia válida.'); }
-  } else if (campo === 'meta') dados.meta = Math.max(1, +v || 20);
-  else if (campo === 'metaLivros') dados.metaLivros = Math.max(1, +v || 12);
+  } else if (campo === 'meta') dados.meta = Math.min(1440, Math.max(1, Math.round(+v) || 20));
+  else if (campo === 'metaLivros') dados.metaLivros = Math.max(1, Math.round(+v) || 12);
   else if (campo.startsWith('liga-')) {
     const m = METAS_EXTRAS.find(x => x[0] === campo.slice(5));
     if (e.target.checked) dados[m[0]] = m[3]; else delete dados[m[0]];

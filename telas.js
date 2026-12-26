@@ -63,19 +63,6 @@ function graficoBarras(valores, rotulos, destaque) {
     <span>${v ? Math.round(v) : ''}</span><i style="height:${Math.round(v / max * 80)}px"></i><small>${rotulos[i]}</small></div>`).join('')}</div>`;
 }
 
-function semana() {
-  const dias = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - 6 + i); return d; });
-  const min = dias.map(d => segundosDoDia(d) / 60);
-  return { min, rotulos: dias.map(d => 'DSTQQSS'[d.getDay()]), total: min.reduce((a, b) => a + b, 0) };
-}
-
-/* Continua o livro em andamento, ou o último que você leu. */
-function destaque() {
-  const lendo = dados.livros.filter(l => l.status === 'lendo');
-  const ultimo = id => Math.max(0, ...dados.sessoes.filter(s => s.livro === id).map(s => s.inicio));
-  return livro(dados.cronometro?.livro) || lendo.sort((a, b) => ultimo(b.id) - ultimo(a.id))[0];
-}
-
 /* ---------- retrospectiva ---------- */
 function resumo(ano) {
   const ss = doAno(ano);
@@ -144,12 +131,6 @@ function retrospectiva(r, ano) {
     ${vazio ? `<p class="chamada">Sua história de ${ano} começa na primeira página. Cronometre uma leitura e veja este céu se acender.</p>
       <button class="dourado" data-aba="${dados.livros.length ? 'minha' : 'buscar'}">Escolher primeiro livro</button>` : ''}
   </section>`;
-}
-
-/* A porta de entrada do calendário, com um resumo do ano. */
-function atalhoCalendario() {
-  return `<button class="cartao-ceu cal-atalho" data-cal>${icone('calendario')}<span><b>Calendário de leitura</b>
-    <small>Seus dias de leitura, no ano e no mês</small></span><i aria-hidden="true">›</i></button>`;
 }
 
 let aneisAntes = 0; // o anel parte de onde estava da última vez

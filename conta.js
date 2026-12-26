@@ -36,51 +36,61 @@ function substituir(novos) {
   localStorage.setItem(CHAVE, JSON.stringify(dados));
 }
 
-async function enviarDados() {
+/* A conta: ler e gravar a linha da pessoa. Erro vira exceção, para nunca passar por "salvo". */
+async function lerConta(uid) {
+  const { data, error } = await nuvem.from('leituras').select('dados').eq('id', uid).maybeSingle();
+  if (error) throw error;
+  return data?.dados || null;
+}
+async function gravarConta(uid, copia) {
+  const { error } = await nuvem.from('leituras').upsert({ id: uid, dados: copia, atualizado_em: new Date().toISOString() });
+  if (error) throw error;
+}
+
+let vez = Promise.resolve(), tentativas = 0, novaTentativa = null, avisouFalha = false;
+
+/* Uma rodada de cada vez. Devolve true quando aparelho e conta ficaram acertados. */
+function sincronizar() {
   clearTimeout(envio);
+  return (vez = vez.then(rodada, rodada));
+}
+
+async function rodada() {
   if (!usuario) return false;
-  const { chaveGoogle, ...copia } = dados; // a chave do Google fica só no aparelho
-  const { error } = await nuvem.from('leituras').upsert({ id: usuario.id, dados: copia, atualizado_em: new Date().toISOString() });
-  return !error;
+  const uid = usuario.id;
+  const mesmo = () => { if (usuario?.id !== uid) throw new Error('trocou de conta'); };
+  clearTimeout(novaTentativa);
+  try {
+    const r = await Sincronia.executar({
+      uid, dados: () => dados,
+      ler: async () => { const d = await lerConta(uid); mesmo(); return d; },
+      gravar: copia => gravarConta(uid, copia),
+      trocar: substituir,
+      guardar: () => { try { localStorage.setItem(CHAVE, JSON.stringify(dados)); } catch { /* sem espaço */ } },
+    });
+    tentativas = 0;
+    if (avisouFalha) { avisouFalha = false; avisarSalvo('✓ Enviado para a sua conta'); }
+    if (r.mudouAqui) redesenharComCuidado();
+    return true;
+  } catch {
+    if (usuario?.id !== uid) return false;
+    if (Sincronia.pendente(dados) && !avisouFalha) { avisouFalha = true; avisarSalvo('Salvo no aparelho. Falta enviar para a conta.'); }
+    novaTentativa = setTimeout(sincronizar, Math.min(300000, 15000 * 2 ** tentativas++));
+    return false;
+  }
+}
+
+/* Os dados mudaram por baixo: redesenha sem apagar o que a pessoa está digitando. */
+function redesenharComCuidado() {
+  delete vitrine.escolhas;
+  if (fecho && dados.cronometro?.sid !== fecho.sid) { fecho = null; folha.close(); }
+  if (!carregando && !document.activeElement?.matches('input, textarea, select')) desenhar();
 }
 
 function agendarEnvio() {
   if (!usuario) return;
   clearTimeout(envio);
-  envio = setTimeout(enviarDados, 1500);
-}
-
-/* Ao entrar: decide entre o que está no aparelho e o que está na conta. */
-async function sincronizar() {
-  const { data, error } = await nuvem.from('leituras').select('dados').eq('id', usuario.id).maybeSingle();
-  if (error) return; // sem resposta: segue com o que há no aparelho e não sobrescreve a conta
-  const remoto = data?.dados, meus = dados.dono === usuario.id, deOutro = dados.dono && !meus;
-  // usou o app enquanto a conta não respondia: compara com o que havia ao abrir e não perde o que foi feito
-  const mexeu = semResposta && meus && (dados.atualizado || 0) !== base;
-  const chaveGoogle = dados.chaveGoogle;
-
-  if (remoto && meus && ((mexeu ? base : dados.atualizado) || 0) > (remoto.atualizado || 0)) return enviarDados();
-  if (remoto) {
-    const soLocal = (lista, outra) => lista.filter(x => !outra.some(y => y.id === x.id));
-    // Primeiro login num aparelho que já tinha leituras: junta as duas.
-    const juntar = !dados.dono || mexeu;
-    substituir({
-      ...remoto, chaveGoogle, dono: usuario.id, cronometro: (mexeu && dados.cronometro) || remoto.cronometro,
-      livros: juntar ? [...remoto.livros, ...soLocal(dados.livros, remoto.livros)] : remoto.livros,
-      sessoes: juntar ? [...remoto.sessoes, ...soLocal(dados.sessoes, remoto.sessoes)] : remoto.sessoes,
-      colecoes: juntar ? [...(remoto.colecoes || []), ...soLocal(dados.colecoes || [], remoto.colecoes || [])] : remoto.colecoes,
-      diario: juntar ? [...(remoto.diario || []), ...soLocal(dados.diario || [], remoto.diario || [])] : remoto.diario,
-      // medalhas e dias protegidos dos dois lados valem
-      conquistas: juntar && (dados.conquistas || remoto.conquistas) ? { ...dados.conquistas, ...remoto.conquistas } : remoto.conquistas,
-      protecoes: juntar ? [...new Set([...(remoto.protecoes || []), ...(dados.protecoes || [])])] : remoto.protecoes,
-    });
-    if (juntar) await enviarDados();
-    return;
-  }
-  if (deOutro) substituir({});
-  dados.dono = usuario.id;
-  salvar();
-  await enviarDados();
+  envio = setTimeout(sincronizar, 1500);
 }
 
 async function entrou(sessao) {
@@ -90,7 +100,7 @@ async function entrou(sessao) {
   if (usuario) {
     // quem já está usando os dados do aparelho não volta para a tela de espera
     if (!(semResposta && dados.dono === usuario.id)) { carregando = true; desenhar(); }
-    try { await sincronizar(); } catch { /* sem rede: fica o que há no aparelho */ } finally { carregando = false; }
+    try { await sincronizar(); } finally { carregando = false; }
     delete vitrine.escolhas;
   }
   carregando = false;
@@ -99,7 +109,7 @@ async function entrou(sessao) {
 }
 
 async function sair() {
-  if (!await enviarDados() && !confirm('Não consegui salvar na conta agora. Sair mesmo assim e perder o que não foi enviado?')) return;
+  if (!await sincronizar() && !confirm('Não consegui salvar na conta agora. Sair mesmo assim e perder o que não foi enviado?')) return;
   await nuvem.auth.signOut();
   usuario = null;
   substituir({});
@@ -126,7 +136,7 @@ function iniciarConta() {
 /* A conta não respondeu a tempo: quem já usa este aparelho entra assim mesmo, e a sincronização continua por trás. */
 function desistirDeEsperar() {
   if (!carregando) return;
-  if (dados.dono) { semResposta = true; carregando = false; }
+  if (dados.dono) { semResposta = true; carregando = false; dados.enviado ??= base; } // o que mudar daqui em diante é novidade
   else demorou = true; // aparelho novo: sem os dados da conta não há o que mostrar
   desenhar();
 }
@@ -152,6 +162,9 @@ document.addEventListener('click', e => {
   if (e.target.id === 'sair' && confirm('Sair da sua conta neste aparelho?')) sair();
 });
 
-window.addEventListener('online', enviarDados);
-document.addEventListener('visibilitychange', () => { if (document.hidden && usuario) enviarDados(); });
+window.addEventListener('online', () => sincronizar());
+// ao sair, manda o que falta; ao voltar, busca o que mudou em outro aparelho
+document.addEventListener('visibilitychange', () => {
+  if (usuario && !carregando && (!document.hidden || Sincronia.pendente(dados))) sincronizar();
+});
 document.addEventListener('DOMContentLoaded', iniciarConta);

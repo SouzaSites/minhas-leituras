@@ -7,7 +7,6 @@ const di = { tipo: 'tudo', livro: '', tag: '', favoritas: false, busca: '', orde
 const tracos = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ASPAS = 'M9 7C6 8 4 10.500 4 14v3h6v-6H7c0-1.500 1-2.500 2-3zM19 7c-3 1-5 3.500-5 7v3h6v-6h-3c0-1.500 1-2.500 2-3z';
 const ESTRELA = 'M12 3.500l2.600 5.400 5.900.800-4.300 4.100 1.100 5.800L12 16.800l-5.300 2.800 1.100-5.800-4.300-4.100 5.900-.800z';
-const PENA = 'M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4';
 const SUGESTOES_TAGS = ['Reflexão', 'Filosofia', 'Amor', 'Coragem', 'Vida', 'Personagem', 'Inspiração'];
 const PERGUNTAS = ['O que mais chamou minha atenção?', 'O que aprendi neste capítulo?', 'Com qual personagem me identifiquei?', 'O que esta leitura me fez pensar?', 'O que achei do final?'];
 
