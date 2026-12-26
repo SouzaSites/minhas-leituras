@@ -573,8 +573,9 @@
   // O anel já vem em perspectiva (anel.jpg). Aqui o preto vira transparente.
   // Medidas na imagem: o centro da Terra e o raio dela, na escala do anel.
   const CENTRO = [860, 450], RAIO_NA_FOTO = 365;
+  let semRecorte = false; // se o aparelho não deixar recortar, o preto some por mesclagem
   function montarAro(img) {
-    aro = preparar(img, (p, w) => {
+    const recortar = () => preparar(img, (p, w) => {
       const claros = [];
       for (let k = 0; k < p.length; k += 4) {
         const brilho = Math.max(p[k], p[k + 1], p[k + 2]);
@@ -588,11 +589,14 @@
         if (luzes.every(l => Math.hypot(l.x - x, l.y - y) > 60)) luzes.push({ x, y, fase: Math.random() * 6.28, ritmo: 500 + Math.random() * 700 });
       }
     });
+    try { aro = recortar(); semRecorte = false; }
+    catch { aro = img; semRecorte = true; }
     reduzido = null;
   }
 
-  const carregar = (arquivo, pronto) => {
+  const carregar = (arquivo, pronto, tentativas = 3) => {
     const img = new Image();
+    img.onerror = () => { if (tentativas) setTimeout(() => carregar(arquivo, pronto, tentativas - 1), 2000); };
     img.onload = () => {
       pronto(img);
       prontas.delete('terra');
@@ -623,38 +627,44 @@
     }
   }
 
+  // A linha que liga as duas pontas do anel separa o fundo da frente.
+  const atras = (lx, ly) => ly < 290 + lx * (548 - 290) / aro.width;
+
   // O anel fica exatamente como na imagem: a metade de trás antes do planeta, a da frente depois.
+  // Ele não se move, então é pintado junto com a Terra, na camada parada.
+  function comAro(c, x, y, R) {
+    if (!aro) return desenharGlobo(c, x, y, R);
+    const k = R / RAIO_NA_FOTO, largura = Math.round(aro.width * k * escala);
+    if (!reduzido || reduzido.width !== largura) reduzido = reduzir(aro, largura);
+    const ex = x - CENTRO[0] * k, ey = y - CENTRO[1] * k, w = aro.width * k, h = aro.height * k;
+    const metade = deTras => {
+      c.save();
+      c.beginPath();
+      c.moveTo(ex, ey + 290 * k);
+      c.lineTo(ex + w, ey + 548 * k);
+      c.lineTo(ex + w, deTras ? ey : ey + h);
+      c.lineTo(ex, deTras ? ey : ey + h);
+      c.clip();
+      if (semRecorte) c.globalCompositeOperation = 'screen';
+      c.drawImage(reduzido, ex, ey, w, h);
+      c.restore();
+    };
+    metade(true);
+    desenharGlobo(c, x, y, R);
+    metade(false);
+  }
+
+  // Por cima, só as luzes do anel piscando. As de trás somem quando passam atrás do planeta.
   function girarAnel(t, passou, desce) {
     if (!aro || !globo) return;
     const { x, y, R } = terra(), vivo = calmo.matches ? 1 : troca * troca, k = R / RAIO_NA_FOTO;
     turbo = Math.max(0, turbo - passou / 1000 * .6);
-    const largura = Math.round(aro.width * k * escala);
-    if (!reduzido || reduzido.width !== largura) reduzido = reduzir(aro, largura);
-    const ex = x - CENTRO[0] * k, ey = y + desce - CENTRO[1] * k, w = aro.width * k, h = aro.height * k;
-
-    // a linha que liga as duas pontas do anel separa o fundo da frente
-    const metade = deTras => {
-      g.save();
-      g.beginPath();
-      g.moveTo(ex, ey + 290 * k);
-      g.lineTo(ex + w, ey + 548 * k);
-      g.lineTo(ex + w, deTras ? ey : ey + h);
-      g.lineTo(ex, deTras ? ey : ey + h);
-      g.clip();
-      g.globalAlpha = vivo;
-      g.drawImage(reduzido, ex, ey, w, h);
-      g.restore();
-      for (const l of luzes) {
-        if ((l.y < 290 + l.x * (548 - 290) / aro.width) !== deTras) continue;
-        const pisca = Math.max(0, Math.sin(t / l.ritmo + l.fase)) ** 3;
-        if (pisca > .02) mancha(g, ex + l.x * k, ey + l.y * k, R * .06, '255,226,180', vivo * pisca * .8);
-      }
-    };
-    metade(true);
-    g.globalAlpha = vivo;
-    desenharGlobo(g, x, y + desce, R);
-    g.globalAlpha = 1;
-    metade(false);
+    for (const l of luzes) {
+      const dx = (l.x - CENTRO[0]) * k, dy = (l.y - CENTRO[1]) * k;
+      if (atras(l.x, l.y) && Math.hypot(dx, dy) < R) continue;
+      const pisca = Math.max(0, Math.sin(t / l.ritmo + l.fase)) ** 3;
+      if (pisca > .02) mancha(g, x + dx, y + desce + dy, R * .06, '255,226,180', vivo * pisca * .8);
+    }
   }
 
   /* ---------- as cenas ---------- */
@@ -697,7 +707,7 @@
       c.fillRect(0, 0, w, h);
       for (let i = 0; i < w * h / 1800; i++) ponto(c, r() * w, r() * h, r() * r() * .9 + .15, `rgba(220,230,255,${.2 + r() * .6})`);
       const t0 = terra();
-      desenharGlobo(c, t0.x, t0.y, t0.R);
+      comAro(c, t0.x, t0.y, t0.R);
     } else if (nome === 'galaxia') {
       ceu([n(.1, .8, .45, [120, 50, 160], .42, 51), n(.9, .2, .45, [30, 90, 170], .4, 53)]);
       galaxia(c, r, w * (largo ? .85 : .66), h * (largo ? .4 : .2), Math.min(largo ? 330 : 260, menor * (largo ? .34 : .55)), -.42, .5);
