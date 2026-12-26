@@ -197,7 +197,7 @@ document.addEventListener('click', e => {
   if (e.target.id === 'trocar-modo') { modoLogin = modoLogin === 'entrar' ? 'criar' : 'entrar'; recado = ''; desenhar(); }
   if (e.target.id === 'esqueci') { modoLogin = 'esqueci'; recado = ''; desenhar(); }
   if (e.target.id === 'recarregar') location.reload();
-  if (e.target.id === 'google') nuvem.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname } })
+  if (e.target.id === 'google') nuvem.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname, queryParams: { prompt: 'select_account' } } })
     .then(({ error }) => { if (error) { recado = explicarErro(error); desenhar(); } });
   if (e.target.id === 'sair' && confirm('Sair da sua conta neste aparelho?')) sair();
 });
