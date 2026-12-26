@@ -149,7 +149,7 @@ function banners(atual) {
   if (atual) lista.push(`<article class="banner vermelho">
       <div><p class="rotulo">${dados.cronometro?.livro === atual.id ? 'Lendo agora' : 'Continue lendo'}</p>
         <h3>${esc(atual.titulo)}</h3><p>${atual.paginas ? `Página ${atual.pagina || 0} de ${atual.paginas} · ${pct(atual)}%` : esc(atual.autor)}</p>
-        <button class="pilula" data-acao="${dados.cronometro ? 'abrir' : 'comecar'}" data-v="${atual.id}">▶ ${dados.cronometro ? 'Voltar à leitura' : 'Cronometrar'}</button></div>
+        <button class="pilula" data-acao="${dados.cronometro ? 'cronometro' : 'comecar'}" data-v="${atual.id}">▶ ${dados.cronometro ? 'Voltar à leitura' : 'Cronometrar'}</button></div>
       <button data-acao="abrir" data-v="${atual.id}">${capa(atual, 'media')}</button></article>`);
   else lista.push(`<article class="banner vermelho"><div><p class="rotulo">Comece hoje</p><h3>Qual vai ser a primeira leitura?</h3>
       <p>Escolha um livro e ligue o cronômetro.</p><button class="pilula" data-aba="buscar">Procurar livro</button></div><i>📖</i></article>`);
@@ -166,7 +166,7 @@ const secao = (titulo, sub, corpo, extra = '') => `<section class="secao">
 const setas = (acao, alvo = '') => `<div class="setas"><button data-acao="${acao}" data-v="-1" data-alvo="${alvo}" aria-label="Anterior">‹</button><button data-acao="${acao}" data-v="1" data-alvo="${alvo}" aria-label="Próximo">›</button></div>`;
 
 function telaEstante() {
-  const hoje = somaSeg(dados.sessoes.filter(s => dia(s.inicio) === dia(Date.now()))) / 60;
+  const hoje = segundosDoDia(Date.now()) / 60;
   const sem = semana();
   const lista = dados.livros.filter(l => l.status === filtro);
 

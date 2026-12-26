@@ -20,19 +20,12 @@ const limpar = h => new DOMParser().parseFromString(String(h || '').replace(/<(b
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const id = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const livro = i => dados.livros.find(l => l.id === i);
-const dia = t => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const dia = Tempo.dia;
 const duracao = s => s < 60 ? `${Math.round(s)} s` : s < 3600 ? `${Math.floor(s / 60)} min` : `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min`;
 const relogio = s => [s / 3600, s % 3600 / 60, s % 60].map(n => String(Math.floor(n)).padStart(2, '0')).join(':');
 const capa = (l, extra = '') => `<div class="capa ${extra}">${l.capa ? `<img src="${esc(l.capa)}" alt="" onerror="this.replaceWith('📖')">` : '📖'}</div>`;
 
-function sequencia() {
-  const dias = new Set(dados.sessoes.map(s => dia(s.inicio)));
-  const d = new Date();
-  if (!dias.has(dia(d))) d.setDate(d.getDate() - 1); // hoje ainda não acabou
-  let n = 0;
-  while (dias.has(dia(d))) { n++; d.setDate(d.getDate() - 1); }
-  return n;
-}
+const sequencia = () => Tempo.sequencia(dados.sessoes, Date.now());
 
 async function buscar(q) {
   const meu = ++pedido;
@@ -102,12 +95,6 @@ async function verResultado(r) {
     if (el && folha.resultado === r) el.textContent = texto || 'Sem descrição no catálogo.';
   }
 }
-
-/* O tempo é calculado pelo relógio do celular, então continua valendo com o app fechado. */
-const decorrido = () => {
-  const c = dados.cronometro;
-  return c.acumulado + (c.desde ? (Date.now() - c.desde) / 1000 : 0);
-};
 
 async function enviar(arquivo) {
   if (navigator.canShare?.({ files: [arquivo] })) {
@@ -213,19 +200,6 @@ function abrirFolha(html) {
   folha.scrollTop = 0;
 }
 
-function folhaSessao(manual) {
-  const l = livro(livroAberto);
-  abrirFolha(`<h2>${manual ? 'Registrar leitura' : 'Leitura encerrada: ' + duracao(decorrido())}</h2>
-    <form id="sessao" data-manual="${manual ? 1 : ''}">
-      ${manual ? `<label>Data<input type="date" name="data" value="${dia(Date.now())}" max="${dia(Date.now())}" required></label>
-        <label>Minutos lidos<input type="number" name="minutos" inputmode="numeric" min="1" max="1440" required></label>` : ''}
-      <label>Em que página você parou? (estava na ${l.pagina || 0})<input type="number" name="pagina" inputmode="numeric" min="0" ${l.paginas ? `max="${l.paginas}"` : ''} value="${l.pagina || 0}" required></label>
-      <label><input type="checkbox" name="terminou" style="width:auto"> Terminei o livro</label>
-      <button class="botao">Salvar</button>
-      <button type="button" class="botao sec" data-acao="fechar">Cancelar</button>
-    </form>`);
-}
-
 function folhaManual() {
   abrirFolha(`<h2>Novo livro</h2><form id="novo">
     <label>Título<input name="titulo" required></label>
@@ -267,19 +241,6 @@ const acoes = {
   colecao: v => { filtroColecao = v; },
   desejos: () => { aba = 'minha'; filtroColecao = 'quero'; scrollTo(0, 0); },
   ano: v => { anoRetro = +v; },
-  comecar: v => { livroAberto = v; acoes.iniciar(); scrollTo(0, 0); },
-  iniciar: () => {
-    const agora = Date.now();
-    dados.cronometro = { livro: livroAberto, inicio: agora, desde: agora, acumulado: 0 };
-    mudarStatus(livro(livroAberto), 'lendo');
-  },
-  pausar: () => {
-    const c = dados.cronometro;
-    c.acumulado = decorrido();
-    c.desde = c.desde ? null : Date.now();
-  },
-  descartar: () => { if (confirm('Descartar esta leitura sem salvar?')) dados.cronometro = null; },
-  apagarSessao: v => { if (confirm('Apagar esta sessão?')) dados.sessoes = dados.sessoes.filter(s => s.id !== v); },
   remover: () => {
     if (!confirm('Remover o livro e todo o tempo registrado nele?')) return;
     dados.livros = dados.livros.filter(l => l.id !== livroAberto);
@@ -293,7 +254,8 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-acao], [data-aba]');
   if (!b) return;
   const { acao, v } = b.dataset;
-  if (b.dataset.aba) { aba = b.dataset.aba; livroAberto = null; desenhar(); scrollTo(0, 0); return; }
+  if (b.dataset.aba) { aba = b.dataset.aba; livroAberto = null; vista = null; desenhar(); scrollTo(0, 0); return; }
+  if (acao === 'comecar' || acao === 'cronometro') return irParaCronometro(v);
   if (acao === 'resultado') return verResultado(resultados[+v]);
   if (acao === 'ver') { const [lista, i] = v.split(':'); return verResultado(vitrine[lista].itens[+i]); }
   if (acao === 'genero') return abrirCategoria(+v);
@@ -305,8 +267,6 @@ document.addEventListener('click', e => {
   if (acao === 'sugestao') { buscar(v); desenhar(); return; }
   if (acao === 'limparBusca') { pedido++; termo = ''; aviso = ''; resultados = []; desenhar(); return; }
   if (acao === 'esquecer') { localStorage.removeItem(CHAVE_BUSCAS); desenhar(); return; }
-  if (acao === 'registrar') return folhaSessao(true);
-  if (acao === 'encerrar') return folhaSessao(false);
   if (acao === 'fechar') return folha.close();
   if (acao === 'imagem') return gerarImagem();
   if (acao === 'exportar') return enviar(new File([JSON.stringify({ ...dados, chaveGoogle: undefined })], `leituras-${dia(Date.now())}.json`, { type: 'application/json' }));
@@ -325,21 +285,6 @@ document.addEventListener('submit', async e => {
     let imagem = '';
     if (foto?.size) try { imagem = await reduzirFoto(foto); } catch { alert('Não consegui ler a foto; o livro ficará sem capa.'); }
     adicionar({ titulo: d.get('titulo').trim(), autor: d.get('autor').trim(), paginas: +d.get('paginas'), descricao: d.get('descricao'), capa: imagem }, 'quero');
-  } else if (f.id === 'sessao') {
-    const l = livro(livroAberto), manual = !!f.dataset.manual;
-    const terminou = d.has('terminou');
-    const pagina = terminou && l.paginas ? l.paginas : +d.get('pagina');
-    const inicio = manual ? new Date(d.get('data') + 'T12:00').getTime() : dados.cronometro.inicio;
-    dados.sessoes.push({
-      id: id(), livro: l.id, inicio,
-      segundos: manual ? d.get('minutos') * 60 : Math.round(decorrido()),
-      paginas: Math.max(0, pagina - (l.pagina || 0)),
-    });
-    l.pagina = Math.max(l.pagina || 0, pagina);
-    if (!manual) dados.cronometro = null;
-    if (terminou) { mudarStatus(l, 'lido'); l.terminado = inicio; }
-    else if (l.status === 'quero') mudarStatus(l, 'lendo');
-    salvar(); folha.close(); desenhar();
   }
 });
 

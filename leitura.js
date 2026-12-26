@@ -1,0 +1,485 @@
+// Cronômetro de leitura: preparar, ler, encerrar, registrar à mão e rever o histórico.
+// As contas ficam em tempo.js; aqui é só a tela.
+const CHAVE_BATIMENTO = 'leituras-batimento'; // última vez que o app esteve aberto com a sessão
+const AUSENCIA = 20 * 60000; // sumiu por mais que isto: pergunta antes de contar
+let vista = null; // 'leitura' | 'historico' | null
+let preparo = { livro: null, pagina: null };
+let fecho = null; // rascunho do encerramento
+let filtroHistorico = { livro: '', periodo: 'tudo' };
+
+const cron = () => (dados.cronometro = Tempo.migrar(dados.cronometro));
+
+const TRACOS = {
+  play: 'M8 5v14l11-7z', pausa: 'M8 5h3v14H8zM15 5h3v14h-3z', fim: 'M5 12l5 5 9-10',
+  voltar: 'M15 5l-7 7 7 7', editar: 'M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4', apagar: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13',
+};
+const traco = n => `<svg class="l-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${TRACOS[n]}"/></svg>`;
+
+/* "42 min 18 s" */
+const extenso = seg => {
+  const s = Math.max(0, Math.round(seg)), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
+  return h ? `${h} h ${m} min` : m ? `${m} min ${s % 60} s` : `${s} s`;
+};
+/* Cada algarismo numa caixa de largura fixa: o relógio não treme enquanto anda. */
+const algarismos = seg => [...relogio(seg)].map(c => `<i class="${c === ':' ? 'dp' : ''}">${c}</i>`).join('');
+
+const paginaSugerida = l => (l.status === 'lido' && l.paginas && l.pagina >= l.paginas ? 0 : l.pagina || 0); // releitura começa do zero
+const ultimaLeitura = l => Math.max(0, ...dados.sessoes.filter(s => s.livro === l.id).map(s => s.inicio));
+const porPrioridade = () => [...dados.livros].sort((a, b) => (b.status === 'lendo') - (a.status === 'lendo') || ultimaLeitura(b) - ultimaLeitura(a));
+const barraLivro = (l, pagina) => l.paginas
+  ? `<div class="barra"><i style="width:${Math.min(100, pagina / l.paginas * 100)}%"></i></div><p class="fraco">Página ${pagina} de ${l.paginas} · ${Math.min(100, Math.round(pagina / l.paginas * 100))}%</p>`
+  : `<p class="fraco">Página ${pagina}</p>`;
+
+function irParaCronometro(livroId) {
+  if (!dados.cronometro) preparo = { livro: livroId || porPrioridade()[0]?.id || null, pagina: null };
+  vista = 'leitura';
+  desenhar(); scrollTo(0, 0);
+}
+
+/* ---------- tela do cronômetro ---------- */
+function telaCronometro() {
+  const c = cron(), l = c && livro(c.livro);
+  const voltar = `<button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>`;
+  if (!c || !l) return telaPreparo(voltar);
+  const ativa = Tempo.rodando(c);
+  tela.innerHTML = `<div class="leitura ${ativa ? 'ativa' : 'parada'}">
+    <div class="l-topo">${voltar}<span class="estado" role="status">${ativa ? 'Lendo agora' : 'Pausado'}</span></div>
+    <div class="l-livro">${capa(l)}<div><h2>${esc(l.titulo)}</h2><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>
+      <p class="fraco">Começou na página ${c.paginaInicial ?? l.pagina ?? 0}</p></div></div>
+    <div class="mostrador">
+      <svg viewBox="0 0 240 240" aria-hidden="true"><circle class="trilho" cx="120" cy="120" r="112"/><circle class="arco" cx="120" cy="120" r="112" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
+      <div><div class="digitos" data-relogio role="timer"></div><small id="meta-hoje"></small></div>
+    </div>
+    <div class="l-progresso">${barraLivro(l, l.pagina || 0)}<button class="l-link" data-l="ver-livro">Abrir o livro e o diário</button></div>
+    <div class="l-controles">
+      <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
+      <button class="contorno" data-l="finalizar">${traco('fim')}Finalizar</button>
+    </div>
+    <button class="l-link perigo" data-l="descartar">Descartar sessão</button>
+  </div>`;
+  pulsarRelogio();
+}
+
+function telaPreparo(voltar) {
+  const lista = porPrioridade();
+  if (!lista.length) {
+    tela.innerHTML = `<div class="leitura">${voltar}<div class="l-vazio"><h2>Qual vai ser a primeira leitura?</h2>
+      <p>Adicione o livro que está com você para ligar o cronômetro.</p><button class="dourado" data-aba="buscar">Procurar livro</button></div></div>`;
+    return;
+  }
+  const l = livro(preparo.livro) || lista[0];
+  preparo.livro = l.id;
+  const pagina = preparo.pagina ?? paginaSugerida(l);
+  tela.innerHTML = `<div class="leitura">
+    ${voltar}
+    <h1>Nova leitura</h1>
+    <div class="l-cartao">
+      <label for="p-livro">Livro</label>
+      <select id="p-livro">${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select>
+      <div class="l-livro">${capa(l)}<div><h2>${esc(l.titulo)}</h2><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>${barraLivro(l, l.pagina || 0)}</div></div>
+      <label for="p-pagina">Começando na página</label>
+      <input id="p-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pagina}">
+      <p class="erro" id="p-erro" role="alert" hidden></p>
+    </div>
+    <button class="dourado grande" data-l="iniciar">${traco('play')}Iniciar leitura</button>
+  </div>`;
+}
+
+function iniciar() {
+  if (dados.cronometro) return irParaCronometro(); // nunca duas sessões ao mesmo tempo
+  const l = livro(preparo.livro);
+  const pagina = +document.getElementById('p-pagina').value;
+  const erro = Tempo.erroDePaginas(pagina, pagina, l.paginas);
+  if (erro) return mostrarErro('p-erro', erro);
+  dados.cronometro = Tempo.novo({ sid: id(), livro: l.id, paginaInicial: pagina, agora: Date.now() });
+  if (l.status !== 'lido') mudarStatus(l, 'lendo');
+  bater();
+  salvar(); desenhar(); scrollTo(0, 0);
+}
+
+function mostrarErro(alvo, texto) {
+  const el = document.getElementById(alvo);
+  el.textContent = texto; el.hidden = false;
+}
+
+/* ---------- relógio, barra de sessão ativa e ausência ---------- */
+const barra = document.createElement('div');
+barra.id = 'ativa';
+barra.hidden = true;
+document.body.append(barra);
+
+function pulsarRelogio() {
+  const c = cron(), l = c && livro(c.livro);
+  const mostrar = !!l && vista !== 'leitura' && !precisaEntrar() && !carregando && !!dados.perfil;
+  barra.hidden = !mostrar;
+  document.body.classList.toggle('com-sessao', mostrar);
+  if (!l) return;
+  const agora = Date.now(), seg = Tempo.segundos(c, agora), ativa = Tempo.rodando(c);
+
+  if (mostrar) {
+    const assinatura = `${c.sid}|${ativa}`;
+    if (barra.dataset.de !== assinatura) {
+      barra.dataset.de = assinatura;
+      barra.innerHTML = `<button class="abrir" data-l="abrir">${capa(l)}<span><b>${esc(l.titulo)}</b><small>${ativa ? '● Lendo' : '⏸ Pausado'} · <time data-relogio-curto></time></small></span></button>
+        <button class="redondo" data-l="${ativa ? 'pausar' : 'continuar'}" aria-label="${ativa ? 'Pausar' : 'Continuar'}">${traco(ativa ? 'pausa' : 'play')}</button>`;
+    }
+    barra.querySelector('time').textContent = relogio(seg);
+  }
+  const mostrador = tela.querySelector('[data-relogio]');
+  if (!mostrador) return;
+  const texto = relogio(seg);
+  if (mostrador.dataset.t !== texto) {
+    mostrador.dataset.t = texto;
+    mostrador.innerHTML = algarismos(seg);
+    mostrador.setAttribute('aria-label', extenso(seg));
+    // anel: quanto da meta de hoje já foi, contando esta sessão
+    const s = Tempo.registro(c, agora);
+    const hoje = (Tempo.segundosPorDia(dados.sessoes).get(Tempo.dia(agora)) || 0) + (Tempo.porDia(s).get(Tempo.dia(agora)) || 0);
+    const falta = dados.meta * 60 - hoje;
+    tela.querySelector('.mostrador .arco').style.strokeDashoffset = 100 - Math.min(100, hoje / (dados.meta * 60) * 100);
+    document.getElementById('meta-hoje').textContent = falta > 0 ? `faltam ${Math.ceil(falta / 60)} min para a meta` : 'meta de hoje batida';
+  }
+}
+
+const lerBatimento = () => { try { return JSON.parse(localStorage.getItem(CHAVE_BATIMENTO)) || {}; } catch { return {}; } };
+function bater() {
+  const c = dados.cronometro;
+  if (c) try { localStorage.setItem(CHAVE_BATIMENTO, JSON.stringify({ sid: c.sid, t: Date.now() })); } catch { /* sem espaço */ }
+}
+
+/* Com a sessão correndo e o app sumido há muito tempo, a pessoa revisa antes de o tempo valer. */
+function conferirAusencia() {
+  const c = cron();
+  if (!c || !livro(c.livro) || document.hidden || carregando || precisaEntrar()) return;
+  if (!c.ausencia && Tempo.rodando(c)) {
+    const b = lerBatimento();
+    const visto = b.sid === c.sid ? b.t : c.trechos[c.trechos.length - 1][0];
+    if (Date.now() - visto > AUSENCIA) { c.ausencia = visto; salvar(); }
+  }
+  if (c.ausencia) { if (!folha.open) folhaAusencia(); }
+  else bater();
+}
+
+function folhaAusencia() {
+  const c = cron(), agora = Date.now();
+  const tudo = Tempo.segundos(c, agora), ate = Tempo.segundos(c, c.ausencia);
+  const hora = new Date(c.ausencia).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+  abrirFolha(`<h2>Sua leitura ficou aberta</h2>
+    <p class="fraco">Você saiu do app em ${hora}. Quanto desse tempo foi de leitura?</p>
+    <button class="botao" data-l="aus-tudo">Eu estava lendo: ${extenso(tudo)}</button>
+    <button class="botao sec" data-l="aus-ate">Parei quando saí: ${extenso(ate)}</button>
+    <form id="aus-form" class="aus-outro" novalidate><label>Ou informe os minutos lidos
+      <input id="aus-min" inputmode="numeric" pattern="[0-9]*" maxlength="4"></label>
+      <p class="erro" id="aus-erro" role="alert" hidden></p><button class="botao sec">Usar este tempo</button></form>`);
+}
+
+function resolverAusencia(como, minutos) {
+  const c = cron(), agora = Date.now();
+  if (como === 'ate') Tempo.pausar(c, c.ausencia);
+  if (como === 'min') Tempo.definirSegundos(c, Math.min(minutos * 60, Tempo.segundos(c, agora)), agora);
+  delete c.ausencia;
+  bater(); salvar(); folha.close(); desenhar();
+}
+
+/* ---------- encerrar ---------- */
+function finalizar() {
+  const c = cron(), l = livro(c.livro), agora = Date.now();
+  if (c.ausencia) return folhaAusencia();
+  const estava = Tempo.rodando(c);
+  Tempo.pausar(c, agora); // o tempo para enquanto a pessoa preenche
+  salvar(); desenhar();
+  const inicial = c.paginaInicial ?? paginaSugerida(l);
+  fecho = { sid: c.sid, estava, segundos: Math.round(Tempo.segundos(c, agora)), corrigido: false, inicial, final: null, nota: '', estrelas: l.nota || 0, concluir: null };
+  folhaFim();
+}
+
+function folhaFim() {
+  const l = livro(cron().livro);
+  abrirFolha(`<h2>Encerrar leitura</h2>
+    <form id="fim" novalidate>
+      <p class="l-tempo">${extenso(fecho.segundos)}<small>de leitura</small></p>
+      <div class="l-dupla">
+        <label>Página inicial<input id="f-inicial" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${fecho.inicial}"></label>
+        <label>Página final<input id="f-final" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${fecho.final ?? ''}" placeholder="${l.paginas ? 'até ' + l.paginas : 'onde parou'}"></label>
+      </div>
+      <p class="l-conta" id="f-conta" aria-live="polite"></p>
+      <label>Anotação (opcional)<textarea id="f-nota" rows="2" maxlength="600">${esc(fecho.nota)}</textarea></label>
+      <details ${fecho.corrigido ? 'open' : ''}><summary>Corrigir o tempo</summary>
+        <label>Minutos lidos<input id="f-min" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="${Math.round(fecho.segundos / 60)}"></label></details>
+      <p class="erro" id="f-erro" role="alert" hidden></p>
+      <button class="botao">Ver resumo</button>
+      <button type="button" class="botao sec" data-acao="fechar">Voltar à leitura</button>
+    </form>`);
+  contarPaginas();
+}
+
+function contarPaginas() {
+  const a = document.getElementById('f-inicial').value, b = document.getElementById('f-final').value;
+  const n = b === '' ? null : +b - +a;
+  document.getElementById('f-conta').textContent = n === null || n < 0 ? '' : `${n} ${n === 1 ? 'página lida' : 'páginas lidas'}`;
+}
+
+function resumoSessao() {
+  const c = cron(), l = livro(c.livro);
+  const texto = i => document.getElementById(i).value.trim();
+  const inicial = +texto('f-inicial'), final = texto('f-final') === '' ? NaN : +texto('f-final');
+  const minutos = texto('f-min');
+  const erro = Tempo.erroDePaginas(inicial, final, l.paginas) || (minutos !== '' && !(+minutos >= 1 && +minutos <= 1440) ? 'O tempo deve ficar entre 1 e 1440 minutos.' : '');
+  if (erro) return mostrarErro('f-erro', erro);
+  Object.assign(fecho, { inicial, final, nota: texto('f-nota') });
+  if (minutos !== '') Object.assign(fecho, { segundos: +minutos * 60, corrigido: true });
+  fecho.concluir ??= !!l.paginas && final >= l.paginas;
+  folhaResumo();
+}
+
+function folhaResumo() {
+  const l = livro(cron().livro), paginas = fecho.final - fecho.inicial;
+  abrirFolha(`<h2 class="centro">Sessão concluída</h2>
+    <div class="l-resumo">${capa(l, 'media')}<h3>${esc(l.titulo)}</h3>
+      <dl>
+        <div><dt>Tempo de leitura</dt><dd>${extenso(fecho.segundos)}</dd></div>
+        <div><dt>Páginas lidas</dt><dd>${paginas}</dd></div>
+        <div><dt>Progresso</dt><dd>Página ${fecho.final}${l.paginas ? ' de ' + l.paginas : ''}</dd></div>
+      </dl>
+      ${fecho.segundos > 4 * 3600 ? '<p class="erro">Mais de 4 horas seguidas. Se não foi isso, toque em Editar dados.</p>' : ''}
+      <label class="concluir"><input type="checkbox" id="f-concluir" ${fecho.concluir ? 'checked' : ''}> Terminei o livro</label>
+      <div class="nota-estrelas" id="f-estrelas" ${fecho.concluir ? '' : 'hidden'}>${[1, 2, 3, 4, 5].map(n => `<button class="${n <= fecho.estrelas ? 'on' : ''}" data-l="estrela" data-v="${n}" aria-label="${n} ${n === 1 ? 'estrela' : 'estrelas'}">${tracos(ESTRELA)}</button>`).join('')}</div>
+    </div>
+    <button class="botao" data-l="salvar">Salvar sessão</button>
+    <button class="botao sec" data-l="editar-fim">Editar dados</button>
+    <button class="botao perigo" data-l="descartar">Descartar sessão</button>`);
+}
+
+function salvarSessao() {
+  const c = cron();
+  if (!c || !fecho || c.sid !== fecho.sid) return folha.close(); // já foi salva (ou em outra aba)
+  const l = livro(c.livro), s = Tempo.registro(c, Date.now());
+  if (!dados.sessoes.some(x => x.id === s.id)) {
+    Object.assign(s, { segundos: fecho.segundos, paginaInicial: fecho.inicial, paginaFinal: fecho.final, paginas: fecho.final - fecho.inicial, nota: fecho.nota });
+    dados.sessoes.push(s);
+    l.pagina = fecho.final;
+  }
+  if (fecho.concluir) {
+    if (l.status !== 'lido') { mudarStatus(l, 'lido'); l.terminado = s.fim; }
+    l.nota = fecho.estrelas;
+  }
+  dados.cronometro = null;
+  fecho = null;
+  localStorage.removeItem(CHAVE_BATIMENTO);
+  salvar(); folha.close();
+  vista = null; livroAberto = l.id;
+  desenhar(); scrollTo(0, 0);
+  avisarSalvo('✓ Sessão salva');
+}
+
+/* Fechou a janela sem salvar: a leitura volta a contar. (A janela é criada em app.js, que carrega depois.) */
+document.addEventListener('close', e => {
+  const c = dados.cronometro;
+  if (e.target !== folha || !fecho || !c || folha.open) return;
+  if (fecho.estava) Tempo.continuar(c, Date.now());
+  fecho = null;
+  bater(); salvar(); desenhar();
+}, true);
+
+function descartar() {
+  if (!confirm('Descartar esta leitura sem salvar?')) return;
+  dados.cronometro = null;
+  fecho = null;
+  localStorage.removeItem(CHAVE_BATIMENTO);
+  salvar(); folha.close(); vista = null; desenhar();
+}
+
+/* ---------- registro manual e edição ---------- */
+function folhaRegistro(livroId, sessaoId) {
+  const s = dados.sessoes.find(x => x.id === sessaoId);
+  const lista = porPrioridade();
+  if (!lista.length) return alert('Adicione um livro antes de registrar a leitura.');
+  const l = livro(s?.livro || livroId) || lista[0];
+  const hora = s && !s.semHora ? new Date(s.inicio).toTimeString().slice(0, 5) : '';
+  const min = s ? Math.max(1, Math.round(s.segundos / 60)) : 0;
+  const pi = s ? s.paginaInicial ?? '' : l.pagina || 0, pf = s ? s.paginaFinal ?? '' : '';
+  abrirFolha(`<h2>${s ? 'Editar sessão' : 'Registrar leitura'}</h2>
+    <form id="registro" novalidate data-sid="${s ? s.id : id()}" data-editando="${s ? 1 : ''}">
+      <label>Livro<select id="r-livro" ${s ? 'disabled' : ''}>${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select></label>
+      <div class="l-dupla">
+        <label>Data<input type="date" id="r-data" max="${dia(Date.now())}" value="${dia(s ? s.inicio : Date.now())}"></label>
+        <label>Começou às<input type="time" id="r-hora" value="${hora}"></label>
+      </div>
+      <div class="l-dupla">
+        <label>Horas<input id="r-h" inputmode="numeric" pattern="[0-9]*" maxlength="2" value="${min ? Math.floor(min / 60) : ''}" placeholder="0"></label>
+        <label>Minutos<input id="r-m" inputmode="numeric" pattern="[0-9]*" maxlength="4" value="${min ? min % 60 : ''}" placeholder="30"></label>
+      </div>
+      <div class="l-dupla">
+        <label>Página inicial<input id="r-pi" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pi}"></label>
+        <label>Página final<input id="r-pf" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pf}"></label>
+      </div>
+      <label>Observação (opcional)<textarea id="r-nota" rows="2" maxlength="600">${esc(s?.nota)}</textarea></label>
+      <p class="erro" id="r-erro" role="alert" hidden></p>
+      <button class="botao">Salvar</button>
+      <button type="button" class="botao sec" data-acao="fechar">Cancelar</button>
+    </form>`);
+}
+
+function salvarRegistro(f) {
+  const v = i => document.getElementById(i).value.trim();
+  const sid = f.dataset.sid, editando = !!f.dataset.editando;
+  const antiga = dados.sessoes.find(x => x.id === sid);
+  if (editando !== !!antiga) return folha.close(); // toque repetido, ou mudou em outra aba
+  const l = livro(antiga?.livro || v('r-livro'));
+  const data = v('r-data'), hora = v('r-hora');
+  const minutos = +v('r-h') * 60 + +v('r-m');
+  const semPaginas = v('r-pi') !== '' && v('r-pf') === '' || v('r-pf') === ''; // páginas são opcionais
+  const pi = +v('r-pi'), pf = +v('r-pf');
+  const inicio = new Date(`${data}T${hora || '12:00'}`).getTime();
+  const erro = !data || Number.isNaN(inicio) ? 'Informe a data.'
+    : data > dia(Date.now()) ? 'A data não pode ser no futuro.'
+    : !(minutos >= 1 && minutos <= 1440) ? 'Informe uma duração entre 1 minuto e 24 horas.'
+    : hora && inicio + minutos * 60000 > Date.now() + 60000 ? 'Esse horário ainda não terminou. Confira o início e a duração.'
+    : semPaginas ? '' : v('r-pi') === '' ? 'Informe também a página inicial.' : Tempo.erroDePaginas(pi, pf, l.paginas);
+  if (erro) return mostrarErro('r-erro', erro);
+
+  const segundos = minutos * 60;
+  const mesmoHorario = antiga && !antiga.semHora === !!hora && dia(antiga.inicio) === data
+    && (!hora || new Date(antiga.inicio).toTimeString().slice(0, 5) === hora) && Math.max(1, Math.round(antiga.segundos / 60)) === minutos;
+  const s = mesmoHorario ? { ...antiga } : { id: sid, livro: l.id, inicio, fim: hora ? inicio + segundos * 1000 : inicio, pausas: [], segundos, semHora: !hora, manual: true };
+  s.nota = v('r-nota');
+  if (!semPaginas) Object.assign(s, { paginaInicial: pi, paginaFinal: pf, paginas: pf - pi });
+  else s.paginas = antiga?.paginas || 0;
+
+  if (antiga) dados.sessoes[dados.sessoes.indexOf(antiga)] = s; else dados.sessoes.push(s);
+  if (!semPaginas && Tempo.maisRecente(dados.sessoes, s)) l.pagina = pf;
+  if (l.status === 'quero') mudarStatus(l, 'lendo');
+  salvar(); folha.close(); desenhar();
+  avisarSalvo(antiga ? '✓ Sessão atualizada' : '✓ Sessão registrada');
+}
+
+function apagarSessao(sid) {
+  const s = dados.sessoes.find(x => x.id === sid);
+  if (!s || !confirm('Excluir esta sessão? O tempo e as páginas dela saem das estatísticas.')) return;
+  const l = livro(s.livro);
+  if (l) l.pagina = Tempo.paginaSemA(dados.sessoes, s, l.pagina);
+  dados.sessoes = dados.sessoes.filter(x => x.id !== sid);
+  salvar(); desenhar(); avisarSalvo('Sessão excluída');
+}
+
+/* ---------- histórico ---------- */
+function itemSessao(s, comLivro) {
+  const l = livro(s.livro);
+  const hora = s.semHora ? '' : new Date(s.inicio).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  const linha = [hora, extenso(s.segundos), `${s.paginas} ${s.paginas === 1 ? 'página' : 'páginas'}`].filter(Boolean).join(' · ');
+  return `<article class="h-item">
+    <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}<span>${linha}</span>${s.nota ? `<p>${esc(s.nota)}</p>` : ''}</div>
+    <button data-l="editar" data-v="${s.id}" aria-label="Editar sessão">${traco('editar')}</button>
+    <button data-l="excluir" data-v="${s.id}" aria-label="Excluir sessão">${traco('apagar')}</button>
+  </article>`;
+}
+
+function listaPorData(sessoes, comLivro) {
+  const hoje = dia(Date.now()), ontem = dia(new Date().setDate(new Date().getDate() - 1));
+  const grupos = new Map();
+  for (const s of [...sessoes].sort((a, b) => b.inicio - a.inicio)) {
+    const d = dia(s.inicio);
+    if (!grupos.has(d)) grupos.set(d, []);
+    grupos.get(d).push(s);
+  }
+  return [...grupos].map(([d, ss]) => `<h3 class="h-dia">${d === hoje ? 'Hoje' : d === ontem ? 'Ontem'
+    : new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</h3>${ss.map(s => itemSessao(s, comLivro)).join('')}`).join('');
+}
+
+function telaHistorico() {
+  const { livro: qual, periodo } = filtroHistorico, agora = new Date();
+  const desde = periodo === '7' ? new Date(agora.getFullYear(), agora.getMonth(), agora.getDate() - 6)
+    : periodo === 'mes' ? new Date(agora.getFullYear(), agora.getMonth(), 1)
+    : periodo === 'ano' ? new Date(agora.getFullYear(), 0, 1) : 0;
+  const lista = dados.sessoes.filter(s => (!qual || s.livro === qual) && s.inicio >= +desde);
+  const comSessao = dados.livros.filter(l => dados.sessoes.some(s => s.livro === l.id));
+  tela.innerHTML = `<div class="leitura historico">
+    <button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>
+    <h1>Histórico</h1>
+    ${!dados.sessoes.length ? `<div class="l-vazio"><h2>Nenhuma leitura por aqui ainda</h2><p>Sua primeira sessão aparece neste diário assim que você salvar.</p>
+        <button class="dourado" data-l="preparar">Iniciar a primeira leitura</button></div>` : `
+      <div class="l-dupla">
+        <label>Livro<select id="h-livro"><option value="">Todos</option>${comSessao.map(l => `<option value="${l.id}" ${l.id === qual ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+        <label>Período<select id="h-periodo">${[['7', '7 dias'], ['mes', 'Este mês'], ['ano', 'Este ano'], ['tudo', 'Tudo']].map(([k, n]) => `<option value="${k}" ${k === periodo ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+      </div>
+      <button class="contorno largo" data-l="registrar">+ Registrar leitura manualmente</button>
+      <p class="h-total">${lista.length} ${lista.length === 1 ? 'sessão' : 'sessões'} · ${extenso(somaSeg(lista))} · ${lista.reduce((a, s) => a + s.paginas, 0)} páginas</p>
+      ${lista.length ? listaPorData(lista, true) : '<p class="fraco centro">Nada neste período.</p>'}`}
+  </div>`;
+}
+
+/* ---------- eventos ---------- */
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-l]');
+  if (!b) return;
+  const { l: acao, v } = b.dataset;
+  if (acao === 'iniciar') return iniciar();
+  if (acao === 'preparar') return irParaCronometro(v);
+  if (acao === 'abrir') return irParaCronometro();
+  if (acao === 'voltar') { vista = null; desenhar(); return scrollTo(0, 0); }
+  if (acao === 'historico') { vista = 'historico'; livroAberto = null; filtroHistorico.livro = v || ''; desenhar(); return scrollTo(0, 0); }
+  if (acao === 'registrar') return folhaRegistro(v || filtroHistorico.livro);
+  if (acao === 'editar') return folhaRegistro(null, v);
+  if (acao === 'excluir') return apagarSessao(v);
+  const c = cron();
+  if (!c) return folha.close();
+  if (acao === 'pausar' || acao === 'continuar') {
+    if (c.ausencia) return folhaAusencia();
+    Tempo[acao](c, Date.now());
+    bater(); salvar(); desenhar();
+  }
+  else if (acao === 'finalizar') finalizar();
+  else if (acao === 'descartar') descartar();
+  else if (acao === 'ver-livro') { vista = null; livroAberto = c.livro; desenhar(); scrollTo(0, 0); }
+  else if (acao === 'aus-tudo') resolverAusencia('tudo');
+  else if (acao === 'aus-ate') resolverAusencia('ate');
+  else if (acao === 'editar-fim') folhaFim();
+  else if (acao === 'salvar') salvarSessao();
+  else if (acao === 'estrela') {
+    fecho.estrelas = +v === fecho.estrelas ? 0 : +v;
+    document.querySelectorAll('#f-estrelas button').forEach(x => x.classList.toggle('on', +x.dataset.v <= fecho.estrelas));
+  }
+});
+
+document.addEventListener('submit', e => {
+  const f = e.target;
+  if (!['fim', 'registro', 'aus-form'].includes(f.id)) return;
+  e.preventDefault();
+  if (f.id === 'fim') resumoSessao();
+  else if (f.id === 'registro') salvarRegistro(f);
+  else {
+    const m = +document.getElementById('aus-min').value;
+    if (!(m >= 1)) return mostrarErro('aus-erro', 'Informe quantos minutos você leu.');
+    resolverAusencia('min', m);
+  }
+});
+
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (/^(p-pagina|f-inicial|f-final|f-min|r-h|r-m|r-pi|r-pf|aus-min)$/.test(t.id)) t.value = t.value.replace(/\D/g, '');
+  if (t.id === 'p-pagina') preparo.pagina = t.value;
+  if (t.id === 'f-inicial' || t.id === 'f-final') contarPaginas();
+});
+
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.id === 'p-livro') { preparo = { livro: t.value, pagina: null }; desenhar(); }
+  else if (t.id === 'h-livro' || t.id === 'h-periodo') { filtroHistorico[t.id === 'h-livro' ? 'livro' : 'periodo'] = t.value; desenhar(); }
+  else if (t.id === 'r-livro' && !t.form.dataset.editando) document.getElementById('r-pi').value = livro(t.value).pagina || 0;
+  else if (t.id === 'f-concluir') { fecho.concluir = t.checked; document.getElementById('f-estrelas').hidden = !t.checked; }
+});
+
+/* Outra aba mexeu nos dados: passa a usar os dela, para nada ser contado duas vezes. */
+window.addEventListener('storage', e => {
+  if (e.key !== CHAVE || !e.newValue) return;
+  const novos = JSON.parse(e.newValue);
+  for (const k of Object.keys(dados)) delete dados[k];
+  Object.assign(dados, { livros: [], sessoes: [], cronometro: null, meta: 20 }, novos);
+  if (fecho && dados.cronometro?.sid !== fecho.sid) { fecho = null; folha.close(); }
+  if (!document.activeElement?.matches('input, textarea, select')) desenhar();
+});
+
+document.addEventListener('visibilitychange', () => { if (!document.hidden) { conferirAusencia(); pulsarRelogio(); } });
+document.addEventListener('DOMContentLoaded', () => {
+  setInterval(() => { conferirAusencia(); pulsarRelogio(); }, 500);
+});

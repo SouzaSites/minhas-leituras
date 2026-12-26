@@ -1,6 +1,8 @@
 // Telas do app. A lógica (dados, busca, cronômetro) fica em app.js.
 const pct = l => l.paginas ? Math.min(100, Math.round((l.pagina || 0) / l.paginas * 100)) : 0;
 const somaSeg = ss => ss.reduce((a, s) => a + s.segundos, 0);
+/* Segundos de leitura de um dia, já repartindo as sessões que passam da meia-noite. */
+const segundosDoDia = d => Tempo.segundosPorDia(dados.sessoes).get(dia(d)) || 0;
 const doLivro = l => dados.sessoes.filter(s => s.livro === l.id);
 const doAno = ano => dados.sessoes.filter(s => new Date(s.inicio).getFullYear() === ano);
 const lidosNoAno = ano => dados.livros.filter(l => l.status === 'lido' && l.terminado && new Date(l.terminado).getFullYear() === ano);
@@ -23,11 +25,14 @@ function desenhar() {
     return telaQuestionario();
   }
   const l = livroAberto && livro(livroAberto);
-  document.body.classList.toggle('inicio', !l && (aba === 'estante' || aba === 'buscar' || aba === 'retro'));
-  document.body.classList.toggle('foco', !!l && dados.cronometro?.livro === l.id);
+  document.body.classList.toggle('inicio', !vista && !l && (aba === 'estante' || aba === 'buscar' || aba === 'retro'));
+  document.body.classList.remove('foco');
   // cada aba é uma parada no universo
-  window.cenaUniverso?.(l ? (dados.cronometro?.livro === l.id ? 'buraco' : 'galaxia')
+  window.cenaUniverso?.(vista || l ? 'galaxia'
     : { estante: 'magnetar', buscar: 'buraco', minha: 'terra', retro: 'galaxia', ajustes: 'telescopio' }[aba]);
+  queueMicrotask(pulsarRelogio); // a barra de sessão acompanha a tela
+  if (vista === 'leitura') return telaCronometro();
+  if (vista === 'historico') return telaHistorico();
   if (l) return telaLivro(l);
   ({ estante: telaEstante, buscar: telaBuscar, minha: telaColecao, retro: telaRetro, ajustes: telaAjustes })[aba]();
 }
@@ -48,7 +53,7 @@ function graficoBarras(valores, rotulos, destaque) {
 
 function semana() {
   const dias = [...Array(7)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - 6 + i); return d; });
-  const min = dias.map(d => somaSeg(dados.sessoes.filter(s => dia(s.inicio) === dia(d))) / 60);
+  const min = dias.map(d => segundosDoDia(d) / 60);
   return { min, rotulos: dias.map(d => 'DSTQQSS'[d.getDay()]), total: min.reduce((a, b) => a + b, 0) };
 }
 
@@ -61,7 +66,6 @@ function destaque() {
 
 function telaLivro(l) {
   const c = dados.cronometro;
-  if (c?.livro === l.id) return telaFoco(l, c);
   const sessoes = doLivro(l).sort((a, b) => b.inicio - a.inicio);
   const total = somaSeg(sessoes);
   const paginas = sessoes.reduce((a, s) => a + s.paginas, 0);
@@ -78,40 +82,18 @@ function telaLivro(l) {
       <div><b>${ritmo ? Math.round(ritmo) : '—'}</b>pág. por hora</div>
     </div>
     ${falta ? `<p class="centro fraco">Nesse ritmo, faltam cerca de ${duracao(falta)} para terminar.</p>` : ''}
-    ${c ? '<p class="centro fraco">Há uma leitura em andamento em outro livro. Encerre-a primeiro.</p>'
-      : '<button class="botao" data-acao="iniciar">▶ Iniciar cronômetro</button>'}
-    <button class="botao sec" data-acao="registrar">+ Registrar leitura manualmente</button>
+    ${c && c.livro !== l.id ? '<p class="centro fraco">Há uma leitura em andamento em outro livro. Encerre-a para começar esta.</p>' : ''}
+    <button class="botao" data-l="preparar" data-v="${l.id}">▶ ${c ? 'Voltar ao cronômetro' : 'Iniciar cronômetro'}</button>
+    <button class="botao sec" data-l="registrar" data-v="${l.id}">+ Registrar leitura manualmente</button>
 
     ${diario(l)}
     ${exemplar(l)}
     ${l.descricao ? `<h2>Sinopse</h2><p class="sinopse">${esc(limpar(l.descricao))}</p>` : ''}
     <h2>Histórico</h2>
-    ${sessoes.map(s => `<div class="sessao"><span>${new Date(s.inicio).toLocaleDateString('pt-BR')} · ${duracao(s.segundos)} · ${s.paginas} pág.</span><button data-acao="apagarSessao" data-v="${s.id}">🗑</button></div>`).join('') || '<p class="fraco">Nenhuma leitura registrada ainda.</p>'}
+    <div class="historico">${listaPorData(sessoes.slice(0, 5), false) || '<p class="fraco">Nenhuma leitura registrada ainda.</p>'}</div>
+    ${sessoes.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${sessoes.length} sessões</button>` : ''}
     <button class="botao perigo" data-acao="remover">Remover livro</button>`;
   ajustarDiario();
-}
-
-/* Modo foco: só o cronômetro enquanto você lê o livro físico. */
-function telaFoco(l, c) {
-  const antes = somaSeg(dados.sessoes.filter(s => dia(s.inicio) === dia(Date.now())));
-  tela.innerHTML = `<button class="voltar" data-acao="voltar">‹ Minimizar</button>
-    <div class="foco-tela">
-      <p class="rotulo">${c.desde ? 'Lendo agora' : 'Pausado'}</p>
-      <h2>${esc(l.titulo)}</h2>
-      <div class="anel gigante"><div id="relogio"></div><small id="meta"></small></div>
-      ${capa(l, 'media')}
-      <button class="botao" data-acao="encerrar">■ Encerrar leitura</button>
-      <button class="botao sec" data-acao="pausar">${c.desde ? '⏸ Pausar' : '▶ Continuar'}</button>
-      <button class="botao perigo" data-acao="descartar">Descartar</button>
-    </div>`;
-  const atualizar = () => {
-    const s = decorrido(), total = antes + s, falta = dados.meta * 60 - total;
-    document.getElementById('relogio').textContent = relogio(s);
-    document.querySelector('.gigante').style.setProperty('--p', Math.min(100, total / (dados.meta * 60) * 100));
-    document.getElementById('meta').textContent = falta > 0 ? `faltam ${Math.ceil(falta / 60)} min para a meta` : 'meta de hoje batida 🎉';
-  };
-  atualizar();
-  tique = setInterval(atualizar, 500);
 }
 
 /* ---------- retrospectiva ---------- */
@@ -119,20 +101,23 @@ function resumo(ano) {
   const ss = doAno(ano);
   const somar = chave => ss.reduce((m, s) => m.set(chave(s), (m.get(chave(s)) || 0) + s.segundos), new Map());
   const ordenar = m => [...m].sort((a, b) => b[1] - a[1]).map(x => x[0]);
-  const perfil = ordenar(somar(s => { const h = new Date(s.inicio).getHours(); return h < 5 || h >= 18 ? 'Leitor da noite' : h < 12 ? 'Leitor da manhã' : 'Leitor da tarde'; }))[0];
-  const meses = [...Array(12)].map((_, m) => somaSeg(ss.filter(s => new Date(s.inicio).getMonth() === m)) / 3600);
+  const comHora = ss.filter(s => !s.semHora);
+  const porHorario = chave => comHora.reduce((m, s) => m.set(chave(s), (m.get(chave(s)) || 0) + s.segundos), new Map());
+  const perfil = ordenar(porHorario(s => { const h = new Date(s.inicio).getHours(); return h < 5 || h >= 18 ? 'Leitor da noite' : h < 12 ? 'Leitor da manhã' : 'Leitor da tarde'; }))[0];
+  const doPeriodo = [...Tempo.segundosPorDia(dados.sessoes)].filter(([d]) => d.startsWith(ano + '-'));
+  const meses = [...Array(12)].map((_, m) => doPeriodo.filter(([d]) => +d.slice(5, 7) === m + 1).reduce((a, [, v]) => a + v, 0) / 3600);
   const mes = meses.indexOf(Math.max(...meses));
   const ranking = ordenar(somar(s => s.livro)).map(livro).filter(Boolean);
   return {
-    segundos: somaSeg(ss),
+    segundos: doPeriodo.reduce((a, [, v]) => a + v, 0),
     paginas: ss.reduce((a, s) => a + s.paginas, 0),
-    dias: new Set(ss.map(s => dia(s.inicio))).size,
+    dias: [...Tempo.dias(dados.sessoes)].filter(d => d.startsWith(ano + '-')).length,
     maior: Math.max(0, ...ss.map(s => s.segundos)),
     lidos: lidosNoAno(ano),
     ranking, top: ranking[0],
     autor: ordenar(somar(s => livro(s.livro)?.autor || 'Não informado'))[0],
     meses, mes: new Date(2000, mes).toLocaleDateString('pt-BR', { month: 'long' }), iMes: mes,
-    perfil,
+    perfil: perfil || '',
   };
 }
 
@@ -164,19 +149,7 @@ const tempo = seg => {
   return !h ? `${min} min` : min % 60 ? `${h} h ${min % 60} min` : `${h} h`;
 };
 
-/* Maior sequência de dias já feita: medalha conquistada não se perde quando a sequência quebra. */
-function recorde() {
-  const dias = [...new Set(dados.sessoes.map(s => dia(s.inicio)))].sort();
-  let maior = 0, n = 0, anterior = '';
-  for (const d of dias) {
-    const vespera = new Date(d + 'T12:00');
-    vespera.setDate(vespera.getDate() - 1);
-    n = dia(vespera) === anterior ? n + 1 : 1;
-    maior = Math.max(maior, n);
-    anterior = d;
-  }
-  return maior;
-}
+const recorde = () => Tempo.recorde(dados.sessoes);
 
 const progressoNivel = () => {
   const min = Math.floor(somaSeg(dados.sessoes) / 60);
@@ -222,7 +195,7 @@ function retrospectiva(r, ano) {
     ['relogio', 'Horas lidas', vazio ? '' : tempo(r.segundos)],
     ['livro', 'Livro do ano', vazio ? '' : esc(r.top?.titulo || '—')],
     ['calendario', 'Mês favorito', vazio ? '' : r.mes.charAt(0).toUpperCase() + r.mes.slice(1)],
-    ['lua', 'Horário de leitura', vazio ? '' : r.perfil.replace('Leitor da ', '').replace(/^./, c => c.toUpperCase())],
+    ['lua', 'Horário de leitura', vazio ? '' : r.perfil.replace('Leitor da ', '').replace(/^./, c => c.toUpperCase()) || '—'],
   ];
   return `<section class="cartao-ceu retrospecto ${vazio ? 'vazia' : ''}">
     <header><p class="rotulo">Retrospectiva</p><b>${ano}</b></header>
@@ -234,8 +207,7 @@ function retrospectiva(r, ano) {
 
 /* Um quadradinho por dia do ano: quanto mais dourado, mais você leu. */
 function calendario(ano) {
-  const porDia = new Map();
-  doAno(ano).forEach(s => porDia.set(dia(s.inicio), (porDia.get(dia(s.inicio)) || 0) + s.segundos / 60));
+  const porDia = new Map([...Tempo.segundosPorDia(dados.sessoes)].filter(([d]) => d.startsWith(ano + '-')).map(([d, v]) => [d, v / 60]));
   const d = new Date(ano, 0, 1);
   let celulas = '<i class="fora"></i>'.repeat(d.getDay());
   for (; d.getFullYear() === ano; d.setDate(d.getDate() + 1)) {
@@ -255,7 +227,7 @@ function conquistas() {
   const lidos = dados.livros.filter(l => l.status === 'lido').length;
   const horasTotais = Math.floor(somaSeg(ss) / 3600);
   const maior = Math.floor(Math.max(0, ...ss.map(s => s.segundos)) / 60);
-  const noite = ss.filter(s => { const h = new Date(s.inicio).getHours(); return h >= 22 || h < 5; }).length;
+  const noite = ss.filter(s => !s.semHora).filter(s => { const h = new Date(s.inicio).getHours(); return h >= 22 || h < 5; }).length;
   const seguidos = recorde();
   // [ícone, nome, descrição, critério, quanto você tem, quanto precisa]
   const grupos = [
@@ -289,6 +261,7 @@ function telaRetro() {
     ${retrospectiva(r, anoRetro)}
     ${nivel()}
     ${estatisticas()}
+    <button class="botao sec" data-l="historico">Histórico de sessões</button>
     ${r.segundos ? `
     <section class="painel"><div class="linha"><b>Horas por mês</b><span class="fraco">${tempo(r.maior)} na maior sessão</span></div>
       ${graficoBarras(r.meses, 'JFMAMJJASOND', r.iMes)}</section>
