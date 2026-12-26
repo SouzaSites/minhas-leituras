@@ -1,5 +1,5 @@
 // Guarda o app no celular para abrir sem internet (a busca continua precisando dela).
-const CACHE = 'leituras-v88';
+const CACHE = 'leituras-v89';
 const ARQUIVOS = ['./', 'index.html', 'estilo.css', 'app.js', 'telas.js', 'vitrine.js', 'perfil.js', 'conta.js', 'config.js', 'universo.js', 'terra.jpg', 'anel.jpg', 'manifest.json', 'icone-180.png', 'icone-512.png'];
 
 // Uma versão nova assume na hora, e sempre confere com o servidor: nunca mistura arquivo velho com novo.

@@ -418,3 +418,14 @@ dialog{background:#0f1a2b}
 .ficha .item i{font-size:22px;color:#8d97aa}
 .ficha .item input[type=number]{font-family:'Archivo',system-ui,sans-serif;background:#ffffff0f;border:0;border-radius:10px;text-align:center;padding:7px 4px}
 .ficha .ic{width:32px;height:32px;flex:none;padding:7px;border-radius:10px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Buscar no celular: o topo fica livre para o eclipse aparecer, e a busca ocupa pouco. */
+@media (max-width:700px){
+  .busca-tela:not(.procurando) .busca-topo{margin-top:240px}
+  .busca-topo{padding:14px 12px}
+  .busca-topo h1{font-size:20px;margin-bottom:10px}
+  .busca-topo p{display:none}
+  .busca-topo form + *{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin-top:10px}
+  .busca-topo form + * > *{flex:none;white-space:nowrap}
+  .busca-topo .surpresa{margin-top:10px;font-size:12px}
+}
