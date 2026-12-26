@@ -239,7 +239,7 @@ const resumoDe = d => `${d.livros.length} livros, ${d.sessoes.length} leituras`;
 const copiaValida = c => Array.isArray(c.livros) && Array.isArray(c.sessoes)
   && c.livros.every(l => l && l.id && typeof l.titulo === 'string')
   && c.sessoes.every(s => s && s.id && Number.isFinite(s.inicio) && s.segundos >= 0)
-  && ['diario', 'colecoes', 'fila'].every(k => c[k] === undefined || Array.isArray(c[k]));
+  && ['diario', 'colecoes', 'fila', 'marcas'].every(k => c[k] === undefined || Array.isArray(c[k]));
 
 /* ---------- eventos ---------- */
 const acoes = {
@@ -295,7 +295,7 @@ document.addEventListener('change', async e => {
       if (!copiaValida(copia)) throw new Error();
       if (!confirm(`Substituir seus dados atuais (${resumoDe(dados)}) pelos do arquivo (${resumoDe(copia)})? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
       for (const k of ['conquistas', 'protecoes', 'nivelVisto', 'recordeFestejado', 'metasFestejadas', 'aCelebrar']) delete dados[k];
-      Object.assign(dados, { diario: [], colecoes: [], fila: [], cronometro: null }, copia);
+      Object.assign(dados, { diario: [], colecoes: [], fila: [], marcas: [], cronometro: null }, copia);
     } catch { return alert('Este arquivo não é uma cópia válida.'); }
   } else if (campo === 'meta') dados.meta = Math.min(1440, Math.max(1, Math.round(+v) || 20));
   else if (campo === 'metaLivros') dados.metaLivros = Math.max(1, Math.round(+v) || 12);

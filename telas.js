@@ -1,5 +1,5 @@
 // Telas do app. A lógica (dados, busca, cronômetro) fica em app.js.
-const pct = l => l.paginas ? Math.min(100, Math.round((l.pagina || 0) / l.paginas * 100)) : 0;
+const pct = l => Digital.eEpubSo(l) ? Digital.porcento(l) : l.paginas ? Math.min(100, Math.round((l.pagina || 0) / l.paginas * 100)) : 0;
 const somaSeg = ss => ss.reduce((a, s) => a + s.segundos, 0);
 /* Segundos de leitura de um dia, já repartindo as sessões que passam da meia-noite. */
 const segundosDoDia = d => Tempo.segundosPorDia(dados.sessoes).get(dia(d)) || 0;

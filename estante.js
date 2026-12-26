@@ -24,7 +24,7 @@ const Estante = (() => {
     l.relendoDesde = agora;
   }
 
-  const progresso = l => l.status === 'lido' ? 100 : l.paginas ? Math.min(100, Math.round((l.pagina || 0) / l.paginas * 100)) : null;
+  const progresso = l => l.status === 'lido' ? 100 : l.digital?.so && l.digital.formato === 'epub' ? Math.round((l.digital.pos?.pct || 0) * 100) : l.paginas ? Math.min(100, Math.round((l.pagina || 0) / l.paginas * 100)) : null;
 
   const colecoesDe = (colecoes, livroId) => colecoes.filter(c => c.livros.includes(livroId));
 
@@ -35,6 +35,7 @@ const Estante = (() => {
       && (!f.genero || l.genero === f.genero)
       && (!f.autor || l.autor === f.autor)
       && (!f.favoritos || l.favorito)
+      && (!f.tipo || f.tipo === 'todos' || (f.tipo === 'digitais' ? !!l.digital : !l.digital?.so))
       && (!f.nota || (l.nota || 0) >= +f.nota)
       && (!f.colecao || !!dentro?.livros.includes(l.id))
       && (!palavras.length || (() => {

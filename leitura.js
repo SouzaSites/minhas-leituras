@@ -26,7 +26,9 @@ const algarismos = seg => [...relogio(seg)].map(c => `<i class="${c === ':' ? 'd
 const paginaSugerida = l => (l.status === 'lido' && l.paginas && l.pagina >= l.paginas ? 0 : l.pagina || 0); // releitura começa do zero
 const ultimaLeitura = l => Math.max(0, ...dados.sessoes.filter(s => s.livro === l.id).map(s => s.inicio));
 const porPrioridade = () => [...dados.livros].sort((a, b) => (b.status === 'lendo') - (a.status === 'lendo') || ultimaLeitura(b) - ultimaLeitura(a));
-const barraLivro = (l, pagina) => l.paginas
+const barraLivro = (l, pagina) => Digital.eEpubSo(l)
+  ? `<div class="barra"><i style="width:${Digital.porcento(l)}%"></i></div><p class="fraco">${esc(Digital.texto(l.digital))}</p>`
+  : l.paginas
   ? `<div class="barra"><i style="width:${Math.min(100, pagina / l.paginas * 100)}%"></i></div><p class="fraco">Página ${pagina} de ${l.paginas} · ${Math.min(100, Math.round(pagina / l.paginas * 100))}%</p>`
   : `<p class="fraco">Página ${pagina}</p>`;
 
@@ -45,7 +47,8 @@ function telaCronometro() {
   tela.innerHTML = `<div class="leitura ${ativa ? 'ativa' : 'parada'}">
     <div class="l-topo">${voltar}<span class="estado" role="status">${ativa ? 'Lendo agora' : 'Pausado'}</span></div>
     <div class="l-livro">${capa(l)}<div><h2>${esc(l.titulo)}</h2><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>
-      <p class="fraco">Começou na página ${c.paginaInicial ?? l.pagina ?? 0}</p></div></div>
+      <p class="fraco">${c.digital && c.paginaInicial == null ? `Começou em ${Math.round((c.posInicial?.pct || 0) * 100)}%` : `Começou na página ${c.paginaInicial ?? l.pagina ?? 0}`}</p></div></div>
+    ${l.digital && Arquivos.tem(l.id) ? `<button class="botao sec" data-dig="ler" data-v="${l.id}">Abrir no leitor</button>` : ''}
     <div class="mostrador">
       <svg viewBox="0 0 240 240" aria-hidden="true"><circle class="trilho" cx="120" cy="120" r="112"/><circle class="arco" cx="120" cy="120" r="112" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
       <div><div class="digitos" data-relogio role="timer"></div><small id="meta-hoje"></small></div>
@@ -79,11 +82,11 @@ function telaPreparo(voltar) {
       <label for="p-livro">Livro</label>
       <select id="p-livro">${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select>
       <div class="l-livro">${capa(l)}<div><h2>${esc(l.titulo)}</h2><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>${barraLivro(l, l.pagina || 0)}</div></div>
-      <label for="p-pagina">Começando na página</label>
-      <input id="p-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pagina}">
+      ${l.digital?.so ? '<p class="fraco">Este livro é digital: o cronômetro é iniciado dentro do leitor.</p>' : `<label for="p-pagina">Começando na página</label>
+      <input id="p-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pagina}">`}
       <p class="erro" id="p-erro" role="alert" hidden></p>
     </div>
-    <button class="dourado grande" data-l="iniciar">${traco('play')}Iniciar leitura</button>
+    ${l.digital?.so ? `<button class="dourado grande" data-dig="ler" data-v="${l.id}">Abrir no leitor</button>` : `<button class="dourado grande" data-l="iniciar">${traco('play')}Iniciar leitura</button>`}
   </div>`;
 }
 
@@ -193,8 +196,11 @@ function finalizar() {
   const estava = Tempo.rodando(c);
   Tempo.pausar(c, agora); // o tempo para enquanto a pessoa preenche
   salvar(); desenhar();
+  // páginas só valem em PDF sem exemplar de papel; EPUB e exemplar vinculado contam tempo e posição
+  const semPaginas = !!c.digital && !(c.digital === 'pdf' && l.digital?.so);
   const inicial = c.paginaInicial ?? paginaSugerida(l);
-  fecho = { sid: c.sid, estava, segundos: Math.round(Tempo.segundos(c, agora)), corrigido: false, inicial, final: null, nota: '', estrelas: l.nota || 0, concluir: null };
+  const final = c.digital && !semPaginas ? Math.max(c.ate || inicial, inicial) : null;
+  fecho = { sid: c.sid, estava, semPaginas, segundos: Math.round(Tempo.segundos(c, agora)), corrigido: false, inicial, final, nota: '', estrelas: l.nota || 0, concluir: c.digital ? false : null };
   folhaFim();
 }
 
@@ -203,11 +209,11 @@ function folhaFim() {
   abrirFolha(`<h2>Encerrar leitura</h2>
     <form id="fim" novalidate>
       <p class="l-tempo">${extenso(fecho.segundos)}<small>de leitura</small></p>
-      <div class="l-dupla">
+      ${fecho.semPaginas ? `<p class="l-conta">${posicaoSessao()}</p>` : `<div class="l-dupla">
         <label>Página inicial<input id="f-inicial" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${fecho.inicial}"></label>
         <label>Página final<input id="f-final" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${fecho.final ?? ''}" placeholder="${l.paginas ? 'até ' + l.paginas : 'onde parou'}"></label>
       </div>
-      <p class="l-conta" id="f-conta" aria-live="polite"></p>
+      <p class="l-conta" id="f-conta" aria-live="polite"></p>`}
       <label>Anotação (opcional)<textarea id="f-nota" rows="2" maxlength="600">${esc(fecho.nota)}</textarea></label>
       <details ${fecho.corrigido ? 'open' : ''}><summary>Corrigir o tempo</summary>
         <label>Minutos lidos<input id="f-min" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="${Math.round(fecho.segundos / 60)}"></label></details>
@@ -218,7 +224,14 @@ function folhaFim() {
   contarPaginas();
 }
 
+/* "Do 12% ao 18% do livro": o que dá para dizer de um livro sem páginas fixas. */
+function posicaoSessao() {
+  const c = cron(), de = Math.round((c.posInicial?.pct || 0) * 100), ate = Math.round((c.posFinal?.pct || 0) * 100);
+  return `De ${de}% a ${ate}% do livro${c.posFinal?.capitulo ? ' · ' + esc(c.posFinal.capitulo) : ''}`;
+}
+
 function contarPaginas() {
+  if (!document.getElementById('f-inicial')) return;
   const a = document.getElementById('f-inicial').value, b = document.getElementById('f-final').value;
   const n = b === '' ? null : +b - +a;
   document.getElementById('f-conta').textContent = n === null || n < 0 ? '' : `${n} ${n === 1 ? 'página lida' : 'páginas lidas'}`;
@@ -227,13 +240,14 @@ function contarPaginas() {
 function resumoSessao() {
   const c = cron(), l = livro(c.livro);
   const texto = i => document.getElementById(i).value.trim();
-  const inicial = +texto('f-inicial'), final = texto('f-final') === '' ? NaN : +texto('f-final');
+  const sem = fecho.semPaginas;
+  const inicial = sem ? 0 : +texto('f-inicial'), final = sem ? 0 : texto('f-final') === '' ? NaN : +texto('f-final');
   const minutos = texto('f-min');
-  const erro = Tempo.erroDePaginas(inicial, final, l.paginas) || (minutos !== '' && !(+minutos >= 1 && +minutos <= 1440) ? 'O tempo deve ficar entre 1 e 1440 minutos.' : '');
+  const erro = (sem ? '' : Tempo.erroDePaginas(inicial, final, l.paginas)) || (minutos !== '' && !(+minutos >= 1 && +minutos <= 1440) ? 'O tempo deve ficar entre 1 e 1440 minutos.' : '');
   if (erro) return mostrarErro('f-erro', erro);
   Object.assign(fecho, { inicial, final, nota: texto('f-nota') });
   if (minutos !== '') Object.assign(fecho, { segundos: +minutos * 60, corrigido: true });
-  fecho.concluir ??= !!l.paginas && final >= l.paginas;
+  fecho.concluir ??= !sem && !!l.paginas && final >= l.paginas;
   folhaResumo();
 }
 
@@ -243,8 +257,8 @@ function folhaResumo() {
     <div class="l-resumo">${capa(l, 'media')}<h3>${esc(l.titulo)}</h3>
       <dl>
         <div><dt>Tempo de leitura</dt><dd>${extenso(fecho.segundos)}</dd></div>
-        <div><dt>Páginas lidas</dt><dd>${paginas}</dd></div>
-        <div><dt>Progresso</dt><dd>Página ${fecho.final}${l.paginas ? ' de ' + l.paginas : ''}</dd></div>
+        ${fecho.semPaginas ? `<div><dt>Progresso</dt><dd>${posicaoSessao()}</dd></div>` : `<div><dt>Páginas lidas</dt><dd>${paginas}</dd></div>
+        <div><dt>Progresso</dt><dd>Página ${fecho.final}${l.paginas ? ' de ' + l.paginas : ''}</dd></div>`}
       </dl>
       ${fecho.segundos > 4 * 3600 ? '<p class="erro">Mais de 4 horas seguidas. Se não foi isso, toque em Editar dados.</p>' : ''}
       <label class="concluir"><input type="checkbox" id="f-concluir" ${fecho.concluir ? 'checked' : ''}> Terminei o livro</label>
@@ -261,8 +275,10 @@ function salvarSessao() {
   const l = livro(c.livro), s = Tempo.registro(c, Date.now());
   if (!dados.sessoes.some(x => x.id === s.id)) {
     Object.assign(s, { segundos: fecho.segundos, paginaInicial: fecho.inicial, paginaFinal: fecho.final, paginas: fecho.final - fecho.inicial, nota: fecho.nota });
+    if (c.digital) Object.assign(s, { formato: c.digital, posInicial: c.posInicial, posFinal: c.posFinal });
+    if (fecho.semPaginas) { delete s.paginaInicial; delete s.paginaFinal; Object.assign(s, { paginas: 0, semPaginas: true }); }
     dados.sessoes.push(s);
-    l.pagina = fecho.final;
+    if (!fecho.semPaginas) l.pagina = fecho.final;
   }
   const terminou = fecho.concluir && l.status !== 'lido';
   if (fecho.concluir) {
@@ -273,8 +289,8 @@ function salvarSessao() {
   fecho = null;
   localStorage.removeItem(CHAVE_BATIMENTO);
   salvar(); folha.close();
-  vista = null; livroAberto = l.id;
-  desenhar(); scrollTo(0, 0);
+  if (!Leitor.aberto()) { vista = null; livroAberto = l.id; }
+  desenhar(); if (!Leitor.aberto()) scrollTo(0, 0);
   avisarSalvo('✓ Sessão salva');
   if (terminou) folhaAvaliar(l.id, true);
 }
@@ -375,7 +391,7 @@ function apagarSessao(sid) {
 function itemSessao(s, comLivro) {
   const l = livro(s.livro);
   const hora = s.semHora ? '' : new Date(s.inicio).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-  const linha = [hora, extenso(s.segundos), `${s.paginas} ${s.paginas === 1 ? 'página' : 'páginas'}`].filter(Boolean).join(' · ');
+  const linha = [hora, extenso(s.segundos), s.semPaginas ? s.formato === 'epub' ? 'EPUB' : 'PDF' : `${s.paginas} ${s.paginas === 1 ? 'página' : 'páginas'}`].filter(Boolean).join(' · ');
   return `<article class="h-item">
     <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}<span>${linha}</span>${s.nota ? `<p>${esc(s.nota)}</p>` : ''}</div>
     <button data-l="editar" data-v="${s.id}" aria-label="Editar sessão">${traco('editar')}</button>

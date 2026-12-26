@@ -36,11 +36,11 @@ function cartaoLendo(l) {
   return `<article class="ini-cartao" data-livro="${l.id}">
     <div class="ini-texto"><p class="ini-rotulo">Continue lendo</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || 'Autor não informado')}</p>
-      ${l.paginas ? `<p class="ini-pag">Página ${l.pagina || 0} de ${l.paginas} · ${p}%</p>
+      ${l.paginas || Digital.eEpubSo(l) ? `<p class="ini-pag">${Digital.eEpubSo(l) ? esc(Digital.texto(l.digital)) : `Página ${l.pagina || 0} de ${l.paginas} · ${p}%`}</p>
         <div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`
         : `<p class="ini-pag">Página ${l.pagina || 0}</p>`}</div>
     <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${capaInicio(l)}</button>
-    <button class="ini-play" data-acao="comecar" data-v="${l.id}">${traco24('M8 5v14l11-7z')}Continuar leitura</button>
+    <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}Continuar leitura</button>
   </article>`;
 }
 

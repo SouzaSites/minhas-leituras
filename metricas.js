@@ -39,7 +39,7 @@ const Metricas = (() => {
     return { atual: { de, ate: mais(de, n - 1) }, antes: { de: antes.de, ate: mais(antes.de, n - 1) }, parcial: true };
   }
 
-  const temPaginas = s => s.paginas != null && !(s.manual && s.paginaInicial == null);
+  const temPaginas = s => !s.semPaginas && s.paginas != null && !(s.manual && s.paginaInicial == null);
 
   function totais(mapa, de, ate) {
     const dias = [...mapa.values()].filter(d => d.data >= de && d.data <= ate);

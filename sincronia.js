@@ -2,7 +2,7 @@
 //   dados.atualizado = última mudança feita aqui
 //   dados.enviado    = versão que sabemos estar igual na conta
 const Sincronia = (() => {
-  const LISTAS = ['livros', 'sessoes', 'colecoes', 'diario'];
+  const LISTAS = ['livros', 'sessoes', 'colecoes', 'diario', 'marcas'];
   const vazio = d => !LISTAS.some(k => d[k]?.length) && !d.cronometro;
 
   /* Junta duas cópias sem perder registro de nenhuma. Nos repetidos e nos ajustes, vale a `principal`. */
@@ -12,6 +12,14 @@ const Sincronia = (() => {
       const meus = principal[k] || [], ids = new Set(meus.map(x => x.id));
       r[k] = [...meus, ...(outra[k] || []).filter(x => !ids.has(x.id))];
     }
+    // no mesmo livro digital, ler atrasado num aparelho não apaga o avanço do outro
+    r.livros = r.livros.map(l => {
+      const d = l.digital, o = d && (outra.livros || []).find(x => x.id === l.id)?.digital;
+      if (!o || o.hash !== d.hash) return l;
+      const pos = (o.pos?.em || 0) > (d.pos?.em || 0) ? o.pos : d.pos;
+      const max = (o.max?.pct || 0) > (d.max?.pct || 0) ? o.max : d.max;
+      return { ...l, digital: { ...d, pos, max } };
+    });
     if (principal.conquistas || outra.conquistas) r.conquistas = { ...outra.conquistas, ...principal.conquistas };
     r.protecoes = [...new Set([...(principal.protecoes || []), ...(outra.protecoes || [])])];
     r.fila = [...new Set([...(principal.fila || []), ...(outra.fila || [])])];

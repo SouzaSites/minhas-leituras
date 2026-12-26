@@ -47,6 +47,7 @@ function menuRegistro(r) {
     ${r.tipo === 'citacao' ? `<button data-d="card" data-v="${r.id}">Criar card</button>
     <button data-d="doAno" data-v="${r.id}">${r.doAno ? 'Tirar da citação do ano' : 'Candidata a citação do ano'}</button>` : ''}
     ${r.livro ? `<button data-d="exemplar" data-v="${r.livro}">Abrir o livro</button>` : ''}
+    ${r.pos ? `<button data-dig="ir" data-v="${r.id}">Voltar ao trecho</button>` : ''}
     <button class="excluir" data-d="excluir" data-v="${r.id}">Excluir</button></div></details>`;
 }
 
@@ -146,17 +147,18 @@ function diario(l) {
 let escrevendo = null; // { id, tipo, chave }
 let apagado = null;
 
-function folhaEscrever(tipo, rid, livroId) {
+function folhaEscrever(tipo, rid, livroId, doLeitor) {
   const r = rid && (dados.diario || []).find(x => x.id === rid);
   if (r) tipo = r.tipo;
   livroId = r ? r.livro : livroId || livroAberto || dados.cronometro?.livro || (vista === 'diario' ? di.livro : '') || '';
   if (!dados.livros.length && tipo !== 'reflexao') return alert('Adicione um livro à estante antes de registrar.');
-  const chave = rid || `novo-${tipo}`;
-  const rascunho = lerGuardado(CHAVE_RASCUNHOS, {})[chave];
+  // o que veio do leitor tem rascunho próprio, para não misturar com o que estava sendo escrito
+  const chave = rid || (doLeitor ? `leitor-${tipo}` : `novo-${tipo}`);
+  const rascunho = doLeitor ? null : lerGuardado(CHAVE_RASCUNHOS, {})[chave];
   // um rascunho novo só volta para o mesmo livro em que foi escrito
-  const v = rascunho && (rid || !livroId || !rascunho.livro || rascunho.livro === livroId) ? rascunho : r || { livro: livroId };
+  const v = rascunho && (rid || !livroId || !rascunho.livro || rascunho.livro === livroId) ? rascunho : r || { livro: livroId, ...doLeitor };
   if (tipo !== 'reflexao' && !livro(v.livro)) v.livro = (porPrioridade()[0] || dados.livros[0]).id;
-  escrevendo = { id: rid || null, tipo, chave };
+  escrevendo = { id: rid || null, tipo, chave, pos: doLeitor?.pos, livro: v.livro };
   const campo = (nome, rotulo, extra = '') => `<label>${rotulo}<input id="w-${nome}" name="${nome}" value="${esc(Array.isArray(v[nome]) ? v[nome].join(', ') : v[nome])}" ${extra}></label>`;
   const titulos = { citacao: ['Salvar citação', 'Citação', 'Escreva uma frase que marcou você…', 'Salvar citação'],
     anotacao: ['Nova anotação', 'Sua anotação', 'O que você quer lembrar deste trecho?', 'Salvar anotação'],
@@ -213,7 +215,7 @@ function salvarEscrita() {
   const campos = { livro: l?.id || null, texto, pagina, titulo: (v.titulo || '').trim(), capitulo: v.capitulo.trim(), comentario: (v.comentario || '').trim(), tags: Caderno.lerTags(v.tags) };
   const antigo = rid && dados.diario.find(x => x.id === rid);
   if (antigo) Object.assign(antigo, campos, { modificado: Date.now() });
-  else dados.diario.push({ id: id(), tipo, ...campos, favorita: false, criado: Date.now(), modificado: Date.now() });
+  else dados.diario.push({ id: id(), tipo, ...campos, ...(escrevendo.pos && campos.livro === escrevendo.livro ? { pos: escrevendo.pos } : {}), favorita: false, criado: Date.now(), modificado: Date.now() });
   largarRascunho();
   escrevendo = null;
   salvar(); folha.close(); desenhar();
@@ -237,6 +239,7 @@ function folhaLer(rid) {
     ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
     ${irmas.length > 1 ? `<nav class="d-passar"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>‹ Anterior</button><span>${i + 1} de ${irmas.length}</span>
       <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ›</button></nav>` : ''}
+    ${r.pos && l?.digital ? `<button class="botao sec" data-dig="ir" data-v="${r.id}">Voltar a este trecho do livro</button>` : ''}
     <div class="d-botoes">${r.resenha ? '' : `<button data-d="favorita" data-v="${r.id}" aria-pressed="${!!r.favorita}">${r.favorita ? '★ Favorita' : '☆ Favoritar'}</button>`}
       ${r.tipo === 'citacao' ? `<button data-d="card" data-v="${r.id}">Criar card</button>` : ''}
       <button data-d="copiar" data-v="${r.id}">Copiar</button><button data-d="editar" data-v="${r.id}">Editar</button>

@@ -8,7 +8,7 @@ const VISOES = [['grade', 'Grade', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7
   ['prateleira', 'Prateleira', 'M3 20h18M6 20V6h3v14M11 20V4h3v16M16 20l2-13 3 .5-2 12.500'], ['ceu', 'Constelação', 'M5 17l5-7 5 4 4-9M5 17h.01M10 10h.01M15 14h.01M19 5h.01']];
 const CORES_COLECAO = ['#e9c873', '#7fb2ff', '#b48cff', '#4fd1a5', '#ff94bd', '#cfd8e6'];
 
-const bib = { aba: 'livros', status: 'todos', busca: '', genero: '', autor: '', favoritos: false, nota: 0, colecao: '', limite: POR_PAGINA, rolagem: 0, voltar: false, livro: null, secao: 'geral', estrela: null };
+const bib = { aba: 'livros', tipo: 'todos', status: 'todos', busca: '', genero: '', autor: '', favoritos: false, nota: 0, colecao: '', limite: POR_PAGINA, rolagem: 0, voltar: false, livro: null, secao: 'geral', estrela: null };
 const prefEstante = () => ({ visao: 'grade', ordem: 'recentes', ...lerGuardado(CHAVE_ESTANTE, {}) });
 const guardarPref = p => localStorage.setItem(CHAVE_ESTANTE, JSON.stringify({ ...prefEstante(), ...p }));
 const colecoes = () => dados.colecoes ||= [];
@@ -21,19 +21,22 @@ const capaLivro = (l, extra = '') => `<span class="b-capa ${extra}">
 function situacaoLivro(l) {
   const p = Estante.progresso(l);
   const barra = l.status === 'lendo' && p !== null ? `<span class="b-barra" aria-hidden="true"><i style="width:${p}%"></i></span>` : '';
-  const texto = l.status === 'lendo' ? (l.paginas ? `Página ${l.pagina || 0} de ${l.paginas} · ${p}%` : `Página ${l.pagina || 0}`)
+  const texto = l.status === 'lendo' && Digital.eEpubSo(l) ? esc(Digital.texto(l.digital))
+    : l.status === 'lendo' ? (l.paginas ? `Página ${l.pagina || 0} de ${l.paginas} · ${p}%` : `Página ${l.pagina || 0}`)
     : l.status === 'lido' ? `✓ Concluído${l.nota ? ' · ' + l.nota + '★' : ''}` : STATUS[l.status];
   return `${barra}<small class="b-status ${l.status}">${texto}</small>`;
 }
 
+const seloFormato = l => l.digital ? `<span class="dg-formato">${Digital.FORMATOS[l.digital.formato]}</span>` : '';
+const textoProgresso = (l, p) => Digital.eEpubSo(l) ? `${esc(Digital.texto(l.digital))} lido` : l.paginas ? `Página ${l.pagina || 0} de ${l.paginas} · ${p}% concluído` : `Página atual: ${l.pagina || 0}`;
 const botaoFavorito = l => `<button class="b-fav" data-b="favorito" data-v="${l.id}" aria-pressed="${!!l.favorito}" aria-label="Favorito: ${esc(l.titulo)}">${l.favorito ? '♥' : '♡'}</button>`;
 
 function cartaoEstante(l, visao) {
   const menu = `<button class="b-mais" data-b="acoes" data-v="${l.id}" aria-label="Ações de ${esc(l.titulo)}">•••</button>`;
   if (visao === 'lista') return `<article class="b-linha"><button data-b="abrir" data-v="${l.id}">${capaLivro(l)}
-    <span><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}</small>${situacaoLivro(l)}</span></button>${botaoFavorito(l)}${menu}</article>`;
+    <span><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}${seloFormato(l)}</small>${situacaoLivro(l)}</span></button>${botaoFavorito(l)}${menu}</article>`;
   return `<article class="b-item"><div class="b-quadro"><button data-b="abrir" data-v="${l.id}" aria-label="${esc(l.titulo)}">${capaLivro(l)}</button>${botaoFavorito(l)}</div>
-    <div class="b-legenda"><button data-b="abrir" data-v="${l.id}"><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}</small></button>${menu}</div>
+    <div class="b-legenda"><button data-b="abrir" data-v="${l.id}"><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}${seloFormato(l)}</small></button>${menu}</div>
     ${situacaoLivro(l)}</article>`;
 }
 
@@ -48,6 +51,8 @@ function telaColecao() {
   tela.innerHTML = `<div class="biblioteca">
     <header class="b-topo"><div><h1>Minha Estante</h1><p>Seu universo de livros.</p></div>
       <button class="b-adicionar" data-aba="buscar"><span aria-hidden="true">＋</span> Adicionar livro</button></header>
+    <section class="cartao-ceu dg-entrada">${dados.livros.some(l => l.digital) ? '<span><b>Livros digitais</b><small>PDF ou EPUB, lidos aqui dentro.</small></span><button class="contorno-b" data-dig="importar">Adicionar arquivo</button>'
+      : '<span><b>Seus livros digitais</b><small>Adicione um PDF ou EPUB pessoal para ler dentro do aplicativo. Os arquivos ficam neste aparelho.</small></span><button class="contorno-b" data-dig="importar">Adicionar arquivo</button>'}</section>
     ${vazia ? `<section class="cartao-ceu b-vazio"><span class="b-pilha" aria-hidden="true">✦<i></i><i></i><i></i></span>
         <h2>Sua estante começa aqui.</h2><p>Adicione seu primeiro livro e comece a construir sua biblioteca pessoal.</p>
         <button class="dourado" data-aba="buscar">Adicionar primeiro livro</button><button class="d-exportar" data-acao="manual">Cadastrar manualmente</button></section>`
@@ -60,6 +65,7 @@ function telaColecao() {
         <div><button data-b="por-na-colecao" data-v="${c.id}">＋ Adicionar livros</button><button data-b="editar-colecao" data-v="${c.id}">Editar</button><button class="excluir" data-b="apagar-colecao" data-v="${c.id}">Excluir</button></div></section>` : ''}
     <div class="b-busca"><input type="search" id="b-busca" aria-label="Buscar na minha estante" placeholder="Buscar na minha estante" value="${esc(bib.busca)}">
       ${bib.busca ? '<button data-b="limpar-busca" aria-label="Limpar busca">×</button>' : ''}</div>
+    ${dados.livros.some(l => l.digital) ? `<div class="b-situacoes" role="group" aria-label="Formato">${[['todos', 'Todos os formatos'], ['fisicos', 'Físicos'], ['digitais', 'Digitais']].map(([k, t]) => `<button data-b="tipo" data-v="${k}" aria-pressed="${bib.tipo === k}">${t}</button>`).join('')}</div>` : ''}
     <div class="b-situacoes" role="group" aria-label="Situação">${SITUACOES.map(([k, t]) => `<button data-b="status" data-v="${k}" aria-pressed="${bib.status === k}">${t}</button>`).join('')}</div>
     <div class="b-barra-topo"><div class="b-visoes" role="group" aria-label="Visualização">${VISOES.map(([k, t, d]) => `<button data-b="visao" data-v="${k}" aria-pressed="${prefEstante().visao === k}" aria-label="${t}" title="${t}">${tracos(d)}</button>`).join('')}</div>
       <button class="cal-filtrar" data-b="filtros">${desenho('ajustes')}Filtros</button></div>
@@ -68,12 +74,12 @@ function telaColecao() {
   if (bib.voltar) { bib.voltar = false; const y = bib.rolagem; requestAnimationFrame(() => scrollTo(0, y)); }
 }
 
-const temFiltro = () => bib.busca || bib.status !== 'todos' || bib.genero || bib.autor || bib.favoritos || bib.nota;
+const temFiltro = () => bib.tipo !== 'todos' || bib.busca || bib.status !== 'todos' || bib.genero || bib.autor || bib.favoritos || bib.nota;
 
 function listaEstante() {
   const { visao, ordem } = prefEstante();
   const achados = Estante.ordenar(Estante.filtrar(dados.livros, bib, colecoes()), ordem, ultimaLeitura);
-  const ativos = [bib.status !== 'todos' && SITUACOES.find(s => s[0] === bib.status)[1], bib.genero, bib.autor, bib.favoritos && 'favoritos', bib.nota && `${bib.nota}★ ou mais`, bib.busca && `“${bib.busca}”`].filter(Boolean);
+  const ativos = [bib.status !== 'todos' && SITUACOES.find(s => s[0] === bib.status)[1], bib.tipo !== 'todos' && (bib.tipo === 'digitais' ? 'digitais' : 'físicos'), bib.genero, bib.autor, bib.favoritos && 'favoritos', bib.nota && `${bib.nota}★ ou mais`, bib.busca && `“${bib.busca}”`].filter(Boolean);
   const topo = temFiltro() ? `<p class="d-ativos" role="status">${plural(achados.length, 'livro', 'livros')} · ${esc(ativos.join(' · '))} <button data-b="limpar">Limpar filtros</button></p>` : '';
   if (!achados.length) {
     if (bib.busca) return `${topo}<div class="cartao-ceu b-vazio"><p>Nenhum livro encontrado na sua estante.</p><button class="contorno-b" data-b="limpar-busca">Limpar busca</button><button class="d-exportar" data-aba="buscar">Buscar novo livro</button></div>`;
@@ -251,7 +257,8 @@ function folhaAcoes(livroId) {
   const l = livro(livroId);
   abrirFolha(`<div class="d-form"><h2>${esc(l.titulo)}</h2>
     ${botaoAcao('data-b="abrir"', l.id, 'Abrir livro')}
-    ${l.status === 'lido' ? botaoAcao('data-b="reler"', l.id, 'Reler livro') : botaoAcao('data-l="preparar"', l.id, l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura')}
+    ${l.digital ? botaoAcao('data-dig="ler"', l.id, Arquivos.tem(l.id) ? 'Ler no aplicativo' : 'Adicionar arquivo neste aparelho') + botaoAcao('data-dig="gerenciar"', l.id, 'Gerenciar arquivo') : botaoAcao('data-dig="associar"', l.id, 'Adicionar PDF ou EPUB')}
+    ${l.status === 'lido' ? botaoAcao('data-b="reler"', l.id, 'Reler livro') : l.digital?.so ? '' : botaoAcao('data-l="preparar"', l.id, l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura')}
     ${botaoAcao('data-b="editar"', l.id, 'Editar informações')}
     ${botaoAcao('data-b="onde"', l.id, 'Adicionar à coleção')}
     ${botaoAcao('data-b="favorito"', l.id, l.favorito ? 'Tirar dos favoritos' : 'Favoritar')}
@@ -285,6 +292,8 @@ function folhaRemover(livroId) {
 
 function apagarLivro(livroId) {
   dados.livros = dados.livros.filter(l => l.id !== livroId);
+  dados.marcas = (dados.marcas || []).filter(m => m.livro !== livroId);
+  Arquivos.esquecer(livroId);
   dados.sessoes = dados.sessoes.filter(s => s.livro !== livroId);
   dados.diario = (dados.diario || []).filter(r => r.livro !== livroId);
   colecoes().forEach(c => { c.livros = c.livros.filter(x => x !== livroId); });
@@ -303,8 +312,10 @@ function telaLivro(l) {
   const ritmo = total > 60 && registradas > 0 ? registradas / (total / 3600) : 0;
   const falta = ritmo && l.status === 'lendo' && l.paginas > (l.pagina || 0) ? (l.paginas - (l.pagina || 0)) / ritmo * 3600 : 0;
   const p = Estante.progresso(l), vezes = Estante.conclusoes(l);
+  const lerDigital = l.digital ? `<button class="${l.digital.so ? 'dourado' : 'botao sec'}" data-dig="ler" data-v="${l.id}">${!Arquivos.tem(l.id) ? 'Adicionar arquivo neste aparelho' : l.digital.pos ? 'Continuar no leitor' : 'Abrir livro'}</button>` : '';
   const acao = c?.livro === l.id ? `<button class="dourado" data-l="preparar" data-v="${l.id}">▶ Voltar ao cronômetro</button>`
     : l.status === 'lido' ? `<button class="dourado" data-b="secao" data-v="historico">Ver histórico</button><button class="d-exportar" data-b="reler" data-v="${l.id}">Reler livro</button>`
+    : l.digital?.so ? ''
     : `<button class="dourado" data-l="preparar" data-v="${l.id}">▶ ${l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura'}</button>`;
   const secao = (k, corpo) => `<div id="s-${k}" role="tabpanel" ${bib.secao === k ? '' : 'hidden'}>${corpo}</div>`;
   const info = [['Autor', l.autor], ['Editora', l.editora], ['Ano', l.ano], ['ISBN', l.isbn], ['Gênero', l.genero], ['Total de páginas', l.paginas],
@@ -314,10 +325,11 @@ function telaLivro(l) {
     <div class="b-nav"><button class="voltar" data-acao="voltar">‹ Voltar</button><button class="b-mais" data-b="acoes" data-v="${l.id}" aria-label="Mais ações">•••</button></div>
     <header class="b-ficha">${capaLivro(l, 'grande')}
       <h2>${esc(l.titulo)}</h2><p>${esc(l.autor || 'Autor não informado')}</p>
-      <p class="b-selos">${l.genero ? `<span class="genero">✦ ${esc(l.genero)}</span>` : ''}<span>${l.status === 'lido' ? '✓ ' : ''}${STATUS[l.status]}</span>
+      <p class="b-selos">${l.genero ? `<span class="genero">✦ ${esc(l.genero)}</span>` : ''}<span>${l.status === 'lido' ? '✓ ' : ''}${STATUS[l.status]}</span>${seloFormato(l)}
         <button data-b="favorito" data-v="${l.id}" aria-pressed="${!!l.favorito}">${l.favorito ? '♥ Favorito' : '♡ Favoritar'}</button></p>
-      <p class="b-progresso">${l.paginas ? `Página ${l.pagina || 0} de ${l.paginas} · ${p}% concluído` : `Página atual: ${l.pagina || 0}`}</p>
-      ${l.paginas ? `<div class="barra" role="progressbar" aria-label="Progresso" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}
+      <p class="b-progresso">${textoProgresso(l, p)}</p>
+      ${l.paginas || Digital.eEpubSo(l) ? `<div class="barra" role="progressbar" aria-label="Progresso" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}
+      ${lerDigital}
       ${acao}
       ${c && c.livro !== l.id ? '<p class="fraco">Há uma leitura em andamento em outro livro. Encerre-a para começar esta.</p>' : ''}
     </header>
@@ -333,14 +345,15 @@ function telaLivro(l) {
       ${sessoes.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${sessoes.length} sessões</button>` : ''}`)}
     ${secao('diario', diario(l))}
     ${secao('info', `<section class="caderno"><dl class="b-info">${info.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-      <button class="botao sec" data-b="editar" data-v="${l.id}">Editar informações</button></section>
+      <button class="botao sec" data-b="editar" data-v="${l.id}">Editar informações</button>
+      <button class="botao sec" data-dig="${l.digital ? 'gerenciar' : 'associar'}" data-v="${l.id}">${l.digital ? 'Gerenciar arquivo' : 'Adicionar PDF ou EPUB'}</button></section>
       ${l.descricao ? `<h2>Sinopse</h2><p class="sinopse">${esc(limpar(l.descricao))}</p>` : ''}
       <button class="botao perigo" data-b="remover" data-v="${l.id}">Excluir da estante</button>`)}
   </div>`;
 }
 
 /* ---------- eventos ---------- */
-const limparFiltrosEstante = () => Object.assign(bib, { status: 'todos', busca: '', genero: '', autor: '', favoritos: false, nota: 0, limite: POR_PAGINA });
+const limparFiltrosEstante = () => Object.assign(bib, { tipo: 'todos', status: 'todos', busca: '', genero: '', autor: '', favoritos: false, nota: 0, limite: POR_PAGINA });
 
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-b]');
@@ -400,6 +413,7 @@ document.addEventListener('click', e => {
   if (acao === 'estrela') { bib.estrela = v; return refazerLista(); }
   if (acao === 'limpar') { limparFiltrosEstante(); bib.colecao = ''; fechar(); }
   else if (acao === 'limpar-busca') bib.busca = '';
+  else if (acao === 'tipo') Object.assign(bib, { tipo: v, limite: POR_PAGINA });
   else if (acao === 'status') Object.assign(bib, { aba: 'livros', status: v, limite: POR_PAGINA });
   else if (acao === 'visao') guardarPref({ visao: v });
   else if (acao === 'aba') { bib.aba = v; bib.colecao = ''; }
