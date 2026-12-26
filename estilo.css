@@ -224,7 +224,7 @@ nav{z-index:10}
 .email{overflow-wrap:anywhere}
 
 /* ---------- foto de perfil ---------- */
-img.avatar{object-fit:cover}
+img.avatar{object-fit:cover;background:none}
 .trocar-foto{position:relative;flex:none;cursor:pointer}
 .trocar-foto .avatar{width:72px;height:72px}
 .trocar-foto i{position:absolute;right:-4px;bottom:-2px;width:28px;height:28px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:14px}
@@ -453,14 +453,17 @@ nav button.ativo::before{content:'';position:absolute;top:0;left:50%;width:28px;
 .perfil-cartao{display:flex;align-items:center;gap:18px;border-color:#e9c87366}
 .perfil-cartao>div{min-width:0}
 .ajustes .trocar-foto{position:relative;flex:none;margin:0;cursor:pointer}
-.ajustes .trocar-foto .avatar{width:76px;height:76px;box-shadow:0 0 0 2px #0d1628,0 0 0 3.5px #e9c873}
+.ajustes .trocar-foto .avatar{width:76px;height:76px}
+.ajustes .trocar-foto span.avatar{box-shadow:0 0 0 2px #0d1628,0 0 0 3.5px #e9c873}
 .ajustes .trocar-foto i{position:absolute;right:-6px;bottom:-4px;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#17223a;border:1px solid #e9c873}
 .ajustes .trocar-foto i svg{width:17px;height:17px}
 .perfil-cartao h3{margin:0;font:700 22px Fraunces,Georgia,serif;color:#f7f1e6;overflow-wrap:anywhere}
 .perfil-cartao p{margin:2px 0 0}
 .nivel-selo{font-size:13px;font-weight:700;color:#e9c873}
 .perfil-cartao .tipo{font-size:13px;color:#b3bdd1}
-#remover-foto{min-height:44px;margin-bottom:-12px;font-size:13px;color:#b3bdd1;text-decoration:underline}
+.foto-acoes{display:flex;flex-wrap:wrap;column-gap:18px;margin-bottom:-12px}
+.foto-acoes button{min-height:44px;font-size:13px;color:#b3bdd1;text-decoration:underline}
+#ajustar-foto{color:#e9d8a6}
 
 .ajustes .gostos{display:flex;flex-wrap:wrap;gap:8px}
 .ajustes .gostos button{min-height:44px;padding:8px 14px;border-radius:30px;font-size:13.5px;color:#c6cede;background:#ffffff08;border:1px solid color-mix(in srgb,var(--cor) 55%,#ffffff20)}
@@ -500,3 +503,12 @@ nav button.ativo::before{content:'';position:absolute;top:0;left:50%;width:28px;
 @media (prefers-reduced-motion:reduce){.ajustes *,#salvo{animation:none!important;transition:none!important}}
 
 .aviso-livro{font-size:12.5px;line-height:1.5;margin-top:12px}
+
+img.avatar{border:0!important;box-shadow:none!important}
+dialog:has(.recorte){max-height:94dvh}
+dialog:has(.recorte) h2{margin-top:0}
+.recorte{width:min(100%,240px);margin:12px auto;border-radius:50%;overflow:hidden;aspect-ratio:1;border:1px solid #ffffff55}
+.recorte canvas{display:block;width:100%;height:100%;margin:0;border-radius:0;touch-action:none;cursor:grab}
+.zoom{margin:0}
+.zoom input{width:100%;margin:0;min-height:44px;accent-color:var(--destaque)}
+dialog label.botao{display:block;text-align:center;cursor:pointer}

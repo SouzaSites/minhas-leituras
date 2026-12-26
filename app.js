@@ -145,7 +145,7 @@ function telaAjustes() {
       <div><h3>${esc(p.nome)}</h3>
         <p class="nivel-selo">Nível ${n + 1} · ${NIVEIS[n][1]}</p>
         <p class="tipo">${esc(tipo)}</p>
-        ${p.foto ? '<button id="remover-foto">Remover foto</button>' : ''}</div>
+        ${p.foto ? '<div class="foto-acoes"><button id="ajustar-foto">Ajustar foto</button><button id="remover-foto">Remover foto</button></div>' : ''}</div>
     </section>
 
     ${cartaoAjuste('Preferências de leitura', 'M12 20s-8-4.500-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 9c0 6.500-8 11-8 11z', `

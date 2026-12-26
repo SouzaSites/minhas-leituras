@@ -14,26 +14,96 @@ const avatar = () => dados.perfil.foto
   ? `<img class="avatar" src="${esc(dados.perfil.foto)}" alt="Sua foto">`
   : `<span class="avatar">${esc(dados.perfil.nome.charAt(0).toUpperCase())}</span>`;
 
-/* Recorta o centro em quadrado e reduz, para caber nos dados e sincronizar rápido. */
+/* Guarda a foto inteira (reduzida), para o enquadramento poder ser refeito depois. */
 async function prepararFoto(arquivo) {
   const img = await createImageBitmap(arquivo);
-  const lado = Math.min(img.width, img.height);
+  const k = Math.min(1, 720 / Math.max(img.width, img.height));
   const cv = document.createElement('canvas');
-  cv.width = cv.height = 240;
-  cv.getContext('2d').drawImage(img, (img.width - lado) / 2, (img.height - lado) / 2, lado, lado, 0, 0, 240, 240);
+  cv.width = Math.round(img.width * k); cv.height = Math.round(img.height * k);
+  cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
   return cv.toDataURL('image/jpeg', .82);
+}
+
+/* ---------- enquadrar a foto: arrastar e dar zoom ---------- */
+const LADO = 480, ZOOM_MAX = 4;
+let edicao = null; // { img, original, x, y, z } — x e y: deslocamento do centro, em pixels do quadro
+
+async function abrirAjuste(original, ajuste) {
+  const img = new Image();
+  img.src = original;
+  await img.decode();
+  edicao = { img, original, x: 0, y: 0, z: 1, ...ajuste };
+  abrirFolha(`<h2 class="centro">Ajustar foto</h2>
+    <p class="centro fraco">Arraste para posicionar. Use dois dedos ou a barra para o zoom.</p>
+    <div class="recorte"><canvas id="quadro" width="${LADO}" height="${LADO}" aria-label="Prévia da foto"></canvas></div>
+    <label class="zoom">Zoom<input type="range" id="zoom" min="1" max="${ZOOM_MAX}" step="0.01" value="${edicao.z}"></label>
+    <button class="botao" id="usar-foto">Salvar foto</button>
+    <label class="botao sec" for="foto-perfil">Escolher outra</label>
+    <button class="botao sec" data-acao="fechar">Cancelar</button>`);
+  prenderGestos(document.getElementById('quadro'));
+  pintarQuadro();
+}
+
+/* A foto sempre cobre o círculo inteiro: o deslocamento para nas bordas. */
+function pintarQuadro() {
+  const cv = document.getElementById('quadro');
+  if (!cv || !edicao) return;
+  const { img } = edicao;
+  edicao.z = Math.min(ZOOM_MAX, Math.max(1, edicao.z));
+  const k = LADO / Math.min(img.width, img.height) * edicao.z;
+  const w = img.width * k, h = img.height * k;
+  edicao.x = Math.min((w - LADO) / 2, Math.max((LADO - w) / 2, edicao.x));
+  edicao.y = Math.min((h - LADO) / 2, Math.max((LADO - h) / 2, edicao.y));
+  cv.getContext('2d').drawImage(img, (LADO - w) / 2 + edicao.x, (LADO - h) / 2 + edicao.y, w, h);
+  document.getElementById('zoom').value = edicao.z;
+}
+
+function prenderGestos(cv) {
+  const dedos = new Map();
+  const distancia = () => { const [a, b] = [...dedos.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+  cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); dedos.set(e.pointerId, { x: e.clientX, y: e.clientY }); });
+  cv.addEventListener('pointermove', e => {
+    const antes = dedos.get(e.pointerId);
+    if (!antes) return;
+    const abertura = dedos.size === 2 && distancia();
+    dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const k = LADO / cv.getBoundingClientRect().width / dedos.size;
+    edicao.x += (e.clientX - antes.x) * k;
+    edicao.y += (e.clientY - antes.y) * k;
+    if (abertura) edicao.z *= distancia() / abertura;
+    pintarQuadro();
+  });
+  for (const fim of ['pointerup', 'pointercancel']) cv.addEventListener(fim, e => dedos.delete(e.pointerId));
 }
 
 document.addEventListener('change', async e => {
   if (e.target.id !== 'foto-perfil' || !e.target.files[0]) return;
-  try { dados.perfil.foto = await prepararFoto(e.target.files[0]); }
-  catch { return alert('Não consegui ler essa imagem. Tente outra foto.'); }
-  salvar(); desenhar();
+  const arquivo = e.target.files[0];
+  e.target.value = ''; // permite escolher a mesma foto de novo
+  try { await abrirAjuste(await prepararFoto(arquivo)); }
+  catch { alert('Não consegui ler essa imagem. Tente outra foto.'); }
+});
+
+document.addEventListener('input', e => {
+  if (e.target.id !== 'zoom' || !edicao) return;
+  edicao.z = +e.target.value;
+  pintarQuadro();
 });
 
 document.addEventListener('click', e => {
-  if (e.target.id !== 'remover-foto') return;
-  delete dados.perfil.foto;
+  if (e.target.id === 'usar-foto') {
+    const { original, x, y, z } = edicao;
+    const cv = document.createElement('canvas');
+    cv.width = cv.height = 240;
+    cv.getContext('2d').drawImage(document.getElementById('quadro'), 0, 0, 240, 240);
+    Object.assign(dados.perfil, { foto: cv.toDataURL('image/jpeg', .85), fotoOriginal: original, ajuste: { x, y, z } });
+    folha.close();
+  } else if (e.target.id === 'ajustar-foto') {
+    const p = dados.perfil; // fotos antigas não têm a original: ajusta a que existe
+    return abrirAjuste(p.fotoOriginal || p.foto, p.ajuste);
+  } else if (e.target.id === 'remover-foto') {
+    delete dados.perfil.foto; delete dados.perfil.fotoOriginal; delete dados.perfil.ajuste;
+  } else return;
   salvar(); desenhar();
 });
 
