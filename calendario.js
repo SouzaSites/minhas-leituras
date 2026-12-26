@@ -1,6 +1,6 @@
 // Calendário de leitura: o ano em um mapa de estrelas, o mês em grade e os detalhes de cada dia.
 // As contas ficam em atividade.js; aqui é só a tela.
-const cal = { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: null, visao: 'ano', metrica: 'tempo', livro: '', sequencias: false, rolagem: null, entrou: false };
+const cal = { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: null, visao: 'mes', metrica: 'tempo', livro: '', sequencias: false, rolagem: null, entrou: false };
 
 const MESES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split(' ');
 const SEMANA = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
@@ -27,7 +27,7 @@ const anosComDados = () => [...new Set([new Date().getFullYear(), ...[...mapaDe(
 
 function abrirCalendario() {
   const hoje = new Date();
-  Object.assign(cal, { ano: hoje.getFullYear(), mes: hoje.getMonth(), dia: null, rolagem: null, entrou: false });
+  Object.assign(cal, { ano: hoje.getFullYear(), mes: hoje.getMonth(), dia: null, visao: 'mes', rolagem: null, entrou: false });
   vista = 'calendario'; livroAberto = null;
   desenhar(); scrollTo(0, 0);
 }
