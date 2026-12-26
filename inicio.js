@@ -7,15 +7,18 @@ const traco24 = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"
 const capaInicio = l => `<div class="ini-capa">${l.capa
   ? `<img src="${esc(l.capa)}" alt="" onerror="this.parentNode.classList.add('vazia');this.remove()">` : ''}<span aria-hidden="true">${esc(l.titulo)}</span></div>`;
 
+/* Quem acabou de chegar: sem livros e sem leituras, nada de metas, sequências e números zerados. */
+const contaNova = () => !dados.livros.length && !dados.sessoes.length && !dados.cronometro;
+
 function topoInicio() {
   const o = Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now());
   const nome = (dados.perfil.nome || '').trim();
   return `<header class="ini-topo">
     <button class="mini" data-aba="ajustes" aria-label="Seu perfil">${avatar()}</button>
     <div class="ini-ola"><h1>${saudacao()}${nome ? `, <span>${esc(nome)}</span>` : ''}</h1>
-      <p>Seu universo de leitura</p>
-      <button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
-        ${o.atual ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button></div>
+      <p>${contaNova() ? 'Seu espaço de leitura.' : 'Seu universo de leitura'}</p>
+      ${contaNova() ? '' : `<button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
+        ${o.atual ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button>`}</div>
   </header>`;
 }
 
@@ -44,7 +47,7 @@ function cartaoLendo(l) {
   </article>`;
 }
 
-const vazioInicio = (rotulo, titulo, texto, botoes) => `<article class="ini-cartao vazio">
+const vazioInicio = (rotulo, titulo, texto, botoes) => `<article class="ini-cartao aviso">
   <p class="ini-rotulo">${rotulo}</p><h2>${titulo}</h2><p class="ini-autor">${texto}</p><div class="ini-botoes">${botoes}</div></article>`;
 
 function leituraInicio() {
@@ -59,8 +62,10 @@ function leituraInicio() {
       <span class="ini-pontos" aria-hidden="true">${lendo.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</span>
       <button data-ini="passo" data-v="1" aria-label="Próximo livro">›</button></div></section>`;
 
-  if (!dados.livros.length) return vazioInicio('Bem-vindo', 'Seu universo literário começa aqui.', 'Adicione um livro à sua estante para registrar suas leituras.',
-    '<button class="ini-play" data-acao="manual">Adicionar primeiro livro</button><button class="ini-sec" data-aba="buscar">Buscar livros</button>');
+  if (!dados.livros.length) return `<article class="ini-cartao aviso primeiro">
+    ${traco24('M4 6c2.500-1 5-1 7 1v12c-2-1.500-4.500-1.500-7-.5zM11 7c1.200-1.200 2.700-1.700 4-1.800M11 19c2-1.500 4.500-1.500 7-.5v-7M18 3l.9 2.600 2.600.9-2.600.9L18 10l-.9-2.600-2.600-.9 2.600-.9z')}
+    <h2>Comece sua primeira leitura</h2><p>Adicione um livro à estante e acompanhe suas leituras.</p>
+    <button class="ini-play" data-b="adicionar" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Adicionar livro</button></article>`;
   const naFila = dados.livros.some(l => l.status === 'quero');
   const botao = naFila ? '<button class="ini-play" data-ini="fila">Escolher próxima leitura</button>'
     : '<button class="ini-play" data-aba="buscar">Escolher próxima leitura</button>';
