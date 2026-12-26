@@ -2,10 +2,11 @@
 // As regras sem tela estão em estante.js.
 const CHAVE_ESTANTE = 'leituras-estante';
 const POR_PAGINA = 40;
-const SITUACOES = [['todos', 'Todos'], ['lendo', 'Lendo'], ['quero', 'Quero ler'], ['lido', 'Concluídos'], ['abandonado', 'Abandonados'], ['favoritos', 'Favoritos']];
+const SITUACOES = [['todos', 'Todos'], ['lendo', 'Lendo'], ['quero', 'Quero ler'], ['lido', 'Concluídos'], ['abandonado', 'Abandonados']];
 const ORDENS = [['recentes', 'Adicionados recentemente'], ['titulo', 'Título de A a Z'], ['autor', 'Autor de A a Z'], ['leitura', 'Última leitura'], ['progresso', 'Maior progresso'], ['nota', 'Melhor avaliação'], ['conclusao', 'Data de conclusão']];
 const VISOES = [['grade', 'Grade', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'], ['lista', 'Lista', 'M4 6h16M4 12h16M4 18h16'],
   ['prateleira', 'Prateleira', 'M3 20h18M6 20V6h3v14M11 20V4h3v16M16 20l2-13 3 .5-2 12.500'], ['ceu', 'Constelação', 'M5 17l5-7 5 4 4-9M5 17h.01M10 10h.01M15 14h.01M19 5h.01']];
+const LUPA = 'M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14M20 20l-4-4';
 const CORES_COLECAO = ['#e9c873', '#7fb2ff', '#b48cff', '#4fd1a5', '#ff94bd', '#cfd8e6'];
 
 const bib = { aba: 'livros', tipo: 'todos', status: 'todos', busca: '', genero: '', autor: '', favoritos: false, nota: 0, colecao: '', limite: POR_PAGINA, rolagem: 0, voltar: false, livro: null, secao: 'geral', estrela: null };
@@ -43,48 +44,49 @@ function cartaoEstante(l, visao) {
 /* ---------- a tela ---------- */
 function telaColecao() {
   if (bib.colecao && !colecoes().some(c => c.id === bib.colecao)) bib.colecao = '';
-  const n = s => dados.livros.filter(l => l.status === s).length;
-  const resumoEstante = [['todos', plural(dados.livros.length, 'livro', 'livros')], n('lendo') && ['lendo', `${n('lendo')} lendo`],
-    n('lido') && ['lido', plural(n('lido'), 'concluído', 'concluídos')], n('quero') && ['quero', `${n('quero')} para ler`]].filter(Boolean);
+  const lendo = dados.livros.filter(l => l.status === 'lendo').length;
   const vazia = !dados.livros.length;
   const c = bib.colecao && colecoes().find(x => x.id === bib.colecao);
+  const visao = prefEstante().visao, filtros = filtrosDoPainel();
   tela.innerHTML = `<div class="biblioteca">
-    <header class="b-topo"><div><h1>Minha Estante</h1><p>Seu universo de livros.</p></div>
-      <button class="b-adicionar" data-aba="buscar"><span aria-hidden="true">＋</span> Adicionar livro</button></header>
-    <section class="cartao-ceu dg-entrada">${dados.livros.some(l => l.digital) ? '<span><b>Livros digitais</b><small>PDF ou EPUB, lidos aqui dentro.</small></span><button class="contorno-b" data-dig="importar">Adicionar arquivo</button>'
-      : '<span><b>Seus livros digitais</b><small>Adicione um PDF ou EPUB pessoal para ler dentro do aplicativo. Os arquivos ficam neste aparelho.</small></span><button class="contorno-b" data-dig="importar">Adicionar arquivo</button>'}</section>
+    <header class="b-topo"><div><h1>Minha Estante</h1>${vazia ? '' : `<p class="b-resumo">${plural(dados.livros.length, 'livro', 'livros')}${lendo ? ` · ${lendo} lendo` : ''}</p>`}</div>
+      <button class="b-adicionar" data-b="adicionar" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Adicionar</button></header>
     ${vazia ? `<section class="cartao-ceu b-vazio"><span class="b-pilha" aria-hidden="true">✦<i></i><i></i><i></i></span>
         <h2>Sua estante começa aqui.</h2><p>Adicione seu primeiro livro e comece a construir sua biblioteca pessoal.</p>
-        <button class="dourado" data-aba="buscar">Adicionar primeiro livro</button><button class="d-exportar" data-acao="manual">Cadastrar manualmente</button></section>`
-    : `<p class="b-resumo">${resumoEstante.map(([k, t]) => `<button data-b="status" data-v="${k}">${t}</button>`).join('<i aria-hidden="true">·</i>')}</p>
-    <div class="b-atalhos"><button data-d="abrir">${tracos(ASPAS)}Meu diário</button>
-      <button data-b="aba" data-v="${bib.aba === 'colecoes' ? 'livros' : 'colecoes'}" aria-pressed="${bib.aba === 'colecoes'}">${icone('pilha')}Coleções</button>
-      <button data-b="aba" data-v="${bib.aba === 'fila' ? 'livros' : 'fila'}" aria-pressed="${bib.aba === 'fila'}">${icone('ampulheta')}Próximas</button></div>
-    ${bib.aba === 'colecoes' ? telaColecoes() : bib.aba === 'fila' ? telaFila() : `
+        <button class="dourado" data-b="adicionar">Adicionar primeiro livro</button><button class="d-exportar" data-acao="manual">Cadastrar manualmente</button></section>`
+    : bib.aba === 'colecoes' || bib.aba === 'fila' ? `<button class="l-link" data-b="aba" data-v="livros">‹ Todos os livros</button>${bib.aba === 'fila' ? telaFila() : telaColecoes()}` : `
     ${c ? `<section class="b-dentro" style="--cor:${c.cor}"><button class="l-link" data-b="aba" data-v="colecoes">‹ Coleções</button><h2>${esc(c.nome)}</h2>${c.descricao ? `<p>${esc(c.descricao)}</p>` : ''}
         <div><button data-b="por-na-colecao" data-v="${c.id}">＋ Adicionar livros</button><button data-b="editar-colecao" data-v="${c.id}">Editar</button><button class="excluir" data-b="apagar-colecao" data-v="${c.id}">Excluir</button></div></section>` : ''}
-    <div class="b-busca"><input type="search" id="b-busca" aria-label="Buscar na minha estante" placeholder="Buscar na minha estante" value="${esc(bib.busca)}">
-      ${bib.busca ? '<button data-b="limpar-busca" aria-label="Limpar busca">×</button>' : ''}</div>
-    ${dados.livros.some(l => l.digital) ? `<div class="b-situacoes" role="group" aria-label="Formato">${[['todos', 'Todos os formatos'], ['fisicos', 'Físicos'], ['digitais', 'Digitais']].map(([k, t]) => `<button data-b="tipo" data-v="${k}" aria-pressed="${bib.tipo === k}">${t}</button>`).join('')}</div>` : ''}
+    <div class="b-busca">${tracos(LUPA)}<input type="search" id="b-busca" aria-label="Buscar na minha estante" placeholder="Buscar na minha estante" value="${esc(bib.busca)}" enterkeyhint="search" autocomplete="off">
+      <button data-b="limpar-busca" aria-label="Limpar busca" ${bib.busca ? '' : 'hidden'}>×</button></div>
     <div class="b-situacoes" role="group" aria-label="Situação">${SITUACOES.map(([k, t]) => `<button data-b="status" data-v="${k}" aria-pressed="${bib.status === k}">${t}</button>`).join('')}</div>
-    <div class="b-barra-topo"><div class="b-visoes" role="group" aria-label="Visualização">${VISOES.map(([k, t, d]) => `<button data-b="visao" data-v="${k}" aria-pressed="${prefEstante().visao === k}" aria-label="${t}" title="${t}">${tracos(d)}</button>`).join('')}</div>
-      <button class="cal-filtrar" data-b="filtros">${desenho('ajustes')}Filtros</button></div>
-    <div id="b-lista">${listaEstante()}</div>`}`}
+    <div class="b-barra-topo"><div class="b-visoes" role="group" aria-label="Visualização">${VISOES.slice(0, 2).map(([k, t, d]) => `<button data-b="visao" data-v="${k}" aria-pressed="${visao === k}" aria-label="${t}" title="${t}">${tracos(d)}</button>`).join('')}
+        <button class="b-outras" data-b="visoes" aria-haspopup="dialog" aria-pressed="${visao === 'prateleira' || visao === 'ceu'}" aria-label="Mais visualizações" title="Mais visualizações">${tracos('M6 9l6 6 6-6')}</button></div>
+      <button class="cal-filtrar b-organizar" data-b="organizar" aria-haspopup="dialog">${icone('pilha')}Organizar</button>
+      <button class="cal-filtrar" data-b="filtros" aria-haspopup="dialog" aria-label="Filtros${filtros.length ? `, ${filtros.length} em uso` : ''}">${desenho('ajustes')}<span>Filtros</span>${filtros.length ? '<i aria-hidden="true"></i>' : ''}</button></div>
+    <div id="b-lista">${listaEstante()}</div>`}
   </div>`;
   if (bib.voltar) { bib.voltar = false; const y = bib.rolagem; requestAnimationFrame(() => scrollTo(0, y)); }
 }
 
-const temFiltro = () => bib.tipo !== 'todos' || bib.busca || bib.status !== 'todos' || bib.genero || bib.autor || bib.favoritos || bib.nota;
+/* O que foi escolhido no painel (a situação e a busca já aparecem na tela). */
+const filtrosDoPainel = () => [bib.tipo !== 'todos' && (bib.tipo === 'digitais' ? 'digitais' : 'físicos'), bib.genero, bib.autor,
+  bib.favoritos && 'favoritos', bib.nota && `${bib.nota}★ ou mais`].filter(Boolean);
+
+const temFiltro = () => bib.busca || bib.status !== 'todos' || filtrosDoPainel().length;
 
 function listaEstante() {
   const { visao, ordem } = prefEstante();
   const achados = Estante.ordenar(Estante.filtrar(dados.livros, bib, colecoes()), ordem, ultimaLeitura);
-  const ativos = [bib.status !== 'todos' && SITUACOES.find(s => s[0] === bib.status)[1], bib.tipo !== 'todos' && (bib.tipo === 'digitais' ? 'digitais' : 'físicos'), bib.genero, bib.autor, bib.favoritos && 'favoritos', bib.nota && `${bib.nota}★ ou mais`, bib.busca && `“${bib.busca}”`].filter(Boolean);
-  const topo = temFiltro() ? `<p class="d-ativos" role="status">${plural(achados.length, 'livro', 'livros')} · ${esc(ativos.join(' · '))} <button data-b="limpar">Limpar filtros</button></p>` : '';
+  const ativos = [bib.status !== 'todos' && SITUACOES.find(s => s[0] === bib.status)[1], ...filtrosDoPainel(), bib.busca && `“${bib.busca}”`].filter(Boolean);
+  // sem filtro nem coleção o número já está no cabeçalho
+  const topo = temFiltro() ? `<p class="d-ativos" role="status">${plural(achados.length, 'livro', 'livros')} · ${esc(ativos.join(' · '))} <button data-b="limpar">Limpar filtros</button></p>`
+    : bib.colecao ? `<p class="d-ativos" role="status">${plural(achados.length, 'livro', 'livros')}</p>` : '';
   if (!achados.length) {
     if (bib.busca) return `${topo}<div class="cartao-ceu b-vazio"><p>Nenhum livro encontrado na sua estante.</p><button class="contorno-b" data-b="limpar-busca">Limpar busca</button><button class="d-exportar" data-aba="buscar">Buscar novo livro</button></div>`;
     if (bib.colecao && !temFiltro()) return `<div class="cartao-ceu b-vazio"><p>Esta coleção ainda não tem livros.</p><button class="dourado" data-b="por-na-colecao" data-v="${bib.colecao}">Adicionar livros</button></div>`;
-    const frase = { lendo: 'Nenhum livro em leitura agora.', quero: 'Sua lista de desejos está vazia.', lido: 'Os livros que você terminar aparecem aqui.', abandonado: 'Nenhum livro abandonado.', favoritos: 'Toque no coração de um livro para guardá-lo aqui.' }[bib.status];
+    const frase = bib.favoritos ? 'Toque no coração de um livro para guardá-lo entre os favoritos.'
+      : { lendo: 'Nenhum livro em leitura agora.', quero: 'Sua lista de desejos está vazia.', lido: 'Os livros que você terminar aparecem aqui.', abandonado: 'Nenhum livro abandonado.' }[bib.status];
     return `${topo}<div class="cartao-ceu b-vazio"><p>${frase || 'Nenhum livro com esses filtros.'}</p><button class="contorno-b" data-b="limpar">Limpar filtros</button></div>`;
   }
   if (visao === 'ceu') return topo + ceu(achados);
@@ -155,18 +157,35 @@ function folhaColecoesDoLivro(livroId) {
     <div class="d-salvar"><button class="dourado">Salvar</button><button type="button" class="cancelar" data-acao="fechar">Cancelar</button></div></form>`);
 }
 
-/* ---------- filtros ---------- */
+/* ---------- menus e filtros ---------- */
+const itemMenu = (atributos, desenhoSvg, titulo, texto, ligado) => `<button class="b-menu" ${atributos}${ligado === undefined ? '' : ` aria-pressed="${ligado}"`}>${desenhoSvg}<span><b>${titulo}</b><small>${texto}</small></span></button>`;
+const folhaMenu = (titulo, itens) => abrirFolha(`<div class="d-form"><h2>${titulo}</h2>${itens}<button class="botao sec" data-acao="fechar">Fechar</button></div>`);
+
+const folhaAdicionar = () => folhaMenu('Adicionar',
+  itemMenu('data-b="buscar-livro"', tracos(LUPA), 'Buscar livro físico', 'Por título, autor ou ISBN')
+  + itemMenu('data-acao="manual"', icone('livro'), 'Cadastrar manualmente', 'Com a foto da capa do seu exemplar')
+  + itemMenu('data-dig="importar"', icone('pagina'), 'Importar PDF ou EPUB', 'O arquivo fica só neste aparelho'));
+
+const folhaOrganizar = () => folhaMenu('Organizar',
+  itemMenu('data-d="abrir" data-v=""', tracos(ASPAS), 'Meu diário', 'Citações, notas e reflexões')
+  + itemMenu('data-b="aba" data-v="colecoes"', icone('pilha'), 'Coleções', 'Seus livros em grupos')
+  + itemMenu('data-b="aba" data-v="fila"', icone('ampulheta'), 'Próximas leituras', 'A ordem do que vem depois'));
+
+const SOBRE_VISOES = { grade: 'Capas em destaque', lista: 'Um livro por linha', prateleira: 'Só as capas, como numa estante', ceu: 'Os concluídos viram estrelas' };
+const folhaVisoes = () => folhaMenu('Visualização',
+  VISOES.map(([k, t, d]) => itemMenu(`data-b="visao" data-v="${k}"`, tracos(d), t, SOBRE_VISOES[k], prefEstante().visao === k)).join(''));
+
 function folhaFiltrosEstante() {
-  const opcoes = (nome, rotulo, lista, atual, vazio) => lista.length ? `<label>${rotulo}<select data-b-filtro="${nome}"><option value="">${vazio}</option>${lista.map(([v, t]) => `<option value="${esc(v)}" ${String(atual) === String(v) ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>` : '';
+  const opcoes = (nome, rotulo, lista, atual, vazio) => lista.length ? `<label>${rotulo}<select data-b-filtro="${nome}">${vazio ? `<option value="">${vazio}</option>` : ''}${lista.map(([v, t]) => `<option value="${esc(v)}" ${String(atual) === String(v) ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>` : '';
   const unicos = campo => [...new Set(dados.livros.map(l => l[campo]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR')).map(x => [x, x]);
-  abrirFolha(`<div class="d-form"><h2>Filtros e ordem</h2>
-    <label>Ordenar por<select data-b-filtro="ordem">${ORDENS.map(([k, t]) => `<option value="${k}" ${prefEstante().ordem === k ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
-    <label>Situação<select data-b-filtro="status">${SITUACOES.map(([k, t]) => `<option value="${k}" ${bib.status === k ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
+  abrirFolha(`<div class="d-form"><h2>Filtros</h2>
+    ${dados.livros.some(l => l.digital) ? opcoes('tipo', 'Formato', [['todos', 'Todos os formatos'], ['fisicos', 'Físicos'], ['digitais', 'Digitais']], bib.tipo) : ''}
     ${opcoes('genero', 'Gênero', unicos('genero'), bib.genero, 'Todos')}
     ${opcoes('autor', 'Autor', unicos('autor'), bib.autor, 'Todos')}
     ${opcoes('colecao', 'Coleção', colecoes().map(c => [c.id, c.nome]), bib.colecao, 'Todas')}
     ${dados.livros.some(l => l.nota) ? opcoes('nota', 'Sua avaliação', [[1, '1★ ou mais'], [3, '3★ ou mais'], [4, '4★ ou mais'], [5, 'Só 5★']], bib.nota, 'Qualquer') : ''}
     <label class="d-opcao"><input type="checkbox" data-b-filtro="favoritos" ${bib.favoritos ? 'checked' : ''}> Só favoritos</label>
+    ${opcoes('ordem', 'Ordenar por', ORDENS, prefEstante().ordem)}
     <button class="dourado" data-acao="fechar">Ver livros</button>
     <button class="d-exportar" data-b="limpar">Limpar filtros</button></div>`);
 }
@@ -373,6 +392,10 @@ document.addEventListener('click', e => {
   if (acao === 'situacao') return folhaSituacao(v);
   if (acao === 'remover') return folhaRemover(v);
   if (acao === 'filtros') return folhaFiltrosEstante();
+  if (acao === 'adicionar') return folhaAdicionar();
+  if (acao === 'organizar') return folhaOrganizar();
+  if (acao === 'visoes') return folhaVisoes();
+  if (acao === 'buscar-livro') { fechar(); aba = 'buscar'; vista = null; livroAberto = null; desenhar(); scrollTo(0, 0); return tela.querySelector('#busca input')?.focus(); }
   if (acao === 'nova-colecao') return folhaColecao();
   if (acao === 'editar-colecao') return folhaColecao(v);
   if (acao === 'por-na-colecao') return folhaLivrosDaColecao(v);
@@ -413,10 +436,9 @@ document.addEventListener('click', e => {
   if (acao === 'estrela') { bib.estrela = v; return refazerLista(); }
   if (acao === 'limpar') { limparFiltrosEstante(); bib.colecao = ''; fechar(); }
   else if (acao === 'limpar-busca') bib.busca = '';
-  else if (acao === 'tipo') Object.assign(bib, { tipo: v, limite: POR_PAGINA });
   else if (acao === 'status') Object.assign(bib, { aba: 'livros', status: v, limite: POR_PAGINA });
-  else if (acao === 'visao') guardarPref({ visao: v });
-  else if (acao === 'aba') { bib.aba = v; bib.colecao = ''; }
+  else if (acao === 'visao') { fechar(); guardarPref({ visao: v }); }
+  else if (acao === 'aba') { fechar(); bib.aba = v; bib.colecao = ''; aba = 'minha'; vista = null; livroAberto = null; }
   else if (acao === 'colecao') { limparFiltrosEstante(); Object.assign(bib, { aba: 'livros', colecao: v }); }
   else return;
   desenhar();
@@ -426,6 +448,7 @@ document.addEventListener('click', e => {
 document.addEventListener('input', e => {
   if (e.target.id !== 'b-busca') return;
   Object.assign(bib, { busca: e.target.value, limite: POR_PAGINA });
+  e.target.parentElement.querySelector('[data-b=limpar-busca]').hidden = !bib.busca;
   refazerLista();
 });
 

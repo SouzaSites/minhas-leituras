@@ -404,7 +404,7 @@ document.addEventListener('click', async e => {
   const b = e.target.closest('[data-d]');
   if (!b) return;
   const { d: acao, v } = b.dataset;
-  if (acao === 'abrir') return abrirDiario(v || '');
+  if (acao === 'abrir') { if (folha.open) folha.close(); return abrirDiario(v || ''); }
   if (acao === 'novo') return folhaEscrever(v);
   if (acao === 'ver') return v && folhaLer(v);
   if (acao === 'editar') return v.startsWith('res-') ? folhaAvaliar(v.slice(4)) : folhaEscrever(null, v);
