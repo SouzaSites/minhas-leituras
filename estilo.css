@@ -323,26 +323,6 @@ header .fogo{white-space:nowrap}
 }
 
 /* ---------- aba conquistas ---------- */
-.convite{padding:24px 22px;border-radius:18px;border:1px solid #ffffff14;background:var(--cartao);margin-bottom:12px}
-.convite header{display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1px solid #e9d8a640}
-.convite header b{font-family:Fraunces,Georgia,serif;font-size:44px;line-height:1;color:#f7f1e6}
-.convite header span{font-family:Fraunces,Georgia,serif;font-size:14px;line-height:1.3;color:#b9b4a8}
-.convite dl{margin:6px 0 18px}
-.convite dl div{display:flex;align-items:baseline;gap:10px;padding-top:14px}
-.convite dt{font-size:14px;color:#c9cfdc}
-.convite dt::after{content:''}
-.convite dd{flex:1;margin:0;border-bottom:1px dotted #ffffff40}
-.convite button{font-size:13px;font-weight:600;letter-spacing:.03em;color:#e9d8a6;padding:4px 0}
-.nivel{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;margin-top:16px;padding:20px;border-radius:22px;border:1px solid #ffffff14;background:#0c1426}
-.anel-nivel{width:92px;height:92px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(closest-side,#0c1426 82%,transparent 84%),conic-gradient(var(--destaque) calc(var(--p)*1%),#ffffff1f 0)}
-.anel-nivel b{font-size:32px;line-height:1}
-.anel-nivel small,.quem p{font-size:12px;color:var(--fraco)}
-.quem h2{margin:2px 0 10px}
-.quem .barra{margin-bottom:8px}
-.totais{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.totais div{background:#ffffff0a;border-radius:14px;padding:12px;text-align:center;font-size:12px;color:var(--fraco)}
-.totais b{display:block;font-size:20px;color:var(--texto)}
-.nivel+.painel{margin-top:14px}
 .ano-rolo{overflow-x:auto;padding:14px 2px 6px}
 .ano-meses,.ano-dias{width:max-content;min-width:100%}
 .ano-meses{display:grid;grid-template-columns:repeat(12,1fr);font-size:11px;color:var(--fraco);margin-bottom:4px}
@@ -356,22 +336,7 @@ i.f4{background:#ffc107!important}
 .ano-dias i.agora{outline:1px solid #fff}
 .painel>.legenda{display:flex;align-items:center;justify-content:flex-end;gap:4px;font-size:11px;color:var(--fraco)}
 .painel>.legenda i{width:11px;height:11px}
-.medalhas-topo{margin:30px 0 0}
-.grupo{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--fraco);margin:18px 0 10px}
-.medalhas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.medalha{display:flex;flex-direction:column;align-items:center;text-align:center;padding:16px 12px;border-radius:18px;border:1px solid #ffffff14;background:#0c1426}
-.medalha>i{font-style:normal;font-size:26px;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#ffffff0d;border:2px solid #ffffff1f;filter:grayscale(.85);margin-bottom:10px}
-.medalha b{font-size:14px}
-.medalha p{font-size:12px;color:var(--fraco);margin:4px 0 10px;flex:1}
-.medalha .barra{width:100%;height:5px}
-.medalha small{font-size:11px;color:var(--fraco);margin-top:6px}
-.medalha.ganha{border-color:#ffc10766;background:radial-gradient(100% 90% at 50% 0,#4a3a0c,#0c1426 75%)}
-.medalha.ganha>i{filter:none;border-color:var(--destaque);box-shadow:0 0 18px #ffc10755}
-.medalha.ganha small{color:var(--destaque);font-weight:700}
 @media (min-width:800px){
-  .nivel{grid-template-columns:auto minmax(0,1fr) minmax(0,1.1fr)}
-  .totais{grid-column:auto}
-  .medalhas{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 
 /* ---------- universo ao fundo (universo.js) ---------- */
@@ -384,7 +349,6 @@ body::before{display:none}
 /* blocos um pouco transparentes, para o universo aparecer por trás */
 :root{--cartao:#0d1628d9}
 dialog{background:#0f1a2b}
-.nivel,.medalha{background-color:#0b1224d9}
 .surpresa{margin-top:16px;font-size:13px;font-weight:700;color:#e9d8a6;border:1px solid #e9d8a655;border-radius:30px;padding:9px 18px}
 
 /* ---------- ajustes como uma ficha: linhas finas, sem caixas nem botões grandes ---------- */
@@ -512,3 +476,66 @@ dialog:has(.recorte) h2{margin-top:0}
 .zoom{margin:0}
 .zoom input{width:100%;margin:0;min-height:44px;accent-color:var(--destaque)}
 dialog label.botao{display:block;text-align:center;cursor:pointer}
+
+/* ---------- Conquistas: a coleção na biblioteca cósmica ---------- */
+.conquistas .cartao-ceu{position:relative;background:linear-gradient(165deg,#14203af2,#090f20f5);border:1px solid #e9d8a62b;border-radius:20px;box-shadow:0 12px 28px #0008,inset 0 1px 0 #ffffff0d}
+.conquistas .traco{width:20px;height:20px;flex:none;fill:none;stroke:#e9c873;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.conquistas .rotulo{margin:0;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#e9c873}
+
+.retrospecto{padding:18px;margin-bottom:14px;overflow:hidden}
+.conquistas .retrospecto{border-color:#e9c87355;background:radial-gradient(120% 90% at 100% 0,#3a2a6b99,transparent 60%),linear-gradient(165deg,#14203af2,#090f20f5)}
+.retrospecto header b{display:block;font:700 52px/1.05 Fraunces,Georgia,serif;color:#f7f1e6}
+.indicadores{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:14px;border-radius:14px;overflow:hidden;background:#e9d8a626}
+.indicadores>div{display:flex;flex-direction:column;gap:3px;min-width:0;padding:12px;background:#0b1326}
+.indicadores small{font-size:12px;color:#aeb8cc}
+.indicadores strong{font:700 17px/1.25 Fraunces,Georgia,serif;color:#f7f1e6;overflow-wrap:anywhere}
+.indicadores strong i{font-style:normal;color:#5d6a86}
+.retrospecto .chamada{margin:14px 0 0;font:italic 15px/1.5 Fraunces,Georgia,serif;color:#d6dbe8}
+.dourado{width:100%;min-height:48px;margin-top:14px;border-radius:30px;font-weight:800;font-size:15px;color:#1c1405;background:linear-gradient(135deg,#ffe29a,#ffbe0b 55%,#d99a0b);box-shadow:0 6px 22px #ffbe0b40}
+.dourado:active{transform:scale(.97)}
+
+.nivel-leitor{display:flex;flex-direction:column;align-items:center;text-align:center;padding:20px 18px 16px;margin-bottom:10px}
+.aro{position:relative;width:136px;height:136px;margin-bottom:12px}
+.aro svg{width:100%;height:100%;transform:rotate(-90deg);overflow:visible}
+.aro circle{fill:none;stroke-width:8;stroke-linecap:round}
+.aro .trilho{stroke:#e9d8a61f}
+.aro .arco{stroke:url(#ouro);filter:drop-shadow(0 0 6px #ffbe0b88)}
+.aro>div{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.aro small{font-size:12px;color:#aeb8cc}
+.aro b{font:700 46px Fraunces,Georgia,serif;color:#ffe29a;margin-top:2px}
+.conquistas .nivel-leitor h2{margin:4px 0;font:700 26px Fraunces,Georgia,serif;color:#f7f1e6}
+.nivel-leitor .falta{margin:0;font-size:13.5px;color:#b8c1d4}
+.nivel-leitor .falta strong{color:#f3dc9b}
+.trilha{display:flex;gap:6px;width:100%;max-width:240px;margin:14px 0 0;padding:0;list-style:none}
+.trilha li{flex:1;height:4px;border-radius:4px;background:#ffffff1a}
+.trilha li.feito{background:#e9c873}
+
+.metricas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.metricas>div{display:flex;flex-direction:column;gap:4px;padding:14px}
+.metricas b{font:700 24px/1.15 Fraunces,Georgia,serif;color:#f7f1e6}
+.metricas span{font-size:12.5px;color:#aeb8cc}
+.conquistas .painel{background:#0b1326f2;border:1px solid #e9d8a62b;margin-top:14px}
+
+.colecao-topo{display:flex;align-items:baseline;justify-content:space-between;margin:26px 0 0}
+.conquistas .colecao-topo h2{margin:0;font:700 24px Fraunces,Georgia,serif}
+.colecao-topo span{font-size:13px;font-weight:700;color:#e9c873}
+.conquistas .grupo{font-size:11.5px;text-transform:uppercase;letter-spacing:.14em;color:#aeb8cc;margin:16px 0 10px}
+.medalhas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.conquistas .medalha{display:flex;flex-direction:column;align-items:center;text-align:center;padding:16px 12px 12px}
+.selo{position:relative;width:62px;height:62px;margin-bottom:10px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:1.5px solid #ffffff24;background:radial-gradient(circle at 35% 30%,#2a3656,#0b1326 70%)}
+.selo .traco{width:28px;height:28px;stroke:#7d89a6}
+.selo em{position:absolute;right:-4px;bottom:-2px;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#141c30;border:1px solid #ffffff26}
+.selo em .traco{width:13px;height:13px}
+.medalha b{font-size:14px;color:#f1ecdf}
+.medalha p{margin:4px 0 6px;font-size:12px;line-height:1.4;color:#aeb8cc}
+.medalha .criterio{font-size:11.5px;color:#8f9ab3;margin-bottom:10px;flex:1}
+.medalha .barra{width:100%;height:5px;margin:0 0 6px}
+.medalha .status{font-size:11.5px;font-weight:700;color:#8f9ab3}
+.andando .selo{border-color:#e9c87399}
+.andando .selo .traco{stroke:#e9c873}
+.andando .status{color:#e9c873}
+.conquistas .medalha.ganha{border-color:#ffc1077a;background:radial-gradient(100% 80% at 50% 0,#4d3b0f,#0b1224 72%);box-shadow:0 0 22px #ffbe0b26}
+.ganha .selo{border-color:#ffd66b;background:radial-gradient(circle at 35% 30%,#fff0bd,#e9a90b 65%,#8a5a0a);box-shadow:0 0 20px #ffbe0b66}
+.ganha .selo .traco{stroke:#2a1c02}
+.ganha .status{color:#ffd66b}
+@media (min-width:760px){.medalhas,.metricas{grid-template-columns:repeat(4,minmax(0,1fr))}.indicadores{grid-template-columns:repeat(4,1fr)}}
