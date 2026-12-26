@@ -1198,3 +1198,106 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .biblioteca .cal-filtrar{display:flex;align-items:center;gap:8px;min-height:44px;margin:0;padding:0 16px;border-radius:30px;font-size:13px;background:#0a1124cc;border:1px solid #e9d8a62b}
 .biblioteca .cal-filtrar svg{width:17px;height:17px;fill:none;stroke:#f0c35a;stroke-width:1.7;stroke-linecap:round}
 .b-ficha .dourado{margin-top:14px}
+
+/* ---------- conquistas ---------- */
+.j-sub{margin:-8px 0 0;color:#aab3d0}
+.conquistas .j-nivel,.conquistas .j-ofensiva,.conquistas .j-metas{display:block;padding:20px 18px}
+.j-nivel{text-align:center}
+.j-nivel .aro{margin:6px auto 10px}
+.j-ofensiva .rotulo svg{width:16px;height:16px;fill:none;stroke:#f0c35a;stroke-width:1.7;vertical-align:-3px}
+.j-dois{display:grid;grid-template-columns:1fr 1fr;text-align:center;margin:10px 0}
+.j-dois>div+div{border-left:1px solid #e9d8a622}
+.j-dois b{display:block;font:800 40px/1.05 Fraunces,Georgia,serif;color:#fff0bd}
+.j-dois small{display:block;font-size:12px}
+.j-frase{text-align:center;margin:0 0 14px;font-size:14px}
+.j-semana{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;list-style:none;margin:0 0 16px;padding:0}
+.j-semana button{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;min-height:58px;padding:4px 0;background:none;border:0;color:#aab3d0}
+.j-semana i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid #ffffff2b;font-style:normal;font-size:14px}
+.j-semana .lido i{background:radial-gradient(circle at 35% 30%,#ffe7a1,#e8a81c);border-color:#ffe39a;color:#3a2600}
+.j-semana .protegido i{border:2px dashed #b48cff;color:#cdb2ff}
+.j-semana .hoje i{box-shadow:0 0 0 2px #0b1229,0 0 0 4px #e9c873}
+.j-semana .hoje small{color:#fff;font-weight:800}
+.j-marco{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-bottom:8px;font-size:14px}
+.j-marco small{color:#f0c35a;text-align:right}
+.j-ofensiva .botao,.j-ofensiva .limpar{display:block;width:100%;margin-top:14px;min-height:44px}
+.j-topo{display:flex;justify-content:space-between;align-items:center}
+.j-topo .limpar{min-height:44px}
+.j-meta{margin-top:14px}
+.j-meta>div:first-child{display:flex;justify-content:space-between;gap:10px;margin-bottom:8px;font-size:14px}
+.j-meta small{color:#aab3d0}
+.j-meta.feita small{color:#f0c35a}
+.j-atalhos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;position:static;background:none;border:0;padding:0}
+.conquistas .j-atalhos button{display:flex;flex-direction:column;align-items:center;gap:6px;min-height:66px;justify-content:center;padding:8px 4px;border-radius:16px;background:#0a1124cc;border:1px solid #e9d8a62b;color:inherit;font-size:12px;font-weight:700}
+.j-atalhos svg{width:20px;height:20px;fill:none;stroke:#f0c35a;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.j-colecao .chips{margin:0 0 6px}
+.j-colecao .colecao-topo h2{font-size:18px}
+.j-grade{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 8px}
+.j-medalha{display:flex;flex-direction:column;align-items:center;gap:4px;background:none;border:0;padding:4px 0;color:inherit;min-width:0}
+.j-medalha .medalha-arte{width:86px;max-width:100%;height:auto}
+.j-medalha b{font-size:12px;line-height:1.25;text-align:center}
+.j-medalha small{font-size:11px;color:#8b95b5}
+.j-medalha.ganha small{color:#f0c35a}
+.j-medalha.ganha b::before{content:"✓ ";color:#f0c35a}
+.j-quase{display:grid;gap:8px}
+.j-quase button{display:flex;align-items:center;gap:12px;text-align:left;padding:10px 12px;border-radius:18px;background:#0a1124cc;border:1px solid #e9d8a62b;color:inherit}
+.j-quase .medalha-arte{width:56px;height:56px;flex:none}
+.j-quase span{flex:1;min-width:0}
+.j-quase b,.j-quase small{display:block}
+.j-quase small{color:#aab3d0;margin:2px 0 6px}
+.medalha-arte{display:block;overflow:visible}
+.medalha-arte .simbolo{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.medalha-arte .simbolo .cheio{fill:currentColor;stroke:none}
+.medalha-arte .interrogacao{font:800 38px Fraunces,Georgia,serif}
+.medalha-arte.apagada>:not(.trava){filter:saturate(.18) brightness(.72)}
+.medalha-arte.obtida{filter:drop-shadow(0 6px 12px #0009)}
+.medalha-arte.obtida.cosmica{filter:drop-shadow(0 0 10px #b48cff66)}
+.j-detalhe{text-align:center}
+.j-detalhe .medalha-arte{width:150px;height:150px;margin:0 auto 12px}
+.j-detalhe .barra{margin-bottom:14px}
+.j-data{color:#f0c35a;font-weight:700}
+.j-inicio{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;margin:10px 0 0;padding:8px 16px;border-radius:30px;background:#0a1124cc;border:1px solid #e9d8a62b;color:inherit;font-size:13px}
+.j-inicio span{flex:1;text-align:right;color:#aab3d0}
+.j-inicio i{font-style:normal;color:#f0c35a}
+.calendario .protegido,.dia.protegido{outline:2px dashed #b48cff;outline-offset:-3px}
+
+/* a revelação: a tela escurece, uma estrela nasce e vira medalha */
+#gloria{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;color:#f6f0e4;overflow:auto;--luz:#ffcc4d}
+#gloria.cosmica{--luz:#b48cff}
+#gloria.prata{--luz:#bcd8ff}
+#gloria.bronze{--luz:#e09a62}
+#gloria::backdrop{background:radial-gradient(circle at 50% 36%,#171a3af2,#02030afc 70%);animation:g-escurece .7s ease both}
+.g-palco{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:calc(env(safe-area-inset-top) + 20px) 24px calc(env(safe-area-inset-bottom) + 20px);box-sizing:border-box}
+.g-centro{position:relative;width:230px;height:230px;margin-bottom:22px;flex:none}
+.g-centro>*{position:absolute;inset:0;pointer-events:none}
+.g-semente{display:grid;place-items:center;font-size:54px;color:#fff6d8;text-shadow:0 0 18px var(--luz),0 0 40px var(--luz);animation:g-semente 1.45s cubic-bezier(.5,0,.2,1) both}
+.g-raios{inset:-75px!important;border-radius:50%;background:repeating-conic-gradient(from 0deg,transparent 0 11deg,color-mix(in srgb,var(--luz) 22%,transparent) 13deg,transparent 15deg 24deg);-webkit-mask:radial-gradient(circle,#000 18%,transparent 68%);mask:radial-gradient(circle,#000 18%,transparent 68%);animation:g-aparece 1.2s 1.15s both,g-gira 24s linear 1.15s 2}
+#gloria:not(.grande) .g-raios{display:none}
+.g-anel{border:1px solid var(--luz);border-radius:50%;animation:g-anel 1.3s 1.15s cubic-bezier(.1,.7,.2,1) both}
+.g-anel.dois{animation-delay:1.4s}
+.g-poeira i{position:absolute;left:50%;top:50%;width:var(--t);height:var(--t);border-radius:50%;background:#fff6d8;box-shadow:0 0 6px 1px var(--luz);animation:g-poeira 1.6s var(--d) cubic-bezier(.1,.7,.2,1) both}
+.g-medalha{display:grid;place-items:center;animation:g-medalha 1.05s 1.2s cubic-bezier(.2,1.25,.3,1) both}
+.g-medalha .medalha-arte{width:190px;height:190px;filter:drop-shadow(0 0 26px color-mix(in srgb,var(--luz) 70%,transparent))}
+.g-palco h2{font:800 30px/1.15 Fraunces,Georgia,serif;margin:6px 0 8px;color:#fff3c9}
+.g-palco p{margin:0;max-width:300px}
+.g-1,.g-2,.g-3,.g-4{animation:g-sobe .6s both}
+.g-1{animation-delay:1.75s}.g-2{animation-delay:1.9s}.g-3{animation-delay:2.1s}.g-4{animation-delay:2.3s}
+.g-resto{display:flex;align-items:center;gap:8px;margin:18px 0 6px}
+.g-resto .medalha-arte{width:42px;height:42px}
+.g-botoes{display:flex;flex-direction:column;gap:6px;width:100%;max-width:280px;margin-top:26px}
+.g-botoes button{min-height:48px}
+@keyframes g-escurece{from{opacity:0}}
+@keyframes g-aparece{from{opacity:0}}
+@keyframes g-gira{to{transform:rotate(360deg)}}
+@keyframes g-semente{0%{opacity:0;transform:scale(0) rotate(-90deg)}35%{opacity:1;transform:scale(1) rotate(0)}70%{opacity:1;transform:scale(.65) rotate(90deg)}88%{opacity:1;transform:scale(3.4) rotate(120deg)}100%{opacity:0;transform:scale(5) rotate(135deg)}}
+@keyframes g-anel{0%{opacity:0;transform:scale(.1)}20%{opacity:.9}100%{opacity:0;transform:scale(2.1)}}
+@keyframes g-poeira{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y))}}
+@keyframes g-medalha{from{opacity:0;transform:scale(.2) rotateY(-180deg)}60%{opacity:1}}
+@keyframes g-sobe{from{opacity:0;transform:translateY(14px)}}
+@media (prefers-reduced-motion:reduce){#gloria *,#gloria::backdrop{animation:none!important}.g-semente,.g-anel,.g-poeira{display:none}}
+.conquistas>section,.conquistas>nav,.conquistas>button{margin:0 0 14px}
+.conquistas>h1{margin-bottom:12px}
+.conquistas .j-colecao{padding:16px 12px;border-radius:24px;background:#070c1ed9;border:1px solid #e9d8a61f}
+.j-colecao .colecao-topo{margin:0 0 12px}
+.j-colecao .chips{margin:0 0 4px}
+#gloria{overflow-x:hidden}
+.g-palco{overflow:hidden}

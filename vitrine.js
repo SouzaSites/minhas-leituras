@@ -165,6 +165,12 @@ const secao = (titulo, sub, corpo, extra = '') => `<section class="secao">
   <div class="cabecalho"><div><h2>${titulo}</h2>${sub ? `<p class="fraco">${sub}</p>` : ''}</div>${extra}</div>${corpo}</section>`;
 const setas = (acao, alvo = '') => `<div class="setas"><button data-acao="${acao}" data-v="-1" data-alvo="${alvo}" aria-label="Anterior">‹</button><button data-acao="${acao}" data-v="1" data-alvo="${alvo}" aria-label="Próximo">›</button></div>`;
 
+function marcoNoInicio() {
+  const o = Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now());
+  if (!o.atual) return '';
+  return `<button class="j-inicio" data-aba="retro">🔥 <b>${o.atual} ${o.atual === 1 ? 'dia' : 'dias'}</b><span>${o.proximo ? `Próximo marco: ${o.proximo} dias` : 'Todos os marcos completos'}</span><i aria-hidden="true">›</i></button>`;
+}
+
 function telaEstante() {
   const hoje = segundosDoDia(Date.now()) / 60;
   const sem = semana();
@@ -179,6 +185,7 @@ function telaEstante() {
 
     <div class="hoje-faixa"><span>Hoje: <b>${Math.floor(hoje)} de ${dados.meta} min</b><span class="atalhos"><button data-est>Estatísticas</button><button data-cal>Calendário ›</button></span></span>
       <div class="barra"><i style="width:${Math.min(100, hoje / dados.meta * 100)}%"></i></div></div>
+    ${marcoNoInicio()}
     ${diarioNoInicio()}
 
     ${secao('Principais escolhas para você', 'Pelos gêneros que você gosta', '<div class="fila destaques" id="escolhas"><p class="fraco">Carregando…</p></div>', setas('rolar', 'escolhas'))}

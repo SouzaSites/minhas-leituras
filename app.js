@@ -15,6 +15,7 @@ function salvar() {
   agendarEnvio();
   try { localStorage.setItem(CHAVE, JSON.stringify(dados)); }
   catch { alert('Não foi possível salvar: o armazenamento está cheio.'); }
+  if (typeof vigiarJornada === 'function') vigiarJornada();
 }
 const limpar = h => new DOMParser().parseFromString(String(h || '').replace(/<(br|\/p)[^>]*>/gi, ' '), 'text/html').body.textContent.trim();
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
@@ -25,7 +26,7 @@ const duracao = s => s < 60 ? `${Math.round(s)} s` : s < 3600 ? `${Math.floor(s 
 const relogio = s => [s / 3600, s % 3600 / 60, s % 60].map(n => String(Math.floor(n)).padStart(2, '0')).join(':');
 const capa = (l, extra = '') => `<div class="capa ${extra}">${l.capa ? `<img src="${esc(l.capa)}" alt="" onerror="this.replaceWith('📖')">` : '📖'}</div>`;
 
-const sequencia = () => Tempo.sequencia(dados.sessoes, Date.now());
+const sequencia = () => Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now()).atual;
 
 async function buscar(q) {
   const meu = ++pedido;
@@ -105,6 +106,8 @@ async function enviar(arquivo) {
   a.href = URL.createObjectURL(arquivo); a.download = arquivo.name; a.click();
 }
 
+const METAS_EXTRAS = [['metaPaginas', 'Páginas por dia', 'págs', 20, 5], ['metaSemana', 'Minutos por semana', 'min', 140, 10], ['metaPaginasMes', 'Páginas por mês', 'págs', 300, 25]];
+
 function telaAjustes() {
   const p = dados.perfil;
   const tipo = TIPOS.find(t => t[0] === p.tipo)?.[1] || '';
@@ -142,7 +145,15 @@ function telaAjustes() {
 
     ${cartaoAjuste('Metas de leitura', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8', `
       ${meta('meta', 'Por dia', 'min', dados.meta, 5)}
-      ${meta('metaLivros', 'No ano', 'livros', dados.metaLivros || 12, 1)}`)}
+      ${meta('metaLivros', 'No ano', 'livros', dados.metaLivros || 12, 1)}
+      <p class="ajuda">Metas opcionais</p>
+      ${METAS_EXTRAS.map(([campo, nome, unidade, padrao, salto]) => `<label class="d-opcao"><input type="checkbox" data-muda="liga-${campo}" ${dados[campo] ? 'checked' : ''}> ${nome}</label>
+        ${dados[campo] ? meta(campo, nome, unidade, dados[campo], salto) : ''}`).join('')}`)}
+
+    ${cartaoAjuste('Ofensiva e celebrações', 'M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z', `
+      ${[['conquistas', 'Celebrar conquistas'], ['niveis', 'Celebrar novos níveis'], ['metas', 'Avisar quando bater uma meta']].map(([k, nome]) => `<label class="d-opcao"><input type="checkbox" data-muda="celebrar-${k}" ${prefCelebrar(k) ? 'checked' : ''}> ${nome}</label>`).join('')}
+      <label class="d-opcao"><input type="checkbox" data-muda="usarProtecao" ${dados.usarProtecao ? 'checked' : ''}> Proteção de ofensiva</label>
+      <p class="ajuda">Se ficar um dia sem ler, você pode proteger o dia anterior, até ${Jornada.PROTECOES_POR_MES} vezes por mês. Ele não conta como lido.</p>`)}
 
     ${cartaoAjuste('Diário Literário', ASPAS, `
       <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar a citação do dia</label>`)}
@@ -267,10 +278,17 @@ document.addEventListener('change', async e => {
       if (!Array.isArray(copia.livros) || !Array.isArray(copia.sessoes)) throw new Error();
       const arquivo = e.target;
       if (!confirm(`Substituir seus dados atuais (${dados.livros.length} livros) pelos do arquivo (${copia.livros.length} livros)? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
+      for (const k of ['conquistas', 'protecoes', 'nivelVisto', 'recordeFestejado', 'metasFestejadas', 'aCelebrar']) delete dados[k];
       Object.assign(dados, { diario: [], colecoes: [], fila: [] }, copia);
     } catch { return alert('Este arquivo não é uma cópia válida.'); }
   } else if (campo === 'meta') dados.meta = Math.max(1, +v || 20);
   else if (campo === 'metaLivros') dados.metaLivros = Math.max(1, +v || 12);
+  else if (campo.startsWith('liga-')) {
+    const m = METAS_EXTRAS.find(x => x[0] === campo.slice(5));
+    if (e.target.checked) dados[m[0]] = m[3]; else delete dados[m[0]];
+  } else if (campo.startsWith('celebrar-')) dados.celebrar = { ...dados.celebrar, [campo.slice(9)]: e.target.checked };
+  else if (campo === 'usarProtecao') dados.usarProtecao = e.target.checked;
+  else if (METAS_EXTRAS.some(x => x[0] === campo)) dados[campo] = Math.max(1, Math.round(+v) || dados[campo]);
   else if (campo === 'status') mudarStatus(l, v);
   else if (campo === 'anotacoes') l.anotacoes = v;
   else l[campo] = +v; // paginas, nota

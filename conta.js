@@ -70,6 +70,9 @@ async function sincronizar() {
       sessoes: juntar ? [...remoto.sessoes, ...soLocal(dados.sessoes, remoto.sessoes)] : remoto.sessoes,
       colecoes: juntar ? [...(remoto.colecoes || []), ...soLocal(dados.colecoes || [], remoto.colecoes || [])] : remoto.colecoes,
       diario: juntar ? [...(remoto.diario || []), ...soLocal(dados.diario || [], remoto.diario || [])] : remoto.diario,
+      // medalhas e dias protegidos dos dois lados valem
+      conquistas: juntar && (dados.conquistas || remoto.conquistas) ? { ...dados.conquistas, ...remoto.conquistas } : remoto.conquistas,
+      protecoes: juntar ? [...new Set([...(remoto.protecoes || []), ...(dados.protecoes || [])])] : remoto.protecoes,
     });
     if (juntar) await enviarDados();
     return;

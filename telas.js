@@ -10,6 +10,7 @@ const horas = s => (s / 3600).toFixed(1).replace('.', ',');
 
 function desenhar() {
   clearInterval(tique);
+  vigiarJornada();
   // citações antigas e cópias vindas de outro aparelho passam para o diário (sem marcar como alteração)
   if (Caderno.migrar(dados)) {
     const antes = localStorage.getItem(CHAVE);
@@ -100,7 +101,7 @@ function resumo(ano) {
   };
 }
 
-const NIVEIS = [[0, 'Iniciante'], [60, 'Curioso'], [300, 'Leitor'], [1000, 'Devorador de livros'], [3000, 'Mestre'], [6000, 'Lenda']];
+const NIVEIS = Jornada.NIVEIS; // as regras moram em jornada.js
 
 /* Ícones de linha usados nas Conquistas. */
 const DESENHOS = {
@@ -128,45 +129,6 @@ const tempo = seg => {
   return !h ? `${min} min` : min % 60 ? `${h} h ${min % 60} min` : `${h} h`;
 };
 
-const recorde = () => Tempo.recorde(dados.sessoes);
-
-const progressoNivel = () => {
-  const min = Math.floor(somaSeg(dados.sessoes) / 60);
-  const i = NIVEIS.findLastIndex(([m]) => min >= m);
-  const prox = NIVEIS[i + 1];
-  return { min, i, prox, parte: prox ? (min - NIVEIS[i][0]) / (prox[0] - NIVEIS[i][0]) * 100 : 100 };
-};
-
-function nivel() {
-  const { min, i, prox, parte } = progressoNivel();
-  return `<section class="cartao-ceu nivel-leitor">
-    <div class="aro">
-      <svg viewBox="0 0 120 120" aria-hidden="true">
-        <defs><linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".5" stop-color="#ffbe0b"/><stop offset="1" stop-color="#b7791f"/></linearGradient></defs>
-        <circle class="trilho" cx="60" cy="60" r="52"/>
-        <circle class="arco" cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="100" stroke-dashoffset="${100 - parte}" ${parte ? '' : 'visibility="hidden"'}/>
-      </svg>
-      <div><small>nível</small><b>${i + 1}</b></div>
-    </div>
-    <p class="rotulo">Seu nível de leitor</p>
-    <h2>${NIVEIS[i][1]}</h2>
-    <p class="falta">${prox ? `<strong>${tempo((prox[0] - min) * 60)}</strong> de leitura para virar <strong>${prox[1]}</strong>` : 'Você chegou ao nível mais alto.'}</p>
-    <ol class="trilha">${NIVEIS.map(([, nome], n) => `<li class="${n <= i ? 'feito' : ''}" title="${nome}"></li>`).join('')}</ol>
-  </section>`;
-}
-
-function estatisticas() {
-  const paginas = dados.sessoes.reduce((a, s) => a + s.paginas, 0);
-  const lidos = dados.livros.filter(Estante.jaLido).length;
-  const dias = sequencia();
-  return `<div class="metricas">${[
-    ['chama', dias, dias === 1 ? 'dia seguido' : 'dias seguidos'],
-    ['relogio', tempo(somaSeg(dados.sessoes)), 'de leitura no total'],
-    ['pagina', paginas.toLocaleString('pt-BR'), paginas === 1 ? 'página lida' : 'páginas lidas'],
-    ['livro', lidos, lidos === 1 ? 'livro terminado' : 'livros terminados'],
-  ].map(([i, valor, nome]) => `<div class="cartao-ceu">${icone(i)}<b>${valor}</b><span>${nome}</span></div>`).join('')}</div>`;
-}
-
 /* A retrospectiva do ano: os mesmos quatro indicadores, com ou sem leituras. */
 function retrospectiva(r, ano) {
   const vazio = !r.segundos;
@@ -190,49 +152,25 @@ function atalhoCalendario() {
     <small>Seus dias de leitura, no ano e no mês</small></span><i aria-hidden="true">›</i></button>`;
 }
 
-function conquistas() {
-  const ss = dados.sessoes;
-  const paginas = ss.reduce((a, s) => a + s.paginas, 0);
-  const lidos = dados.livros.filter(Estante.jaLido).length;
-  const horasTotais = Math.floor(somaSeg(ss) / 3600);
-  const maior = Math.floor(Math.max(0, ...ss.map(s => s.segundos)) / 60);
-  const noite = ss.filter(s => !s.semHora).filter(s => { const h = new Date(s.inicio).getHours(); return h >= 22 || h < 5; }).length;
-  const seguidos = recorde();
-  // [ícone, nome, descrição, critério, quanto você tem, quanto precisa]
-  const grupos = [
-    ['Constância', [['broto', 'Primeira leitura', 'Toda galáxia começa num ponto.', 'Registre uma sessão', ss.length, 1], ['chama', 'Pegando o ritmo', 'O hábito começou a acender.', 'Leia 3 dias seguidos', seguidos, 3], ['raio', 'Semana perfeita', 'Sete noites sem apagar.', 'Leia 7 dias seguidos', seguidos, 7], ['coroa', 'Imparável', 'Um mês inteiro em órbita.', 'Leia 30 dias seguidos', seguidos, 30]]],
-    ['Livros e páginas', [['livro', 'Primeiro livro', 'O primeiro mundo explorado.', 'Termine um livro', lidos, 1], ['pilha', 'Estante cheia', 'Sua própria constelação.', 'Termine 10 livros', lidos, 10], ['pagina', 'Mil páginas', 'Uma travessia e tanto.', 'Leia 1.000 páginas', paginas, 1000], ['monte', 'Montanha', 'Poucos chegam tão alto.', 'Leia 5.000 páginas', paginas, 5000]]],
-    ['Tempo e estilo', [['alvo', 'Maratona', 'Fôlego de viajante.', 'Uma sessão de 60 minutos', maior, 60], ['lua', 'Coruja', 'A noite é sua.', 'Leia 5 vezes depois das 22h', noite, 5], ['ampulheta', 'Dez horas', 'O tempo bem guardado.', 'Some 10 horas lidas', horasTotais, 10], ['gema', 'Cinquenta horas', 'Uma joia rara.', 'Some 50 horas lidas', horasTotais, 50]]],
-  ];
-  const todas = grupos.flatMap(g => g[1]);
-  const ganhas = todas.filter(m => m[4] >= m[5]).length;
-  const medalha = ([i, nome, desc, como, tem, meta]) => {
-    const estado = tem >= meta ? 'ganha' : tem > 0 ? 'andando' : 'trancada';
-    return `<article class="cartao-ceu medalha ${estado}">
-      <div class="selo">${icone(i)}${estado === 'trancada' ? `<em>${icone('cadeado')}</em>` : ''}</div>
-      <b>${nome}</b><p>${desc}</p><small class="criterio">${como}</small>
-      ${estado === 'ganha' ? '<span class="status">✓ Conquistada</span>'
-        : estado === 'andando' ? `<div class="barra"><i style="width:${tem / meta * 100}%"></i></div><span class="status">${tem.toLocaleString('pt-BR')} de ${meta.toLocaleString('pt-BR')}</span>`
-        : '<span class="status">Bloqueada</span>'}
-    </article>`;
-  };
-  return `<div class="colecao-topo"><h2>Sua coleção</h2><span>${ganhas} de ${todas.length}</span></div>
-    ${grupos.map(([grupo, itens]) => `<h3 class="grupo">${grupo}</h3><div class="medalhas">${itens.map(medalha).join('')}</div>`).join('')}`;
-}
-
 let aneisAntes = 0; // o anel parte de onde estava da última vez
 function telaRetro() {
   const r = resumo(anoRetro), revelada = retroRevelada(anoRetro);
   const anos = [...new Set([new Date().getFullYear(), ...dados.sessoes.map(s => new Date(s.inicio).getFullYear())])].sort((a, b) => b - a);
+  // em dezembro, a retrospectiva pronta vem primeiro; no resto do tempo ela espera lá embaixo
+  const bloco = !retroAberta(anoRetro) ? retroFechada(anoRetro) : !r.segundos ? retrospectiva(r, anoRetro) : !revelada ? retroPronta(anoRetro) : retrospectiva(r, anoRetro);
+  const noAlto = retroAberta(anoRetro) && !!r.segundos && !revelada;
   tela.innerHTML = `<div class="conquistas">
     <h1>Conquistas</h1>
+    <p class="j-sub">Sua jornada de leitura</p>
+    ${noAlto ? bloco : ''}
+    ${cartaoNivel()}
+    ${cartaoOfensiva()}
+    ${cartaoMetas()}
+    <nav class="j-atalhos" aria-label="Mais sobre suas leituras"><button data-cal>${icone('calendario')}<span>Calendário</span></button>
+      <button data-est>${iconeGrafico()}<span>Estatísticas</span></button><button data-l="historico">${icone('relogio')}<span>Histórico</span></button></nav>
+    ${colecaoMedalhas()}
     ${anos.length > 1 ? `<div class="chips">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
-    ${!retroAberta(anoRetro) ? retroFechada(anoRetro) : !r.segundos ? retrospectiva(r, anoRetro) : !revelada ? retroPronta(anoRetro) : retrospectiva(r, anoRetro)}
-    ${atalhoCalendario()}
-    <button class="cartao-ceu cal-atalho" data-est>${iconeGrafico()}<span><b>Estatísticas de leitura</b><small>Tempo, páginas, metas e evolução</small></span><i aria-hidden="true">›</i></button>
-    ${nivel()}
-    ${estatisticas()}
-    <button class="botao sec" data-l="historico">Histórico de sessões</button>
+    ${noAlto ? '' : bloco}
     ${r.segundos && revelada ? `
     <button class="botao sec" data-r="abrir">✦ Rever as revelações</button>
     <section class="painel"><div class="linha"><b>Horas por mês</b><span class="fraco">${tempo(r.maior)} na maior sessão</span></div>
@@ -241,10 +179,9 @@ function telaRetro() {
     <p class="centro">${r.lidos.length} ${r.lidos.length === 1 ? 'terminado' : 'terminados'} em ${anoRetro} · autor do ano: <b>${esc(r.autor)}</b></p>
     <button class="botao" data-acao="imagem">Gerar imagem para compartilhar</button>
     <div id="imagem"></div>` : ''}
-    ${conquistas()}
   </div>`;
 
-  const { parte } = progressoNivel(), arco = tela.querySelector('.arco');
+  const { parte } = Jornada.nivel(minutosLidos()), arco = tela.querySelector('.arco');
   if (parte !== aneisAntes && !matchMedia('(prefers-reduced-motion: reduce)').matches)
     arco.animate([{ strokeDashoffset: 100 - aneisAntes }, { strokeDashoffset: 100 - parte }], { duration: 900, easing: 'cubic-bezier(.2,.8,.2,1)' });
   aneisAntes = parte;

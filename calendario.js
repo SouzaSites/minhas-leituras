@@ -48,12 +48,13 @@ function rotuloDia(data, d) {
     if (Atividade.metaBatida(d, dados.meta)) partes.push('meta atingida');
   }
   if (data === dia(Date.now())) partes.push('hoje');
+  if (dados.protecoes?.includes(data)) partes.push('dia protegido');
   return partes.join(', ');
 }
 
 function classesDia(data, d, emSequencia) {
   return ['dia', 'f' + Atividade.nivel(d, cal.metrica), d && 'lido', Atividade.metaBatida(d, dados.meta) && 'meta',
-    data === dia(Date.now()) && 'agora', data === cal.dia && 'escolhido', cal.sequencias && emSequencia.has(data) && 'seq'].filter(Boolean).join(' ');
+    data === dia(Date.now()) && 'agora', data === cal.dia && 'escolhido', dados.protecoes?.includes(data) && 'protegido', cal.sequencias && emSequencia.has(data) && 'seq'].filter(Boolean).join(' ');
 }
 
 /* ---------- mapa do ano ---------- */
@@ -154,9 +155,9 @@ function detalheDia(mapa) {
 /* ---------- situação de agora: meta de hoje e ofensiva ---------- */
 function agoraMesmo(geral) {
   if (!dados.sessoes.length) return `<div class="cal-agora vazio"><p>Seu calendário está esperando pela primeira leitura.</p><button data-l="preparar">Iniciar leitura</button></div>`;
-  const agora = Date.now(), atual = Tempo.sequencia(dados.sessoes, agora);
+  const agora = Date.now(), o = Jornada.ofensiva(dados.sessoes, dados.protecoes, agora), atual = o.atual;
   const seg = geral.get(dia(agora))?.segundos || 0, p = Math.min(100, Math.round(seg / (dados.meta * 60) * 100));
-  const marco = Atividade.proximoMarco(atual);
+  const marco = o.proximo;
   return `<div class="cal-agora">${icone('chama')}
     <div><b>${atual ? `${plural(atual, 'dia seguido', 'dias seguidos')}` : 'Uma leitura hoje começa uma ofensiva'}</b>
       <small>Hoje: ${Math.floor(seg / 60)} de ${dados.meta} min${p >= 100 ? ' · meta atingida' : marco && atual ? ` · faltam ${marco - atual} para ${marco} dias` : ''}</small>
