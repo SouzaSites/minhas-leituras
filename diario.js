@@ -169,7 +169,7 @@ function folhaEscrever(tipo, rid, livroId) {
     reflexao: ['Nova reflexão', 'Seu pensamento', 'Escreva livremente…', 'Salvar reflexão'] }[tipo];
   abrirFolha(`<form id="escrita" class="d-form ${tipo}" novalidate>
     <h2>${r ? 'Editar ' + Caderno.TIPOS_REGISTRO[tipo].toLowerCase() : titulos[0]}</h2>
-    <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+    <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}<option value="+">+ Adicionar outro livro</option></select></label>
     ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
     ${tipo === 'citacao' ? '' : campo('titulo', 'Título (opcional)', 'maxlength="120"')}
     <label>${titulos[1]}<textarea id="w-texto" name="texto" rows="5" placeholder="${titulos[2]}">${esc(v.texto)}</textarea></label>
@@ -182,6 +182,18 @@ function folhaEscrever(tipo, rid, livroId) {
     <div class="d-salvar"><button class="dourado">${titulos[3]}</button>
       <button type="button" class="cancelar" data-acao="fechar">Fechar (o texto fica guardado)</button></div>
   </form>`);
+}
+
+/* Sai para a busca; o que foi escrito fica de rascunho e volta quando a anotação for reaberta. */
+function procurarOutroLivro(lista) {
+  // num registro novo o rascunho fica sem livro, para valer no que for adicionado
+  lista.value = escrevendo.id ? [...lista.options].find(o => o.defaultSelected)?.value || '' : '';
+  guardarRascunho();
+  escrevendo = null;
+  folha.close();
+  vista = null; livroAberto = null; aba = 'buscar';
+  desenhar(); scrollTo(0, 0);
+  avisarSalvo('Adicione o livro; seu texto ficou guardado');
 }
 
 const camposDaEscrita = () => Object.fromEntries(new FormData(document.getElementById('escrita')));
@@ -361,7 +373,7 @@ document.addEventListener('input', e => {
 
 document.addEventListener('change', e => {
   const t = e.target, campo = { 'd-livro': 'livro', 'd-tag': 'tag', 'd-ordem': 'ordem' }[t.id];
-  if (t.closest?.('#escrita')) return guardarRascunho();
+  if (t.closest?.('#escrita')) return t.name === 'livro' && t.value === '+' ? procurarOutroLivro(t) : guardarRascunho();
   if (t.id === 'd-citacao-dia') { dados.semCitacaoDia = !t.checked; salvar(); return avisarSalvo(); }
   if (!campo) return;
   di[campo] = t.value; di.limite = POR_VEZ;
