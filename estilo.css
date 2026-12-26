@@ -82,10 +82,6 @@ header p::first-letter{text-transform:uppercase}
 .titulo{margin:0;font-size:25px}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);background:var(--cartao);border-radius:18px;padding:14px 4px;margin:16px 0 8px;text-align:center;font-size:12px;color:var(--fraco)}
 .trio b{display:block;font-size:19px;color:var(--texto)}
-blockquote{background:var(--cartao);border-left:3px solid var(--destaque);border-radius:0 14px 14px 0;padding:14px;margin-bottom:10px;font-size:17px}
-blockquote div{margin-top:8px;font-family:-apple-system,system-ui,sans-serif}
-#frase .botao{margin:0;width:auto;padding:12px 20px;flex:none}
-#frase input{margin:0}
 .sinopse{color:#cfc9dc;font-size:15px}
 .foco-tela{text-align:center}
 .foco-tela h2{margin:6px 0 20px}
@@ -539,3 +535,54 @@ dialog label.botao{display:block;text-align:center;cursor:pointer}
 .ganha .selo .traco{stroke:#2a1c02}
 .ganha .status{color:#ffd66b}
 @media (min-width:760px){.medalhas,.metricas{grid-template-columns:repeat(4,minmax(0,1fr))}.indicadores{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- página do livro: diário de citações e meu exemplar ---------- */
+.caderno{margin-top:22px;padding:18px;border-radius:20px;border:1px solid #e9d8a62e;background:linear-gradient(180deg,#111c33f7,#0a1222f7);box-shadow:0 12px 30px #0008}
+.caderno h2{display:flex;align-items:center;gap:10px;margin:0 0 14px;font:700 21px Fraunces,Georgia,serif;color:#f7f1e6;letter-spacing:0}
+.caderno h2 svg{width:22px;height:22px;flex:none;fill:none;stroke:#e9c873;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.caderno h2 small{margin-left:auto;font:700 13px system-ui,sans-serif;color:#e9c873}
+.caderno button{transition:transform .15s,background-color .2s,border-color .2s}
+.caderno button:active{transform:scale(.96)}
+.caderno button:focus-visible{outline:2px solid #e9d8a6;outline-offset:2px}
+.caderno textarea,.caderno input{width:100%;margin:0;font-size:16px;color:#f7f1e6;background:#070e1c;border:1px solid #ffffff1f;border-radius:12px;scroll-margin:120px 0 160px}
+.caderno textarea:focus,.caderno input:focus{outline:0;border-color:#e9c873;box-shadow:0 0 0 3px #e9c87333}
+.caderno textarea{padding:12px 14px;font-family:Fraunces,Georgia,serif;font-size:17px;line-height:1.6;resize:vertical}
+.caderno textarea::placeholder{font-style:italic;color:#8f9ab3}
+.caderno .erro{margin:8px 0 0;font-size:13px;color:#ff9a9d}
+#c-texto{border-left:3px solid #e9c873}
+#citacao .modo{margin:0 0 8px;font-size:12.5px;font-weight:700;color:#e9c873}
+#citacao .rodape{display:flex;align-items:flex-end;gap:10px;margin-top:10px}
+#citacao .rodape label{width:84px;flex:none;margin:0;font-size:12px;color:#aeb8cc}
+#citacao .rodape input{min-height:48px;margin-top:4px;text-align:center}
+#citacao .dourado{flex:1;margin:0}
+#citacao .cancelar{width:100%;min-height:44px;margin-top:6px;font-size:13px;color:#aeb8cc;text-decoration:underline}
+.citacao{position:relative;margin-top:14px;padding:16px 16px 6px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff14;border-left:3px solid #e9c873;animation:chega .35s ease-out both}
+.citacao::before{content:'“';position:absolute;top:-6px;right:14px;font:700 64px/1 Fraunces,Georgia,serif;color:#e9c87333;pointer-events:none}
+.citacao blockquote{margin:0;padding:0;background:none;border:0;font-size:17px;font-style:italic;line-height:1.6;color:#f1ecdf;white-space:pre-line;overflow-wrap:anywhere}
+.citacao blockquote.recolhida{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.citacao .ler-tudo{min-height:44px;font-size:13px;font-weight:700;color:#e9d8a6}
+.citacao footer{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;margin-top:6px;border-top:1px solid #ffffff12}
+.citacao footer span{margin-right:auto;font-size:12.5px;color:#aeb8cc}
+.citacao footer button{display:flex;align-items:center;gap:5px;min-height:44px;min-width:44px;padding:0 7px;font-size:12.5px;color:#c6cede}
+.citacao footer svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.citacao footer .excluir{color:#ff9a9d}
+.convite-diario{margin:16px 6px 2px;text-align:center;font:italic 14.5px/1.6 Fraunces,Georgia,serif;color:#aeb8cc}
+.caderno .campo{display:block;margin:18px 0 8px;font-size:13px;font-weight:700;color:#c6cede}
+.caderno h2+.campo{margin-top:0}
+.situacoes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.situacoes button{min-height:46px;border-radius:12px;font-size:14px;color:#c6cede;background:#070e1c;border:1px solid #ffffff1f}
+.situacoes button[aria-checked=true]{font-weight:800;color:#ffe29a;border-color:#e9c873;background:#3a2d0c}
+.situacoes button[aria-checked=true]::before{content:'✓ '}
+#e-paginas{min-height:48px;padding:0 14px}
+.nota-estrelas{display:flex;align-items:center;flex-wrap:wrap}
+.nota-estrelas button{width:46px;height:46px;display:flex;align-items:center;justify-content:center}
+.nota-estrelas svg{width:30px;height:30px;fill:none;stroke:#7d89a6;stroke-width:1.5;stroke-linejoin:round}
+.nota-estrelas .on svg{fill:#ffbe0b;stroke:#ffd66b;filter:drop-shadow(0 0 6px #ffbe0b77)}
+.nota-estrelas .tirar{width:auto;margin-left:auto;font-size:12.5px;color:#aeb8cc;text-decoration:underline}
+.caderno textarea.pautado{line-height:28px;background:repeating-linear-gradient(#070e1c 0 27px,#ffffff12 27px 28px) 0 12px/100% 28px local,#070e1c}
+.estado-salvo{margin:8px 2px 0;font-size:12px;color:#8fd9b0;text-align:right}
+body.digitando #abas,body.digitando nav{display:none}
+@media (prefers-reduced-motion:reduce){.caderno *{animation:none!important;transition:none!important}}
+/* escrita em peso normal e, nos cartões, a página numa linha própria para os botões caberem juntos */
+.caderno textarea,.citacao blockquote{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+.citacao footer span{flex-basis:100%;padding-top:8px}

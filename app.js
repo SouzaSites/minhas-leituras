@@ -170,7 +170,7 @@ function telaAjustes() {
 
 /* Aviso curtinho de que a mudança foi guardada. */
 let avisoSalvo;
-function avisarSalvo() {
+function avisarSalvo(texto = '✓ Salvo') {
   let el = document.getElementById('salvo');
   if (!el) {
     el = document.createElement('div');
@@ -178,7 +178,7 @@ function avisarSalvo() {
     el.setAttribute('role', 'status');
     document.body.append(el);
   }
-  el.textContent = '✓ Salvo';
+  el.textContent = texto;
   el.classList.add('on');
   clearTimeout(avisoSalvo);
   avisoSalvo = setTimeout(() => el.classList.remove('on'), 1600);
@@ -264,7 +264,6 @@ const acoes = {
   desejos: () => { aba = 'minha'; filtroColecao = 'quero'; scrollTo(0, 0); },
   ano: v => { anoRetro = +v; },
   comecar: v => { livroAberto = v; acoes.iniciar(); scrollTo(0, 0); },
-  apagarFrase: v => { if (confirm('Apagar esta frase?')) livro(livroAberto).frases.splice(+v, 1); },
   iniciar: () => {
     const agora = Date.now();
     dados.cronometro = { livro: livroAberto, inicio: agora, desde: agora, acumulado: 0 };
@@ -359,15 +358,7 @@ document.addEventListener('change', async e => {
   else l[campo] = +v; // paginas, nota
   salvar();
   if (campo !== 'anotacoes') desenhar();
-  if (campo === 'meta' || campo === 'metaLivros' || campo === 'importar') avisarSalvo();
-});
-
-document.addEventListener('submit', e => {
-  if (e.target.id !== 'frase') return;
-  const d = new FormData(e.target), texto = d.get('texto').trim();
-  if (!texto) return;
-  (livro(livroAberto).frases ||= []).push({ texto, pagina: d.get('pagina') });
-  salvar(); desenhar();
+  if (['meta', 'metaLivros', 'importar', 'paginas'].includes(campo)) avisarSalvo();
 });
 
 navigator.storage?.persist?.();

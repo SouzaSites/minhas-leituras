@@ -8,6 +8,7 @@ const horas = s => (s / 3600).toFixed(1).replace('.', ',');
 
 function desenhar() {
   clearInterval(tique);
+  document.body.classList.remove('digitando');
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('ativo', b.dataset.aba === aba));
   if (precisaEntrar() || carregando) {
     document.body.classList.remove('inicio');
@@ -81,20 +82,13 @@ function telaLivro(l) {
       : '<button class="botao" data-acao="iniciar">▶ Iniciar cronômetro</button>'}
     <button class="botao sec" data-acao="registrar">+ Registrar leitura manualmente</button>
 
-    <h2>Frases marcantes</h2>
-    ${(l.frases || []).map((f, i) => `<blockquote>“${esc(f.texto)}”<div class="linha fraco"><span>${f.pagina ? 'página ' + esc(f.pagina) : ''}</span><button data-acao="apagarFrase" data-v="${i}">apagar</button></div></blockquote>`).join('')}
-    <form id="frase"><textarea name="texto" rows="2" placeholder="Copie aqui um trecho que você gostou" required></textarea>
-      <div class="linha"><input type="number" name="pagina" inputmode="numeric" min="0" placeholder="Página"><button class="botao sec">Guardar</button></div></form>
-
-    <h2>Sobre o seu exemplar</h2>
-    <label>Situação<select data-muda="status">${Object.entries(STATUS).map(([k, v]) => `<option value="${k}" ${k === l.status ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
-    <label>Total de páginas<input type="number" inputmode="numeric" min="0" data-muda="paginas" value="${l.paginas || ''}"></label>
-    <label>Sua nota<select data-muda="nota"><option value="0">Sem nota</option>${[1, 2, 3, 4, 5].map(n => `<option value="${n}" ${l.nota === n ? 'selected' : ''}>${'★'.repeat(n)}</option>`).join('')}</select></label>
-    <label>Anotações<textarea rows="3" data-muda="anotacoes">${esc(l.anotacoes)}</textarea></label>
+    ${diario(l)}
+    ${exemplar(l)}
     ${l.descricao ? `<h2>Sinopse</h2><p class="sinopse">${esc(limpar(l.descricao))}</p>` : ''}
     <h2>Histórico</h2>
     ${sessoes.map(s => `<div class="sessao"><span>${new Date(s.inicio).toLocaleDateString('pt-BR')} · ${duracao(s.segundos)} · ${s.paginas} pág.</span><button data-acao="apagarSessao" data-v="${s.id}">🗑</button></div>`).join('') || '<p class="fraco">Nenhuma leitura registrada ainda.</p>'}
     <button class="botao perigo" data-acao="remover">Remover livro</button>`;
+  ajustarDiario();
 }
 
 /* Modo foco: só o cronômetro enquanto você lê o livro físico. */
