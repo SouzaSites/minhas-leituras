@@ -305,7 +305,7 @@ function folhaRegistro(livroId, sessaoId, data) {
       <label>Livro<select id="r-livro" ${s ? 'disabled' : ''}>${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select></label>
       <div class="l-dupla">
         <label>Data<input type="date" id="r-data" max="${dia(Date.now())}" value="${s ? dia(s.inicio) : data || dia(Date.now())}"></label>
-        <label>Começou às<input type="time" id="r-hora" value="${hora}"></label>
+        <label>Hora (opcional)<input type="time" id="r-hora" value="${hora}"></label>
       </div>
       <div class="l-dupla">
         <label>Horas<input id="r-h" inputmode="numeric" pattern="[0-9]*" maxlength="2" value="${min ? Math.floor(min / 60) : ''}" placeholder="0"></label>

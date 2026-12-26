@@ -867,3 +867,11 @@ body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 @media (prefers-reduced-motion:reduce){.revela-meio{animation:none}}
 .calendario .cal-topo{justify-content:flex-start;text-align:left}
 @media (max-width:340px){.calendario .cartao-ceu{padding:14px 8px}.cal-abas button{min-width:56px}}
+
+/* O iPhone dá largura e desenho próprios aos campos de data e hora, e um invadia o outro. */
+#folha .l-dupla{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#folha .l-dupla>label{min-width:0}
+#folha input[type=date],#folha input[type=time]{-webkit-appearance:none;appearance:none;display:block;min-width:0;max-width:100%;height:48px;padding-inline:12px;text-align:left}
+#folha input::-webkit-date-and-time-value{text-align:left;margin:0;min-height:1.4em}
+/* a data por extenso precisa de mais espaço que a hora */
+#folha .l-dupla:has(#r-data){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
