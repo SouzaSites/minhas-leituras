@@ -120,35 +120,86 @@ async function enviar(arquivo) {
 function telaAjustes() {
   const p = dados.perfil;
   const tipo = TIPOS.find(t => t[0] === p.tipo)?.[1] || '';
-  const generos = CATEGORIAS.filter(c => p.generos.includes(c[0]));
-  // ícone num quadradinho colorido, para achar cada linha de olho
-  const ic = (cor, d) => `<svg class="ic" style="background:${cor}" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
-  tela.innerHTML = `<h1 class="titulo-pagina">Ajustes</h1>
-    <div class="ficha">
-      <header>
-        <label class="trocar-foto" aria-label="Trocar foto de perfil">${avatar()}<input type="file" id="foto-perfil" accept="image/*" hidden></label>
-        <div><h3>${esc(p.nome)}</h3><p>${esc(tipo)}</p>
-          <div class="acoes"><label for="foto-perfil">Trocar foto</label>${p.foto ? '<button id="remover-foto">Remover</button>' : ''}</div></div>
-      </header>
+  const minutos = somaSeg(dados.sessoes) / 60;
+  const n = NIVEIS.findLastIndex(([m]) => minutos >= m);
+  // a entrada em cascata só acontece ao chegar na aba, não a cada ajuste
+  const chegando = !tela.querySelector('.ajustes');
+  const icone = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+  const cartaoAjuste = (titulo, d, corpo) => `<section class="bloco"><h2>${icone(d)}${titulo}</h2>${corpo}</section>`;
+  const meta = (campo, nome, unidade, valor, salto) => `<div class="meta-linha">
+      <label for="m-${campo}">${nome}</label>
+      <div class="contador">
+        <button data-passo="${-salto}" data-campo="${campo}" aria-label="Diminuir ${nome.toLowerCase()}">−</button>
+        <span><input id="m-${campo}" type="number" inputmode="numeric" min="1" data-muda="${campo}" value="${valor}"><small>${unidade}</small></span>
+        <button data-passo="${salto}" data-campo="${campo}" aria-label="Aumentar ${nome.toLowerCase()}">+</button>
+      </div></div>`;
+  const acao = (nome, texto, d) => `${icone(d)}<span><b>${nome}</b><small>${texto}</small></span><i>›</i>`;
 
-      <h4>Sua praia</h4>
-      <div class="gostos">${generos.map(c => `<span style="--cor:${c[2]}">${esc(c[1])}</span>`).join('')}</div>
-      <button class="item" data-q="refazer">${ic('#8b5cf6', 'M4 12a8 8 0 1 1 2.5 5.8M4 19v-5h5')}Mudei de gosto<i>›</i></button>
+  tela.innerHTML = `<div class="ajustes ${chegando ? 'chegando' : ''}">
+    <h1 class="titulo-pagina">Ajustes</h1>
 
-      <h4>Suas metas</h4>
-      <label class="item">${ic('#f59e0b', 'M12 7v5l3 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18')}Minutos por dia<input type="number" inputmode="numeric" min="1" data-muda="meta" value="${dados.meta}"></label>
-      <label class="item">${ic('#10b981', 'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11')}Livros no ano<input type="number" inputmode="numeric" min="1" data-muda="metaLivros" value="${dados.metaLivros || 12}"></label>
+    <section class="bloco perfil-cartao">
+      <label class="trocar-foto" aria-label="Trocar foto de perfil">${avatar()}<i>${icone('M4 8h3l2-3h6l2 3h3v11H4zM12 16a3.200 3.200 0 1 0 0-6.400 3.200 3.200 0 0 0 0 6.400')}</i>
+        <input type="file" id="foto-perfil" accept="image/*" hidden></label>
+      <div><h3>${esc(p.nome)}</h3>
+        <p class="nivel-selo">Nível ${n + 1} · ${NIVEIS[n][1]}</p>
+        <p class="tipo">${esc(tipo)}</p>
+        ${p.foto ? '<button id="remover-foto">Remover foto</button>' : ''}</div>
+    </section>
 
-      <h4>Seus dados</h4>
-      <p class="nota">${usuario ? 'Fica tudo salvo na sua conta. O arquivo é só por garantia.' : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
-      <button class="item" data-acao="exportar">${ic('#3b82f6', 'M12 4v11m-4-4 4 4 4-4M5 20h14')}Baixar uma cópia<i>›</i></button>
-      <label class="item">${ic('#06b6d4', 'M12 16V5m-4 4 4-4 4 4M5 20h14')}Trazer de volta<i>›</i><input type="file" accept=".json,application/json" data-muda="importar" hidden></label>
+    ${cartaoAjuste('Preferências de leitura', 'M12 20s-8-4.500-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 9c0 6.500-8 11-8 11z', `
+      <p class="ajuda">Toque num gênero para escolher ou tirar.</p>
+      <div class="gostos">${CATEGORIAS.map(([g, nome, cor]) => `<button style="--cor:${cor}" data-gosto="${g}" aria-pressed="${p.generos.includes(g)}">${esc(nome)}</button>`).join('')}</div>
+      <button class="secundario" data-q="refazer">Editar preferências</button>`)}
 
-      ${usuario ? `<h4>Conta</h4>
-      <p class="nota email">${esc(usuario.email)}</p>
-      <button class="item sair" id="sair">${ic('#ef4444', 'M10 5H5v14h5M15 8l4 4-4 4M19 12H9')}Sair da conta</button>` : ''}
-    </div>`;
+    ${cartaoAjuste('Metas de leitura', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8', `
+      ${meta('meta', 'Por dia', 'min', dados.meta, 5)}
+      ${meta('metaLivros', 'No ano', 'livros', dados.metaLivros || 12, 1)}`)}
+
+    ${cartaoAjuste('Seus dados', 'M5 6c0-4 14-4 14 0s-14 4-14 0v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0', `
+      <p class="ajuda">${usuario ? 'Tudo fica salvo na sua conta. O arquivo é uma garantia a mais.' : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
+      <button class="acao" data-acao="exportar">${acao('Exportar dados', 'Salva um arquivo com livros e leituras', 'M12 4v11m-4-4 4 4 4-4M5 20h14')}</button>
+      <label class="acao" tabindex="0">${acao('Importar dados', 'Traz de volta um arquivo exportado', 'M12 16V5m-4 4 4-4 4 4M5 20h14')}<input type="file" accept=".json,application/json" data-muda="importar" hidden></label>`)}
+
+    ${usuario ? cartaoAjuste('Conta', 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c0-7 16-7 16 0', `
+      <p class="email">${esc(usuario.email)}</p>
+      <button class="sair" id="sair">Sair da conta</button>`) : ''}
+  </div>`;
 }
+
+/* Aviso curtinho de que a mudança foi guardada. */
+let avisoSalvo;
+function avisarSalvo() {
+  let el = document.getElementById('salvo');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'salvo';
+    el.setAttribute('role', 'status');
+    document.body.append(el);
+  }
+  el.textContent = '✓ Salvo';
+  el.classList.add('on');
+  clearTimeout(avisoSalvo);
+  avisoSalvo = setTimeout(() => el.classList.remove('on'), 1600);
+}
+
+document.addEventListener('click', e => {
+  const gosto = e.target.closest('[data-gosto]'), passo = e.target.closest('[data-passo]');
+  if (gosto) {
+    const g = +gosto.dataset.gosto, atuais = dados.perfil.generos;
+    if (atuais.includes(g) && atuais.length === 1) return alert('Deixe pelo menos um gênero escolhido.');
+    dados.perfil.generos = atuais.includes(g) ? atuais.filter(x => x !== g) : [...atuais, g];
+    delete vitrine.escolhas; // as sugestões dependem dos gêneros
+  } else if (passo) {
+    const { campo } = passo.dataset;
+    dados[campo] = Math.max(1, (dados[campo] || 12) + +passo.dataset.passo);
+  } else return;
+  salvar(); desenhar(); avisarSalvo();
+});
+
+document.addEventListener('keydown', e => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('label.acao')) { e.preventDefault(); e.target.click(); }
+});
 
 /* ---------- janelas ---------- */
 function abrirFolha(html) {
@@ -296,7 +347,8 @@ document.addEventListener('change', async e => {
     try {
       const copia = JSON.parse(await e.target.files[0].text());
       if (!Array.isArray(copia.livros) || !Array.isArray(copia.sessoes)) throw new Error();
-      if (!confirm('Substituir os dados atuais pelos da cópia?')) return;
+      const arquivo = e.target;
+      if (!confirm(`Substituir seus dados atuais (${dados.livros.length} livros) pelos do arquivo (${copia.livros.length} livros)? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
       Object.assign(dados, copia);
     } catch { return alert('Este arquivo não é uma cópia válida.'); }
   } else if (campo === 'meta') dados.meta = Math.max(1, +v || 20);
@@ -306,6 +358,7 @@ document.addEventListener('change', async e => {
   else l[campo] = +v; // paginas, nota
   salvar();
   if (campo !== 'anotacoes') desenhar();
+  if (campo === 'meta' || campo === 'metaLivros' || campo === 'importar') avisarSalvo();
 });
 
 document.addEventListener('submit', e => {

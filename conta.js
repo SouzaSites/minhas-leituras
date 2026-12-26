@@ -123,7 +123,7 @@ document.addEventListener('submit', async e => {
 
 document.addEventListener('click', e => {
   if (e.target.id === 'trocar-modo') { modoLogin = modoLogin === 'criar' ? 'entrar' : 'criar'; recado = ''; desenhar(); }
-  if (e.target.id === 'sair') sair();
+  if (e.target.id === 'sair' && confirm('Sair da sua conta neste aparelho?')) sair();
 });
 
 window.addEventListener('online', enviarDados);
