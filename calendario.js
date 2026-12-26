@@ -5,6 +5,13 @@ const cal = { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: nu
 const MESES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split(' ');
 const SEMANA = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
 const METRICAS = { tempo: 'Tempo', paginas: 'Páginas', sessoes: 'Sessões' };
+const ICONES = {
+  calendario: 'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',
+  ajustes: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
+  antes: 'M14.500 6l-6 6 6 6', depois: 'M9.500 6l6 6-6 6', fechar: 'M7 7l10 10M17 7L7 17',
+};
+const desenho = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONES[n]}"/></svg>`;
+const ESTRELINHA = '<svg class="estrela" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0l1.500 4.500L12 6 7.500 7.500 6 12 4.500 7.500 0 6l4.500-1.500z"/></svg>';
 
 const maiuscula = t => t.charAt(0).toUpperCase() + t.slice(1);
 const plural = (n, um, muitos) => `${n.toLocaleString('pt-BR')} ${n === 1 ? um : muitos}`;
@@ -27,7 +34,7 @@ const anosComDados = () => [...new Set([new Date().getFullYear(), ...[...mapaDe(
 
 function abrirCalendario() {
   const hoje = new Date();
-  Object.assign(cal, { ano: hoje.getFullYear(), mes: hoje.getMonth(), dia: null, visao: 'mes', rolagem: null, entrou: false });
+  Object.assign(cal, { ano: hoje.getFullYear(), mes: hoje.getMonth(), dia: dia(hoje), visao: 'mes', rolagem: null, entrou: false, giro: '' });
   vista = 'calendario'; livroAberto = null;
   desenhar(); scrollTo(0, 0);
 }
@@ -77,27 +84,43 @@ function mapaMensal(mapa, emSequencia) {
   const anos = anosComDados(), hoje = new Date();
   const primeiro = cal.ano === anos[0] && cal.mes === 0, ultimo = cal.ano === anos.at(-1) && (cal.mes === 11 || (cal.ano === hoje.getFullYear() && cal.mes >= hoje.getMonth()));
   const noMes = cal.ano === hoje.getFullYear() && cal.mes === hoje.getMonth();
-  return `<div class="mes-topo">
-      <button data-c="mes" data-v="-1" aria-label="Mês anterior" ${primeiro ? 'disabled' : ''}>‹</button>
-      <h3 aria-live="polite">${maiuscula(MESES[cal.mes])} ${cal.ano}</h3>
-      <button data-c="mes" data-v="1" aria-label="Próximo mês" ${ultimo ? 'disabled' : ''}>›</button>
-    </div>
-    ${noMes ? '' : '<button class="l-link mes-atual" data-c="hoje">Voltar para o mês atual</button>'}
-    <div class="mes-semana" aria-hidden="true">${['D', 'S', 'T', 'Q', 'Q', 'S', 'S'].map(x => `<span>${x}</span>`).join('')}</div>
-    <div class="mes-dias">${'<i></i>'.repeat(vazios)}${dias.map(data => {
+  return `${navegador('mes', `${maiuscula(MESES[cal.mes])} ${cal.ano}`, primeiro, ultimo, ['Mês anterior', 'Próximo mês'])}
+    ${noMes ? '' : '<div class="volta-hoje"><button data-c="hoje">Hoje</button></div>'}
+    <div class="mes-semana" aria-hidden="true">${['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'].map(x => `<span>${x}</span>`).join('')}</div>
+    <div class="mes-dias ${cal.giro}">${'<i></i>'.repeat(vazios)}${dias.map(data => {
       const d = mapa.get(data);
-      const marca = !d ? '' : cal.metrica === 'paginas' ? `${d.paginas}p` : cal.metrica === 'sessoes' ? `${d.sessoes.length}×`
-        : d.segundos < 3600 ? `${Math.max(1, Math.round(d.segundos / 60))}m` : `${(d.segundos / 3600).toFixed(1).replace('.', ',').replace(',0', '')}h`;
       return `<button class="${classesDia(data, d, emSequencia)}" data-c="dia" data-v="${data}" aria-label="${rotuloDia(data, d)}" aria-pressed="${data === cal.dia}">
-        <b>${+data.slice(8)}</b><small>${marca}</small>${Atividade.metaBatida(d, dados.meta) ? '<em aria-hidden="true">✓</em>' : ''}</button>`;
+        <span><b>${+data.slice(8)}</b>${!d ? '' : Atividade.metaBatida(d, dados.meta) ? ESTRELINHA : '<i class="ponto"></i>'}</span></button>`;
     }).join('')}</div>`;
 }
+
+/* ‹ título › — o mesmo para o mês e para o ano */
+const navegador = (acao, titulo, primeiro, ultimo, nomes) => `<div class="cal-nav">
+  <button data-c="${acao}" data-v="-1" aria-label="${nomes[0]}" ${primeiro ? 'disabled' : ''}>${desenho('antes')}</button>
+  <h2 aria-live="polite">${titulo}</h2>
+  <button data-c="${acao}" data-v="1" aria-label="${nomes[1]}" ${ultimo ? 'disabled' : ''}>${desenho('depois')}</button></div>`;
 
 function legenda() {
   const nomes = Atividade.ESCALAS[cal.metrica].nomes;
   return `<ul class="cal-legenda" aria-label="Legenda">
-    <li><i class="dia f0"></i>Sem registro</li>${nomes.map((n, i) => `<li><i class="dia f${i + 1}"></i>${n}</li>`).join('')}
-    <li><i class="dia f2 meta"></i>Meta de ${dados.meta} min</li><li><i class="dia f0 agora"></i>Hoje</li></ul>`;
+      <li><i class="l-vazia"></i>Sem leitura</li><li><i class="l-cheia"></i>Com leitura</li><li><i class="l-hoje"></i>Hoje</li></ul>
+    <details class="cal-cores" ${cal.cores ? 'open' : ''}><summary>Entender cores</summary>
+      <div class="escala" aria-hidden="true">Menos ${[1, 2, 3, 4].map(n => `<i class="f${n}"></i>`).join('')} Mais</div>
+      <p>Do mais fraco ao mais forte: ${nomes.join(' · ')}.</p>
+      <p>${ESTRELINHA} no mês (ou o ponto escuro no ano) marca a meta atual de ${dados.meta} min, também nos dias antigos.</p>
+    </details>`;
+}
+
+/* ---------- filtros ---------- */
+const filtrosAtivos = () => (cal.livro ? 1 : 0) + (cal.metrica !== 'tempo' ? 1 : 0) + (cal.sequencias ? 1 : 0);
+function folhaFiltros() {
+  const comSessao = dados.livros.filter(l => dados.sessoes.some(s => s.livro === l.id));
+  abrirFolha(`<div class="filtros-cal"><h2>Filtros</h2>
+    <label>Livro<select id="c-livro"><option value="">Todos os livros</option>${comSessao.map(l => `<option value="${l.id}" ${l.id === cal.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+    <label>Intensidade das cores por<select id="c-metrica">${Object.entries(METRICAS).map(([k, n]) => `<option value="${k}" ${k === cal.metrica ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+    <label class="marcar"><input type="checkbox" id="c-seq" ${cal.sequencias ? 'checked' : ''}> Destacar dias seguidos</label>
+    <button class="botao" data-acao="fechar">Pronto</button>
+    <button class="botao sec" data-c="limpar">Limpar filtros</button></div>`);
 }
 
 /* ---------- detalhes do dia ---------- */
@@ -111,39 +134,33 @@ function detalheDia(mapa) {
   }
   const meta = dados.meta * 60, seg = d?.segundos || 0;
   return `<section class="cartao-ceu cal-detalhe" tabindex="-1" aria-label="Leitura de ${dataLonga(data)}">
-    <header><div><h2>${dataLonga(data)}</h2><p class="fraco">${maiuscula(SEMANA[new Date(data + 'T12:00').getDay()])}</p></div>
-      <button data-c="fechar-dia" aria-label="Fechar os detalhes">×</button></header>
+    <header><div><h2>${ESTRELINHA}${new Date(data + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })}</h2>
+      <p>${maiuscula(SEMANA[new Date(data + 'T12:00').getDay()])}${data.startsWith(new Date().getFullYear() + '-') ? '' : ' · ' + data.slice(0, 4)}</p></div>
+      <button data-c="fechar-dia" aria-label="Fechar os detalhes">${desenho('fechar')}</button></header>
     ${!d ? `<p class="cal-nada">${futuro ? 'Esse dia ainda não chegou.' : 'Nenhuma leitura registrada neste dia.'}</p>` : `
-      <dl class="cal-numeros"><div><dt>Tempo</dt><dd>${tempoCurto(seg)}</dd></div><div><dt>Páginas</dt><dd>${d.paginas}</dd></div><div><dt>Sessões</dt><dd>${d.sessoes.length}</dd></div></dl>
+      <dl class="cal-numeros"><div><dt>Tempo de leitura</dt><dd>${tempoCurto(seg)}</dd></div><div><dt>Páginas lidas</dt><dd>${d.paginas}</dd></div></dl>
+      ${!cal.livro && seg >= meta ? '<p class="cal-ok">✓ Meta do dia atingida</p>' : ''}
       ${[...grupos].map(([livroId, itens]) => {
         const l = livro(livroId), t = itens.reduce((a, x) => a + x.segundos, 0), p = itens.reduce((a, x) => a + x.paginas, 0);
         return `<details class="cal-livro" data-k="${data}|${livroId}" ${cal.aberto === `${data}|${livroId}` ? 'open' : ''}>
-          <summary>${capa(l || {})}<span><b>${esc(l?.titulo || 'Livro removido')}</b><small>${tempoCurto(t)} · ${plural(p, 'página', 'páginas')} · ${plural(itens.length, 'sessão', 'sessões')}</small></span></summary>
-          ${itens.map(x => itemSessao(x.s, false) + (Math.round(x.segundos) !== Math.round(x.s.segundos) ? `<p class="fraco cal-parte">Essa leitura passou da meia-noite: ${tempoCurto(x.segundos)} contam neste dia.</p>` : '')).join('')}
+          <summary>${capa(l || {})}<span><b>${esc(l?.titulo || 'Livro removido')}</b><small>${tempoCurto(t)} · ${plural(p, 'página', 'páginas')}</small><em>${plural(itens.length, 'sessão', 'sessões')}</em></span></summary>
+          ${itens.map(x => itemSessao(x.s, false) + (Math.round(x.segundos) !== Math.round(x.s.segundos) ? `<p class="cal-parte">Essa leitura passou da meia-noite: ${tempoCurto(x.segundos)} contam neste dia.</p>` : '')).join('')}
         </details>`;
       }).join('')}`}
-    ${!futuro && !cal.livro ? `<p class="cal-meta">${seg >= meta ? '✓ Meta atingida: ' : 'Meta: '}<b>${Math.floor(seg / 60)} de ${dados.meta} min</b></p>
-      <div class="barra" role="progressbar" aria-valuenow="${Math.min(100, Math.round(seg / meta * 100))}" aria-valuemin="0" aria-valuemax="100"><i style="width:${Math.min(100, seg / meta * 100)}%"></i></div>` : ''}
-    ${futuro || !dados.livros.length ? '' : `<button class="botao sec" data-c="registrar" data-v="${data}">+ Adicionar leitura neste dia</button>`}
+    ${futuro || !dados.livros.length ? '' : `<button class="cal-registrar" data-c="registrar" data-v="${data}">+ Registrar leitura neste dia</button>`}
   </section>`;
 }
 
-/* ---------- hoje, ofensiva e hábitos ---------- */
-function hojeEOfensiva(geral) {
+/* ---------- situação de agora: meta de hoje e ofensiva ---------- */
+function agoraMesmo(geral) {
+  if (!dados.sessoes.length) return `<div class="cal-agora vazio"><p>Seu calendário está esperando pela primeira leitura.</p><button data-l="preparar">Iniciar leitura</button></div>`;
   const agora = Date.now(), atual = Tempo.sequencia(dados.sessoes, agora);
-  const seg = geral.get(dia(agora))?.segundos || 0, meta = dados.meta * 60, p = Math.min(100, Math.round(seg / meta * 100));
+  const seg = geral.get(dia(agora))?.segundos || 0, p = Math.min(100, Math.round(seg / (dados.meta * 60) * 100));
   const marco = Atividade.proximoMarco(atual);
-  return `<section class="cartao-ceu cal-hoje">
-    <div class="linha"><b>Hoje</b><span>${Math.floor(seg / 60)} de ${dados.meta} min · ${p}%</span></div>
-    <div class="barra" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>
-    ${seg >= meta ? '<p class="cal-ok">✓ Meta de hoje atingida</p>' : ''}
-    <div class="cal-ofensiva">${icone('chama')}<div><b>${!dados.sessoes.length ? 'Registre sua primeira leitura para começar sua ofensiva.'
-      : atual > 1 ? `Você leu por ${atual} dias consecutivos.` : atual === 1 ? 'Sua ofensiva está em 1 dia.' : 'Uma leitura hoje começa uma nova ofensiva.'}</b>
-      ${marco && atual ? `<small>Faltam ${marco - atual} para o marco de ${marco}.</small>` : ''}</div></div>
-    ${marco && atual ? `<div class="barra fina" aria-hidden="true"><i style="width:${atual / marco * 100}%"></i></div>` : ''}
-    <label class="cal-marcar"><input type="checkbox" id="c-seq" ${cal.sequencias ? 'checked' : ''}> Contornar no mapa os dias seguidos</label>
-    <p class="cal-nota">A meta do calendário é a atual (${dados.meta} min), também nos dias antigos. Qualquer leitura registrada vale para a ofensiva.</p>
-  </section>`;
+  return `<div class="cal-agora">${icone('chama')}
+    <div><b>${atual ? `${plural(atual, 'dia seguido', 'dias seguidos')}` : 'Uma leitura hoje começa uma ofensiva'}</b>
+      <small>Hoje: ${Math.floor(seg / 60)} de ${dados.meta} min${p >= 100 ? ' · meta atingida' : marco && atual ? ` · faltam ${marco - atual} para ${marco} dias` : ''}</small>
+      <div class="barra" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div></div></div>`;
 }
 
 /* ---------- a tela ---------- */
@@ -151,36 +168,34 @@ function telaCalendario() {
   const geral = mapaDe(''), mapa = mapaDe(cal.livro);
   const anos = anosComDados(), i = anos.indexOf(cal.ano);
   const emSequencia = new Set(Atividade.sequencias(Atividade.ativos(mapa)).filter(s => s.length > 1).flat());
-  const comSessao = dados.livros.filter(l => dados.sessoes.some(s => s.livro === l.id));
   const lista = Atividade.ano(mapa, cal.ano).datas;
   const antes = tela.querySelector('.mapa-rolo');
   if (antes) cal.rolagem = antes.scrollLeft;
 
+  const ativos = filtrosAtivos();
   tela.innerHTML = `<div class="leitura calendario">
     <button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>
-    <header class="cal-topo"><h1>Calendário de leitura</h1>
-      <div class="cal-ano"><button data-c="ano" data-v="-1" aria-label="Ano anterior" ${i <= 0 ? 'disabled' : ''}>‹</button><b aria-live="polite">${cal.ano}</b>
-        <button data-c="ano" data-v="1" aria-label="Próximo ano" ${i >= anos.length - 1 ? 'disabled' : ''}>›</button></div></header>
-
-    ${!dados.sessoes.length ? `<div class="cartao-ceu l-vazio"><h2>Seu calendário de leitura começa aqui.</h2>
-      <p>Registre sua primeira sessão para começar a preencher seu ano.</p><button class="dourado" data-l="preparar">Iniciar leitura</button></div>` : ''}
+    <header class="cal-topo"><div class="selo-cal">${desenho('calendario')}${ESTRELINHA}</div>
+      <div><h1>Calendário de leitura</h1><p>Acompanhe seus dias de leitura.</p></div></header>
+    ${agoraMesmo(geral)}
 
     <div class="cal-colunas">
       <section class="cartao-ceu cal-mapa ${cal.entrou ? '' : 'entrando'}">
-        <div class="cal-abas" role="group" aria-label="Ver por">${['ano', 'mes'].map(v => `<button data-c="visao" data-v="${v}" aria-pressed="${cal.visao === v}">${v === 'ano' ? 'Ano' : 'Mês'}</button>`).join('')}</div>
-        <div class="cal-filtros">
-          <label>Mostrar<select id="c-metrica">${Object.entries(METRICAS).map(([k, n]) => `<option value="${k}" ${k === cal.metrica ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
-          <label>Livro<select id="c-livro"><option value="">Todos os livros</option>${comSessao.map(l => `<option value="${l.id}" ${l.id === cal.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+        <div class="cal-barra">
+          <div class="cal-abas" role="group" aria-label="Ver por">${['mes', 'ano'].map(v => `<button data-c="visao" data-v="${v}" aria-pressed="${cal.visao === v}">${v === 'ano' ? 'Ano' : 'Mês'}</button>`).join('')}</div>
+          <button class="cal-filtrar" data-c="filtros" aria-label="Filtros${ativos ? `, ${ativos} ativo${ativos > 1 ? 's' : ''}` : ''}">${desenho('ajustes')}Filtros${ativos ? '<i></i>' : ''}</button>
         </div>
-        ${cal.visao === 'ano' ? mapaAnual(mapa, emSequencia) : mapaMensal(mapa, emSequencia)}
+        ${cal.livro ? `<button class="cal-filtrado" data-c="limpar" aria-label="Tirar o filtro de livro">Só ${esc(livro(cal.livro)?.titulo || 'este livro')} ×</button>` : ''}
+        ${cal.visao === 'ano' ? navegador('ano', cal.ano, i <= 0, i >= anos.length - 1, ['Ano anterior', 'Próximo ano']) + mapaAnual(mapa, emSequencia) : mapaMensal(mapa, emSequencia)}
         ${legenda()}
-        ${lista.length ? `<details class="cal-texto" ${cal.lista ? 'open' : ''}><summary>Ver os dias de ${cal.ano} em lista</summary>
+        ${cal.visao === 'ano' && lista.length ? `<details class="cal-texto" ${cal.lista ? 'open' : ''}><summary>Ver os dias de ${cal.ano} em lista</summary>
           <ul>${[...lista].reverse().map(data => `<li><button data-c="dia" data-v="${data}">${dataLonga(data)}<span>${tempoCurto(mapa.get(data).segundos)} · ${mapa.get(data).paginas} pág.</span></button></li>`).join('')}</ul></details>` : ''}
       </section>
-      <div class="cal-lado">${detalheDia(mapa)}${hojeEOfensiva(geral)}</div>
+      <div class="cal-lado">${detalheDia(mapa)}</div>
     </div>
   </div>`;
   cal.entrou = true;
+  cal.giro = '';
 
   // no celular o ano não cabe inteiro: abre na semana de hoje, ou volta para onde estava
   const rolo = tela.querySelector('.mapa-rolo');
@@ -223,6 +238,12 @@ document.addEventListener('click', e => {
   if (acao === 'fechar-dia') return fecharDia();
   if (acao === 'registrar') return folhaRegistro(cal.livro, null, v);
   if (acao === 'semana') return irParaSemana(true);
+  if (acao === 'filtros') return folhaFiltros();
+  if (acao === 'limpar') {
+    Object.assign(cal, { livro: '', metrica: 'tempo', sequencias: false });
+    if (folha.open) folha.close();
+    return desenhar();
+  }
   if (acao === 'visao') cal.visao = v;
   if (acao === 'ano') {
     const anos = anosComDados();
@@ -230,7 +251,7 @@ document.addEventListener('click', e => {
     Object.assign(cal, { dia: null, rolagem: null });
     tela.querySelector('.mapa-rolo')?.remove(); // o outro ano começa do começo
   }
-  if (acao === 'mes') { Object.assign(cal, Atividade.outroMes(cal.ano, cal.mes, +v), { dia: null, rolagem: null }); }
+  if (acao === 'mes') { Object.assign(cal, Atividade.outroMes(cal.ano, cal.mes, +v), { dia: null, rolagem: null, giro: +v > 0 ? 'vai' : 'volta' }); }
   if (acao === 'hoje') Object.assign(cal, { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: null });
   desenhar();
   tela.querySelector(`[data-c="${acao}"][data-v="${v}"]:not(:disabled)`)?.focus({ preventScroll: true });
@@ -250,6 +271,7 @@ document.addEventListener('toggle', e => {
   const d = e.target;
   if (d.matches?.('.cal-livro')) cal.aberto = d.open ? d.dataset.k : null;
   if (d.matches?.('.cal-texto')) cal.lista = d.open;
+  if (d.matches?.('.cal-cores')) cal.cores = d.open;
 }, true);
 
 document.addEventListener('keydown', e => {
