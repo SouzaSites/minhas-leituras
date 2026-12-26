@@ -55,6 +55,7 @@ function telaCronometro() {
       <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
       <button class="contorno" data-l="finalizar">${traco('fim')}Finalizar</button>
     </div>
+    <button class="l-bloqueio" role="switch" aria-checked="${player.ligado()}" data-l="bloqueio"><span><b>Mostrar na tela de bloqueio</b><small>Em teste. Usa o áudio do celular, então sua música para.</small></span><i></i></button>
     <button class="l-link perigo" data-l="descartar">Descartar sessão</button>
   </div>`;
   pulsarRelogio();
@@ -150,7 +151,8 @@ function bater() {
 /* Com a sessão correndo e o app sumido há muito tempo, a pessoa revisa antes de o tempo valer. */
 function conferirAusencia() {
   const c = cron();
-  if (!c || !livro(c.livro) || document.hidden || carregando || precisaEntrar()) return;
+  if (!c || !livro(c.livro) || carregando || precisaEntrar()) return;
+  if (document.hidden) { if (!c.ausencia && player.tocando()) bater(); return; }
   if (!c.ausencia && Tempo.rodando(c)) {
     const b = lerBatimento();
     const visto = b.sid === c.sid ? b.t : c.trechos[c.trechos.length - 1][0];
