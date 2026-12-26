@@ -51,6 +51,7 @@ function telaCronometro() {
       <div><div class="digitos" data-relogio role="timer"></div><small id="meta-hoje"></small></div>
     </div>
     <div class="l-progresso">${barraLivro(l, l.pagina || 0)}<button class="l-link" data-l="ver-livro">Abrir o livro e o diário</button></div>
+    <div class="d-acoes"><button class="contorno" data-d="novo" data-v="anotacao">Anotar</button><button class="contorno" data-d="novo" data-v="citacao">Guardar citação</button></div>
     <div class="l-controles">
       <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
       <button class="contorno" data-l="finalizar">${traco('fim')}Finalizar</button>
@@ -261,6 +262,7 @@ function salvarSessao() {
     dados.sessoes.push(s);
     l.pagina = fecho.final;
   }
+  const terminou = fecho.concluir && l.status !== 'lido';
   if (fecho.concluir) {
     if (l.status !== 'lido') { mudarStatus(l, 'lido'); l.terminado = s.fim; }
     l.nota = fecho.estrelas;
@@ -272,6 +274,7 @@ function salvarSessao() {
   vista = null; livroAberto = l.id;
   desenhar(); scrollTo(0, 0);
   avisarSalvo('✓ Sessão salva');
+  if (terminou) folhaAvaliar(l.id, true);
 }
 
 /* Fechou a janela sem salvar: a leitura volta a contar. (A janela é criada em app.js, que carrega depois.) */

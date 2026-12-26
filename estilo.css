@@ -543,22 +543,6 @@ dialog label.botao{display:block;text-align:center;cursor:pointer}
 .caderno textarea::placeholder{font-style:italic;color:#8f9ab3}
 .caderno .erro{margin:8px 0 0;font-size:13px;color:#ff9a9d}
 #c-texto{border-left:3px solid #e9c873}
-#citacao .modo{margin:0 0 8px;font-size:12.5px;font-weight:700;color:#e9c873}
-#citacao .rodape{display:flex;align-items:flex-end;gap:10px;margin-top:10px}
-#citacao .rodape label{width:84px;flex:none;margin:0;font-size:12px;color:#aeb8cc}
-#citacao .rodape input{min-height:48px;margin-top:4px;text-align:center}
-#citacao .dourado{flex:1;margin:0}
-#citacao .cancelar{width:100%;min-height:44px;margin-top:6px;font-size:13px;color:#aeb8cc;text-decoration:underline}
-.citacao{position:relative;margin-top:14px;padding:16px 16px 6px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff14;border-left:3px solid #e9c873;animation:chega .35s ease-out both}
-.citacao::before{content:'“';position:absolute;top:-6px;right:14px;font:700 64px/1 Fraunces,Georgia,serif;color:#e9c87333;pointer-events:none}
-.citacao blockquote{margin:0;padding:0;background:none;border:0;font-size:17px;font-style:italic;line-height:1.6;color:#f1ecdf;white-space:pre-line;overflow-wrap:anywhere}
-.citacao blockquote.recolhida{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
-.citacao .ler-tudo{min-height:44px;font-size:13px;font-weight:700;color:#e9d8a6}
-.citacao footer{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;margin-top:6px;border-top:1px solid #ffffff12}
-.citacao footer span{margin-right:auto;font-size:12.5px;color:#aeb8cc}
-.citacao footer button{display:flex;align-items:center;gap:5px;min-height:44px;min-width:44px;padding:0 7px;font-size:12.5px;color:#c6cede}
-.citacao footer svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.citacao footer .excluir{color:#ff9a9d}
 .convite-diario{margin:16px 6px 2px;text-align:center;font:italic 14.5px/1.6 Fraunces,Georgia,serif;color:#aeb8cc}
 .caderno .campo{display:block;margin:18px 0 8px;font-size:13px;font-weight:700;color:#c6cede}
 .caderno h2+.campo{margin-top:0}
@@ -577,8 +561,7 @@ dialog label.botao{display:block;text-align:center;cursor:pointer}
 body.digitando #abas,body.digitando nav{display:none}
 @media (prefers-reduced-motion:reduce){.caderno *{animation:none!important;transition:none!important}}
 /* escrita em peso normal e, nos cartões, a página numa linha própria para os botões caberem juntos */
-.caderno textarea,.citacao blockquote{font-family:Georgia,'Times New Roman',serif;font-weight:400}
-.citacao footer span{flex-basis:100%;padding-top:8px}
+.caderno textarea{font-family:Georgia,'Times New Roman',serif;font-weight:400}
 dialog:focus{outline:none}
 
 /* ---------- cronômetro, encerramento e histórico ---------- */
@@ -976,3 +959,98 @@ body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 @media (min-width:900px){main:has(.est){max-width:720px}}
 @media (max-width:340px){.est-resumo b,.est-resumo .destaque b{font-size:20px}}
 @media (prefers-reduced-motion:reduce){.est-barras.crescer i{animation:none}}
+
+/* ---------- diário literário ---------- */
+.diario h2{font-size:17px}
+.diario .selo-cal svg:not(.estrela),.d-atalho svg,.cal-atalho>svg:not(.traco){width:24px;height:24px;flex:none;fill:none;stroke:#e9c873;stroke-width:1.7;stroke-linejoin:round}
+.d-atalho{margin-bottom:14px}
+.d-acoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.d-acoes .dourado{grid-column:1/-1;margin:0}
+.d-acoes .contorno{display:flex;align-items:center;justify-content:center;min-height:46px;margin:0;padding:0 8px;border-radius:30px;border:1px solid #e9c87366;background:#0a1222;font-size:13px;font-weight:700;color:#ffe29a}
+.caderno .d-acoes .dourado{grid-column:auto;font-size:13px}
+.d-abas{margin-top:16px}
+.d-abas button{flex:1;min-width:0;padding-left:4px;padding-right:4px;font-size:12.5px}
+#d-busca{width:100%;min-height:46px;margin-top:10px;padding:0 16px;font-size:16px;color:#f7f1e6;background:#0a1222;border:1px solid #ffffff24;border-radius:30px}
+.d-filtros{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.d-filtros label{min-width:0;margin:0;font-size:11px;color:var(--fraco)}
+.d-filtros select{display:block;width:100%;min-width:0;min-height:44px;margin-top:3px;font-size:14px;color:#f7f1e6;background:#0a1222;border:1px solid #ffffff1f;border-radius:12px}
+.d-fav{align-self:end;min-height:44px;border-radius:12px;border:1px solid #ffffff1f;background:#0a1222;font-size:13px}
+.d-fav[aria-pressed=true]{color:#ffe29a;border-color:#e9c873;background:#3a2d0c;font-weight:800}
+.d-ativos{margin:12px 0 0;font-size:12px;color:var(--fraco)}
+.d-ativos button{min-height:36px;margin-left:6px;color:#f0c35a;text-decoration:underline;font-size:12px}
+.d-mes{margin:20px 0 8px;font:700 14px Fraunces,Georgia,serif;color:#e9d8a6}
+.d-linha{position:relative;padding-left:14px;border-left:1px solid #e9c87340}
+.d-linha .d-mes::before,.d-linha .nota-d::before{content:'';position:absolute;left:-4px;width:7px;height:7px;margin-top:6px;border-radius:50%;background:#e9c873}
+.d-linha .nota-d::before{left:-19px;margin-top:4px}
+.nota-d{position:relative;margin-top:10px;padding:14px 14px 4px;border-radius:18px;background:#0b1428;border:1px solid #e9d8a62b;text-align:left}
+.nota-d.anotacao{border-radius:12px;background:#0d1322;border-color:#8ea3c93d}
+.nota-d.reflexao{background:#15102a;border-color:#a78bda45}
+.nota-d .d-abrir{display:block;width:100%;text-align:left}
+.d-tipo{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#e9c873}
+.d-titulo{display:block;margin-top:6px;font:700 16px Fraunces,Georgia,serif;color:#f7f1e6}
+.d-texto{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;margin-top:6px;white-space:pre-line;overflow-wrap:anywhere;font-size:14px;line-height:1.55;color:#e6e9f2}
+.nota-d.citacao .d-texto{font:italic 400 17px/1.6 Georgia,'Times New Roman',serif;color:#f4eedf}
+.d-origem{display:flex;align-items:center;gap:10px;margin-top:10px;min-width:0}
+.d-origem .capa{width:30px;height:44px;flex:none;margin:0;font-size:13px;border-radius:4px}
+.d-origem div{min-width:0}
+.d-origem b{display:block;font-size:13px}
+.d-origem small{display:block;font-size:11.5px;color:var(--fraco)}
+.d-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+.d-tags button,.d-chips button{min-height:32px;padding:0 11px;border-radius:30px;border:1px solid #8ea3c93d;font-size:12px;color:#c6cede}
+.nota-d footer{display:flex;align-items:center;margin-top:8px;border-top:1px solid #ffffff12;font-size:12px;color:var(--fraco)}
+.nota-d footer>span{flex:1}
+.nota-d footer>button,.d-menu summary{display:grid;place-items:center;width:44px;height:44px;list-style:none;cursor:pointer;color:#c6cede}
+.nota-d footer svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+.nota-d footer [aria-pressed=true] svg{fill:#ffbe0b;stroke:#ffd66b}
+.d-menu{position:relative}
+.d-menu summary::-webkit-details-marker{display:none}
+.d-menu div{position:absolute;right:0;bottom:44px;z-index:5;width:220px;padding:6px;border-radius:14px;background:#121d38;border:1px solid #e9d8a645;box-shadow:0 12px 30px #000c}
+.d-menu div button{display:block;width:100%;min-height:42px;padding:0 10px;text-align:left;font-size:13px}
+.excluir{color:#ff9a9d}
+.d-exportar{display:block;width:100%;min-height:46px;margin-top:14px;font-size:13px;font-weight:700;color:#f0c35a;text-decoration:underline}
+.d-vazio{margin-top:16px;text-align:center!important}
+.d-vazio>svg{width:40px;height:40px;fill:none;stroke:#e9c873;stroke-width:1.4}
+.d-vazio .contorno{min-height:44px;padding:0 18px;border-radius:30px;border:1px solid #e9c87366}
+.d-dia{margin-top:14px;padding:16px;border-radius:20px;background:linear-gradient(165deg,#14203af5,#0a1022f7);border:1px solid #e9c87355}
+.d-dia h2{margin:0;font:700 14px Fraunces,Georgia,serif;color:#e9c873}
+.d-dia blockquote{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;margin:10px 0 0;padding:0;border:0;background:none;white-space:pre-line;overflow-wrap:anywhere;font:italic 400 17px/1.55 Georgia,serif;color:#f4eedf}
+.d-dia>div:last-child{display:flex;gap:18px;margin-top:6px}
+.d-dia>div:last-child button{min-height:40px;font-size:13px;font-weight:700;color:#f0c35a}
+.d-numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;font-size:11px;color:var(--fraco)}
+.d-numeros b{display:block;font:700 20px Fraunces,Georgia,serif;color:#f7f1e6}
+.convite-diario{font-size:13px;color:var(--fraco)}
+
+#folha .d-form label,#folha .d-marcar label{display:block;margin-top:12px;font-size:12.5px;color:#c6cede}
+#folha .d-form input:not([type=checkbox]),#folha .d-form textarea,#folha .d-form select{display:block;width:100%;min-width:0;margin-top:5px;font-size:16px;scroll-margin-bottom:120px}
+#folha .d-form textarea{font-family:Georgia,serif;line-height:1.55;resize:vertical}
+.d-chips{display:flex;gap:6px;overflow-x:auto;margin-top:8px;scrollbar-width:none}
+.d-chips button{flex:none}
+.d-salvar{position:sticky;bottom:-20px;padding:10px 0 4px;background:#0f1a2b;text-align:center}
+.d-salvar .dourado{margin-top:0}
+.d-salvar .cancelar{min-height:44px;font-size:13px;color:#aeb8cc;text-decoration:underline}
+.d-salvar button:disabled,.d-passar button:disabled{opacity:.4}
+.d-aviso{font-size:12px;color:#8fd9b0}
+.d-aviso button{text-decoration:underline;color:#c6cede;font-size:12px}
+.d-marcar{display:flex;gap:18px;flex-wrap:wrap}
+.d-marcar label,.d-opcao{display:flex!important;align-items:center;gap:8px;min-height:44px}
+.d-marcar input,.d-opcao input{width:20px;height:20px;margin:0;flex:none;accent-color:#ffbe0b}
+#folha .d-card canvas{display:block;max-width:100%;max-height:46vh;width:auto;height:auto;margin:0 auto;border-radius:12px;border:1px solid #ffffff24}
+
+.d-pagina .d-corpo{margin:14px 0;white-space:pre-line;overflow-wrap:anywhere;font:400 17px/1.7 Georgia,serif}
+.d-pagina.citacao .d-corpo{font-style:italic;font-size:20px}
+.d-pagina.citacao .d-corpo::before{content:'“';content:'“' / '';display:block;height:30px;font-size:60px;line-height:1;color:#e9c873;font-style:normal}
+.d-pagina h2{font-family:Fraunces,Georgia,serif}
+.d-fonte{margin:0;font-size:14px}
+.d-meta{font-size:12px;color:var(--fraco)}
+.d-comentario{padding:12px 14px;border-left:2px solid #e9c873;background:#ffffff0a;border-radius:0 12px 12px 0;white-space:pre-line;font-size:14px}
+.d-comentario small{display:block;color:var(--fraco)}
+.d-passar{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--fraco)}
+.d-passar button{min-height:44px;font-size:13px;color:#f0c35a}
+.d-botoes{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px}
+.d-botoes button{min-height:44px;padding:0 14px;border-radius:30px;border:1px solid #ffffff24;font-size:13px}
+#desfazer{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 84px);transform:translateX(-50%);z-index:25;display:flex;align-items:center;gap:8px;white-space:nowrap;padding:4px 8px 4px 18px;border-radius:30px;background:#121d38;border:1px solid #e9d8a655;font-size:13px}
+#desfazer[hidden]{display:none}
+#desfazer button{min-height:44px;padding:0 10px;font-weight:800;color:#f0c35a}
+@media (min-width:900px){main:has(.diario){max-width:720px}}
+.diario .cal-topo{padding:10px;border-radius:18px;background:#070d1ce6}
+.d-form.d-card .d-salvar{position:static;background:none}

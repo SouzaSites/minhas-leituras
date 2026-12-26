@@ -144,6 +144,9 @@ function telaAjustes() {
       ${meta('meta', 'Por dia', 'min', dados.meta, 5)}
       ${meta('metaLivros', 'No ano', 'livros', dados.metaLivros || 12, 1)}`)}
 
+    ${cartaoAjuste('Diário Literário', ASPAS, `
+      <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar a citação do dia</label>`)}
+
     ${cartaoAjuste('Seus dados', 'M5 6c0-4 14-4 14 0s-14 4-14 0v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0', `
       <p class="ajuda">${usuario ? 'Tudo fica salvo na sua conta. O arquivo é uma garantia a mais.' : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
       <button class="acao" data-acao="exportar">${acao('Exportar dados', 'Salva um arquivo com livros e leituras', 'M12 4v11m-4-4 4 4 4-4M5 20h14')}</button>
@@ -242,7 +245,9 @@ const acoes = {
   desejos: () => { aba = 'minha'; filtroColecao = 'quero'; scrollTo(0, 0); },
   ano: v => { anoRetro = +v; },
   remover: () => {
-    if (!confirm('Remover o livro e todo o tempo registrado nele?')) return;
+    const n = (dados.diario || []).filter(r => r.livro === livroAberto).length;
+    if (!confirm(`Remover o livro e todo o tempo registrado nele?${n ? `\nTambém serão apagados ${n} ${n === 1 ? 'registro' : 'registros'} do diário. Se quiser guardar, exporte o diário antes.` : ''}`)) return;
+    dados.diario = (dados.diario || []).filter(r => r.livro !== livroAberto);
     dados.livros = dados.livros.filter(l => l.id !== livroAberto);
     dados.sessoes = dados.sessoes.filter(s => s.livro !== livroAberto);
     if (dados.cronometro?.livro === livroAberto) dados.cronometro = null;
@@ -298,7 +303,7 @@ document.addEventListener('change', async e => {
       if (!Array.isArray(copia.livros) || !Array.isArray(copia.sessoes)) throw new Error();
       const arquivo = e.target;
       if (!confirm(`Substituir seus dados atuais (${dados.livros.length} livros) pelos do arquivo (${copia.livros.length} livros)? Isso não pode ser desfeito.`)) { arquivo.value = ''; return; }
-      Object.assign(dados, copia);
+      Object.assign(dados, { diario: [] }, copia);
     } catch { return alert('Este arquivo não é uma cópia válida.'); }
   } else if (campo === 'meta') dados.meta = Math.max(1, +v || 20);
   else if (campo === 'metaLivros') dados.metaLivros = Math.max(1, +v || 12);

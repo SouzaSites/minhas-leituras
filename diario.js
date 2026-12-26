@@ -1,40 +1,315 @@
-// Página do livro: o diário de citações e o cartão "Meu exemplar".
-// As citações continuam guardadas em livro.frases: [{ texto, pagina }].
-let rascunho = { livro: null, texto: '', pagina: '', editando: null };
+// Diário Literário (citações, anotações, reflexões) e o cartão "Meu exemplar".
+// Os registros ficam em dados.diario; as regras sem tela estão em caderno.js.
+const CHAVE_RASCUNHOS = 'leituras-rascunhos', CHAVE_DO_DIA = 'leituras-citacao-dia';
+const POR_VEZ = 20;
+const di = { tipo: 'tudo', livro: '', tag: '', favoritas: false, busca: '', ordem: 'recentes', limite: POR_VEZ };
 
 const tracos = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ASPAS = 'M9 7C6 8 4 10.500 4 14v3h6v-6H7c0-1.500 1-2.500 2-3zM19 7c-3 1-5 3.500-5 7v3h6v-6h-3c0-1.500 1-2.500 2-3z';
 const ESTRELA = 'M12 3.500l2.600 5.400 5.900.800-4.300 4.100 1.100 5.800L12 16.800l-5.300 2.800 1.100-5.800-4.300-4.100 5.900-.800z';
+const PENA = 'M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4';
+const SUGESTOES_TAGS = ['Reflexão', 'Filosofia', 'Amor', 'Coragem', 'Vida', 'Personagem', 'Inspiração'];
+const PERGUNTAS = ['O que mais chamou minha atenção?', 'O que aprendi neste capítulo?', 'Com qual personagem me identifiquei?', 'O que esta leitura me fez pensar?', 'O que achei do final?'];
 
+const registrosTodos = () => Caderno.todos(dados);
+const registro = rid => registrosTodos().find(r => r.id === rid);
+const diaCurto = t => new Date(t).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' });
+const quando = r => r.criado ? diaCurto(r.criado) : 'Sem data';
+const mesDe = r => r.criado ? new Date(r.criado).toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' }).replace(/^./, c => c.toUpperCase()) : 'Antes do diário';
+const lerGuardado = (chave, padrao) => { try { return JSON.parse(localStorage.getItem(chave)) ?? padrao; } catch { return padrao; } };
+
+/* ---------- cartões ---------- */
+function origemRegistro(r) {
+  const l = r.livro && livro(r.livro);
+  if (!l) return '<div class="d-origem"><div><b>Reflexão geral</b></div></div>';
+  return `<div class="d-origem">${capa(l)}<div><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}</small></div></div>`;
+}
+
+function cartaoRegistro(r) {
+  const meta = [r.capitulo && `Capítulo ${esc(r.capitulo)}`, r.pagina && `Página ${esc(r.pagina)}`, quando(r)].filter(Boolean).join(' · ');
+  return `<article class="nota-d ${r.tipo}">
+    <button class="d-abrir" data-d="ver" data-v="${r.id}">
+      <span class="d-tipo">${r.tipo === 'citacao' ? '<span aria-hidden="true">❝</span> ' : ''}${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}${r.doAno ? ' · candidata do ano' : ''}</span>
+      ${r.titulo ? `<b class="d-titulo">${esc(r.titulo)}</b>` : ''}
+      <span class="d-texto">${esc(r.texto)}</span>
+    </button>
+    ${origemRegistro(r)}
+    ${r.tags?.length ? `<p class="d-tags">${r.tags.map(t => `<button data-d="tag" data-v="${esc(t)}">#${esc(t)}</button>`).join('')}</p>` : ''}
+    <footer><span>${meta}</span>
+      ${r.resenha ? '' : `<button data-d="favorita" data-v="${r.id}" aria-pressed="${!!r.favorita}" aria-label="Favorita">${tracos(ESTRELA)}</button>`}
+      ${menuRegistro(r)}</footer>
+  </article>`;
+}
+
+function menuRegistro(r) {
+  return `<details class="d-menu"><summary aria-label="Mais ações">•••</summary><div>
+    <button data-d="editar" data-v="${r.id}">Editar</button>
+    <button data-d="copiar" data-v="${r.id}">Copiar</button>
+    ${r.tipo === 'citacao' ? `<button data-d="card" data-v="${r.id}">Criar card</button>
+    <button data-d="doAno" data-v="${r.id}">${r.doAno ? 'Tirar da citação do ano' : 'Candidata a citação do ano'}</button>` : ''}
+    ${r.livro ? `<button data-d="exemplar" data-v="${r.livro}">Abrir o livro</button>` : ''}
+    <button class="excluir" data-d="excluir" data-v="${r.id}">Excluir</button></div></details>`;
+}
+
+/* ---------- citação do dia ---------- */
+function citacaoDoDia(outra = false) {
+  const citacoes = (dados.diario || []).filter(r => r.tipo === 'citacao');
+  const escolha = Caderno.doDia(citacoes, lerGuardado(CHAVE_DO_DIA, null), dia(Date.now()), outra);
+  if (!escolha) return null;
+  localStorage.setItem(CHAVE_DO_DIA, JSON.stringify(escolha));
+  return citacoes.find(r => r.id === escolha.id);
+}
+
+function cartaoDoDia() {
+  if (dados.semCitacaoDia) return '';
+  const r = citacaoDoDia();
+  if (!r) return '';
+  return `<section class="d-dia" aria-label="Citação do dia"><h2><span aria-hidden="true">✦</span> Citação do dia</h2>
+    <blockquote>${esc(r.texto)}</blockquote>${origemRegistro(r)}
+    <div><button data-d="ver" data-v="${r.id}">Ver citação</button>
+      ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? '<button data-d="outra">Mostrar outra</button>' : ''}</div></section>`;
+}
+
+/* Na tela inicial: a citação do dia e, havendo registros, o caminho para o diário. */
+function diarioNoInicio() {
+  const n = registrosTodos().length;
+  return n ? `${cartaoDoDia()}<button class="cartao-ceu cal-atalho" data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>${plural(n, 'registro guardado', 'registros guardados')}</small></span><i aria-hidden="true">›</i></button>` : '';
+}
+
+/* ---------- a tela do diário ---------- */
+function abrirDiario(livroId = '') {
+  Object.assign(di, { tipo: 'tudo', livro: livroId, tag: '', favoritas: false, busca: '', ordem: 'recentes', limite: POR_VEZ });
+  vista = 'diario';
+  if (!livroId) livroAberto = null;
+  desenhar(); scrollTo(0, 0);
+}
+
+function telaDiario() {
+  const todos = registrosTodos();
+  if (di.livro && !livro(di.livro)) di.livro = '';
+  const comRegistro = dados.livros.filter(l => todos.some(r => r.livro === l.id) || l.id === di.livro);
+  const tags = Caderno.tags(todos);
+  tela.innerHTML = `<div class="leitura calendario diario">
+    <button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>
+    <header class="cal-topo"><div class="selo-cal">${tracos(ASPAS)}${ESTRELINHA}</div>
+      <div><h1>Diário Literário</h1><p>Suas citações, pensamentos e memórias de leitura.</p></div></header>
+    <div class="d-acoes"><button class="dourado" data-d="novo" data-v="anotacao">+ Nova anotação</button>
+      <button class="contorno" data-d="novo" data-v="citacao">Salvar citação</button>
+      <button class="contorno" data-d="novo" data-v="reflexao">Escrever reflexão</button></div>
+    ${!todos.length ? `<section class="cartao-ceu d-vazio">${tracos(ASPAS)}<h2>Seu diário literário começa aqui.</h2>
+        <p>Guarde frases e pensamentos que merecem ser lembrados.</p><button class="dourado" data-d="novo" data-v="citacao">Salvar primeira citação</button></section>`
+    : `${cartaoDoDia()}
+    <div class="cal-abas d-abas" role="group" aria-label="Tipo de registro">${[['tudo', 'Tudo'], ['citacao', 'Citações'], ['anotacao', 'Anotações'], ['reflexao', 'Reflexões']]
+      .map(([k, n]) => `<button data-d="tipo" data-v="${k}" aria-pressed="${di.tipo === k}">${n}</button>`).join('')}</div>
+    <input type="search" id="d-busca" aria-label="Buscar no diário" placeholder="Buscar texto, livro, autor ou tag" value="${esc(di.busca)}">
+    <div class="d-filtros">
+      <label>Livro<select id="d-livro"><option value="">Todos</option>${comRegistro.map(l => `<option value="${l.id}" ${l.id === di.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+      ${tags.length ? `<label>Tag<select id="d-tag"><option value="">Todas</option>${tags.map(t => `<option ${t === di.tag ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>` : ''}
+      <label>Ordem<select id="d-ordem"><option value="recentes">Recentes</option><option value="antigas" ${di.ordem === 'antigas' ? 'selected' : ''}>Antigas</option></select></label>
+      <button class="d-fav" data-d="favoritas" aria-pressed="${di.favoritas}">${di.favoritas ? '★' : '☆'} Favoritas</button>
+    </div>
+    <div id="d-lista">${listaDiario()}</div>
+    <button class="d-exportar" data-d="exportar">Exportar o diário</button>`}
+  </div>`;
+}
+
+function listaDiario() {
+  const achados = Caderno.ordenar(Caderno.filtrar(registrosTodos(), dados.livros, di), di.ordem);
+  const filtrando = di.tipo !== 'tudo' || di.livro || di.tag || di.favoritas || di.busca;
+  const ativos = [di.tipo !== 'tudo' && Caderno.TIPOS_REGISTRO[di.tipo], di.livro && livro(di.livro)?.titulo, di.tag && '#' + di.tag, di.favoritas && 'favoritas', di.busca && `“${di.busca}”`].filter(Boolean);
+  const topo = filtrando ? `<p class="d-ativos" role="status">${plural(achados.length, 'registro', 'registros')} · ${esc(ativos.join(' · '))} <button data-d="limpar">Limpar filtros</button></p>` : '';
+  if (!achados.length) {
+    const soLivro = di.livro && di.tipo === 'anotacao' && !di.tag && !di.favoritas && !di.busca;
+    return `${topo}<div class="cartao-ceu d-vazio">${soLivro
+      ? `<p>Este livro ainda não tem anotações.</p><button class="dourado" data-d="novo" data-v="anotacao">Adicionar anotação</button>`
+      : `<p>Nenhum registro encontrado com esses filtros.</p><button class="contorno" data-d="limpar">Limpar filtros</button>`}</div>`;
+  }
+  let mes = '';
+  const cartoes = achados.slice(0, di.limite).map(r => {
+    const m = mesDe(r), titulo = m === mes ? '' : `<h3 class="d-mes">${m}</h3>`;
+    mes = m;
+    return titulo + cartaoRegistro(r);
+  }).join('');
+  return `${topo}<div class="d-linha">${cartoes}</div>${achados.length > di.limite ? `<button class="d-exportar" data-d="mais">Mostrar mais (${achados.length - di.limite})</button>` : ''}`;
+}
+
+/* ---------- o diário dentro do livro ---------- */
 function diario(l) {
-  // o que estava sendo escrito não se perde quando a página se redesenha
-  if (rascunho.livro !== l.id) rascunho = { livro: l.id, texto: '', pagina: '', editando: null };
-  const frases = l.frases || [], editando = rascunho.editando !== null;
-  const cartoes = frases.map((f, i) => `<article class="citacao">
-      <blockquote class="recolhida">${esc(f.texto)}</blockquote>
-      <button class="ler-tudo" data-diario="expandir" aria-expanded="false" hidden>Ler tudo</button>
-      <footer><span>${f.pagina ? 'página ' + esc(f.pagina) : ''}</span>
-        <button data-diario="editar" data-i="${i}">${tracos('M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4')}Editar</button>
-        <button data-diario="copiar" data-i="${i}">${tracos('M9 9h11v11H9zM5 15H4V4h11v1')}Copiar</button>
-        <button class="excluir" data-diario="excluir" data-i="${i}">${tracos('M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13')}Excluir</button>
-      </footer></article>`).reverse().join(''); // a mais nova em cima
-
+  const meus = registrosTodos().filter(r => r.livro === l.id);
+  const n = tipo => meus.filter(r => r.tipo === tipo).length;
   return `<section class="caderno">
-    <h2>${tracos(ASPAS)}Diário de citações${frases.length ? `<small>${frases.length}</small>` : ''}</h2>
-    <form id="citacao" novalidate>
-      ${editando ? '<p class="modo">Editando uma citação</p>' : ''}
-      <textarea id="c-texto" rows="3" aria-label="Citação" placeholder="Escreva uma frase que marcou você…">${esc(rascunho.texto)}</textarea>
-      <p class="erro" id="c-erro" role="alert" hidden></p>
-      <div class="rodape">
-        <label>Página<input id="c-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${esc(rascunho.pagina)}"></label>
-        <button class="dourado">${editando ? 'Salvar mudanças' : 'Salvar citação'}</button>
-      </div>
-      ${editando ? '<button type="button" class="cancelar" data-diario="cancelar">Cancelar edição</button>' : ''}
-    </form>
-    ${cartoes || '<p class="convite-diario">Seu caderno ainda está em branco. Quando uma frase fizer você parar de ler por um instante, guarde-a aqui.</p>'}
+    <h2>${tracos(ASPAS)}Diário deste livro</h2>
+    <div class="d-numeros"><div><b>${n('citacao')}</b>citações</div><div><b>${n('anotacao')}</b>anotações</div>
+      <div><b>${meus.filter(r => r.favorita).length}</b>favoritas</div><div><b>${l.nota ? l.nota + '★' : '—'}</b>sua nota</div></div>
+    <div class="d-acoes"><button class="dourado" data-d="novo" data-v="citacao">Salvar citação</button>
+      <button class="contorno" data-d="novo" data-v="anotacao">Adicionar anotação</button></div>
+    ${Caderno.ordenar(meus.filter(r => !r.resenha)).slice(0, 2).map(cartaoRegistro).join('') || '<p class="convite-diario">Este livro ainda não tem anotações. Quando uma frase fizer você parar por um instante, guarde-a aqui.</p>'}
+    ${meus.length ? `<button class="d-exportar" data-d="abrir" data-v="${l.id}">Ver o diário deste livro (${meus.length})</button>` : ''}
   </section>`;
 }
 
+/* ---------- escrever ---------- */
+let escrevendo = null; // { id, tipo, chave }
+let apagado = null;
+
+function folhaEscrever(tipo, rid, livroId) {
+  const r = rid && (dados.diario || []).find(x => x.id === rid);
+  if (r) tipo = r.tipo;
+  livroId = r ? r.livro : livroId || livroAberto || dados.cronometro?.livro || (vista === 'diario' ? di.livro : '') || '';
+  if (!dados.livros.length && tipo !== 'reflexao') return alert('Adicione um livro à estante antes de registrar.');
+  const chave = rid || `novo-${tipo}`;
+  const rascunho = lerGuardado(CHAVE_RASCUNHOS, {})[chave];
+  // um rascunho novo só volta para o mesmo livro em que foi escrito
+  const v = rascunho && (rid || !livroId || !rascunho.livro || rascunho.livro === livroId) ? rascunho : r || { livro: livroId };
+  if (tipo !== 'reflexao' && !livro(v.livro)) v.livro = (porPrioridade()[0] || dados.livros[0]).id;
+  escrevendo = { id: rid || null, tipo, chave };
+  const campo = (nome, rotulo, extra = '') => `<label>${rotulo}<input id="w-${nome}" name="${nome}" value="${esc(Array.isArray(v[nome]) ? v[nome].join(', ') : v[nome])}" ${extra}></label>`;
+  const titulos = { citacao: ['Salvar citação', 'Citação', 'Escreva uma frase que marcou você…', 'Salvar citação'],
+    anotacao: ['Nova anotação', 'Sua anotação', 'O que você quer lembrar deste trecho?', 'Salvar anotação'],
+    reflexao: ['Nova reflexão', 'Seu pensamento', 'Escreva livremente…', 'Salvar reflexão'] }[tipo];
+  abrirFolha(`<form id="escrita" class="d-form ${tipo}" novalidate>
+    <h2>${r ? 'Editar ' + Caderno.TIPOS_REGISTRO[tipo].toLowerCase() : titulos[0]}</h2>
+    <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+    ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
+    ${tipo === 'citacao' ? '' : campo('titulo', 'Título (opcional)', 'maxlength="120"')}
+    <label>${titulos[1]}<textarea id="w-texto" name="texto" rows="5" placeholder="${titulos[2]}">${esc(v.texto)}</textarea></label>
+    <div class="l-dupla">${campo('pagina', 'Página (opcional)', 'inputmode="numeric" pattern="[0-9]*" maxlength="5"')}${campo('capitulo', 'Capítulo (opcional)', 'maxlength="40"')}</div>
+    ${tipo === 'citacao' ? `<label>Seu comentário (opcional)<textarea name="comentario" rows="2">${esc(v.comentario)}</textarea></label>` : ''}
+    ${campo('tags', 'Tags (opcional, separadas por vírgula)')}
+    <div class="d-chips">${[...new Set([...Caderno.tags(dados.diario || []), ...SUGESTOES_TAGS])].slice(0, 12).map(t => `<button type="button" data-d="addtag" data-v="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>
+    <p class="erro" id="w-erro" role="alert" hidden></p>
+    ${rascunho && v === rascunho ? '<p class="d-aviso">Rascunho recuperado. <button type="button" data-d="descartar">Descartar rascunho</button></p>' : ''}
+    <div class="d-salvar"><button class="dourado">${titulos[3]}</button>
+      <button type="button" class="cancelar" data-acao="fechar">Fechar (o texto fica guardado)</button></div>
+  </form>`);
+}
+
+const camposDaEscrita = () => Object.fromEntries(new FormData(document.getElementById('escrita')));
+function guardarRascunho() {
+  if (!escrevendo) return;
+  const todos = lerGuardado(CHAVE_RASCUNHOS, {}), v = camposDaEscrita();
+  if (v.texto.trim() || v.titulo?.trim()) todos[escrevendo.chave] = v; else delete todos[escrevendo.chave];
+  localStorage.setItem(CHAVE_RASCUNHOS, JSON.stringify(todos));
+}
+function largarRascunho() {
+  const todos = lerGuardado(CHAVE_RASCUNHOS, {});
+  delete todos[escrevendo.chave];
+  localStorage.setItem(CHAVE_RASCUNHOS, JSON.stringify(todos));
+}
+
+function salvarEscrita() {
+  const v = camposDaEscrita(), { id: rid, tipo } = escrevendo, l = livro(v.livro);
+  const texto = v.texto.trim(), pagina = (v.pagina || '').replace(/\D/g, '');
+  const erro = !texto ? (tipo === 'citacao' ? 'Escreva a frase antes de salvar.' : 'Escreva algo antes de salvar.')
+    : tipo !== 'reflexao' && !l ? 'Escolha o livro.'
+    : l?.paginas && +pagina > l.paginas ? `O livro tem ${l.paginas} páginas.` : '';
+  if (erro) return mostrarErro('w-erro', erro);
+  const campos = { livro: l?.id || null, texto, pagina, titulo: (v.titulo || '').trim(), capitulo: v.capitulo.trim(), comentario: (v.comentario || '').trim(), tags: Caderno.lerTags(v.tags) };
+  const antigo = rid && dados.diario.find(x => x.id === rid);
+  if (antigo) Object.assign(antigo, campos, { modificado: Date.now() });
+  else dados.diario.push({ id: id(), tipo, ...campos, favorita: false, criado: Date.now(), modificado: Date.now() });
+  largarRascunho();
+  escrevendo = null;
+  salvar(); folha.close(); desenhar();
+  avisarSalvo(tipo === 'citacao' ? '✓ Citação salva' : tipo === 'anotacao' ? '✓ Anotação salva' : '✓ Reflexão salva');
+}
+
+/* ---------- reler ---------- */
+function folhaLer(rid) {
+  const r = registro(rid);
+  if (!r) return folha.close();
+  const l = r.livro && livro(r.livro);
+  const irmas = Caderno.ordenar(registrosTodos().filter(x => x.tipo === r.tipo && x.livro === r.livro), 'antigas');
+  const i = irmas.findIndex(x => x.id === rid);
+  abrirFolha(`<article class="d-pagina ${r.tipo}">
+    <p class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}</p>
+    ${r.titulo ? `<h2>${esc(r.titulo)}</h2>` : ''}
+    <p class="d-corpo">${esc(r.texto)}</p>
+    ${l ? `<p class="d-fonte"><b>${esc(l.titulo)}</b>${l.autor ? '<br>' + esc(l.autor) : ''}</p>` : '<p class="d-fonte">Reflexão geral</p>'}
+    <p class="d-meta">${[r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina), r.criado ? 'Salva em ' + dataLonga(dia(r.criado)) : 'Guardada antes do diário',
+      r.modificado && r.modificado !== r.criado && 'editada em ' + diaCurto(r.modificado)].filter(Boolean).join(' · ')}</p>
+    ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
+    ${irmas.length > 1 ? `<nav class="d-passar"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>‹ Anterior</button><span>${i + 1} de ${irmas.length}</span>
+      <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ›</button></nav>` : ''}
+    <div class="d-botoes">${r.resenha ? '' : `<button data-d="favorita" data-v="${r.id}" aria-pressed="${!!r.favorita}">${r.favorita ? '★ Favorita' : '☆ Favoritar'}</button>`}
+      ${r.tipo === 'citacao' ? `<button data-d="card" data-v="${r.id}">Criar card</button>` : ''}
+      <button data-d="copiar" data-v="${r.id}">Copiar</button><button data-d="editar" data-v="${r.id}">Editar</button>
+      <button class="excluir" data-d="excluir" data-v="${r.id}">Excluir</button></div>
+    <button class="botao sec" data-acao="fechar">${vista === 'diario' ? 'Voltar ao diário' : 'Fechar'}</button>
+  </article>`);
+}
+
+/* ---------- avaliar ---------- */
+let notaEscolhida = 0;
+function folhaAvaliar(livroId, terminou = false) {
+  const l = livro(livroId);
+  if (!l) return;
+  notaEscolhida = l.nota || 0;
+  abrirFolha(`<form id="avaliacao" class="d-form" data-livro="${l.id}">
+    <h2 class="centro">${terminou ? 'Você terminou este livro!' : esc(l.titulo)}</h2>
+    <p class="centro">Como foi sua leitura?</p>
+    <div class="nota-estrelas">${[1, 2, 3, 4, 5].map(n => `<button type="button" data-d="estrela" data-v="${n}" class="${n <= notaEscolhida ? 'on' : ''}" aria-pressed="${n === notaEscolhida}" aria-label="${n} ${n === 1 ? 'estrela' : 'estrelas'}">${tracos(ESTRELA)}</button>`).join('')}</div>
+    <label>Resenha ou reflexão final (opcional)<textarea id="v-texto" rows="5" placeholder="O que ficou desta leitura?">${esc(l.anotacoes)}</textarea></label>
+    <div class="d-salvar"><button class="dourado">Salvar avaliação</button>
+      <button type="button" class="cancelar" data-acao="fechar">Agora não</button></div>
+  </form>`);
+}
+
+/* ---------- excluir, com desfazer ---------- */
+function excluirRegistro(rid) {
+  const r = registro(rid);
+  if (!r) return;
+  const nome = { citacao: 'esta citação', anotacao: 'esta anotação', reflexao: 'esta reflexão' }[r.tipo];
+  if (!confirm(`Excluir ${nome}?\nEla sairá do seu diário.`)) return;
+  if (r.resenha) {
+    const l = livro(r.livro);
+    apagado = { resenha: l.id, texto: l.anotacoes };
+    l.anotacoes = '';
+  } else {
+    const i = dados.diario.findIndex(x => x.id === rid);
+    apagado = { i, r: dados.diario.splice(i, 1)[0] };
+  }
+  salvar();
+  if (folha.open) folha.close();
+  desenhar();
+  mostrarDesfazer();
+}
+
+let sumirDesfazer;
+function mostrarDesfazer() {
+  let el = document.getElementById('desfazer');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'desfazer';
+    el.setAttribute('role', 'status');
+    document.body.append(el);
+  }
+  el.innerHTML = 'Excluído do diário <button data-d="desfazer">Desfazer</button>';
+  el.hidden = false;
+  clearTimeout(sumirDesfazer);
+  sumirDesfazer = setTimeout(() => { el.hidden = true; apagado = null; }, 7000);
+}
+
+/* ---------- exportar ---------- */
+function folhaExportar() {
+  const com = dados.livros.filter(l => registrosTodos().some(r => r.livro === l.id));
+  abrirFolha(`<div class="d-form"><h2>Exportar o diário</h2>
+    <label>O que exportar<select id="x-quais"><option value="">Todo o diário</option><option value="fav">Só as citações favoritas</option>
+      ${com.map(l => `<option value="${l.id}" ${l.id === di.livro ? 'selected' : ''}>Só de ${esc(l.titulo)}</option>`).join('')}</select></label>
+    <button class="botao" data-d="arquivo" data-v="txt">Arquivo de texto</button>
+    <button class="botao sec" data-d="arquivo" data-v="md">Arquivo Markdown</button>
+    <p class="fraco">A cópia completa, para restaurar depois, continua em Ajustes › Exportar dados.</p>
+    <button class="botao sec" data-acao="fechar">Fechar</button></div>`);
+}
+
+function exportarDiario(formato) {
+  const quais = document.getElementById('x-quais').value;
+  const lista = Caderno.filtrar(registrosTodos(), dados.livros, quais === 'fav' ? { tipo: 'citacao', favoritas: true } : { livro: quais });
+  if (!lista.length) return alert('Não há registros para exportar com essa escolha.');
+  enviar(new File([Caderno.exportar(lista, dados.livros, formato)], `diario-${dia(Date.now())}.${formato}`, { type: formato === 'md' ? 'text/markdown' : 'text/plain' }));
+}
+
+/* ---------- o exemplar ---------- */
 function exemplar(l) {
   return `<section class="caderno">
     <h2>${tracos('M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11')}Meu exemplar</h2>
@@ -49,17 +324,10 @@ function exemplar(l) {
     <div class="nota-estrelas">${[1, 2, 3, 4, 5].map(n => `<button class="${n <= (l.nota || 0) ? 'on' : ''}" data-diario="nota" data-v="${n}" aria-label="${n} ${n === 1 ? 'estrela' : 'estrelas'}" aria-pressed="${l.nota === n}">${tracos(ESTRELA)}</button>`).join('')}
       ${l.nota ? '<button class="tirar" data-diario="nota" data-v="0">Tirar nota</button>' : ''}</div>
 
-    <label class="campo" for="e-anotacoes">Anotações</label>
+    <label class="campo" for="e-anotacoes">Resenha pessoal</label>
     <textarea id="e-anotacoes" class="pautado" rows="5" placeholder="O que você achou desta leitura?">${esc(l.anotacoes)}</textarea>
     <p class="estado-salvo" id="e-salvo" role="status">${l.anotacoes ? 'Salvo' : 'Salva sozinho enquanto você escreve'}</p>
   </section>`;
-}
-
-/* "Ler tudo" só aparece nas citações que não cabem. */
-function ajustarDiario() {
-  document.querySelectorAll('.citacao blockquote').forEach(q => {
-    q.nextElementSibling.hidden = q.scrollHeight <= q.clientHeight + 2;
-  });
 }
 
 let gravacao;
@@ -72,71 +340,119 @@ function gravarAnotacoes() {
   document.getElementById('e-salvo').textContent = '✓ Salvo';
 }
 
+/* ---------- eventos ---------- */
 document.addEventListener('input', e => {
-  if (e.target.id === 'c-texto') { rascunho.texto = e.target.value; document.getElementById('c-erro').hidden = true; }
-  else if (e.target.id === 'c-pagina') rascunho.pagina = e.target.value = e.target.value.replace(/\D/g, '');
-  else if (e.target.id === 'e-paginas') e.target.value = e.target.value.replace(/\D/g, '');
-  else if (e.target.id === 'e-anotacoes') {
+  const t = e.target;
+  if (t.closest?.('#escrita')) {
+    if (t.name === 'pagina') t.value = t.value.replace(/\D/g, '');
+    if (t.name === 'texto') { t.style.height = 'auto'; t.style.height = Math.min(t.scrollHeight + 2, 320) + 'px'; }
+    document.getElementById('w-erro').hidden = true;
+    guardarRascunho();
+  } else if (t.id === 'd-busca') {
+    Object.assign(di, { busca: t.value, limite: POR_VEZ });
+    document.getElementById('d-lista').innerHTML = listaDiario();
+  } else if (t.id === 'e-paginas') t.value = t.value.replace(/\D/g, '');
+  else if (t.id === 'e-anotacoes') {
     document.getElementById('e-salvo').textContent = 'Salvando…';
     clearTimeout(gravacao);
     gravacao = setTimeout(gravarAnotacoes, 700);
   }
 });
 
+document.addEventListener('change', e => {
+  const t = e.target, campo = { 'd-livro': 'livro', 'd-tag': 'tag', 'd-ordem': 'ordem' }[t.id];
+  if (t.closest?.('#escrita')) return guardarRascunho();
+  if (t.id === 'd-citacao-dia') { dados.semCitacaoDia = !t.checked; salvar(); return avisarSalvo(); }
+  if (!campo) return;
+  di[campo] = t.value; di.limite = POR_VEZ;
+  document.getElementById('d-lista').innerHTML = listaDiario();
+});
+
 document.addEventListener('submit', e => {
-  if (e.target.id !== 'citacao') return;
-  e.preventDefault();
-  const l = livro(livroAberto), texto = rascunho.texto.trim(), pagina = rascunho.pagina;
-  const erro = !texto ? 'Escreva a frase antes de salvar.'
-    : l.paginas && +pagina > l.paginas ? `O livro tem ${l.paginas} páginas.` : '';
-  if (erro) {
-    const aviso = document.getElementById('c-erro');
-    aviso.textContent = erro; aviso.hidden = false;
-    return;
+  if (e.target.id === 'escrita') { e.preventDefault(); salvarEscrita(); }
+  if (e.target.id === 'avaliacao') {
+    e.preventDefault();
+    const l = livro(e.target.dataset.livro);
+    l.nota = notaEscolhida;
+    l.anotacoes = document.getElementById('v-texto').value.trim();
+    salvar(); folha.close(); desenhar(); avisarSalvo('✓ Avaliação salva');
   }
-  l.frases ||= [];
-  if (rascunho.editando !== null) l.frases[rascunho.editando] = { ...l.frases[rascunho.editando], texto, pagina };
-  else l.frases.push({ texto, pagina });
-  rascunho = { livro: l.id, texto: '', pagina: '', editando: null };
-  document.activeElement?.blur();
-  salvar(); desenhar(); avisarSalvo('✓ Citação salva');
 });
 
 document.addEventListener('click', async e => {
-  const b = e.target.closest('[data-diario]');
-  if (!b) return;
-  const { diario: acao, v } = b.dataset, i = +b.dataset.i, l = livro(livroAberto);
-  if (acao === 'expandir') {
-    const aberta = !b.previousElementSibling.classList.toggle('recolhida');
-    b.textContent = aberta ? 'Mostrar menos' : 'Ler tudo';
-    b.setAttribute('aria-expanded', aberta);
-  } else if (acao === 'copiar') {
-    const f = l.frases[i];
-    try {
-      await navigator.clipboard.writeText(`“${f.texto}” — ${l.titulo}${l.autor ? ', ' + l.autor : ''}${f.pagina ? ', p. ' + f.pagina : ''}`);
-      avisarSalvo('✓ Copiada');
-    } catch { alert('Não consegui copiar neste aparelho.'); }
-  } else if (acao === 'editar') {
-    rascunho = { livro: l.id, texto: l.frases[i].texto, pagina: l.frases[i].pagina || '', editando: i };
-    desenhar();
-    document.getElementById('citacao').scrollIntoView({ block: 'center' });
-    document.getElementById('c-texto').focus({ preventScroll: true });
-  } else if (acao === 'cancelar') {
-    rascunho = { livro: l.id, texto: '', pagina: '', editando: null };
-    desenhar();
-  } else if (acao === 'excluir') {
-    if (!confirm('Excluir esta citação? Isso não pode ser desfeito.')) return;
-    l.frases.splice(i, 1);
-    // a edição aberta acompanha a nova posição
-    if (rascunho.editando === i) rascunho = { livro: l.id, texto: '', pagina: '', editando: null };
-    else if (rascunho.editando > i) rascunho.editando--;
-    salvar(); desenhar(); avisarSalvo('Citação excluída');
-  } else if (acao === 'situacao' || acao === 'nota') {
+  const exemplarBotao = e.target.closest('[data-diario]');
+  if (exemplarBotao) {
+    const { diario: acao, v } = exemplarBotao.dataset, l = livro(livroAberto), antes = l.status;
     gravarAnotacoes();
     if (acao === 'situacao') mudarStatus(l, v);
     else l.nota = +v === l.nota ? 0 : +v; // tocar de novo na mesma estrela tira a nota
     salvar(); desenhar(); avisarSalvo();
+    if (acao === 'situacao' && v === 'lido' && antes !== 'lido') folhaAvaliar(l.id, true);
+    return;
   }
+  const b = e.target.closest('[data-d]');
+  if (!b) return;
+  const { d: acao, v } = b.dataset;
+  if (acao === 'abrir') return abrirDiario(v || '');
+  if (acao === 'novo') return folhaEscrever(v);
+  if (acao === 'ver') return v && folhaLer(v);
+  if (acao === 'editar') return v.startsWith('res-') ? folhaAvaliar(v.slice(4)) : folhaEscrever(null, v);
+  if (acao === 'excluir') return excluirRegistro(v);
+  if (acao === 'card') return folhaCartaoImagem(registro(v));
+  if (acao === 'exportar') return folhaExportar();
+  if (acao === 'arquivo') return exportarDiario(v);
+  if (acao === 'exemplar') { folha.close(); vista = null; livroAberto = v; desenhar(); return scrollTo(0, 0); }
+  if (acao === 'desfazer') {
+    if (!apagado) return;
+    if (apagado.resenha) livro(apagado.resenha).anotacoes = apagado.texto;
+    else dados.diario.splice(apagado.i, 0, apagado.r);
+    apagado = null;
+    document.getElementById('desfazer').hidden = true;
+    salvar(); return desenhar();
+  }
+  if (acao === 'favorita' || acao === 'doAno') {
+    const r = dados.diario.find(x => x.id === v), campo = acao === 'doAno' ? 'doAno' : 'favorita';
+    r[campo] = !r[campo];
+    salvar(); desenhar();
+    if (folha.open) folhaLer(v);
+    return avisarSalvo(r[campo] ? (campo === 'doAno' ? '✓ Guardada para a retrospectiva' : '★ Favorita') : 'Desmarcada');
+  }
+  if (acao === 'copiar') {
+    const r = registro(v), l = r.livro && livro(r.livro);
+    const texto = r.tipo === 'citacao' ? `“${r.texto}” — ${l.titulo}${l.autor ? ', ' + l.autor : ''}${r.pagina ? ', p. ' + r.pagina : ''}` : [r.titulo, r.texto].filter(Boolean).join('\n\n');
+    try { await navigator.clipboard.writeText(texto); avisarSalvo('✓ Copiada'); }
+    catch { alert('Não consegui copiar neste aparelho.'); }
+    return;
+  }
+  if (acao === 'outra') { citacaoDoDia(true); return desenhar(); }
+  if (acao === 'estrela') {
+    notaEscolhida = +v === notaEscolhida ? 0 : +v;
+    b.parentElement.querySelectorAll('button').forEach((x, i) => { x.classList.toggle('on', i < notaEscolhida); x.setAttribute('aria-pressed', i + 1 === notaEscolhida); });
+    return;
+  }
+  if (acao === 'pergunta') {
+    const titulo = document.getElementById('w-titulo');
+    titulo.value = v; guardarRascunho(); return document.getElementById('w-texto').focus();
+  }
+  if (acao === 'addtag') {
+    const campo = document.getElementById('w-tags');
+    campo.value = Caderno.lerTags(`${campo.value},${v}`).join(', ');
+    return guardarRascunho();
+  }
+  if (acao === 'descartar') {
+    const { id: rid, tipo } = escrevendo;
+    largarRascunho();
+    return folhaEscrever(tipo, rid);
+  }
+  if (acao === 'tipo') di.tipo = v;
+  else if (acao === 'favoritas') di.favoritas = !di.favoritas;
+  else if (acao === 'tag') { if (vista !== 'diario') { abrirDiario(''); } di.tag = v; }
+  else if (acao === 'limpar') Object.assign(di, { tipo: 'tudo', livro: '', tag: '', favoritas: false, busca: '' });
+  else if (acao === 'mais') { di.limite += POR_VEZ; document.getElementById('d-lista').innerHTML = listaDiario(); return; }
+  else return;
+  di.limite = POR_VEZ;
+  desenhar();
+  tela.querySelector(`[data-d="${acao}"]${v ? `[data-v="${CSS.escape(v)}"]` : ''}`)?.focus({ preventScroll: true });
 });
 
 /* Com o teclado aberto, a barra de baixo sai do caminho. */

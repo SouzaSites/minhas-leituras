@@ -179,6 +179,7 @@ function telaEstante() {
 
     <div class="hoje-faixa"><span>Hoje: <b>${Math.floor(hoje)} de ${dados.meta} min</b><span class="atalhos"><button data-est>Estatísticas</button><button data-cal>Calendário ›</button></span></span>
       <div class="barra"><i style="width:${Math.min(100, hoje / dados.meta * 100)}%"></i></div></div>
+    ${diarioNoInicio()}
 
     ${secao('Principais escolhas para você', 'Pelos gêneros que você gosta', '<div class="fila destaques" id="escolhas"><p class="fraco">Carregando…</p></div>', setas('rolar', 'escolhas'))}
     ${secao('Livros em alta', 'Ideias para a sua lista de leitura', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}

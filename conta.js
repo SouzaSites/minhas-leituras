@@ -68,6 +68,7 @@ async function sincronizar() {
       ...remoto, chaveGoogle, dono: usuario.id, cronometro: (mexeu && dados.cronometro) || remoto.cronometro,
       livros: juntar ? [...remoto.livros, ...soLocal(dados.livros, remoto.livros)] : remoto.livros,
       sessoes: juntar ? [...remoto.sessoes, ...soLocal(dados.sessoes, remoto.sessoes)] : remoto.sessoes,
+      diario: juntar ? [...(remoto.diario || []), ...soLocal(dados.diario || [], remoto.diario || [])] : remoto.diario,
     });
     if (juntar) await enviarDados();
     return;

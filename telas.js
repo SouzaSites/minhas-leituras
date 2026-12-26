@@ -10,6 +10,12 @@ const horas = s => (s / 3600).toFixed(1).replace('.', ',');
 
 function desenhar() {
   clearInterval(tique);
+  // citações antigas e cópias vindas de outro aparelho passam para o diário (sem marcar como alteração)
+  if (Caderno.migrar(dados)) {
+    const antes = localStorage.getItem(CHAVE);
+    if (antes && !localStorage.getItem('leituras-antes-do-diario')) try { localStorage.setItem('leituras-antes-do-diario', antes); } catch { /* sem espaço */ }
+    try { localStorage.setItem(CHAVE, JSON.stringify(dados)); } catch { /* grava na próxima mudança */ }
+  }
   document.body.classList.remove('digitando');
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('ativo', b.dataset.aba === aba));
   if (precisaEntrar() || carregando) {
@@ -35,6 +41,7 @@ function desenhar() {
   if (vista === 'historico') return telaHistorico();
   if (vista === 'calendario') return telaCalendario();
   if (vista === 'estatisticas') return telaCentral();
+  if (vista === 'diario') return telaDiario();
   if (l) return telaLivro(l);
   ({ estante: telaEstante, buscar: telaBuscar, minha: telaColecao, retro: telaRetro, ajustes: telaAjustes })[aba]();
 }
@@ -95,7 +102,6 @@ function telaLivro(l) {
     <div class="historico">${listaPorData(sessoes.slice(0, 5), false) || '<p class="fraco">Nenhuma leitura registrada ainda.</p>'}</div>
     ${sessoes.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${sessoes.length} sessões</button>` : ''}
     <button class="botao perigo" data-acao="remover">Remover livro</button>`;
-  ajustarDiario();
 }
 
 /* ---------- retrospectiva ---------- */
@@ -345,6 +351,7 @@ function telaColecao() {
   const [titulo, sub, vazio] = COLECAO[filtroColecao];
   const lista = dados.livros.filter(l => l.status === filtroColecao);
   tela.innerHTML = `<h1>Minha estante</h1>
+    <button class="cartao-ceu cal-atalho d-atalho" data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>Citações, anotações e reflexões</small></span><i aria-hidden="true">›</i></button>
     <div class="chips">${['quero', 'lendo', 'lido', 'abandonado'].map(k => `<button class="${k === filtroColecao ? 'ativo' : ''}" data-acao="colecao" data-v="${k}">${STATUS[k]} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
     <div class="cabecalho"><div><h2>${titulo}</h2><p class="fraco">${sub}</p></div></div>
     ${lista.length ? `<div class="colecao">${lista.map(l => `<article>
