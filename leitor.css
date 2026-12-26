@@ -28,7 +28,11 @@ body.lendo>#abas,body.lendo>#ativa,body.lendo>canvas{display:none!important}
 #leitor.limpo .lt-topo,#leitor.limpo .lt-base{display:none}
 #leitor.limpo{padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
 #leitor .lt-sair{display:none;position:absolute;top:calc(env(safe-area-inset-top) + 6px);right:8px;z-index:4;background:#0b1222b3;border-radius:var(--radius-pill)}
-#leitor.limpo .lt-sair{display:block}
+/* o botão aparece por um instante e sai de cima da página; depois, um toque na página traz as barras */
+#leitor.limpo .lt-sair{display:block;animation:lt-some .4s 2.5s forwards}
+@keyframes lt-some{to{opacity:0;visibility:hidden}}
+/* o iPhone não deixa esconder relógio e bateria: atrás deles vai uma faixa preta lisa, sem o borrão da página */
+#leitor.limpo::before{content:'';position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top);background:#000;z-index:5}
 
 .lt-epub{position:absolute;inset:0;box-sizing:border-box}
 .lt-hl{cursor:pointer}
