@@ -18,7 +18,7 @@ function retroPronta(ano) {
     <button class="dourado" data-r="abrir">✦ Abrir minha retrospectiva</button></section>`;
 }
 
-/* Só entram as telas que têm o que contar. */
+/* Só entram as retroTelas que têm o que contar. */
 function revelacoes(ano) {
   const r = resumo(ano), a = Atividade.ano(mapaDe(''), ano);
   const num = n => n.toLocaleString('pt-BR');
@@ -38,14 +38,14 @@ function revelacoes(ano) {
   ].filter(Boolean);
 }
 
-let passo = 0, telas = [];
+let retroPasso = 0, retroTelas = [];
 function mostrarRevelacao() {
-  const [rotulo, grande, legenda, l] = telas[passo], fim = passo === telas.length - 1;
+  const [rotulo, grande, legenda, l] = retroTelas[retroPasso], fim = retroPasso === retroTelas.length - 1;
   abrirFolha(`<div class="revela" role="group" aria-live="polite">
-    <div class="revela-passos" aria-label="Tela ${passo + 1} de ${telas.length}">${telas.map((_, i) => `<i class="${i <= passo ? 'on' : ''}"></i>`).join('')}</div>
+    <div class="revela-passos" aria-label="Tela ${retroPasso + 1} de ${retroTelas.length}">${retroTelas.map((_, i) => `<i class="${i <= retroPasso ? 'on' : ''}"></i>`).join('')}</div>
     <div class="revela-meio"><p class="rotulo">${rotulo}</p>${l ? capa(l, 'grande') : ''}<b class="${String(grande).length > 14 ? 'longo' : ''}">${grande}</b><p>${legenda}</p></div>
     <button class="dourado" data-r="${fim ? 'fim' : 'avancar'}">${fim ? 'Ver meu resumo' : 'Continuar'}</button>
-    <div class="revela-baixo"><button data-r="voltar" ${passo ? '' : 'disabled'}>‹ Voltar</button><button data-acao="fechar">Fechar</button></div>
+    <div class="revela-baixo"><button data-r="voltar" ${retroPasso ? '' : 'disabled'}>‹ Voltar</button><button data-acao="fechar">Fechar</button></div>
   </div>`);
 }
 
@@ -55,9 +55,9 @@ document.addEventListener('click', e => {
   const acao = b.dataset.r;
   if (acao === 'abrir') {
     if (!dados.sessoes.some(s => new Date(s.inicio).getFullYear() === anoRetro)) return;
-    telas = revelacoes(anoRetro); passo = 0;
-  } else if (acao === 'avancar') passo++;
-  else if (acao === 'voltar') passo--;
+    retroTelas = revelacoes(anoRetro); retroPasso = 0;
+  } else if (acao === 'avancar') retroPasso++;
+  else if (acao === 'voltar') retroPasso--;
   else {
     localStorage.setItem(chaveRetroVista(anoRetro), '1');
     folha.close(); desenhar(); return scrollTo(0, 0);

@@ -3,13 +3,19 @@ let nuvem = null;      // cliente do Supabase; null = modo só no aparelho
 let usuario = null;
 let carregando = false;
 let modoLogin = 'entrar', recado = '', envio = null;
+const ESPERA = 6000; // depois disso o app não fica mais parado esperando a conta
+let semResposta = false, demorou = false, base = 0;
 
 const contaLigada = () => !!nuvem;
 /* Sem internet, quem já entrou neste aparelho continua usando. */
-const precisaEntrar = () => contaLigada() && !usuario && !(dados.dono && !navigator.onLine);
+const precisaEntrar = () => contaLigada() && !usuario && !(dados.dono && (!navigator.onLine || semResposta));
 
 function telaConta() {
-  if (carregando) { tela.innerHTML = '<p class="centro fraco">Carregando sua conta…</p>'; return; }
+  if (carregando) {
+    tela.innerHTML = `<p class="centro fraco">Carregando sua conta…</p>
+      ${demorou ? '<p class="centro fraco">Está demorando mais que o normal. Confira a internet.</p><button class="botao sec" id="recarregar">Tentar de novo</button>' : ''}`;
+    return;
+  }
   const criar = modoLogin === 'criar';
   tela.innerHTML = `<div class="quiz">
     <h1>${criar ? 'Criar conta' : 'Entrar'}</h1>
@@ -49,15 +55,17 @@ async function sincronizar() {
   const { data, error } = await nuvem.from('leituras').select('dados').eq('id', usuario.id).maybeSingle();
   if (error) return; // sem resposta: segue com o que há no aparelho e não sobrescreve a conta
   const remoto = data?.dados, meus = dados.dono === usuario.id, deOutro = dados.dono && !meus;
+  // usou o app enquanto a conta não respondia: compara com o que havia ao abrir e não perde o que foi feito
+  const mexeu = semResposta && meus && (dados.atualizado || 0) !== base;
   const chaveGoogle = dados.chaveGoogle;
 
-  if (remoto && meus && (dados.atualizado || 0) > (remoto.atualizado || 0)) return enviarDados();
+  if (remoto && meus && ((mexeu ? base : dados.atualizado) || 0) > (remoto.atualizado || 0)) return enviarDados();
   if (remoto) {
     const soLocal = (lista, outra) => lista.filter(x => !outra.some(y => y.id === x.id));
     // Primeiro login num aparelho que já tinha leituras: junta as duas.
-    const juntar = !dados.dono;
+    const juntar = !dados.dono || mexeu;
     substituir({
-      ...remoto, chaveGoogle, dono: usuario.id,
+      ...remoto, chaveGoogle, dono: usuario.id, cronometro: (mexeu && dados.cronometro) || remoto.cronometro,
       livros: juntar ? [...remoto.livros, ...soLocal(dados.livros, remoto.livros)] : remoto.livros,
       sessoes: juntar ? [...remoto.sessoes, ...soLocal(dados.sessoes, remoto.sessoes)] : remoto.sessoes,
     });
@@ -75,11 +83,13 @@ async function entrou(sessao) {
   if (novo?.id === usuario?.id && !carregando) return;
   usuario = novo;
   if (usuario) {
-    carregando = true; desenhar();
-    try { await sincronizar(); } finally { carregando = false; }
+    // quem já está usando os dados do aparelho não volta para a tela de espera
+    if (!(semResposta && dados.dono === usuario.id)) { carregando = true; desenhar(); }
+    try { await sincronizar(); } catch { /* sem rede: fica o que há no aparelho */ } finally { carregando = false; }
     delete vitrine.escolhas;
   }
   carregando = false;
+  semResposta = false;
   desenhar();
 }
 
@@ -96,7 +106,9 @@ function iniciarConta() {
   if (!CONTA.url || !CONTA.chave || !window.supabase) return;
   nuvem = window.supabase.createClient(CONTA.url, CONTA.chave);
   carregando = true;
+  base = dados.atualizado || 0;
   desenhar();
+  setTimeout(desistirDeEsperar, ESPERA);
   nuvem.auth.getSession().then(({ data }) => {
     // o link do e-mail traz o código de acesso no endereço: depois de usado, ele sai da barra
     if (location.hash.includes('access_token')) history.replaceState(null, '', location.pathname + location.search);
@@ -104,6 +116,14 @@ function iniciarConta() {
   }).catch(() => entrou(null));
   // O setTimeout evita chamar o Supabase de dentro do próprio aviso de login.
   nuvem.auth.onAuthStateChange((_, sessao) => setTimeout(() => entrou(sessao)));
+}
+
+/* A conta não respondeu a tempo: quem já usa este aparelho entra assim mesmo, e a sincronização continua por trás. */
+function desistirDeEsperar() {
+  if (!carregando) return;
+  if (dados.dono) { semResposta = true; carregando = false; }
+  else demorou = true; // aparelho novo: sem os dados da conta não há o que mostrar
+  desenhar();
 }
 
 document.addEventListener('submit', async e => {
@@ -123,6 +143,7 @@ document.addEventListener('submit', async e => {
 
 document.addEventListener('click', e => {
   if (e.target.id === 'trocar-modo') { modoLogin = modoLogin === 'criar' ? 'entrar' : 'criar'; recado = ''; desenhar(); }
+  if (e.target.id === 'recarregar') location.reload();
   if (e.target.id === 'sair' && confirm('Sair da sua conta neste aparelho?')) sair();
 });
 
