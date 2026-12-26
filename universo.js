@@ -518,9 +518,12 @@
 
   /* ---------- a Terra e o anel de satélites (a partir de terra.jpg e anel.jpg) ---------- */
   // Pequena, no canto superior direito. O anel ocupa cerca de 2,4 raios para cada lado.
+  // No computador: pequena, no canto superior direito. No celular: maior, no espaço livre abaixo da lista.
+  // O anel ocupa cerca de 2,4 raios para cada lado.
   const terra = () => {
-    const largo = L > 700, R = largo ? Math.min(A * .13, L * .072) : L * .08;
-    return { x: L - R * (largo ? 2.7 : 2.3), y: R * (largo ? 1.75 : 1.65), R };
+    if (L <= 700) return { x: L * .5, y: A * .68, R: L * .19 };
+    const R = Math.min(A * .13, L * .072);
+    return { x: L - R * 2.7, y: R * 1.75, R };
   };
   let globo = null, aro = null, reduzido = null, luzes = [];
 
