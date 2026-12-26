@@ -149,7 +149,7 @@ function banners(atual) {
   if (atual) lista.push(`<article class="banner vermelho">
       <div><p class="rotulo">${dados.cronometro?.livro === atual.id ? 'Lendo agora' : 'Continue lendo'}</p>
         <h3>${esc(atual.titulo)}</h3><p>${atual.paginas ? `Página ${atual.pagina || 0} de ${atual.paginas} · ${pct(atual)}%` : esc(atual.autor)}</p>
-        <button class="pilula" data-acao="${dados.cronometro ? 'abrir' : 'comecar'}" data-v="${atual.id}">▶ ${dados.cronometro ? 'Voltar à leitura' : 'Ler agora'}</button></div>
+        <button class="pilula" data-acao="${dados.cronometro ? 'abrir' : 'comecar'}" data-v="${atual.id}">▶ ${dados.cronometro ? 'Voltar à leitura' : 'Cronometrar'}</button></div>
       <button data-acao="abrir" data-v="${atual.id}">${capa(atual, 'media')}</button></article>`);
   else lista.push(`<article class="banner vermelho"><div><p class="rotulo">Comece hoje</p><h3>Qual vai ser a primeira leitura?</h3>
       <p>Escolha um livro e ligue o cronômetro.</p><button class="pilula" data-aba="buscar">Procurar livro</button></div><i>📖</i></article>`);
@@ -181,7 +181,7 @@ function telaEstante() {
       <div class="barra"><i style="width:${Math.min(100, hoje / dados.meta * 100)}%"></i></div></div>
 
     ${secao('Principais escolhas para você', 'Pelos gêneros que você gosta', '<div class="fila destaques" id="escolhas"><p class="fraco">Carregando…</p></div>', setas('rolar', 'escolhas'))}
-    ${secao('Mais populares', 'E-books em alta na Apple Books', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
+    ${secao('Livros em alta', 'Ideias para a sua lista de leitura', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
     ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><p class="fraco">Carregando…</p></div>', setas('girar'))}
     ${secao('Explore novos mundos', 'Escolha um assunto', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
     ${secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
@@ -254,7 +254,7 @@ function telaBuscar() {
     <div id="lista">${procurando ? listaResultados() : ''}</div>
 
     <div id="descobrir">
-      ${secao('Em alta agora', 'Os e-books mais populares', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
+      ${secao('Livros em alta', 'Tem o livro? Adicione e cronometre a leitura', '<div class="fila" id="populares"><p class="fraco">Carregando…</p></div>', setas('rolar', 'populares'))}
       ${recentes.length ? secao('Buscas recentes', '', atalhos(recentes), '<button class="limpar" data-acao="esquecer">Apagar</button>') : ''}
       ${secao('Procure por assunto', 'Toque para ver os destaques', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
     </div>

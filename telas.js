@@ -78,7 +78,7 @@ function telaLivro(l) {
     </div>
     ${falta ? `<p class="centro fraco">Nesse ritmo, faltam cerca de ${duracao(falta)} para terminar.</p>` : ''}
     ${c ? '<p class="centro fraco">Há uma leitura em andamento em outro livro. Encerre-a primeiro.</p>'
-      : '<button class="botao" data-acao="iniciar">▶ Iniciar leitura</button>'}
+      : '<button class="botao" data-acao="iniciar">▶ Iniciar cronômetro</button>'}
     <button class="botao sec" data-acao="registrar">+ Registrar leitura manualmente</button>
 
     <h2>Frases marcantes</h2>
@@ -310,7 +310,7 @@ function telaColecao() {
         <button class="item" data-acao="abrir" data-v="${l.id}">${capa(l)}<div><b>${esc(l.titulo)}</b><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>
           ${l.status === 'lendo' && l.paginas ? `<div class="barra"><i style="width:${pct(l)}%"></i></div><p class="fraco">${pct(l)}%</p>` : ''}
           ${l.nota ? `<p class="estrelas">${'★'.repeat(l.nota)}</p>` : ''}</div></button>
-        ${l.status === 'quero' ? `<button class="comecar" data-acao="comecar" data-v="${l.id}">▶ Começar a ler</button>` : ''}
+        ${l.status === 'quero' ? `<button class="comecar" data-acao="comecar" data-v="${l.id}">▶ Cronometrar leitura</button>` : ''}
       </article>`).join('')}</div>` : `<p class="vazio fraco">${vazio}</p>`}
     <button class="botao sec" data-aba="buscar">＋ Adicionar livro</button>`;
 }

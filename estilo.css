@@ -498,3 +498,5 @@ nav button.ativo::before{content:'';position:absolute;top:0;left:50%;width:28px;
 .ajustes.chegando .bloco:nth-of-type(5){animation-delay:.2s}
 @keyframes chega{from{opacity:0;transform:translateY(10px)}}
 @media (prefers-reduced-motion:reduce){.ajustes *,#salvo{animation:none!important;transition:none!important}}
+
+.aviso-livro{font-size:12.5px;line-height:1.5;margin-top:12px}

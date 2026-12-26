@@ -86,9 +86,10 @@ async function verResultado(r) {
   abrirFolha(`${capa(r, 'grande')}<h2 class="centro">${esc(r.titulo)}</h2>
     <p class="centro fraco">${esc(r.autor)}${r.paginas ? ` · ${r.paginas} páginas` : ''}</p>
     <p id="descricao">${esc(limpar(r.descricao) || (r.obra ? 'Carregando descrição…' : 'Sem descrição no catálogo.'))}</p>
-    <button class="botao" data-acao="adicionar" data-v="lendo">Começar a ler</button>
+    <button class="botao" data-acao="adicionar" data-v="lendo">Estou lendo este</button>
     <button class="botao sec" data-acao="adicionar" data-v="quero">Quero ler</button>
-    <button class="botao sec" data-acao="fechar">Voltar</button>`);
+    <button class="botao sec" data-acao="fechar">Voltar</button>
+    <p class="centro fraco aviso-livro">O app não traz o texto do livro. Leia no seu exemplar, de papel ou digital, e marque o tempo aqui.</p>`);
   folha.resultado = r;
   if (r.obra && !r.descricao) {
     let texto = '';
