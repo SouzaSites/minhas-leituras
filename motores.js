@@ -53,7 +53,7 @@ function limparCapitulo(doc) {
 
 async function MotorEpub(palco, buffer, op) {
   const ePub = await Bibliotecas.epub();
-  const livroEp = ePub(buffer.slice(0));
+  const livroEp = ePub(buffer); // lido do aparelho só para isto: sem cópia
   await livroEp.ready;
   livroEp.spine.hooks.content.register(limparCapitulo);
   palco.innerHTML = '<div class="lt-epub"></div>';
@@ -72,7 +72,7 @@ async function MotorEpub(palco, buffer, op) {
 
   const estilo = () => {
     const [fundo, cor] = TEMAS_LEITURA[prefs.tema];
-    return `html,body{background:${fundo}!important;color:${cor}!important}
+    return `html,body{background:${fundo}!important;color:${cor}!important;touch-action:pan-y!important;overscroll-behavior:none!important}
       body *{color:inherit!important;background-color:transparent!important}
       a{color:${prefs.tema === 'escuro' ? '#e7c77b' : '#8a5a00'}!important}
       body{line-height:${prefs.linha}!important;${FAMILIAS[prefs.familia] ? `font-family:${FAMILIAS[prefs.familia]}!important;` : ''}}
@@ -117,7 +117,20 @@ async function MotorEpub(palco, buffer, op) {
     // enquanto o mapa não fica pronto, a ordem dos capítulos dá uma noção
     return (loc.start.index + (loc.start.displayed.page - 1) / Math.max(1, loc.start.displayed.total)) / livroEp.spine.spineItems.length;
   };
+  /* Girar, mudar a letra ou a tela cheia refaz as colunas. A posição é do trecho, não da coluna:
+     enquanto se refaz, ela não muda, senão a cada giro o livro recuaria um pouco. */
+  let refazendo = false, fimDoAjuste;
+  async function redispor() {
+    const cfi = atual?.cfi;
+    refazendo = true;
+    clearTimeout(fimDoAjuste);
+    tela_.resize();
+    if (cfi) await tela_.display(cfi).catch(() => {});
+    clearTimeout(fimDoAjuste);
+    fimDoAjuste = setTimeout(() => { refazendo = false; }, 600);
+  }
   tela_.on('relocated', loc => {
+    if (refazendo) return;
     const fim = !!loc.atEnd;
     atual = { cfi: loc.start.cfi, pct: fim ? 1 : percentual(loc), capitulo: capituloDe(loc.start.href) };
     op.onPos(atual, fim);
@@ -152,7 +165,7 @@ async function MotorEpub(palco, buffer, op) {
 
   // girar o aparelho refaz as colunas; volta ao mesmo trecho
   let ajuste;
-  const aoRedimensionar = () => { clearTimeout(ajuste); ajuste = setTimeout(() => { if (!morto && atual?.cfi) tela_.display(atual.cfi); }, 350); };
+  const aoRedimensionar = () => { refazendo = true; clearTimeout(fimDoAjuste); clearTimeout(ajuste); ajuste = setTimeout(() => { if (!morto) redispor(); }, 350); };
   addEventListener('resize', aoRedimensionar);
 
   return {
@@ -162,11 +175,11 @@ async function MotorEpub(palco, buffer, op) {
     irPct: p => tela_.display(mapaPronto ? livroEp.locations.cfiFromPercentage(p) : livroEp.spine.get(Math.floor(p * (livroEp.spine.spineItems.length - 1))).href),
     sumario: async () => toc,
     irDestino: d => tela_.display(d).catch(() => tela_.display(soArquivo(d))),
-    aparencia(novas) { prefs = novas; pintar(); tela_.resize(); if (atual?.cfi) tela_.display(atual.cfi); },
-    ajustar() { const cfi = atual?.cfi; tela_.resize(); if (cfi) tela_.display(cfi); },
+    aparencia(novas) { refazendo = true; prefs = novas; pintar(); redispor(); },
+    ajustar: redispor,
     marcas: marcar,
     limparSelecao: () => tela_.getContents().forEach(c => c.window.getSelection().removeAllRanges()),
-    destruir() { morto = true; removeEventListener('resize', aoRedimensionar); clearTimeout(ajuste); livroEp.destroy(); },
+    destruir() { morto = true; removeEventListener('resize', aoRedimensionar); clearTimeout(ajuste); clearTimeout(fimDoAjuste); livroEp.destroy(); },
   };
 }
 

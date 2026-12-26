@@ -107,7 +107,7 @@ document.addEventListener('input', e => { if (e.target.dataset?.qCard === 'trech
 
 document.addEventListener('click', async e => {
   const b = e.target.closest('[data-k]');
-  if (!b) return;
+  if (!b || !quadro) return; // outras telas também usam data-k
   if (b.dataset.k === 'voltar') return folhaLer(quadro.r.id);
   if (!quadro.coube) return;
   try {

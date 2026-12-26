@@ -1,6 +1,10 @@
 /* Leitor de PDF e EPUB. As cores vêm de design.css; atrás do texto não há estrelas nem animação. */
 #leitor{position:fixed;inset:0;z-index:18;display:flex;flex-direction:column;background:var(--color-background);color:var(--color-text)}
 body.lendo{overflow:hidden}
+/* deslizar para virar a página não pode acionar o "voltar" do navegador */
+html:has(body.lendo){overscroll-behavior:none}
+#leitor{overscroll-behavior:none}
+.lt-palco{touch-action:pan-x pan-y}
 body.lendo>#abas,body.lendo>#ativa,body.lendo>canvas{display:none!important}
 .lt-topo,.lt-base{flex:none;margin:0;background:var(--color-background-2);border-color:var(--color-border);border-style:solid;border-width:0;z-index:2}
 .lt-topo{display:flex;align-items:center;gap:2px;padding:calc(env(safe-area-inset-top) + 4px) 6px 4px;border-bottom-width:1px}

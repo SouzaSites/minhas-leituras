@@ -120,6 +120,8 @@ const Leitor = (() => {
       c.posFinal = { pct: pos.pct, capitulo: pos.capitulo, cfi: pos.cfi, pagina: pos.pagina };
       if (pos.pagina) c.ate = Math.max(c.ate || 0, pos.pagina);
     }
+    // parado no mesmo ponto: o que chegou de outro aparelho não é sobrescrito
+    if (chave === aberto.ultima) return;
     const anterior = l.digital.pos;
     if (anterior && `${anterior.cfi || anterior.pagina}|${Math.round(anterior.pct * 1000)}` === chave) { aberto.ultima = chave; return; }
     Digital.mover(l.digital, pos, Date.now());
@@ -256,9 +258,11 @@ const Leitor = (() => {
 
   const posDe = x => x.cfi ? { cfi: x.cfi } : { pagina: x.pagina, rects: x.rects };
   function novaMarca(m) {
-    (dados.marcas ||= []).push({ id: id(), livro: aberto.id, hash: aberto.hash, criado: Date.now(), ...m });
+    (dados.marcas ||= []).push({ id: id(), livro: aberto.id, hash: aberto.hash, edicao: edicao(), criado: Date.now(), modificado: Date.now(), ...m });
     salvar(); aberto.motor.marcas(minhasMarcas());
   }
+  /* Qual edição é: serve para ligar comentários ao arquivo certo, mesmo que o livro troque de arquivo depois. */
+  const edicao = () => { const l = atual(); return { formato: aberto.formato, identificador: l.digital.identificador || '', isbn: l.isbn || '' }; };
   const marca = mid => (dados.marcas || []).find(m => m.id === mid);
   function apagarMarca(mid) {
     dados.marcas = (dados.marcas || []).filter(m => m.id !== mid);
@@ -293,7 +297,7 @@ const Leitor = (() => {
     const capitulo = (p.capitulo || '').slice(0, 40);
     folhaEscrever(tipo, null, aberto.id, {
       texto: tipo === 'citacao' ? trecho.slice(0, 600) : '', comentario: '', pagina: p.pagina ? String(p.pagina) : '', capitulo,
-      pos: { hash: aberto.hash, ...(p.cfi ? { cfi: p.cfi } : { pagina: p.pagina }), pct: p.pct || 0 },
+      pos: { hash: aberto.hash, edicao: edicao(), ...(p.cfi ? { cfi: p.cfi } : { pagina: p.pagina }), pct: p.pct || 0 },
     });
   }
 
@@ -338,7 +342,7 @@ const Leitor = (() => {
     if (a === 'ver-marca') return folhaMarca(v);
     if (a === 'apagar-marca') { apagarMarca(v); return folhaMenu(); }
     if (a === 'apagar-destaque') { if (confirm('Excluir este destaque?')) { apagarMarca(v); fecharFolha(); } return; }
-    if (a === 'cor') { marca(v).cor = k; salvar(); aberto.motor.marcas(minhasMarcas()); return folhaMarca(v); }
+    if (a === 'cor') { Object.assign(marca(v), { cor: k, modificado: Date.now() }); salvar(); aberto.motor.marcas(minhasMarcas()); return folhaMarca(v); }
     if (a === 'diario-marca') { const m = marca(v); return paraDiario('citacao', m.texto, { ...m.pos, capitulo: m.capitulo, pct: m.pct }); }
     if (a === 'anotar-pagina') return paraDiario('anotacao', '', aberto.pos || {});
     if (a === 'livro') { const i = aberto.id; fecharFolha(); fechar(); aba = 'minha'; vista = null; livroAberto = i; desenhar(); return scrollTo(0, 0); }
@@ -372,7 +376,7 @@ const Leitor = (() => {
       return avisarSalvo('✓ Marcador salvo');
     }
     const m = marca(e.target.dataset.id);
-    m.nota = valor('lt-nota-texto'); salvar(); folha.close(); avisarSalvo('✓ Nota salva');
+    Object.assign(m, { nota: valor('lt-nota-texto'), modificado: Date.now() }); salvar(); folha.close(); avisarSalvo('✓ Nota salva');
   });
 
   document.addEventListener('keyup', e => { if (aberto && !e.target.matches('input, textarea, select')) aoTeclar(e); });

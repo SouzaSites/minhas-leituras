@@ -45,7 +45,8 @@ const Bibliotecas = (() => {
     return m;
   }
   // nada de código vindo de dentro do PDF
-  const opcoesPdf = buffer => ({ data: buffer.slice(0), isEvalSupported: false, cMapUrl: PDF + 'cmaps/', cMapPacked: true, standardFontDataUrl: PDF + 'standard_fonts/' });
+  const opcoesPdf = buffer => ({ data: buffer, // o PDF.js toma o buffer para si
+     isEvalSupported: false, cMapUrl: PDF + 'cmaps/', cMapPacked: true, standardFontDataUrl: PDF + 'standard_fonts/' });
   const zip = async () => { await script(CDN + 'jszip@3.10.1/dist/jszip.min.js'); return window.JSZip; };
   async function epub() { await zip(); await script(CDN + 'epubjs@0.3.93/dist/epub.min.js'); return window.ePub; }
   return { pdf, opcoesPdf, zip, epub };
@@ -82,7 +83,7 @@ const Arquivos = (() => {
 
   async function lerPdf(buffer) {
     const pdfjs = await Bibliotecas.pdf();
-    const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(buffer));
+    const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(buffer.slice(0))); // o original ainda será guardado
     const doc = await tarefa.promise;
     try {
       const { info = {} } = await doc.getMetadata().catch(() => ({}));

@@ -10,7 +10,9 @@ const Sincronia = (() => {
     const r = { ...outra, ...principal };
     for (const k of LISTAS) {
       const meus = principal[k] || [], ids = new Set(meus.map(x => x.id));
-      r[k] = [...meus, ...(outra[k] || []).filter(x => !ids.has(x.id))];
+      const deLa = new Map((outra[k] || []).map(x => [x.id, x]));
+      const maisNovo = x => (deLa.get(x.id)?.modificado || 0) > (x.modificado || 0) ? deLa.get(x.id) : x;
+      r[k] = [...meus.map(maisNovo), ...(outra[k] || []).filter(x => !ids.has(x.id))];
     }
     // no mesmo livro digital, ler atrasado num aparelho não apaga o avanço do outro
     r.livros = r.livros.map(l => {
