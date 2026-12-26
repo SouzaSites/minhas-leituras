@@ -683,3 +683,140 @@ body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 .l-bloqueio i::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s}
 .l-bloqueio[aria-checked=true] i{background:#ffbe0b}
 .l-bloqueio[aria-checked=true] i::after{transform:translateX(18px)}
+
+/* ---------- calendário de leitura ---------- */
+.cal-atalho{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;padding:16px;text-align:left}
+.cal-atalho svg{width:28px;height:28px;flex:none;color:#ffbe0b}
+.cal-atalho span{flex:1}
+.cal-atalho b,.cal-atalho small{display:block}
+.cal-atalho small{font-size:12px;color:var(--fraco)}
+.cal-atalho i{font-style:normal;font-size:24px;color:#e9d8a6}
+.hoje-faixa span{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hoje-faixa span button{min-height:36px;font-size:12px;font-weight:700;color:#e9d8a6}
+
+.calendario>.voltar{padding:0 14px 0 8px;border-radius:30px;background:#0b1326cc}
+.cal-topo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 12px}
+.cal-topo h1{font-size:24px;text-shadow:0 2px 14px #000}
+.cal-ano,.mes-topo{display:flex;align-items:center;gap:6px}
+.cal-ano{border-radius:30px;background:#0b1326ee;border:1px solid #e9d8a624}
+.cal-ano button,.mes-topo button{width:44px;height:44px;font-size:24px;color:#e9d8a6}
+.cal-ano button:disabled,.mes-topo button:disabled{opacity:.25}
+.calendario .cartao-ceu{margin-top:12px;padding:14px;background:#0b1326f2;text-align:left}
+.calendario h2{margin:0 0 8px;font-size:17px}
+.calendario .l-vazio{text-align:center}
+.cal-resumo>div{display:grid;grid-template-columns:repeat(6,1fr);gap:10px 6px;margin-top:8px}
+.cal-resumo>div p{grid-column:span 2;margin:0;min-width:0}
+.cal-resumo>div p:nth-child(n+4){grid-column:span 3}
+.cal-resumo svg{width:18px;height:18px;color:#ffbe0b}
+.cal-resumo b{display:block;font-size:19px;line-height:1.2}
+.cal-resumo span{display:block;font-size:11px;color:var(--fraco)}
+.cal-abas{display:grid;grid-template-columns:1fr 1fr;padding:3px;border-radius:30px;background:#ffffff10}
+.cal-abas button{min-height:40px;border-radius:30px;font-weight:700}
+.cal-abas button[aria-pressed=true]{background:#ffbe0b;color:#181204}
+.cal-filtros{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;margin-top:10px}
+.cal-filtros label{font-size:11px;color:var(--fraco);min-width:0}
+.cal-filtros select{display:block;width:100%;min-height:44px;margin-top:3px}
+.cal-filtrado{font-size:13px;color:#e9d8a6}
+
+/* os tons: do céu apagado à estrela acesa */
+.calendario .dia{position:relative;background:#22304a;border-radius:6px}
+.calendario .dia.f1{background:#5c4d26}
+.calendario .dia.f2{background:#93721f}
+.calendario .dia.f3{background:#d59f14}
+.calendario .dia.f4{background:#ffd24a;box-shadow:0 0 7px #ffcf4a80}
+.calendario .dia.meta{box-shadow:0 0 6px #ffcf4a70}
+.calendario .dia.agora{outline:2px solid #fff;outline-offset:1px}
+.calendario .dia.seq{border-bottom:3px solid #7fd4ff}
+.calendario .dia.escolhido{outline:3px solid #7fd4ff;outline-offset:1px}
+.calendario .dia:focus-visible{outline:3px solid #fff;outline-offset:2px;z-index:1}
+.calendario .mapa-dias .dia.meta::after,.cal-legenda i.meta::after{content:'';position:absolute;inset:0;margin:auto;width:6px;height:6px;border-radius:50%;background:#1b1403}
+
+.mapa{display:flex;gap:6px;margin-top:12px}
+.mapa-semana{display:grid;grid-template-rows:repeat(7,24px);gap:5px;padding-top:23px;font-size:10px;color:var(--fraco);line-height:24px}
+.mapa-semana span:nth-child(1){grid-row:2}
+.mapa-semana span:nth-child(2){grid-row:4}
+.mapa-semana span:nth-child(3){grid-row:6}
+.mapa-rolo{flex:1;min-width:0;overflow-x:auto;padding:0 4px 6px;overscroll-behavior-x:contain;-webkit-mask-image:linear-gradient(90deg,#000 92%,#0007);mask-image:linear-gradient(90deg,#000 92%,#0007)}
+.mapa-meses,.mapa-dias{display:grid;width:max-content;grid-template-columns:repeat(var(--semanas),24px);column-gap:5px}
+.mapa-meses{height:20px;margin-bottom:3px;font-size:11px;color:var(--fraco)}
+.mapa-meses span{grid-row:1;white-space:nowrap}
+.mapa-dias{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:24px;grid-template-rows:repeat(7,24px);row-gap:5px}
+.mapa-dias button{width:24px;height:24px}
+.entrando .dia.lido{animation:acender .6s ease-out}
+@keyframes acender{from{opacity:.1;transform:scale(.6)}}
+.mapa-rodape{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;color:var(--fraco)}
+.mapa-rodape button{min-height:44px;font-size:12px;font-weight:700;color:#e9d8a6;text-decoration:underline}
+
+.mes-topo{justify-content:space-between;margin-top:8px}
+.mes-topo h3{font-size:17px}
+.calendario .mes-atual{display:block;margin:0 auto;min-height:36px}
+.mes-semana,.mes-dias{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.mes-semana{font-size:11px;color:var(--fraco);margin:6px 0 4px}
+.mes-dias button{min-height:48px;padding:2px 0;line-height:1.1}
+.mes-dias b{display:block;font-size:14px}
+.mes-dias small{display:block;min-height:12px;font-size:10px}
+.mes-dias em{position:absolute;top:1px;right:3px;font-size:9px;font-style:normal}
+.calendario .mes-dias .f3,.calendario .mes-dias .f4{color:#181204}
+.mes-totais{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:12px;text-align:center;font-size:10px;color:var(--fraco)}
+.mes-totais b{display:block;font-size:14px;color:var(--texto)}
+
+.cal-legenda{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;list-style:none;font-size:11px;color:var(--fraco)}
+.cal-legenda li{display:flex;align-items:center;gap:5px}
+.cal-legenda i{width:13px;height:13px;flex:none}
+.calendario .cal-legenda .dia{border-radius:4px}
+.cal-texto summary{min-height:44px;display:flex;align-items:center;font-size:13px;color:#e9d8a6}
+.cal-texto ul{list-style:none;max-height:260px;overflow:auto}
+.cal-texto button{display:flex;justify-content:space-between;gap:8px;width:100%;min-height:44px;align-items:center;font-size:13px;text-align:left;border-top:1px solid #ffffff12}
+.cal-texto span{color:var(--fraco);white-space:nowrap}
+
+.cal-dica{margin-top:12px;text-align:center;font-size:13px;color:var(--fraco);text-shadow:0 1px 8px #000}
+.cal-detalhe{scroll-margin:80px 0 110px}
+.cal-detalhe header{display:flex;justify-content:space-between;align-items:flex-start;margin:0}
+.cal-detalhe header h2{margin:0}
+.cal-detalhe header p{margin:0}
+.cal-detalhe header button{width:44px;height:44px;margin:-8px -8px 0 0;font-size:26px}
+.cal-numeros{display:grid;grid-template-columns:repeat(3,1fr);margin:10px 0;text-align:center}
+.cal-numeros dt{font-size:11px;color:var(--fraco)}
+.cal-numeros dd{font-weight:800;font-size:17px}
+.cal-livro{border-top:1px solid #ffffff14}
+.cal-livro summary{display:flex;align-items:center;gap:10px;padding:8px 0;min-height:56px;list-style:none;cursor:pointer}
+.cal-livro summary::-webkit-details-marker{display:none}
+.cal-livro summary::after{content:'⌄';margin-left:auto;color:#e9d8a6}
+.cal-livro[open] summary::after{content:'⌃'}
+.cal-livro summary .capa{width:36px;height:54px;flex:none;margin:0;font-size:18px}
+.cal-livro summary b,.cal-livro summary small{display:block}
+.cal-livro summary small{font-size:12px;color:var(--fraco)}
+.cal-parte{font-size:11px}
+.cal-nada{color:var(--fraco);margin:12px 0}
+.cal-meta{font-size:13px;margin-bottom:4px}
+.cal-hoje .linha{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.cal-ok{font-size:13px;color:#ffd24a}
+.cal-ofensiva{display:flex;gap:10px;margin:14px 0 6px}
+.cal-ofensiva svg{width:24px;height:24px;flex:none;color:#ffbe0b}
+.cal-ofensiva b{display:block;font-size:14px}
+.cal-ofensiva small{display:block;font-size:12px;color:var(--fraco)}
+.barra.fina{height:4px}
+.cal-marcar{display:flex;align-items:center;gap:8px;min-height:44px;font-size:13px}
+.cal-marcar input{width:20px;height:20px;margin:0;flex:none}
+.cal-nota{font-size:11px;color:var(--fraco)}
+.cal-habitos>p{display:flex;gap:10px;font-size:13px}
+.cal-habitos svg{width:18px;height:18px;flex:none;color:#ffbe0b}
+
+@media (min-width:900px){
+  main:has(.calendario){max-width:1040px}
+  .cal-colunas{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+  .cal-resumo>div{grid-template-columns:repeat(5,1fr)}
+  .cal-resumo>div p,.cal-resumo>div p:nth-child(n+4){grid-column:span 1}
+  .mapa-rodape span{visibility:hidden}
+}
+@media (prefers-reduced-motion:reduce){.entrando .dia.lido{animation:none}}
+.calendario svg:not(.l-ic),.cal-atalho svg{fill:none;stroke:#ffbe0b;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.calendario .cal-marcar{flex-direction:row}
+.calendario .cal-marcar input{display:inline-block;width:20px;min-height:0;padding:0;accent-color:#ffbe0b}
+.cal-resumo b{font-size:17px;white-space:nowrap}
+.mes-totais b{font-size:13px;white-space:nowrap}
+.cal-topo h1{flex:1 0 100%}
+.cal-ano{margin-left:auto}
+.calendario .botao.sec{border:1px solid #e9d8a655}
+.calendario label.cal-marcar{display:flex;align-items:center;margin:4px 0;color:var(--texto)}
+.calendario .cal-marcar input{flex:0 0 20px;height:20px;margin:0}

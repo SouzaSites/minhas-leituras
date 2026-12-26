@@ -33,6 +33,7 @@ function desenhar() {
   queueMicrotask(pulsarRelogio); // a barra de sessão acompanha a tela
   if (vista === 'leitura') return telaCronometro();
   if (vista === 'historico') return telaHistorico();
+  if (vista === 'calendario') return telaCalendario();
   if (l) return telaLivro(l);
   ({ estante: telaEstante, buscar: telaBuscar, minha: telaColecao, retro: telaRetro, ajustes: telaAjustes })[aba]();
 }
@@ -104,14 +105,14 @@ function resumo(ano) {
   const comHora = ss.filter(s => !s.semHora);
   const porHorario = chave => comHora.reduce((m, s) => m.set(chave(s), (m.get(chave(s)) || 0) + s.segundos), new Map());
   const perfil = ordenar(porHorario(s => { const h = new Date(s.inicio).getHours(); return h < 5 || h >= 18 ? 'Leitor da noite' : h < 12 ? 'Leitor da manhã' : 'Leitor da tarde'; }))[0];
-  const doPeriodo = [...Tempo.segundosPorDia(dados.sessoes)].filter(([d]) => d.startsWith(ano + '-'));
-  const meses = [...Array(12)].map((_, m) => doPeriodo.filter(([d]) => +d.slice(5, 7) === m + 1).reduce((a, [, v]) => a + v, 0) / 3600);
-  const mes = meses.indexOf(Math.max(...meses));
+  const a = Atividade.ano(mapaDe(''), ano);
+  const meses = a.meses.map(m => m.segundos / 3600);
+  const mes = a.melhorMes ?? 0;
   const ranking = ordenar(somar(s => s.livro)).map(livro).filter(Boolean);
   return {
-    segundos: doPeriodo.reduce((a, [, v]) => a + v, 0),
-    paginas: ss.reduce((a, s) => a + s.paginas, 0),
-    dias: [...Tempo.dias(dados.sessoes)].filter(d => d.startsWith(ano + '-')).length,
+    segundos: a.segundos,
+    paginas: a.paginas,
+    dias: a.dias,
     maior: Math.max(0, ...ss.map(s => s.segundos)),
     lidos: lidosNoAno(ano),
     ranking, top: ranking[0],
@@ -205,20 +206,11 @@ function retrospectiva(r, ano) {
   </section>`;
 }
 
-/* Um quadradinho por dia do ano: quanto mais dourado, mais você leu. */
-function calendario(ano) {
-  const porDia = new Map([...Tempo.segundosPorDia(dados.sessoes)].filter(([d]) => d.startsWith(ano + '-')).map(([d, v]) => [d, v / 60]));
-  const d = new Date(ano, 0, 1);
-  let celulas = '<i class="fora"></i>'.repeat(d.getDay());
-  for (; d.getFullYear() === ano; d.setDate(d.getDate() + 1)) {
-    const min = porDia.get(dia(d)) || 0;
-    const forca = !min ? 0 : min < 15 ? 1 : min < 30 ? 2 : min < 60 ? 3 : 4;
-    celulas += `<i class="f${forca}${dia(d) === dia(Date.now()) ? ' agora' : ''}" title="${d.toLocaleDateString('pt-BR')}: ${Math.round(min)} min"></i>`;
-  }
-  return `<section class="painel"><div class="linha"><b>Seu ano dia a dia</b><span class="fraco">${porDia.size} ${porDia.size === 1 ? 'dia' : 'dias'} com leitura</span></div>
-    <div class="ano-rolo"><div class="ano-meses">${'jan fev mar abr mai jun jul ago set out nov dez'.split(' ').map(m => `<span>${m}</span>`).join('')}</div>
-    <div class="ano-dias">${celulas}</div></div>
-    <div class="legenda">menos <i class="f0"></i><i class="f1"></i><i class="f2"></i><i class="f3"></i><i class="f4"></i> mais</div></section>`;
+/* A porta de entrada do calendário, com um resumo do ano. */
+function atalhoCalendario(ano) {
+  const a = Atividade.ano(mapaDe(''), ano);
+  return `<button class="cartao-ceu cal-atalho" data-cal>${icone('calendario')}<span><b>Calendário de leitura</b>
+    <small>${a.dias ? `${plural(a.dias, 'dia', 'dias')} com leitura em ${ano} · mapa do ano e do mês` : 'Seu ano, dia a dia'}</small></span><i aria-hidden="true">›</i></button>`;
 }
 
 function conquistas() {
@@ -259,6 +251,7 @@ function telaRetro() {
     <h1>Conquistas</h1>
     ${anos.length > 1 ? `<div class="chips">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
     ${retrospectiva(r, anoRetro)}
+    ${atalhoCalendario(anoRetro)}
     ${nivel()}
     ${estatisticas()}
     <button class="botao sec" data-l="historico">Histórico de sessões</button>
@@ -269,7 +262,6 @@ function telaRetro() {
     <p class="centro">${r.lidos.length} ${r.lidos.length === 1 ? 'terminado' : 'terminados'} em ${anoRetro} · autor do ano: <b>${esc(r.autor)}</b></p>
     <button class="botao" data-acao="imagem">Gerar imagem para compartilhar</button>
     <div id="imagem"></div>` : ''}
-    ${calendario(anoRetro)}
     ${conquistas()}
   </div>`;
 
@@ -278,9 +270,6 @@ function telaRetro() {
     arco.animate([{ strokeDashoffset: 100 - aneisAntes }, { strokeDashoffset: 100 - parte }], { duration: 900, easing: 'cubic-bezier(.2,.8,.2,1)' });
   aneisAntes = parte;
 
-  // No celular o ano não cabe inteiro: o calendário já abre no dia de hoje.
-  const rolo = tela.querySelector('.ano-rolo'), hoje = rolo.querySelector('.agora');
-  if (hoje) rolo.scrollLeft = hoje.getBoundingClientRect().right - rolo.getBoundingClientRect().right + 24;
 }
 
 /* Capas de outros sites só entram na imagem se o servidor permitir; senão, fica de fora. */

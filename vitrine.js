@@ -177,7 +177,7 @@ function telaEstante() {
       <button class="lupa" data-aba="buscar" aria-label="Buscar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button></div></header>
     ${banners(destaque())}
 
-    <div class="hoje-faixa"><span>Hoje: <b>${Math.floor(hoje)} de ${dados.meta} min</b></span>
+    <div class="hoje-faixa"><span>Hoje: <b>${Math.floor(hoje)} de ${dados.meta} min</b><button data-cal>Ver calendário ›</button></span>
       <div class="barra"><i style="width:${Math.min(100, hoje / dados.meta * 100)}%"></i></div></div>
 
     ${secao('Principais escolhas para você', 'Pelos gêneros que você gosta', '<div class="fila destaques" id="escolhas"><p class="fraco">Carregando…</p></div>', setas('rolar', 'escolhas'))}

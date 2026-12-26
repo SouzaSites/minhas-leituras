@@ -292,7 +292,7 @@ function descartar() {
 }
 
 /* ---------- registro manual e edição ---------- */
-function folhaRegistro(livroId, sessaoId) {
+function folhaRegistro(livroId, sessaoId, data) {
   const s = dados.sessoes.find(x => x.id === sessaoId);
   const lista = porPrioridade();
   if (!lista.length) return alert('Adicione um livro antes de registrar a leitura.');
@@ -304,7 +304,7 @@ function folhaRegistro(livroId, sessaoId) {
     <form id="registro" novalidate data-sid="${s ? s.id : id()}" data-editando="${s ? 1 : ''}">
       <label>Livro<select id="r-livro" ${s ? 'disabled' : ''}>${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select></label>
       <div class="l-dupla">
-        <label>Data<input type="date" id="r-data" max="${dia(Date.now())}" value="${dia(s ? s.inicio : Date.now())}"></label>
+        <label>Data<input type="date" id="r-data" max="${dia(Date.now())}" value="${s ? dia(s.inicio) : data || dia(Date.now())}"></label>
         <label>Começou às<input type="time" id="r-hora" value="${hora}"></label>
       </div>
       <div class="l-dupla">
