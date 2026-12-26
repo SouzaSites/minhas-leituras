@@ -34,6 +34,7 @@ function desenhar() {
   if (vista === 'leitura') return telaCronometro();
   if (vista === 'historico') return telaHistorico();
   if (vista === 'calendario') return telaCalendario();
+  if (vista === 'estatisticas') return telaCentral();
   if (l) return telaLivro(l);
   ({ estante: telaEstante, buscar: telaBuscar, minha: telaColecao, retro: telaRetro, ajustes: telaAjustes })[aba]();
 }
@@ -251,6 +252,7 @@ function telaRetro() {
     ${anos.length > 1 ? `<div class="chips">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
     ${!retroAberta(anoRetro) ? retroFechada(anoRetro) : !r.segundos ? retrospectiva(r, anoRetro) : !revelada ? retroPronta(anoRetro) : retrospectiva(r, anoRetro)}
     ${atalhoCalendario()}
+    <button class="cartao-ceu cal-atalho" data-est>${iconeGrafico()}<span><b>Estatísticas de leitura</b><small>Tempo, páginas, metas e evolução</small></span><i aria-hidden="true">›</i></button>
     ${nivel()}
     ${estatisticas()}
     <button class="botao sec" data-l="historico">Histórico de sessões</button>
