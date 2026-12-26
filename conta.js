@@ -5,6 +5,7 @@ let carregando = false;
 let modoLogin = 'entrar', recado = '', envio = null; // modoLogin: entrar, criar, esqueci ou nova (senha)
 const ESPERA = 6000; // depois disso o app não fica mais parado esperando a conta
 let semResposta = false, demorou = false, base = 0;
+let comGoogle = false; // o botão só aparece depois que o Google for ligado no Supabase
 
 const contaLigada = () => !!nuvem;
 /* Sem internet, quem já entrou neste aparelho continua usando. */
@@ -29,6 +30,7 @@ function telaConta() {
       ${recado ? `<p role="status">${esc(recado)}</p>` : ''}
       <button class="botao">${esqueci ? 'Enviar o link' : nova ? 'Salvar senha' : titulo}</button>
     </form>
+    ${comGoogle && (criar || modoLogin === 'entrar') ? '<button class="botao sec" id="google">Entrar com Google</button>' : ''}
     ${nova ? '' : `<button class="botao sec" id="trocar-modo">${criar ? 'Já tenho conta' : esqueci ? 'Voltar para entrar' : 'Quero criar uma conta'}</button>`}
     ${modoLogin === 'entrar' ? '<button class="l-link" id="esqueci">Esqueci minha senha</button>' : ''}
   </div>`;
@@ -126,7 +128,9 @@ function iniciarConta() {
   // lido antes de criar o cliente, que consome o endereço do link recebido por e-mail
   if (/type=recovery/.test(location.hash)) modoLogin = 'nova';
   if (/error_code=otp_expired/.test(location.hash)) { modoLogin = 'esqueci'; recado = 'Esse link venceu ou já foi usado. Peça outro.'; history.replaceState(null, '', location.pathname); }
+  else if (/[#&?]error=/.test(location.hash + location.search)) { recado = 'Não foi possível entrar. Tente de novo.'; history.replaceState(null, '', location.pathname); }
   nuvem = window.supabase.createClient(CONTA.url, CONTA.chave);
+  verGoogle();
   carregando = true;
   base = dados.atualizado || 0;
   desenhar();
@@ -142,6 +146,14 @@ function iniciarConta() {
     await entrou(sessao);
     if (evento === 'PASSWORD_RECOVERY') desenhar();
   }));
+}
+
+async function verGoogle() {
+  try {
+    const r = await fetch(`${CONTA.url}/auth/v1/settings`, { headers: { apikey: CONTA.chave } });
+    comGoogle = !!(await r.json()).external?.google;
+  } catch { return; } // sem internet: fica só o e-mail
+  if (comGoogle && precisaEntrar() && !carregando && !document.activeElement?.matches('input')) desenhar();
 }
 
 /* A conta não respondeu a tempo: quem já usa este aparelho entra assim mesmo, e a sincronização continua por trás. */
@@ -185,6 +197,8 @@ document.addEventListener('click', e => {
   if (e.target.id === 'trocar-modo') { modoLogin = modoLogin === 'entrar' ? 'criar' : 'entrar'; recado = ''; desenhar(); }
   if (e.target.id === 'esqueci') { modoLogin = 'esqueci'; recado = ''; desenhar(); }
   if (e.target.id === 'recarregar') location.reload();
+  if (e.target.id === 'google') nuvem.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + location.pathname } })
+    .then(({ error }) => { if (error) { recado = explicarErro(error); desenhar(); } });
   if (e.target.id === 'sair' && confirm('Sair da sua conta neste aparelho?')) sair();
 });
 
