@@ -2,7 +2,7 @@
 let nuvem = null;      // cliente do Supabase; null = modo só no aparelho
 let usuario = null;
 let carregando = false;
-let modoLogin = 'entrar', recado = '', envio = null;
+let modoLogin = 'entrar', recado = '', envio = null; // modoLogin: entrar, criar, esqueci ou nova (senha)
 const ESPERA = 6000; // depois disso o app não fica mais parado esperando a conta
 let semResposta = false, demorou = false, base = 0;
 
@@ -16,17 +16,21 @@ function telaConta() {
       ${demorou ? '<p class="centro fraco">Está demorando mais que o normal. Confira a internet.</p><button class="botao sec" id="recarregar">Tentar de novo</button>' : ''}`;
     return;
   }
-  const criar = modoLogin === 'criar';
+  const criar = modoLogin === 'criar', esqueci = modoLogin === 'esqueci', nova = modoLogin === 'nova';
+  const titulo = criar ? 'Criar conta' : esqueci ? 'Recuperar a senha' : nova ? 'Nova senha' : 'Entrar';
+  const texto = esqueci ? 'Escreva o e-mail da conta. Enviamos um link para você criar outra senha.'
+    : nova ? 'Escolha a sua nova senha, com pelo menos 8 letras ou números.' : 'Suas leituras guardadas e acessíveis em qualquer aparelho.';
   tela.innerHTML = `<div class="quiz">
-    <h1>${criar ? 'Criar conta' : 'Entrar'}</h1>
-    <p class="fraco">Suas leituras guardadas e acessíveis em qualquer aparelho.</p>
+    <h1>${titulo}</h1>
+    <p class="fraco">${texto}</p>
     <form id="conta" class="quiz-corpo">
-      <label>E-mail<input type="email" name="email" autocomplete="email" autocapitalize="off" required></label>
-      <label>Senha<input type="password" name="senha" minlength="8" autocomplete="${criar ? 'new-password' : 'current-password'}" required></label>
-      ${recado ? `<p>${esc(recado)}</p>` : ''}
-      <button class="botao">${criar ? 'Criar conta' : 'Entrar'}</button>
+      ${nova ? '' : '<label>E-mail<input type="email" name="email" autocomplete="email" autocapitalize="off" required></label>'}
+      ${esqueci ? '' : `<label>${nova ? 'Nova senha' : 'Senha'}<input type="password" name="senha" minlength="8" autocomplete="${criar || nova ? 'new-password' : 'current-password'}" required></label>`}
+      ${recado ? `<p role="status">${esc(recado)}</p>` : ''}
+      <button class="botao">${esqueci ? 'Enviar o link' : nova ? 'Salvar senha' : titulo}</button>
     </form>
-    <button class="botao sec" id="trocar-modo">${criar ? 'Já tenho conta' : 'Quero criar uma conta'}</button>
+    ${nova ? '' : `<button class="botao sec" id="trocar-modo">${criar ? 'Já tenho conta' : esqueci ? 'Voltar para entrar' : 'Quero criar uma conta'}</button>`}
+    ${modoLogin === 'entrar' ? '<button class="l-link" id="esqueci">Esqueci minha senha</button>' : ''}
   </div>`;
 }
 
@@ -119,6 +123,9 @@ async function sair() {
 
 function iniciarConta() {
   if (!CONTA.url || !CONTA.chave || !window.supabase) return;
+  // lido antes de criar o cliente, que consome o endereço do link recebido por e-mail
+  if (/type=recovery/.test(location.hash)) modoLogin = 'nova';
+  if (/error_code=otp_expired/.test(location.hash)) { modoLogin = 'esqueci'; recado = 'Esse link venceu ou já foi usado. Peça outro.'; history.replaceState(null, '', location.pathname); }
   nuvem = window.supabase.createClient(CONTA.url, CONTA.chave);
   carregando = true;
   base = dados.atualizado || 0;
@@ -130,7 +137,11 @@ function iniciarConta() {
     entrou(data.session);
   }).catch(() => entrou(null));
   // O setTimeout evita chamar o Supabase de dentro do próprio aviso de login.
-  nuvem.auth.onAuthStateChange((_, sessao) => setTimeout(() => entrou(sessao)));
+  nuvem.auth.onAuthStateChange((evento, sessao) => setTimeout(async () => {
+    if (evento === 'PASSWORD_RECOVERY') modoLogin = 'nova';
+    await entrou(sessao);
+    if (evento === 'PASSWORD_RECOVERY') desenhar();
+  }));
 }
 
 /* A conta não respondeu a tempo: quem já usa este aparelho entra assim mesmo, e a sincronização continua por trás. */
@@ -141,23 +152,38 @@ function desistirDeEsperar() {
   desenhar();
 }
 
+const ERROS_DA_CONTA = {
+  'Invalid login credentials': 'E-mail ou senha incorretos.',
+  'Email not confirmed': 'Falta confirmar o e-mail: abra o link que enviamos.',
+  'New password should be different from the old password.': 'A senha nova precisa ser diferente da antiga.',
+};
+const explicarErro = erro => ERROS_DA_CONTA[erro.message]
+  || (/rate limit|security purposes/i.test(erro.message) ? 'Muitos pedidos seguidos. Espere alguns minutos e tente de novo.'
+    : /fetch|network|load failed/i.test(erro.message) ? 'Sem resposta. Confira a internet e tente de novo.' : 'Não deu certo: ' + erro.message);
+
 document.addEventListener('submit', async e => {
   if (e.target.id !== 'conta') return;
-  const d = new FormData(e.target), credenciais = { email: d.get('email'), password: d.get('senha') };
+  e.preventDefault();
+  const d = new FormData(e.target), email = d.get('email'), password = d.get('senha');
   const botao = e.target.querySelector('button');
   botao.disabled = true;
-  const { data, error } = modoLogin === 'criar'
-    ? await nuvem.auth.signUp({ ...credenciais, options: { emailRedirectTo: location.origin + location.pathname } })
-    : await nuvem.auth.signInWithPassword(credenciais);
+  const volta = location.origin + location.pathname;
+  const { data, error } = modoLogin === 'criar' ? await nuvem.auth.signUp({ email, password, options: { emailRedirectTo: volta } })
+    : modoLogin === 'esqueci' ? await nuvem.auth.resetPasswordForEmail(email, { redirectTo: volta })
+    : modoLogin === 'nova' ? await nuvem.auth.updateUser({ password })
+    : await nuvem.auth.signInWithPassword({ email, password });
   botao.disabled = false;
-  if (error) recado = error.message === 'Invalid login credentials' ? 'E-mail ou senha incorretos.' : 'Não deu certo: ' + error.message;
+  if (error) recado = explicarErro(error);
+  else if (modoLogin === 'esqueci') { modoLogin = 'entrar'; recado = 'Se esse e-mail tiver conta, o link chega em alguns minutos. Olhe também no spam.'; }
+  else if (modoLogin === 'nova') { modoLogin = 'entrar'; recado = ''; desenhar(); return avisarSalvo('✓ Senha trocada'); }
   else if (!data.session) { modoLogin = 'entrar'; recado = 'Enviamos um link de confirmação para o seu e-mail. Confirme e depois entre.'; }
   else return;
   desenhar();
 });
 
 document.addEventListener('click', e => {
-  if (e.target.id === 'trocar-modo') { modoLogin = modoLogin === 'criar' ? 'entrar' : 'criar'; recado = ''; desenhar(); }
+  if (e.target.id === 'trocar-modo') { modoLogin = modoLogin === 'entrar' ? 'criar' : 'entrar'; recado = ''; desenhar(); }
+  if (e.target.id === 'esqueci') { modoLogin = 'esqueci'; recado = ''; desenhar(); }
   if (e.target.id === 'recarregar') location.reload();
   if (e.target.id === 'sair' && confirm('Sair da sua conta neste aparelho?')) sair();
 });

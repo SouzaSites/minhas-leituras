@@ -19,7 +19,7 @@ function desenhar() {
   }
   document.body.classList.remove('digitando');
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('ativo', b.dataset.aba === aba));
-  if (precisaEntrar() || carregando) {
+  if (precisaEntrar() || carregando || modoLogin === 'nova') {
     document.body.classList.remove('na-estante');
     document.body.classList.remove('inicio');
     document.body.classList.add('foco');
