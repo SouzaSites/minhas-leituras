@@ -105,6 +105,27 @@ const ArteCitacao = (() => {
         for (let i = 0; i < 320; i++) { g.globalAlpha = .08 + r() * .3; disco(r() * L, h - 30 * u + r() ** 1.5 * (A - h) * .7, (.3 + r()) * u, '#ffd9a6'); }
         g.globalAlpha = 1;
       },
+      arvore() {
+        faixa([[0, '#050b1c'], [.45, '#10294a'], [.72, '#2c5a6e'], [1, '#4d7f7c']]);
+        estrelas(240, A * .6);
+        const lx = L * .24, ly = A * .19; luz(lx, ly, 120 * u, '#d8f0e8', .4); disco(lx, ly, 26 * u, '#eef3df');
+        for (let i = 0; i < 14; i++) { g.save(); g.translate(r() * L, A * (.5 + r() * .2)); g.scale(5, 1); luz(0, 0, (10 + r() * 18) * u, '#9fc9c4', .16); g.restore(); }
+        crista(A * .75, 16 * u, '#12303a');
+        /* o morro e o teixo: tronco torcido, galhos que se dividem e copa em tufos */
+        const tx = L * .74, base = A * .72;
+        g.fillStyle = '#06131a'; g.beginPath(); g.moveTo(0, A); g.lineTo(0, A * .86); g.bezierCurveTo(L * .35, A * .82, L * .52, base, tx, base); g.bezierCurveTo(L * .9, base, L, A * .76, L, A * .77); g.lineTo(L, A); g.fill();
+        g.strokeStyle = '#06131a'; g.lineCap = 'round';
+        const galho = (x, y, ang, c, w, n) => {
+          const x2 = x + Math.cos(ang) * c, y2 = y + Math.sin(ang) * c;
+          g.lineWidth = w; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + Math.cos(ang + (r() - .5)) * c * .55, y + Math.sin(ang + (r() - .5)) * c * .55, x2, y2); g.stroke();
+          if (!n) { for (let i = 0; i < 9; i++) disco(x2 + (r() - .5) * 30 * u, y2 + (r() - .5) * 20 * u, (3 + r() * 7) * u, '#06131a'); return; }
+          galho(x2, y2, ang - .35 - r() * .45, c * .76, w * .64, n - 1); galho(x2, y2, ang + .35 + r() * .45, c * .76, w * .64, n - 1);
+        };
+        g.fillStyle = '#06131a'; g.beginPath(); g.moveTo(tx - 22 * u, base + 6 * u); g.quadraticCurveTo(tx - 6 * u, base - 30 * u, tx - 9 * u, base - 62 * u); g.lineTo(tx + 9 * u, base - 62 * u); g.quadraticCurveTo(tx + 6 * u, base - 30 * u, tx + 24 * u, base + 6 * u); g.fill();
+        [[-2.45, 46], [-1.75, 52], [-1.15, 48], [-.55, 36]].forEach(([ang, c]) => galho(tx, base - 56 * u, ang, c * u, 8 * u, 3));
+        luz(L * .3, A * .9, 9 * u, '#ffd27a', .7); g.fillStyle = '#ffdf9c'; g.fillRect(L * .3, A * .9, 3 * u, 4 * u); // uma janela acesa lá embaixo
+        crista(A * .97, 10 * u, '#030a0f');
+      },
       papel() {
         faixa([[0, '#efe3ca'], [1, '#d9c6a3']]);
         for (let i = 0; i < 30; i++) luz(r() * L, r() * A, (30 + r() * 90) * u, i % 2 ? '#fff8e6' : '#b89a6c', .16);

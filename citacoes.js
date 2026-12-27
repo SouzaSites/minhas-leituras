@@ -8,8 +8,17 @@ const CITACOES = (() => {
   const PD = 'Domínio público';
   const c = (id, autor, obra, fonte, edicao, categoria, arte, texto, extra = {}) =>
     ({ id, autor, obra, fonte: WS + encodeURI(fonte.replace(/ /g, '_')), edicao, direitos: PD, categoria, idioma: 'pt', arte, texto, ...extra });
+  // trechos enviados pelo dono do app; falta anotar tradução e página
+  const ness = [
+    ['ness-acoes', 'Você não escreve sua vida com palavras. Você escreve com ações.', 'Coragem'],
+    ['ness-historias', 'Histórias são importantes. Elas podem ser mais importantes do que qualquer coisa. Se carregarem a verdade.', 'Leitura'],
+    ['ness-mentir', 'Às vezes as pessoas precisam mentir para si mesmas acima de tudo.', 'Reflexão'],
+    ['ness-meio', 'Nem sempre há um mocinho. Nem sempre há um bandido. A maioria das pessoas fica no meio-termo.', 'Reflexão'],
+    ['ness-selvagem', 'Histórias são o que há de mais selvagem. Histórias perseguem, mordem e caçam.', 'Criatividade'],
+  ].map(([id, texto, categoria]) => ({ id, texto, categoria, autor: 'Patrick Ness', obra: 'Sete Minutos Depois da Meia-Noite', arte: 'arvore', idioma: 'pt', fonte: '',
+    edicao: 'Enviada por quem leu; tradução e página não informadas', direitos: 'Trecho curto com crédito', protegida: true }));
   // a ordem alterna autores e temas
-  return [
+  const lista = [
     c('pessoa-mar', 'Fernando Pessoa', '“Mar Português”, Mensagem', 'Página:Mensagem.djvu/68', 'Mensagem (1934)', 'Coragem', 'mar',
       'Tudo vale a pena\nSe a alma não é pequena.'),
     c('bilac-estrelas', 'Olavo Bilac', 'Via Láctea, XIII', 'Via Láctea', 'Transcrição do Wikisource', 'Romance', 'noite',
@@ -43,7 +52,10 @@ const CITACOES = (() => {
     { id: 'king-multidoes', autor: 'Stephen King', obra: 'A Vida de Chuck', texto: 'Você é vasto, você contém multidões.', arte: 'noite', categoria: 'Inspiração', idioma: 'pt',
       fonte: '', edicao: 'Como lembrada por quem leu, ainda não conferida no livro. A imagem das multidões vem de Walt Whitman', direitos: 'Trecho curto com crédito', protegida: true },
   ];
+  ness.forEach((q, i) => lista.splice(2 + i * 4, 0, q)); // espalhadas, para não virem em dias seguidos
+  return lista;
 })();
 
 /* Escolha manual do responsável: data local → id. Ex.: { '2027-01-01': 'pessoa-mar' }. Vale depois de publicar. */
-const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo', '2026-12-29': 'king-multidoes' };
+const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo', '2026-12-29': 'king-multidoes',
+  '2026-12-30': 'ness-acoes', '2026-12-31': 'ness-historias', '2027-01-02': 'ness-selvagem' };
