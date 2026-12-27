@@ -1395,10 +1395,10 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini .escolha p{-webkit-line-clamp:2}
 /* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
 /* com o diário na tela, a pausa vem logo depois dele, para o título não passar por cima da estrela */
-.ini .ini-diario+.secao{margin-top:44px} /* com o cabeçalho alinhado embaixo, o título fica a 64px do diário */
+.ini .ini-diario+.secao{margin-top:84px} /* com o cabeçalho alinhado embaixo, o título fica a 104px do diário */
 .ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
 /* sem linhas entre as seções: o céu é fixo e elas acabavam atravessando as esferas; o vão já separa */
-.ini .secao{margin-top:64px;padding-top:0;border-top:0}
+.ini .secao{margin-top:104px;padding-top:0;border-top:0}
 .ini .secao h2,.ini .secao .cabecalho p{text-shadow:0 1px 3px #000f,0 0 12px #050a1a,0 0 22px #050a1a}
 .ini .secao .cabecalho{margin-bottom:22px}
 .ini .secao .cabecalho p{color:#cdd5ee;margin-top:7px}
