@@ -59,6 +59,7 @@ async function MotorEpub(palco, buffer, op) {
   palco.innerHTML = '<div class="lt-epub"></div>';
   const caixa = palco.firstChild;
   let prefs = op.prefs, atual = op.posInicial || null, desenhadas = [], morto = false, mapaPronto = false;
+  let trecho = null, conversas = [], sublinhadas = []; // o pedaço na tela e as conversas do clube
 
   // allowScriptedContent: sem isso o iPhone não avisa toques nem seleções; o que executaria já foi removido acima
   const tela_ = livroEp.renderTo(caixa, { width: '100%', height: '100%', flow: 'paginated', spread: 'none', allowScriptedContent: true });
@@ -133,6 +134,7 @@ async function MotorEpub(palco, buffer, op) {
     if (refazendo) return;
     const fim = !!loc.atEnd;
     atual = { cfi: loc.start.cfi, pct: fim ? 1 : percentual(loc), capitulo: capituloDe(loc.start.href) };
+    trecho = [loc.start.cfi, loc.end.cfi];
     op.onPos(atual, fim);
   });
 
@@ -143,6 +145,25 @@ async function MotorEpub(palco, buffer, op) {
       tela_.annotations.highlight(m.pos.cfi, {}, () => op.onAbrirMarca(m.id), 'lt-hl', { fill: CORES_DESTAQUE[m.cor], 'fill-opacity': '0.38', 'mix-blend-mode': 'normal' });
       desenhadas.push(m.pos.cfi);
     }
+  };
+
+  /* Sublinhado pontilhado nas passagens com conversa: não muda o texto de lugar. */
+  function sublinhar(lista) {
+    const assinatura = JSON.stringify(lista.map(c => [c.pos.cfi, c.nova]));
+    if (assinatura === JSON.stringify(conversas.map(c => [c.pos.cfi, c.nova]))) return;
+    sublinhadas.forEach(cfi => { try { tela_.annotations.remove(cfi, 'underline'); } catch { /* já saiu */ } });
+    sublinhadas = [];
+    conversas = lista;
+    for (const c of lista.filter(x => x.pos.cfi)) {
+      try {
+        tela_.annotations.underline(c.pos.cfi, {}, () => op.onConversa(c.id), 'mg-sub', { stroke: c.nova ? '#f5bd32' : '#7aa8ff', 'stroke-opacity': '.95', 'stroke-width': '2', 'stroke-dasharray': '2 3' });
+        sublinhadas.push(c.pos.cfi);
+      } catch { /* posição que este arquivo não tem */ }
+    }
+  }
+  const naTela = pos => {
+    if (!pos?.cfi || !trecho) return false;
+    try { const cmp = new ePub.CFI(); return cmp.compare(pos.cfi, trecho[0]) >= 0 && cmp.compare(pos.cfi, trecho[1]) <= 0; } catch { return false; }
   };
 
   pintar();
@@ -178,6 +199,8 @@ async function MotorEpub(palco, buffer, op) {
     aparencia(novas) { refazendo = true; prefs = novas; pintar(); redispor(); },
     ajustar: redispor,
     marcas: marcar,
+    conversas: sublinhar,
+    naTela,
     limparSelecao: () => tela_.getContents().forEach(c => c.window.getSelection().removeAllRanges()),
     destruir() { morto = true; removeEventListener('resize', aoRedimensionar); clearTimeout(ajuste); clearTimeout(fimDoAjuste); livroEp.destroy(); },
   };
@@ -255,6 +278,22 @@ async function MotorPdf(palco, buffer, op) {
     f.el.append(camada);
   };
 
+  /* Balões na margem direita; conversas próximas viram um só. */
+  let conversas = [];
+  const balonar = f => {
+    f.el.querySelector('.mg-margem')?.remove();
+    const grupos = [];
+    for (const c of conversas.filter(x => x.pos.pagina === f.n).sort((a, b) => (a.pos.rects?.[0]?.[1] || 0) - (b.pos.rects?.[0]?.[1] || 0))) {
+      const y = c.pos.rects?.[0]?.[1] ?? 0, g = grupos[grupos.length - 1];
+      if (g && y - g.y < .06) { g.n += c.n; g.ids++; g.nova ||= c.nova; } else grupos.push({ y, id: c.id, n: c.n, ids: 1, nova: c.nova, onde: c.onde });
+    }
+    if (!grupos.length) return;
+    const camada = document.createElement('div');
+    camada.className = 'mg-margem';
+    camada.innerHTML = grupos.map(g => `<button class="${g.nova ? 'nova' : ''}" data-conv="${g.ids > 1 ? '' : g.id}" style="top:${Math.min(.95, g.y) * 100}%" aria-label="Discussão disponível, ${g.onde}, ${g.n} ${g.n === 1 ? 'mensagem' : 'mensagens'}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg>${g.n}</button>`).join('');
+    f.el.append(camada);
+  };
+
   async function renderizar(f) {
     if (f.estado || morto) return;
     f.estado = 'indo';
@@ -285,6 +324,7 @@ async function MotorPdf(palco, buffer, op) {
         op.onAviso('Este PDF é uma imagem: não há texto para selecionar ou ler em voz alta. Você pode anotar por página.');
       }
       destacar(f);
+      balonar(f);
       f.estado = 'pronta';
     } catch (e) {
       if (e?.name !== 'RenderingCancelledException' && !morto) f.el.innerHTML = '<p class="lt-falha">Não consegui mostrar esta página.</p>';
@@ -416,6 +456,7 @@ async function MotorPdf(palco, buffer, op) {
   const parar = () => { clearTimeout(pressao); pressao = 0; };
   const apertar = (x, y, alvo, imediato) => {
     semClique = false;
+    if (alvo.closest('[data-conv]')) return;
     const alca = alvo.closest('[data-alca]');
     if (alca && selecao) { fixa = alca.dataset.alca === 'a' ? selecao.b : selecao.a; marcando = true; return; }
     const f = folhaEm(y);
@@ -459,6 +500,8 @@ async function MotorPdf(palco, buffer, op) {
   // um toque desfaz a seleção; dois toques aproximam e voltam
   let toque = 0;
   caixa.addEventListener('click', e => {
+    const balao = e.target.closest('[data-conv]');
+    if (balao) return op.onConversa(balao.dataset.conv);
     if (semClique) return void (semClique = false);
     if (selecao) return largarSelecao();
     const m = e.target.closest('[data-marca]');
@@ -500,6 +543,8 @@ async function MotorPdf(palco, buffer, op) {
       if (redesenhar) refazer();
     },
     marcas(novas) { lista = novas; folhas.filter(f => f.estado === 'pronta').forEach(destacar); },
+    conversas(novas) { conversas = novas; folhas.filter(f => f.estado === 'pronta').forEach(balonar); },
+    naTela: pos => pos?.pagina === pagina,
     limparSelecao: largarSelecao,
     destruir() {
       morto = true;

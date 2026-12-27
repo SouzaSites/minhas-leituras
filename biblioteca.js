@@ -50,6 +50,7 @@ function telaColecao() {
   const visao = prefEstante().visao, filtros = filtrosDoPainel();
   tela.innerHTML = `<div class="biblioteca">
     <header class="b-topo"><div><h1>Minha Estante</h1>${vazia ? '' : `<p class="b-resumo">${plural(dados.livros.length, 'livro', 'livros')}${lendo ? ` · ${lendo} lendo` : ''}</p>`}</div>
+      <button class="b-clubes" data-mg="clubes" aria-label="Clubes de leitura"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><span>Clubes</span></button>
       <button class="b-adicionar" data-b="adicionar" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Adicionar</button></header>
     ${vazia ? `<section class="cartao-ceu b-vazio"><span class="b-pilha" aria-hidden="true">✦<i></i><i></i><i></i></span>
         <h2>Sua estante começa aqui.</h2><p>Adicione seu primeiro livro e comece a construir sua biblioteca pessoal.</p>
@@ -358,7 +359,8 @@ function telaLivro(l) {
         <div><b>${duracao(total)}</b>de leitura</div><div><b>${registradas}</b>págs. registradas</div><div><b>${ritmo ? Math.round(ritmo) : '—'}</b>pág. por hora</div></div>
       <p class="centro fraco">${sessoes.length ? `Última sessão em ${dataLonga(dia(sessoes[0].inicio))}` : 'Nenhuma sessão registrada ainda.'}${falta ? ` · faltam cerca de ${duracao(falta)}` : ''}</p>
       ${vezes.length ? `<p class="centro fraco">${vezes.length === 1 ? 'Concluído em' : `Concluído ${vezes.length} vezes:`} ${vezes.map(t => dataLonga(dia(t))).join(', ')}</p>` : ''}
-      ${exemplar(l)}`)}
+      ${exemplar(l)}
+      ${Conversas.clubesDoLivro(l).map(k => `<button class="botao sec" data-mg="clube" data-v="${k.id}">Clube: ${esc(k.nome)}</button>`).join('') || '<button class="botao sec" data-mg="clubes">Ler com amigos em um clube</button>'}`)}
     ${secao('historico', `<button class="botao sec" data-l="registrar" data-v="${l.id}">+ Registrar leitura manualmente</button>
       <div class="historico">${listaPorData(sessoes.slice(0, 5), false) || '<p class="fraco centro">Nenhuma leitura registrada ainda.</p>'}</div>
       ${sessoes.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${sessoes.length} sessões</button>` : ''}`)}

@@ -48,6 +48,7 @@ function menuRegistro(r) {
     <button data-d="doAno" data-v="${r.id}">${r.doAno ? 'Tirar da citação do ano' : 'Candidata a citação do ano'}</button>` : ''}
     ${r.livro ? `<button data-d="exemplar" data-v="${r.livro}">Abrir o livro</button>` : ''}
     ${r.pos ? `<button data-dig="ir" data-v="${r.id}">Voltar ao trecho</button>` : ''}
+    ${r.livro && !r.resenha && Clubes.lista().length ? `<button data-mg="do-diario" data-v="${r.id}">Compartilhar com o clube</button>` : ''}
     <button class="excluir" data-d="excluir" data-v="${r.id}">Excluir</button></div></details>`;
 }
 

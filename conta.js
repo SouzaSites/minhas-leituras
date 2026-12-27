@@ -107,6 +107,7 @@ async function entrou(sessao) {
     // quem já está usando os dados do aparelho não volta para a tela de espera
     if (!(semResposta && dados.dono === usuario.id)) { carregando = true; desenhar(); }
     try { await sincronizar(); } finally { carregando = false; }
+    Conversas.atualizar();
     delete vitrine.escolhas;
   }
   carregando = false;
@@ -118,6 +119,7 @@ async function sair() {
   if (!await sincronizar() && !confirm('Não consegui salvar na conta agora. Sair mesmo assim e perder o que não foi enviado?')) return;
   await nuvem.auth.signOut();
   usuario = null;
+  Clubes.esquecer();
   substituir({});
   aba = 'estante'; livroAberto = null;
   desenhar();

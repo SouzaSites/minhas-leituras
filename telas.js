@@ -45,6 +45,7 @@ function desenhar() {
   if (vista === 'calendario') return telaCalendario();
   if (vista === 'estatisticas') return telaCentral();
   if (vista === 'diario') return telaDiario();
+  if (vista === 'clubes') return Conversas.telaClubes();
   if (l) return telaLivro(l);
   ({ estante: telaEstante, buscar: telaBuscar, minha: telaColecao, retro: telaRetro, ajustes: telaAjustes })[aba]();
 }

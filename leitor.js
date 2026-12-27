@@ -64,10 +64,12 @@ const Leitor = (() => {
       const op = {
         livroId: id, hash: d.hash, posInicial: inicio, marcas: minhasMarcas(),
         prefs: prefs(), onZoom: z => guardar({ zoom: z }), onPinca: pincarLetra, onPos: aoMover, onToque: mostrarSaida, onSelecao: aoSelecionar, onAbrirMarca: folhaMarca, onTecla: aoTeclar, onAviso: avisar,
+        onConversa: abrirConversa,
       };
       const motor = await (d.formato === 'pdf' ? MotorPdf : MotorEpub)(el.querySelector('.lt-palco'), await conteudoDe(arquivo, d.formato), op);
       if (aberto !== este) return motor.destruir();
       este.motor = motor;
+      Conversas.ligarLeitor(id);
       if (l.status === 'quero') { mudarStatus(livro(id), 'lendo'); salvar(); }
       // voltou páginas da última vez: oferece o ponto mais adiante
       const longe = livro(id).digital.max;
@@ -88,6 +90,7 @@ const Leitor = (() => {
     aberto.motor?.destruir();
     aberto.el.remove();
     aberto = null;
+    Conversas.desligarLeitor();
     document.body.classList.remove('lendo');
     desenhar();
   }
@@ -103,6 +106,7 @@ const Leitor = (() => {
     barra.firstChild.style.width = p + '%';
     clearTimeout(aberto.espera);
     aberto.espera = setTimeout(gravarPosicao, 1500);
+    if (aberto.motor) Conversas.pintar();
     if (fim && atual().status !== 'lido' && !aberto.ofereceuFim) {
       aberto.ofereceuFim = true;
       avisar('Você chegou ao fim do arquivo.', 'Marcar como concluído', () => {
@@ -131,6 +135,7 @@ const Leitor = (() => {
     if (l.digital.so && l.digital.formato === 'pdf') l.pagina = pos.pagina;
     aberto.ultima = chave;
     salvar();
+    Conversas.pintar(); // chegar a um ponto libera as conversas dele
   }
 
   /* ---------- barras, avisos e teclado ---------- */
@@ -248,6 +253,7 @@ const Leitor = (() => {
     painel('Marcadores', `<div class="lt-lista">${de('marcador') || '<p class="fraco">Nenhum marcador ainda.</p>'}</div>
       <h3>Destaques</h3><div class="lt-lista">${de('destaque') || '<p class="fraco">Selecione um trecho para destacar.</p>'}</div>
       <button class="botao sec" data-lt="anotar-pagina">Anotar sobre este ponto</button>
+      <button class="botao sec" data-mg="menu-leitor">Comentários do clube</button>
       <button class="botao sec" data-lt="livro">Ver o livro e o diário</button>`);
   }
 
@@ -285,8 +291,18 @@ const Leitor = (() => {
       <div class="lt-cores" role="group" aria-label="Cor">${Object.entries(CORES_DESTAQUE).map(([k, c]) => `<button data-lt="cor" data-v="${mid}" data-chave="${k}" style="--c:${c}" aria-label="${k}" aria-pressed="${m.cor === k}"></button>`).join('')}</div>
       <form id="lt-nota" data-id="${mid}"><label>Nota<textarea id="lt-nota-texto" rows="3" maxlength="1000">${esc(m.nota)}</textarea></label><button class="dourado">Salvar nota</button></form>
       <button class="botao sec" data-lt="diario-marca" data-v="${mid}">Adicionar ao diário</button>
+      <button class="botao sec" data-mg="do-destaque" data-v="${mid}">Compartilhar destaque</button>
       <button class="botao perigo" data-lt="apagar-destaque" data-v="${mid}">Excluir destaque</button>`);
   }
+
+  /* Um balão do PDF ou um sublinhado do EPUB; sem id, são várias conversas juntas. */
+  function abrirConversa(rid) {
+    const k = rid && Conversas.clubesDoLivro(atual()).find(x => x.comentarios.some(c => c.id === rid));
+    const b = document.createElement('button');
+    Object.assign(b.dataset, k ? { mg: 'conversa', c: k.id, v: rid } : { mg: 'aqui' });
+    b.hidden = true; document.body.append(b); b.click(); b.remove();
+  }
+  const contexto = () => aberto && { id: aberto.id, hash: aberto.hash, formato: aberto.formato, motor: aberto.motor, el: aberto.el, pos: aberto.pos };
 
   /* ---------- seleção e diário ---------- */
   function aoSelecionar(sel) {
@@ -298,7 +314,7 @@ const Leitor = (() => {
     if (!sel) return;
     // fica embaixo, longe do trecho selecionado
     el.innerHTML = `<div class="lt-cores">${Object.entries(CORES_DESTAQUE).map(([k, c]) => `<button data-lt="destacar" data-v="${k}" style="--c:${c}" aria-label="Destacar em ${k}"></button>`).join('')}</div>
-      <div>${botao('anotar', 'Anotar', 'Anotar')}${botao('diario', 'Adicionar ao diário', 'Diário')}${botao('copiar', 'Copiar', 'Copiar')}</div>`;
+      <div>${botao('anotar', 'Anotar', 'Anotar')}${botao('diario', 'Adicionar ao diário', 'Diário')}${botao('copiar', 'Copiar', 'Copiar')}${Conversas.clubesDoLivro(atual()).length ? botao('comentar', 'Comentar no clube', 'Comentar') : ''}</div>`;
   }
   const soltarSelecao = () => { aberto.motor?.limparSelecao(); aoSelecionar(null); };
 
@@ -362,6 +378,7 @@ const Leitor = (() => {
     if (a === 'destacar') { novaMarca({ tipo: 'destaque', cor: v, texto: s.texto.slice(0, 600), pos: posDe(s), capitulo: s.capitulo || '', pct: s.pct, nota: '' }); return soltarSelecao(); }
     if (a === 'anotar') { novaMarca({ tipo: 'destaque', cor: 'dourado', texto: s.texto.slice(0, 600), pos: posDe(s), capitulo: s.capitulo || '', pct: s.pct, nota: '' }); soltarSelecao(); return folhaMarca(dados.marcas.at(-1).id); }
     if (a === 'diario') { paraDiario('citacao', s.texto, s); return soltarSelecao(); }
+    if (a === 'comentar') { soltarSelecao(); return Conversas.comentarSelecao(s); }
     if (a === 'copiar') { navigator.clipboard?.writeText(s.texto.slice(0, 600)).then(() => avisarSalvo('Trecho copiado'), () => avisarSalvo('Não consegui copiar')); return soltarSelecao(); }
   });
 
@@ -393,5 +410,5 @@ const Leitor = (() => {
   document.addEventListener('visibilitychange', () => { if (document.hidden && aberto) gravarPosicao(); });
   addEventListener('pagehide', () => { if (aberto) gravarPosicao(); });
 
-  return { abrir, fechar, abrirNoRegistro, aberto: () => aberto?.id || null, motor: () => aberto?.motor };
+  return { contexto, abrir, fechar, abrirNoRegistro, aberto: () => aberto?.id || null, motor: () => aberto?.motor };
 })();
