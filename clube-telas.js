@@ -241,8 +241,26 @@ const Conversas = (() => {
     abrirFolha(`<div class="d-form mg-folha"><h2>${esc(k.nome)}</h2>
       <p class="mg-convite">Convite: <b>${esc(k.codigo)}</b></p>
       ${linha('copiar', 'Copiar convite')}${linha('compartilhar', 'Compartilhar convite')}${linha('participantes', 'Participantes')}${linha('ajustes', 'Ajustes do clube')}
-      ${dono ? linha('novo-codigo', 'Gerar novo código de convite') + linha('apagar-clube', 'Apagar o clube', 'perigo') : linha('sair-clube', 'Sair do clube', 'perigo')}
+      ${dono ? linha('novo-codigo', 'Gerar novo código de convite') + linha('apagar-clube', 'Excluir clube', 'perigo') : linha('sair-clube', 'Sair do clube', 'perigo')}
       ${fecharBotao}</div>`);
+  }
+  /* A confirmação diz o que some de verdade, contado no momento. */
+  function folhaExcluir(cid) {
+    const k = Clubes.clube(cid);
+    if (!k || k.dono !== Clubes.eu()) return;
+    const outros = k.membros.length - 1, falas = k.comentarios.filter(c => !c.apagado).length;
+    const impacto = [
+      outros ? `${plural1(outros, 'participante perde', 'participantes perdem')} o acesso à área compartilhada.` : 'Só você está neste clube.',
+      falas ? `${plural1(falas, 'comentário ou resposta será apagado', 'comentários e respostas serão apagados')}, de todos, junto com as reações.` : 'Ainda não há comentários.',
+      'O convite deixa de funcionar.',
+    ];
+    abrirFolha(`<div class="d-form mg-folha"><h2>Excluir este clube?</h2>
+      <p>O clube e suas discussões serão excluídos. Seus livros, sessões e anotações privadas continuarão na sua estante.</p>
+      <ul class="mg-impacto">${impacto.map(x => `<li>${x}</li>`).join('')}</ul>
+      <p class="fraco">Isso não pode ser desfeito.</p>
+      <p class="erro" role="alert" hidden></p>
+      <button class="botao sec" data-acao="fechar">Cancelar</button>
+      <button class="mg-excluir" data-mg="confirmar-exclusao" data-v="${cid}">Excluir clube</button></div>`);
   }
   function folhaParticipantes(cid) {
     const k = Clubes.clube(cid), dono = k.dono === Clubes.eu();
@@ -558,7 +576,18 @@ const Conversas = (() => {
         catch (erro) { return avisarSalvo(erro.semBanco ? 'Falta colar o trecho novo no Supabase.' : explicar(erro)); }
         fechar(); desenhar(); return avisarSalvo('✓ Código novo');
       }
-      if (acao === 'apagar-clube') { if (!confirm('Apagar o clube e todas as conversas dele, de todos os participantes? Isso não pode ser desfeito.')) return; await Clubes.apagarClube(v); fechar(); aberto = ''; return desenhar(); }
+      if (acao === 'apagar-clube') { await Clubes.carregar([v]).catch(() => {}); return folhaExcluir(v); }
+      if (acao === 'confirmar-exclusao') {
+        const f = b.closest('.mg-folha');
+        b.disabled = true; b.textContent = 'Excluindo…'; f.querySelector('.erro').hidden = true;
+        try { await Clubes.apagarClube(v); }
+        catch (erro) {
+          b.disabled = false; b.textContent = 'Tentar de novo';
+          return mostrarFalha(f, `O clube não foi excluído. ${explicar(erro)}`);
+        }
+        fechar(); aberto = ''; vista = 'clubes'; desenhar(); scrollTo(0, 0); Perfil.agendar();
+        return avisarSalvo('Clube excluído');
+      }
       if (acao === 'do-livro') { const l = livro(v); if (l) { aba = 'minha'; abrirClubes(); } return; }
       if (acao === 'do-diario') {
         const r = registro(v); if (!r) return;

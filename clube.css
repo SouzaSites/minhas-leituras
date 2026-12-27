@@ -123,6 +123,9 @@ dialog:has(.mg-folha):focus,dialog:has(.mg-folha):focus-visible{outline:none;box
 .mg-ver{min-height:40px;padding:0 6px;color:var(--color-primary-soft);font-size:13px;text-decoration:underline}
 .mg-opcao{display:block;width:100%;min-height:48px;text-align:left;color:var(--color-text);border-bottom:1px solid var(--color-border);font-size:15px}
 .mg-opcao.perigo{color:var(--color-danger)}
+.mg-impacto{margin:0;padding-left:18px;font-size:14px;line-height:1.6;color:var(--color-text-secondary)}
+dialog:not(#gloria) .mg-folha .mg-excluir{display:block;width:100%;margin-top:10px;min-height:48px;border-radius:var(--radius-pill);background:#f05a631f;border:1px solid #f05a6366;color:#ff9aa1;font-weight:700}
+dialog:not(#gloria) .mg-folha .mg-excluir:disabled{opacity:.6}
 .mg-opcao[aria-pressed=true]{color:var(--color-primary);font-weight:700}
 .mg-membro .mg-autor{flex:1;min-width:0}
 .mg-membro small{color:var(--color-text-secondary);font-size:12px}

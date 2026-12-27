@@ -117,9 +117,16 @@ const Clubes = (() => {
     await carregar([cid]);
   }
   const trocarCodigo = cid => chamar('trocar_codigo', { p_clube: cid }, cid);
+  /* Apaga no banco (membros, comentários, reações e avisos saem junto, por cascata). Só dá por feito
+     se o clube realmente sumiu: apagar sem permissão não devolve erro, só não apaga nada. */
   async function apagarClube(cid) {
+    if (!ligado() || !navigator.onLine) throw new Error('sem conexão');
     exigir(await nuvem.from('clubes').delete().eq('id', cid));
-    await carregar();
+    const sobrou = exigir(await nuvem.from('clubes').select('*').eq('id', cid));
+    if (sobrou?.length) throw new Error('o clube continua lá');
+    copia = { uid: eu(), lista: lista().filter(k => k.id !== cid) };
+    guardarCopia();
+    await carregar().catch(() => {});
   }
 
   return { eu, ligado, lista, clube, carregar, esquecer, rascunhos, guardarRascunho, descartar, publicar, editar, excluir, reagir, criar, entrar, sinalizar, revisar, sairDo, remover, trocarCodigo, apagarClube };
