@@ -15,10 +15,13 @@ dialog#retro[open]{display:flex;flex-direction:column}
 dialog#retro::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.75;background-size:310px 310px;
   background-image:radial-gradient(1.3px 1.3px at 31px 47px,#fff,transparent),radial-gradient(1px 1px at 141px 22px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 253px 118px,#ffe29a,transparent),radial-gradient(1px 1px at 88px 190px,#fff,transparent),radial-gradient(1px 1px at 201px 236px,#fff,transparent),radial-gradient(1.2px 1.2px at 24px 281px,#d9c9ff,transparent),radial-gradient(.9px .9px at 286px 294px,#fff,transparent)}
 #retro>*{position:relative}
-.retro-topo{display:flex;align-items:center;gap:8px;flex:none;width:min(100%,480px);margin:0 auto;padding:calc(env(safe-area-inset-top) + 10px) 10px 0 18px}
+.retro-topo{display:flex;align-items:center;gap:4px;flex:none;width:min(100%,480px);margin:0 auto;padding:calc(env(safe-area-inset-top) + 10px) 10px 0 18px}
 .retro-passos{display:flex;gap:3px;flex:1;min-width:0}
 .retro-passos i{flex:1;height:3px;border-radius:3px;background:#ffffff2b}
 .retro-passos i.on{background:var(--color-primary)}
+.retro-som{width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;color:#aeb8cc}
+.retro-som[aria-pressed=true]{color:var(--color-primary)}
+.retro-som svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .retro-x{width:44px;height:44px;flex:none;font-size:28px;line-height:1;color:#dbe2f2}
 .retro-palco{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;overscroll-behavior:contain}
 .retro-tela{width:min(100%,460px);margin:auto;padding:16px 22px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
@@ -27,7 +30,7 @@ dialog#retro::before{content:'';position:absolute;inset:0;pointer-events:none;op
 .retro-nav{display:flex;justify-content:space-between;flex:none;width:min(100%,460px);margin:0 auto;padding:4px 14px calc(env(safe-area-inset-bottom) + 10px)}
 .retro-nav button{min-height:48px;padding:0 14px;font-size:15px;color:#dbe2f2}
 .retro-nav button:disabled{opacity:.28}
-#retro.no-poster :is(.retro-passos,.retro-nav){visibility:hidden}
+#retro.no-poster :is(.retro-passos,.retro-som,.retro-nav){visibility:hidden}
 #retro.no-poster .retro-nav{display:none}
 #retro button:focus-visible,#retro select:focus-visible,#retro input:focus-visible+span{outline:2px solid var(--color-primary);outline-offset:2px}
 #retro:focus{outline:none}

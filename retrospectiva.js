@@ -151,6 +151,7 @@ function janelaRetro() {
   d = document.createElement('dialog');
   d.id = 'retro';
   d.innerHTML = `<div class="retro-topo"><div class="retro-passos" role="img"></div>
+      <button class="retro-som" data-retro="som"></button>
       <button class="retro-x" data-retro="fechar" aria-label="Fechar retrospectiva">×</button></div>
     <div class="retro-palco" aria-live="polite"></div>
     <div class="retro-nav"><button data-retro="voltar">‹ Voltar</button><button data-retro="avancar">Avançar ›</button></div>`;
@@ -169,7 +170,7 @@ function janelaRetro() {
     retro.toque = null;
     if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) andarRetro(dx < 0 ? 1 : -1);
   }, { passive: true });
-  d.addEventListener('close', () => d.querySelector('.retro-palco').replaceChildren());
+  d.addEventListener('close', () => { Som.parar(); d.querySelector('.retro-palco').replaceChildren(); });
   document.body.append(d);
   return d;
 }
@@ -186,8 +187,25 @@ function mostrarRetro(mover = true) {
   d.querySelector('[data-retro=voltar]:not(.retro-ligacao)').disabled = !retro.passo;
   d.querySelector('.retro-nav [data-retro=avancar]').disabled = retro.passo === retro.telas.length - 1;
   if (mover) { palco.scrollTop = 0; d.focus({ preventScroll: true }); }
-  if (poster) desenharPoster();
+  if (poster) { Som.encerrar(); desenharPoster(); }
+  else if (Som.tocando()) { Som.tocarMusica(Som.nivelDaTela(t.id)); if (mover && t.id === 'destaque') Som.revelar(); }
+  botaoDoSom();
 }
+
+function botaoDoSom(ligado = Som.tocando()) {
+  const b = document.querySelector('#retro .retro-som');
+  if (!b) return;
+  b.setAttribute('aria-label', ligado ? 'Desligar música' : 'Ligar música');
+  b.setAttribute('aria-pressed', ligado);
+  b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z${ligado ? 'M16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12' : 'M16 9l6 6M22 9l-6 6'}"/></svg>`;
+}
+
+/* A música só começa a partir de um toque. Se o navegador barrar, o botão fica ali para tentar de novo. */
+async function musicaDaRetro() {
+  if (!Som.prefs().musica || retro.pausada || retro.poster) return botaoDoSom();
+  botaoDoSom(await Som.tocarMusica(Som.nivelDaTela(retro.telas[retro.passo].id)));
+}
+window.retroSemSom = () => { retro.pausada = true; botaoDoSom(false); };
 
 function andarRetro(passo) {
   if (retro.poster) return;
@@ -200,12 +218,14 @@ function andarRetro(passo) {
 /* As contas são refeitas a cada abertura: sessões editadas ou apagadas já entram. */
 function abrirRetro(ano = anoRetro) {
   const r = RetroContas.ano(dados, ano, Date.now());
-  Object.assign(retro, { ano, r, passo: 0, poster: false });
+  Object.assign(retro, { ano, r, passo: 0, poster: false, pausada: false });
   retro.telas = montarTelas(r);
   const d = janelaRetro();
   d.tabIndex = -1;
   if (!d.open) d.showModal();
   mostrarRetro();
+  Som.parar(.1);
+  musicaDaRetro();
 }
 
 function refazerTela() {
@@ -240,7 +260,12 @@ document.addEventListener('click', e => {
   if (acao === 'abrir') return abrirRetro();
   if (acao === 'avancar') return andarRetro(1);
   if (acao === 'voltar') return andarRetro(-1);
-  if (acao === 'rever') { retro.passo = 0; return mostrarRetro(); }
+  if (acao === 'rever') { retro.passo = 0; mostrarRetro(); return musicaDaRetro(); }
+  if (acao === 'som') {
+    if (Som.tocando()) { Som.mudar({ musica: false }); Som.parar(.5); return botaoDoSom(false); }
+    Som.mudar({ musica: true }); retro.pausada = false;
+    return musicaDaRetro();
+  }
   if (acao === 'fechar') { sairDoLivro(); return d().close(); }
   if (acao === 'iniciar') { d().close(); if (dados.livros.length) return irParaCronometro(); aba = 'buscar'; vista = null; livroAberto = null; desenhar(); return scrollTo(0, 0); }
   if (acao === 'livro') return livroNaRetro(v);
@@ -250,7 +275,7 @@ document.addEventListener('click', e => {
   if (acao === 'citacao') { v ? localStorage.setItem(CHAVE_CITACAO_ANO(retro.ano), v) : localStorage.removeItem(CHAVE_CITACAO_ANO(retro.ano)); return refazerTela(); }
   if (acao === 'titulo') { guardarPoster({ titulo: v }); return refazerTela(); }
   if (acao === 'poster') { retro.poster = true; return mostrarRetro(); }
-  if (acao === 'sair-poster') { retro.poster = false; return mostrarRetro(); }
+  if (acao === 'sair-poster') { retro.poster = false; mostrarRetro(); Som.parar(.3); return musicaDaRetro(); }
   if (acao === 'salvar') return salvarPoster();
   if (acao === 'compartilhar') return compartilharPoster();
 });

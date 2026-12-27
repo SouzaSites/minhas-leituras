@@ -201,7 +201,7 @@ function folhaMedalha(cid) {
 }
 
 /* ---------- a cena da revelação ---------- */
-function cena(itens, resumo) {
+function cena(itens, resumo, sons) {
   let el = document.getElementById('gloria');
   if (!el) {
     el = document.createElement('dialog');
@@ -227,6 +227,8 @@ function cena(itens, resumo) {
       <div class="g-botoes g-4"><button class="dourado" data-j="ver" data-v="${principal.ver || ''}" autofocus>Ver ${itens.length > 1 || !principal.ver ? 'coleção' : 'conquista'}</button>
         <button class="limpar" data-j="fechar">Continuar</button></div></div>`;
   el.showModal();
+  // som só no desbloqueio de verdade, junto com a abertura (o que veio do histórico é silencioso)
+  if (sons) Som.conquista(sons.medalha, sons.chaves);
   if (grande && !matchMedia('(prefers-reduced-motion: reduce)').matches) navigator.vibrate?.([30, 60, 90]);
 }
 
@@ -284,7 +286,10 @@ function celebrar() {
   }
   delete dados.aCelebrar;
   gravarJornada();
-  if (itens.length) cena(itens, resumo);
+  // várias de uma vez viram uma só cena e um só som, o da mais rara
+  const sons = !resumo && itens.length && { medalha: itens.map(i => i.medalha).sort((a, b) => Jornada.PESO[b] - Jornada.PESO[a])[0],
+    chaves: itens.map(i => `${usuario?.id || ''}:${i.id || i.rotulo + ' ' + i.nome}`) };
+  if (itens.length) cena(itens, resumo, sons);
 }
 
 function vigiarJornada() {

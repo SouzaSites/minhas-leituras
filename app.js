@@ -163,6 +163,8 @@ function telaAjustes() {
       <label class="d-opcao"><input type="checkbox" data-muda="usarProtecao" ${dados.usarProtecao ? 'checked' : ''}> Proteção de ofensiva</label>
       <p class="ajuda">Se ficar um dia sem ler, você pode proteger o dia anterior, até ${Jornada.PROTECOES_POR_MES} vezes por mês. Ele não conta como lido.</p>`)}
 
+    ${cartaoAjuste('Áudio', 'M4 9h4l5-4v14l-5-4H4zM16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12', ajustesDeAudio())}
+
     ${cartaoAjuste('Diário Literário', ASPAS, `
       <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar uma frase do meu diário na tela inicial</label>
       <label class="d-opcao"><input type="checkbox" id="d-abertura" ${dados.semAbertura ? '' : 'checked'}> Mostrar citação do dia ao abrir</label>
