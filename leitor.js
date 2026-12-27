@@ -19,6 +19,9 @@ const Leitor = (() => {
   const minhasMarcas = () => (dados.marcas || []).filter(m => m.livro === aberto.id && m.hash === aberto.hash);
 
   /* ---------- abrir e fechar ---------- */
+  /* O PDF é lido do próprio Blob; o EPUB precisa dos bytes. Os livros antigos já estão em bytes. */
+  const conteudoDe = async (a, formato) => !a.blob ? a.buffer : formato === 'pdf' ? a.blob : a.blob.arrayBuffer();
+
   async function abrir(id, pos) {
     const l = livro(id);
     if (!l?.digital) return;
@@ -62,7 +65,7 @@ const Leitor = (() => {
         livroId: id, hash: d.hash, posInicial: inicio, marcas: minhasMarcas(),
         prefs: prefs(), onZoom: z => guardar({ zoom: z }), onPinca: pincarLetra, onPos: aoMover, onToque: mostrarSaida, onSelecao: aoSelecionar, onAbrirMarca: folhaMarca, onTecla: aoTeclar, onAviso: avisar,
       };
-      const motor = await (d.formato === 'pdf' ? MotorPdf : MotorEpub)(el.querySelector('.lt-palco'), arquivo.buffer, op);
+      const motor = await (d.formato === 'pdf' ? MotorPdf : MotorEpub)(el.querySelector('.lt-palco'), await conteudoDe(arquivo, d.formato), op);
       if (aberto !== este) return motor.destruir();
       este.motor = motor;
       if (l.status === 'quero') { mudarStatus(livro(id), 'lendo'); salvar(); }

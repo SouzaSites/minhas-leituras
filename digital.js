@@ -49,7 +49,60 @@ const Digital = (() => {
 
   const tamanho = n => n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
 
-  return { FORMATOS, formatoDe, protegido, eEpubSo, porcento, texto, mover, juntar, tamanho };
+  // o PDF é lido em pedaços e pode ser grande; o EPUB tem de ser aberto inteiro na memória
+  const LIMITES = { pdf: 500 * 1048576, epub: 200 * 1048576 };
+
+  /* SHA-256 em partes: o navegador só sabe calcular com o arquivo inteiro na memória. */
+  const K = new Uint32Array(64), H0 = new Uint32Array(8);
+  for (let n = 2, achados = 0; achados < 64; n++) {
+    let primo = true;
+    for (let d = 2; d * d <= n; d++) if (n % d === 0) { primo = false; break; }
+    if (!primo) continue;
+    if (achados < 8) H0[achados] = (Math.sqrt(n) % 1) * 4294967296;
+    K[achados++] = (Math.cbrt(n) % 1) * 4294967296;
+  }
+  function sha256() {
+    const H = H0.slice(), W = new Uint32Array(64), resto = new Uint8Array(64);
+    let sobra = 0, total = 0;
+    function bloco(b, i) {
+      for (let t = 0; t < 16; t++, i += 4) W[t] = (b[i] << 24) | (b[i + 1] << 16) | (b[i + 2] << 8) | b[i + 3];
+      for (let t = 16; t < 64; t++) {
+        const x = W[t - 15], y = W[t - 2];
+        W[t] = W[t - 16] + W[t - 7] + (((x >>> 7) | (x << 25)) ^ ((x >>> 18) | (x << 14)) ^ (x >>> 3))
+          + (((y >>> 17) | (y << 15)) ^ ((y >>> 19) | (y << 13)) ^ (y >>> 10));
+      }
+      let a = H[0], bb = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+      for (let t = 0; t < 64; t++) {
+        const t1 = (h + (((e >>> 6) | (e << 26)) ^ ((e >>> 11) | (e << 21)) ^ ((e >>> 25) | (e << 7))) + ((e & f) ^ (~e & g)) + K[t] + W[t]) | 0;
+        const t2 = ((((a >>> 2) | (a << 30)) ^ ((a >>> 13) | (a << 19)) ^ ((a >>> 22) | (a << 10))) + ((a & bb) ^ (a & c) ^ (bb & c))) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = bb; bb = a; a = (t1 + t2) | 0;
+      }
+      H[0] += a; H[1] += bb; H[2] += c; H[3] += d; H[4] += e; H[5] += f; H[6] += g; H[7] += h;
+    }
+    return {
+      somar(dados) {
+        let i = 0;
+        total += dados.length;
+        if (sobra) {
+          while (sobra < 64 && i < dados.length) resto[sobra++] = dados[i++];
+          if (sobra < 64) return;
+          bloco(resto, 0); sobra = 0;
+        }
+        for (; i + 64 <= dados.length; i += 64) bloco(dados, i);
+        while (i < dados.length) resto[sobra++] = dados[i++];
+      },
+      fim() {
+        const cauda = new Uint8Array(sobra < 56 ? 64 : 128), bits = total * 8, v = new DataView(cauda.buffer);
+        cauda.set(resto.subarray(0, sobra)); cauda[sobra] = 0x80;
+        v.setUint32(cauda.length - 8, Math.floor(bits / 4294967296));
+        v.setUint32(cauda.length - 4, bits >>> 0);
+        for (let i = 0; i < cauda.length; i += 64) bloco(cauda, i);
+        return [...H].map(x => x.toString(16).padStart(8, '0')).join('');
+      },
+    };
+  }
+
+  return { LIMITES, sha256, FORMATOS, formatoDe, protegido, eEpubSo, porcento, texto, mover, juntar, tamanho };
 })();
 
 if (typeof module !== 'undefined') module.exports = Digital;

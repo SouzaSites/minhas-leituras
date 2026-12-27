@@ -220,7 +220,7 @@ function porLinha(palavras) {
 /* ================= PDF ================= */
 async function MotorPdf(palco, buffer, op) {
   const pdfjs = await Bibliotecas.pdf();
-  const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(buffer));
+  const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(pdfjs, buffer));
   const doc = await tarefa.promise;
   const primeira = (await doc.getPage(1)).getViewport({ scale: 1 });
   let prefs = op.prefs, lista = op.marcas, morto = false;
@@ -261,6 +261,7 @@ async function MotorPdf(palco, buffer, op) {
     try {
       const p = await doc.getPage(f.n);
       if (morto || f.estado !== 'indo') return;
+      f.pdf = p;
       const base = p.getViewport({ scale: 1 });
       f.w = base.width; f.h = base.height;
       const s = medir(f), v = p.getViewport({ scale: s });
@@ -290,7 +291,7 @@ async function MotorPdf(palco, buffer, op) {
       if (f.estado === 'indo') f.estado = '';
     }
   }
-  const soltar = f => { if (!f.estado) return; if (selecao?.f === f) largarSelecao(); f.tarefa?.cancel(); f.estado = ''; f.palavras = null; f.el.innerHTML = ''; };
+  const soltar = f => { if (!f.estado) return; if (selecao?.f === f) largarSelecao(); f.tarefa?.cancel(); f.estado = ''; f.palavras = null; f.el.innerHTML = ''; try { f.pdf?.cleanup(); } catch { /* ainda desenhando */ } };
 
   /* Só as páginas perto da tela são desenhadas; as distantes são liberadas. */
   const perto = () => {

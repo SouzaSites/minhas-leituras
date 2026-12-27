@@ -45,8 +45,16 @@ const Bibliotecas = (() => {
     return m;
   }
   // nada de código vindo de dentro do PDF
-  const opcoesPdf = buffer => ({ data: buffer, // o PDF.js toma o buffer para si
-     isEvalSupported: false, cMapUrl: PDF + 'cmaps/', cMapPacked: true, standardFontDataUrl: PDF + 'standard_fonts/' });
+  const comum = () => ({ isEvalSupported: false, cMapUrl: PDF + 'cmaps/', cMapPacked: true, standardFontDataUrl: PDF + 'standard_fonts/' });
+  /* De um Blob, o PDF.js pede só os pedaços que precisa; o arquivo nunca vai inteiro para a memória. */
+  function opcoesPdf(pdfjs, fonte) {
+    if (!(fonte instanceof Blob)) return { data: fonte, ...comum() }; // livros importados antes; o PDF.js toma o buffer para si
+    const partes = new pdfjs.PDFDataRangeTransport(fonte.size, null);
+    partes.requestDataRange = (de, ate) => fonte.slice(de, ate).arrayBuffer()
+      .then(b => partes.onDataRange(de, new Uint8Array(b)))
+      .catch(e => console.warn('Não consegui ler um trecho do arquivo', e));
+    return { range: partes, length: fonte.size, rangeChunkSize: 1 << 20, disableAutoFetch: true, disableStream: true, ...comum() };
+  }
   const zip = async () => { await script(CDN + 'jszip@3.10.1/dist/jszip.min.js'); return window.JSZip; };
   async function epub() { await zip(); await script(CDN + 'epubjs@0.3.93/dist/epub.min.js'); return window.ePub; }
   return { pdf, opcoesPdf, zip, epub };
@@ -54,7 +62,7 @@ const Bibliotecas = (() => {
 
 /* ---------- importar e gerenciar ---------- */
 const Arquivos = (() => {
-  const LIMITE = 200 * 1048576;
+  const PEQUENO = 32 * 1048576, PEDACO = 4 * 1048576;
   const locais = new Set();   // ids de livros com arquivo neste aparelho
   let pendente = null;        // arquivo examinado, esperando a confirmação
   let destino = '';           // id do livro, quando é para associar
@@ -67,12 +75,40 @@ const Arquivos = (() => {
     if (e?.name === 'PasswordException') return 'Este PDF é protegido por senha e o leitor não abre arquivos protegidos.';
     if (e?.message === 'protegido') return 'Este arquivo tem proteção (DRM) e não pode ser aberto aqui. Importe um arquivo que você tenha autorização para usar sem proteção.';
     if (e?.message === 'formato') return 'Formato não suportado. Escolha um arquivo .pdf ou .epub.';
-    if (e?.message === 'grande') return 'Este arquivo passa de 200 MB, o limite do leitor.';
-    if (e?.name === 'QuotaExceededError') return 'Não há espaço livre neste aparelho para guardar o arquivo.';
+    if (e?.message === 'grande') return `Este ${formato} tem ${Digital.tamanho(e.tamanho)}. O limite do leitor é ${Digital.tamanho(e.limite)} para ${formato}.`;
+    if (e?.message === 'espaco') return `Não há espaço suficiente neste aparelho: o arquivo tem ${Digital.tamanho(e.tamanho)} e o app só pode guardar mais ${Digital.tamanho(e.livre)}. Libere espaço no celular ou remova um arquivo já importado.`;
+    if (e?.name === 'QuotaExceededError') return 'Não há espaço livre neste aparelho para guardar o arquivo. Libere espaço no celular ou remova um arquivo já importado.';
     return `Não foi possível abrir este ${formato || 'arquivo'}. Verifique se ele está completo e em um formato compatível.`;
   };
 
-  const hashDe = async buffer => [...new Uint8Array(await crypto.subtle.digest('SHA-256', buffer))].map(b => b.toString(16).padStart(2, '0')).join('');
+  /* Arquivo grande é conferido em partes, mostrando quanto já foi. */
+  async function hashDe(blob, progresso) {
+    if (blob.size <= PEQUENO) return [...new Uint8Array(await crypto.subtle.digest('SHA-256', await blob.arrayBuffer()))].map(b => b.toString(16).padStart(2, '0')).join('');
+    const soma = Digital.sha256();
+    for (let i = 0; i < blob.size; i += PEDACO) {
+      soma.somar(new Uint8Array(await blob.slice(i, i + PEDACO).arrayBuffer()));
+      progresso(Math.min(1, (i + PEDACO) / blob.size));
+      await new Promise(ok => setTimeout(ok)); // deixa a tela se mexer
+    }
+    return soma.fim();
+  }
+
+  /* A barra da janela: fracao de 0 a 1, ou sem número quando não dá para medir. */
+  function andamento(texto, fracao) {
+    const el = document.getElementById('dg-andamento'), barra = document.getElementById('dg-barra');
+    if (el) el.textContent = texto + (fracao === undefined || !texto ? '' : ` ${Math.round(fracao * 100)}%`);
+    if (!barra) return;
+    barra.hidden = !texto;
+    fracao === undefined ? barra.removeAttribute('value') : barra.value = fracao;
+  }
+
+  /* Quanto o navegador ainda deixa guardar; alguns não contam, e aí o erro aparece ao gravar. */
+  async function conferirEspaco(tamanho) {
+    const e = await navigator.storage?.estimate?.().catch(() => null);
+    if (!e?.quota) return;
+    const livre = Math.max(0, e.quota - (e.usage || 0));
+    if (livre < tamanho + 20 * 1048576) throw Object.assign(new Error('espaco'), { tamanho, livre });
+  }
 
   async function miniatura(fonte, largura, altura) {
     const cv = document.createElement('canvas');
@@ -81,9 +117,9 @@ const Arquivos = (() => {
     return cv.toDataURL('image/jpeg', .75);
   }
 
-  async function lerPdf(buffer) {
+  async function lerPdf(blob) {
     const pdfjs = await Bibliotecas.pdf();
-    const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(buffer.slice(0))); // o original ainda será guardado
+    const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(pdfjs, blob));
     const doc = await tarefa.promise;
     try {
       const { info = {} } = await doc.getMetadata().catch(() => ({}));
@@ -123,15 +159,20 @@ const Arquivos = (() => {
   }
 
   async function examinar(arquivo) {
-    if (arquivo.size > LIMITE) throw new Error('grande');
-    const buffer = await arquivo.arrayBuffer();
-    const tipo = Digital.formatoDe(new Uint8Array(buffer, 0, Math.min(1024, buffer.byteLength)));
+    const inicio = new Uint8Array(await arquivo.slice(0, 1024).arrayBuffer());
+    const tipo = Digital.formatoDe(inicio);
     if (!tipo) throw new Error(/\.(pdf|epub)$/i.test(arquivo.name) ? 'quebrado' : 'formato');
     const formato = tipo === 'pdf' ? 'pdf' : 'epub';
-    let meta;
-    try { meta = formato === 'pdf' ? await lerPdf(buffer) : await lerEpub(buffer); }
-    catch (e) { e.formato = Digital.FORMATOS[formato]; throw e; }
-    return { buffer, formato, nome: arquivo.name, tamanho: arquivo.size, hash: await hashDe(buffer), meta };
+    let meta, hash;
+    try {
+      const limite = Digital.LIMITES[formato];
+      if (arquivo.size > limite) throw Object.assign(new Error('grande'), { tamanho: arquivo.size, limite });
+      await conferirEspaco(arquivo.size);
+      hash = await hashDe(arquivo, f => andamento('Conferindo o arquivo…', f));
+      andamento('Lendo o livro…');
+      meta = formato === 'pdf' ? await lerPdf(arquivo) : await lerEpub(await arquivo.arrayBuffer());
+    } catch (e) { e.formato = Digital.FORMATOS[formato]; throw e; }
+    return { blob: arquivo, formato, nome: arquivo.name, tamanho: arquivo.size, hash, meta };
   }
 
   /* ---------- telas ---------- */
@@ -140,24 +181,24 @@ const Arquivos = (() => {
     const l = livroId && livro(livroId);
     abrirFolha(`<div class="d-form"><h2>${l ? 'Adicionar arquivo neste aparelho' : 'Adicionar livro digital'}</h2>
       ${l ? `<p class="fraco">Escolha o arquivo de “${esc(l.titulo)}”.</p>` : ''}
-      <p class="fraco">Formatos aceitos: <b>PDF</b> e <b>EPUB</b> (sem proteção DRM). Use apenas arquivos que você tem autorização para ler.</p>
+      <p class="fraco">Formatos aceitos: <b>PDF</b> (até 500 MB) e <b>EPUB</b> (até 200 MB), sem proteção DRM. Use apenas arquivos que você tem autorização para ler.</p>
       <label class="dourado dg-escolher" tabindex="0">Escolher arquivo<input type="file" data-dig-arquivo accept=".pdf,.epub,application/pdf,application/epub+zip" hidden></label>
       <p class="fraco">O arquivo fica só neste aparelho. O navegador pode apagá-lo numa limpeza ou falta de espaço; se acontecer, é só adicionar de novo, sem perder o histórico.</p>
-      <p class="erro" id="dg-erro" role="alert" hidden></p><p class="fraco" id="dg-andamento" role="status"></p>
+      <p class="erro" id="dg-erro" role="alert" hidden></p><p class="fraco" id="dg-andamento" role="status"></p><progress class="dg-barra" id="dg-barra" max="1" aria-label="Andamento da importação" hidden></progress>
       <button class="botao sec" data-acao="fechar">Cancelar</button></div>`);
   }
 
   async function receber(arquivo) {
     if (!arquivo) return;
     if (!folha.open || !document.getElementById('dg-erro')) folhaEscolher(destino);
-    const andamento = document.getElementById('dg-andamento'), erro = document.getElementById('dg-erro');
-    erro.hidden = true; andamento.textContent = 'Abrindo o arquivo…';
+    const erro = document.getElementById('dg-erro');
+    erro.hidden = true; andamento('Abrindo o arquivo…');
     try {
       pendente = await examinar(arquivo);
       if (!folha.open) return void (pendente = null); // a pessoa desistiu enquanto abria
       destino ? associar(destino) : folhaConfirmar();
     } catch (e) {
-      andamento.textContent = '';
+      andamento('');
       erro.textContent = erroDe(e, e.formato); erro.hidden = false;
     }
   }
@@ -172,7 +213,7 @@ const Arquivos = (() => {
       ${campo('titulo', 'Título', titulo)}${campo('autor', 'Autor', meta.autor)}
       ${campo('editora', 'Editora (opcional)', meta.editora || '')}
       <div class="l-dupla">${campo('idioma', 'Idioma', meta.idioma || '')}${campo('isbn', 'ISBN (opcional)', meta.isbn || '', 'inputmode="numeric" maxlength="20"')}</div>
-      <p class="erro" id="dg-erro" role="alert" hidden></p>
+      <p class="erro" id="dg-erro" role="alert" hidden></p><p class="fraco" id="dg-andamento" role="status"></p><progress class="dg-barra" id="dg-barra" max="1" aria-label="Guardando o arquivo" hidden></progress>
       <div class="d-salvar"><button class="dourado">Adicionar à estante</button><button type="button" class="cancelar" data-acao="fechar">Cancelar</button></div></form>`);
   }
 
@@ -197,15 +238,26 @@ const Arquivos = (() => {
   }
 
   async function guardar(livroId) {
-    const { buffer, formato, nome, tamanho, hash } = pendente;
-    await Cofre.gravar('arquivos', livroId, { buffer, formato, nome, tamanho, hash });
+    const { blob, formato, nome, tamanho, hash } = pendente, ficha = { formato, nome, tamanho, hash };
+    try { await Cofre.gravar('arquivos', livroId, { ...ficha, blob }); }
+    catch (e) {
+      // há navegadores que não guardam arquivos (Blob) no banco: os menores ainda podem ir como bytes
+      if (e?.name === 'QuotaExceededError' || tamanho > Digital.LIMITES.epub) throw e;
+      await Cofre.gravar('arquivos', livroId, { ...ficha, buffer: await blob.arrayBuffer() });
+    }
     locais.add(livroId);
     navigator.storage?.persist?.();
   }
 
+  let gravando = false; // um arquivo grande demora: dois toques não criam dois livros
   async function criar(c) {
+    if (gravando) return;
+    gravando = true;
     const p = pendente, novo = id();
-    try { await guardar(novo); } catch (e) { return mostrarErro('dg-erro', erroDe(e)); }
+    andamento('Guardando no aparelho…');
+    try { await guardar(novo); }
+    catch (e) { andamento(''); return mostrarErro('dg-erro', erroDe(e)); }
+    finally { gravando = false; }
     dados.livros.unshift({ id: novo, ...c, descricao: p.meta.descricao || '', capa: p.meta.capa || '', paginas: p.meta.paginas || 0,
       pagina: 0, nota: 0, anotacoes: '', status: 'quero', adicionado: Date.now(), digital: exemplarDigital(p, true) });
     pendente = null;
