@@ -1,0 +1,41 @@
+// Catálogo da Citação do Dia. Só entra frase conferida no texto da fonte e de obra em domínio público
+// (autor morto há mais de 70 anos). A grafia foi atualizada; as palavras são as do original.
+// Para acrescentar: conferir na fonte, preencher todos os campos. Imagem própria: "imagem: 'arquivo.jpg', credito: '…'".
+const CITACOES = (() => {
+  const WS = 'https://pt.wikisource.org/wiki/';
+  const PD = 'Domínio público';
+  const c = (id, autor, obra, fonte, edicao, categoria, arte, texto, extra = {}) =>
+    ({ id, autor, obra, fonte: WS + encodeURI(fonte.replace(/ /g, '_')), edicao, direitos: PD, categoria, idioma: 'pt', arte, texto, ...extra });
+  // a ordem alterna autores e temas
+  return [
+    c('pessoa-mar', 'Fernando Pessoa', '“Mar Português”, Mensagem', 'Página:Mensagem.djvu/68', 'Mensagem (1934)', 'Coragem', 'mar',
+      'Tudo vale a pena\nSe a alma não é pequena.'),
+    c('bilac-estrelas', 'Olavo Bilac', 'Via Láctea, XIII', 'Via Láctea', 'Transcrição do Wikisource', 'Romance', 'noite',
+      'Amai para entendê-las!\nPois só quem ama pode ter ouvido\nCapaz de ouvir e de entender estrelas.'),
+    c('castro-semeia', 'Castro Alves', '“O Livro e a América”, Espumas Flutuantes', 'Página:Espumas fluctuantes (corr. e augm.).djvu/30', 'Espumas Flutuantes', 'Leitura', 'papel',
+      'Oh! Bendito o que semeia\nLivros… livros à mão cheia…\nE manda o povo pensar!'),
+    c('reis-inteiro', 'Ricardo Reis (Fernando Pessoa)', 'Odes', 'Para ser grande, sê inteiro', 'Transcrição do Wikisource', 'Inspiração', 'lua',
+      'Para ser grande, sê inteiro: nada\nTeu exagera ou exclui.\nSê todo em cada coisa. Põe quanto és\nNo mínimo que fazes.'),
+    c('machado-livros', 'Machado de Assis', '“Livros e Flores”, Falenas', 'Página:Phalenas.pdf/77', 'Falenas (1870)', 'Romance', 'jardim',
+      'Teus olhos são meus livros.\nQue livro há aí melhor,\nEm que melhor se leia\nA página do amor?'),
+    c('caeiro-rio', 'Alberto Caeiro (Fernando Pessoa)', 'O Guardador de Rebanhos, XX', 'Página:Athena, 4.pdf/27', 'Revista Athena, nº 4', 'Pequenas coisas', 'rio',
+      'O Tejo é mais belo que o rio que corre pela minha aldeia,\nMas o Tejo não é mais belo que o rio que corre pela minha aldeia\nPorque o Tejo não é o rio que corre pela minha aldeia.'),
+    c('dias-tamoio', 'Gonçalves Dias', '“Canção do Tamoio”, Últimos Cantos', 'Página:Ultimos cantos- poesias.pdf/55', 'Últimos Cantos', 'Coragem', 'colinas',
+      'Não chores, meu filho;\nNão chores, que a vida\nÉ luta renhida:\nViver é lutar.'),
+    c('camoes-amor', 'Luís de Camões', 'Sonetos', 'Página:Obras completas de Luis de Camões II (1843).djvu/115', 'Obras completas, 1843, vol. II', 'Romance', 'entardecer',
+      'Amor é um fogo que arde sem se ver;\nÉ ferida que dói e não se sente;\nÉ um contentamento descontente;\nÉ dor que desatina sem doer.'),
+    c('pessoa-infante', 'Fernando Pessoa', '“O Infante”, Mensagem', 'Página:Mensagem.djvu/55', 'Mensagem (1934)', 'Criatividade', 'mar',
+      'Deus quer, o homem sonha, a obra nasce.'),
+    c('dias-exilio', 'Gonçalves Dias', '“Canção do Exílio”, Primeiros Cantos', 'Página:Primeiros cantos- poesias.pdf/13', 'Primeiros Cantos', 'Afeto', 'noite',
+      'Nosso céu tem mais estrelas,\nNossas várzeas têm mais flores,\nNossos bosques têm mais vida,\nNossa vida mais amores.'),
+    c('castro-alma', 'Castro Alves', '“O Livro e a América”, Espumas Flutuantes', 'Página:Espumas fluctuantes (corr. e augm.).djvu/30', 'Espumas Flutuantes', 'Aprendizado', 'papel',
+      'O livro caindo n’alma\nÉ germe — que faz a palma,\nÉ chuva — que faz o mar.'),
+    c('reis-destino', 'Ricardo Reis (Fernando Pessoa)', '“Segue o teu destino”, Odes', 'Segue o teu destino', 'Transcrição do Wikisource', 'Reflexão', 'jardim',
+      'Segue o teu destino,\nRega as tuas plantas,\nAma as tuas rosas.'),
+    c('camoes-mudanca', 'Luís de Camões', 'Sonetos', 'Página:Obras completas de Luis de Camões II (1843).djvu/103', 'Obras completas, 1843, vol. II', 'Reflexão', 'colinas',
+      'Mudam-se os tempos, mudam-se as vontades,\nMuda-se o ser, muda-se a confiança:\nTodo o mundo é composto de mudança,\nTomando sempre novas qualidades.'),
+  ];
+})();
+
+/* Escolha manual do responsável: data local → id. Ex.: { '2027-01-01': 'pessoa-mar' }. Vale depois de publicar. */
+const AGENDA_CITACOES = {};

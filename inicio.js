@@ -172,7 +172,7 @@ function previaDiario() {
   const l = r.livro && livro(r.livro);
   return `<div class="d-dia" aria-label="Citação do dia">
     <button class="ini-frase" data-d="ver" data-v="${r.id}" aria-label="Ver citação"><q>${esc(r.texto)}</q></button>
-    <div><cite>${l ? esc(l.titulo) : 'Reflexão geral'}</cite>
+    <div><cite>${l ? esc(l.titulo) : r.catalogo ? esc(r.autor) : 'Reflexão geral'}</cite>
     ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? '<button class="ini-outra" data-d="outra">Outra frase</button>' : ''}</div></div>`;
 }
 
@@ -183,6 +183,7 @@ function ligarCarrossel() {
   pintarFundos();
   andarBarras();
   andarAnel();
+  CitacaoDia.aoAbrir();
   const trilho = tela.querySelector('.ini-trilho');
   if (!trilho) return;
   const pontos = () => {

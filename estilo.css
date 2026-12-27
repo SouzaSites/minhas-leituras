@@ -1435,3 +1435,44 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini-trilho .ini-cartao.fora :is(.ini-texto,.ini-abrir){opacity:.35}
 .ini-trilho .ini-cartao.fora .ini-fundo{opacity:.2}
 .ini .ini-passos{margin-top:0}
+/* ---------- citação do dia: uma página ilustrada em tela cheia ---------- */
+dialog#citacao-dia.cit{position:fixed;inset:0;border-radius:0!important;padding:0!important;margin:0!important;width:100%!important;max-width:none!important;max-height:none!important;animation:none!important;box-shadow:none;outline:none;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;overflow:hidden;background:linear-gradient(170deg,#0b1232,#1d2463 60%,#05081c);color:#fff}
+#citacao-dia.cit::backdrop{background:#04061a}
+#citacao-dia .cit-arte{position:absolute;inset:0;margin:0;padding:0;border:0;border-radius:0;max-width:none;width:100%;height:100%;animation:cit-fundo 1.1s ease-out both}
+.cit-pagina{position:relative;display:flex;flex-direction:column;height:100%;box-sizing:border-box;max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) 24px calc(env(safe-area-inset-bottom) + 12px);text-shadow:0 1px 10px #000c}
+.cit header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.cit header p,.cit footer>p{margin:0}
+.cit header b,.cit header span,.cit footer>p b,.cit footer>p span{display:block}
+.cit header b{font-size:13px}
+.cit header span{font-size:12px;opacity:.8}
+.cit header button{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:#0004;color:inherit;font-size:16px}
+/* o véu fica só atrás do texto */
+.cit-meio{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;justify-content:safe center;background:radial-gradient(closest-side,#030512a6,#03051200);animation:cit-texto .8s .25s ease-out both}
+.cit blockquote{margin:0;padding:0;border:0;background:none;text-align:center;white-space:pre-line;text-wrap:balance;font:italic 500 clamp(1.3rem,5.8vw,1.7rem)/1.5 Fraunces,Georgia,serif}
+.cit.curta blockquote{font-size:clamp(1.7rem,8vw,2.3rem);line-height:1.35}
+.cit.longa blockquote{font-size:clamp(1.1rem,4.8vw,1.45rem)}
+.cit footer{text-align:center;animation:cit-texto .8s .4s ease-out both}
+.cit footer>p b{font-size:16px}
+.cit footer>p span{font-size:13px;opacity:.85}
+.cit-acoes{display:flex;justify-content:center;gap:8px;margin:10px 0}
+.cit-acoes button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #ffffff40;background:#04061a66;color:#fff;font-size:13px;font-weight:700;text-shadow:none}
+.cit .cit-seguir{width:100%;min-height:50px;border:0;border-radius:999px;background:linear-gradient(135deg,#ffe7a1,#f0b82c 60%,#d99a14);color:#1d1403;font-weight:800;font-size:15px;text-shadow:none}
+.cit details{margin-top:6px;font-size:11px;opacity:.85}
+.cit summary{display:inline-block;padding:8px 14px;list-style:none;cursor:pointer}
+.cit details p{margin:0;line-height:1.5}
+.cit a{color:inherit}
+#citacao-dia.cit.clara{color:#2a2015}
+#citacao-dia.cit blockquote{color:inherit}
+#citacao-dia.cit.clara .cit-pagina{text-shadow:0 1px 8px #fff8}
+#citacao-dia.cit.clara .cit-meio{background:radial-gradient(closest-side,#fbf3df99,#fbf3df00)}
+#citacao-dia.cit.clara header button{background:#2a201514}
+#citacao-dia.cit.clara .cit-acoes button{border-color:#2a201555;background:#fff6;color:#2a2015}
+.cit-previa{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;gap:14px;box-sizing:border-box;padding:calc(env(safe-area-inset-top) + 16px) 20px calc(env(safe-area-inset-bottom) + 16px);background:#04061af2}
+.cit-previa img{flex:1;min-height:0;max-width:100%;object-fit:contain;border-radius:14px}
+.cit-previa div{display:flex;gap:10px;width:100%;max-width:420px}
+.cit-previa button{flex:1;min-height:48px;border-radius:999px;border:1px solid #ffffff40;background:none;color:#fff;font-weight:700}
+.cit.saindo{opacity:0;transition:opacity .2s}
+@keyframes cit-fundo{from{opacity:0;transform:scale(1.04)}}
+@keyframes cit-texto{from{opacity:0;transform:translateY(8px)}}
+@media (max-height:620px){.cit-acoes{margin:6px 0}.cit details{display:none}.cit .cit-seguir{min-height:44px}}
+@media (prefers-reduced-motion:reduce){.cit *{animation:none!important;transition:none!important}}

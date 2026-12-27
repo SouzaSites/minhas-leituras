@@ -20,6 +20,7 @@ const lerGuardado = (chave, padrao) => { try { return JSON.parse(localStorage.ge
 /* ---------- cartões ---------- */
 function origemRegistro(r) {
   const l = r.livro && livro(r.livro);
+  if (!l && r.catalogo) return `<div class="d-origem"><div><b>${esc(r.autor)}</b><small>${esc(r.obra)} · catálogo do app</small></div></div>`;
   if (!l) return '<div class="d-origem"><div><b>Reflexão geral</b></div></div>';
   return `<div class="d-origem">${capa(l)}<div><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}</small></div></div>`;
 }

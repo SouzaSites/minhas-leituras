@@ -164,7 +164,9 @@ function telaAjustes() {
       <p class="ajuda">Se ficar um dia sem ler, você pode proteger o dia anterior, até ${Jornada.PROTECOES_POR_MES} vezes por mês. Ele não conta como lido.</p>`)}
 
     ${cartaoAjuste('Diário Literário', ASPAS, `
-      <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar a citação do dia</label>`)}
+      <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar uma frase do meu diário na tela inicial</label>
+      <label class="d-opcao"><input type="checkbox" id="d-abertura" ${dados.semAbertura ? '' : 'checked'}> Mostrar citação do dia ao abrir</label>
+      <button class="botao sec" data-citacao="ver">Ver citação do dia</button>`)}
 
     ${cartaoAjuste('Seus dados', 'M5 6c0-4 14-4 14 0s-14 4-14 0v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0', `
       <p class="ajuda">${usuario ? (Sincronia.pendente(dados) ? 'Há mudanças guardadas neste aparelho que ainda vão para a sua conta.' : 'Tudo fica salvo na sua conta. O arquivo é uma garantia a mais.') : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
