@@ -3,8 +3,8 @@
 const Conversas = (() => {
   const BALAO = 'M4 5h16v11H10l-5 4v-4H4z';
   const REACOES = [['gostei', 'Gostei', '♥'], ['concordo', 'Concordo', '✓'], ['interessante', 'Interessante', '✦']];
-  const ORDENS = [['capitulo', 'Capítulo'], ['pagina', 'Página'], ['recentes', 'Mais recentes'], ['minhas', 'Minhas']];
-  let aberto = '', ordem = 'capitulo', falha = null, carregandoClubes = false;
+  const ORDENS = [['capitulo', 'Capítulo'], ['pagina', 'Página'], ['recentes', 'Mais recentes'], ['antigos', 'Mais antigos']];
+  let aberto = '', ordem = 'capitulo', soMinhas = false, falha = null, carregandoClubes = false;
   let painelAtual = null; // { clube, raiz, para }
 
   const ico = `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${BALAO}"/></svg>`;
@@ -12,6 +12,10 @@ const Conversas = (() => {
   const guardarPrefs = p => { dados.margens = { ...prefs(), ...p }; salvar(); };
   const uid = () => crypto.randomUUID();
   const quandoFoi = t => new Date(t).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' });
+  const haQuanto = t => {
+    const min = Math.floor((Date.now() - Date.parse(t)) / 60000);
+    return min < 1 ? 'Agora' : min < 60 ? `Há ${min} min` : min < 1440 ? `Há ${Math.floor(min / 60)} h` : quandoFoi(t);
+  };
   const plural1 = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
   const meuLivro = k => Margens.livroDoClube(k, dados.livros, prefs().livros[k.id]);
@@ -104,7 +108,7 @@ const Conversas = (() => {
     if (!Margens.visivel(est)) return `<button class="mg-cartao mg-oculto" data-mg="conversa" data-c="${k.id}" data-v="${raiz.id}">
       <small>${esc(Margens.onde(raiz, true))}</small><p>${Margens.MOTIVOS[est]}</p><small>${rodape}</small></button>`;
     return `<button class="mg-cartao" data-mg="conversa" data-c="${k.id}" data-v="${raiz.id}" ${raiz.cor ? `style="--marca:${CORES_DESTAQUE[raiz.cor]}"` : ''}>
-      <small>${esc(Margens.onde(raiz))}</small><span class="mg-quem">${avatarDe(k, raiz)}<b>${esc(raiz.autor_nome)}</b></span>
+      <span class="mg-quem">${avatarDe(k, raiz)}<span><b>${esc(raiz.autor_nome)}</b><small>${esc(Margens.onde(raiz))} · ${haQuanto(raiz.criado)}</small></span></span>
       <p>${esc(raiz.apagado ? 'Comentário removido.' : raiz.texto || 'Destacou este trecho.')}</p><small>${rodape}</small></button>`;
   }
 
@@ -126,24 +130,49 @@ const Conversas = (() => {
      com { rotulo, abrir() }. Hoje não há nenhum, e o app não distribui arquivos. */
   const acessoDoCatalogo = () => null;
 
+  const lePapel = (k, l) => l && !l.digital && (prefs().fisico[k.id] || l.pagina > 0 || dados.sessoes.some(s => s.livro === l.id));
+
   /* O caminho até a leitura: o arquivo de cada pessoa é só dela; o clube guarda apenas a obra. */
-  function cartaoLeitura(k, l) {
-    const d = l?.digital, temArquivo = d && Arquivos.tem(l.id), fisico = l && !d && (prefs().fisico[k.id] || l.pagina > 0 || dados.sessoes.some(s => s.livro === l.id));
+  function cartaoLivro(k, l) {
+    const d = l?.digital, temArquivo = d && Arquivos.tem(l.id), papel = lePapel(k, l);
     const botao = (classe, mg, texto) => `<button class="${classe}" data-mg="${mg}" data-c="${k.id}">${texto}</button>`;
     const catalogo = acessoDoCatalogo(k);
-    let corpo;
-    if (temArquivo) corpo = `${d.pos ? `<p class="fraco">${esc(Digital.texto(d))}</p>` : ''}${botao('dourado', 'ler', d.pos ? 'Continuar leitura' : 'Abrir livro')}`;
-    else if (d) corpo = `<p class="fraco">O seu arquivo não está neste aparelho.</p>${botao('dourado', 'arquivo', 'Adicionar PDF ou EPUB')}`;
-    else if (fisico) corpo = `${botao('dourado', 'cronometro', 'Abrir cronômetro')}
+    let acoes;
+    if (temArquivo) acoes = botao('dourado', 'ler', 'Abrir meu livro');
+    else if (d) acoes = `<p class="fraco">O seu arquivo não está neste aparelho.</p>${botao('dourado', 'arquivo', 'Associar meu PDF ou EPUB')}`;
+    else if (papel) acoes = `${botao('dourado', 'cronometro', 'Abrir cronômetro')}
       <button class="botao sec" data-l="registrar" data-v="${l.id}">Registrar progresso</button>
       ${botao('l-link', 'arquivo', 'Associar meu PDF ou EPUB')}`;
-    else corpo = `<p class="fraco">Ainda não associou um arquivo?</p>${botao('dourado', 'arquivo', 'Adicionar PDF ou EPUB')}${botao('botao sec', 'fisico', 'Estou lendo o livro físico')}`;
-    return `<section class="mg-leitura" aria-label="Sua leitura">
-      ${l && l.titulo !== k.livro_titulo ? `<p class="fraco">Seu exemplar: ${esc(l.titulo)}</p>` : ''}${corpo}
-      ${catalogo ? botao('botao sec', 'catalogo', esc(catalogo.rotulo)) : ''}
-      ${l ? `<div class="mg-ponto"><label>Estou no capítulo<input type="number" min="0" max="999" inputmode="numeric" data-mg-muda="capitulo" data-v="${l.id}" value="${l.capituloAtual || ''}"></label></div>`
-      : dados.livros.length ? `<div class="mg-ponto"><label>Ou use um livro da sua estante<select data-mg-muda="exemplar" data-v="${k.id}"><option value="">Escolher…</option>${dados.livros.map(x => `<option value="${x.id}">${esc(x.titulo)}</option>`).join('')}</select></label></div>` : ''}
+    else acoes = `${botao('dourado', 'arquivo', 'Associar meu PDF ou EPUB')}${botao('l-link', 'fisico', 'Estou lendo o livro físico')}
+      ${!l && dados.livros.length ? botao('l-link', 'estante', 'Usar um livro da minha estante') : ''}`;
+    const autor = k.livro_autor || l?.autor;
+    return `<section class="mg-livro" aria-label="Livro do clube">
+      <div class="mg-obra-topo">${capa(l || {})}<div><h2>${esc(k.livro_titulo)}</h2>${autor ? `<p>${esc(autor)}</p>` : ''}
+        ${l && l.titulo !== k.livro_titulo ? `<p>Seu exemplar: ${esc(l.titulo)}</p>` : ''}</div></div>
+      <div class="mg-livro-acoes">${acoes}${catalogo ? botao('botao sec', 'catalogo', esc(catalogo.rotulo)) : ''}</div>
     </section>`;
+  }
+
+  /* Só o que se sabe: sem total de páginas, não há porcentagem. */
+  function progressoDe(l) {
+    const d = l.digital, cap = l.capituloAtual ? `Capítulo ${l.capituloAtual}` : '';
+    const pagina = !d && l.pagina ? `Página ${l.pagina}${l.paginas ? ` de ${l.paginas}` : ''}` : '';
+    const pct = d?.pos ? Math.round((d.pos.pct || 0) * 100) : !d && l.paginas && l.pagina ? Math.min(100, Math.round(l.pagina / l.paginas * 100)) : null;
+    return { texto: [cap, pagina || (d?.pos ? Digital.texto(d) : '')].filter(Boolean).join(' · ') || 'Ainda não informado', pct };
+  }
+  function secaoProgresso(k, l) {
+    if (!l) return '';
+    const p = progressoDe(l);
+    return `<section class="mg-bloco"><div class="mg-linha"><h2>Seu progresso</h2><button class="mg-pequeno" data-mg="progresso" data-c="${k.id}">Editar</button></div>
+      <p>${esc(p.texto)}</p>${p.pct != null ? `<div class="barra" role="progressbar" aria-label="Seu progresso" aria-valuenow="${p.pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p.pct}%"></i></div>` : ''}</section>`;
+  }
+  function folhaProgresso(cid) {
+    const l = meuLivro(Clubes.clube(cid));
+    abrirFolha(`<form class="d-form mg-folha" data-mg-form="progresso" data-c="${cid}" novalidate><h2>Seu progresso</h2>
+      <label>Capítulo<input name="capitulo" type="number" min="0" max="999" inputmode="numeric" value="${l.capituloAtual || ''}"></label>
+      ${l.digital ? '<p class="fraco">A posição dentro do arquivo é guardada pelo leitor.</p>'
+      : `<label>Página atual<input name="pagina" type="number" min="0" inputmode="numeric" value="${l.pagina || ''}"></label>`}
+      <p class="erro" role="alert" hidden></p><button class="dourado">Salvar</button><button type="button" class="botao sec" data-acao="fechar">Cancelar</button></form>`);
   }
 
   /* Cria na estante da pessoa a obra do clube, sem arquivo, para quem lê no papel. */
@@ -156,39 +185,81 @@ const Conversas = (() => {
 
   const usarExemplar = (cid, livroId) => guardarPrefs({ livros: { ...prefs().livros, [cid]: livroId } });
 
+  const nomesEmLinha = m => m.length <= 1 ? (m[0]?.nome || '') : m.length === 2 ? `${m[0].nome} e ${m[1].nome}` : `${m[0].nome}, ${m[1].nome} e mais ${m.length - 2}`;
+
   function telaUm(k) {
-    const l = meuLivro(k), p = prefs(), dono = k.dono === Clubes.eu();
+    const l = meuLivro(k), dono = k.dono === Clubes.eu(), gente = plural1(k.membros.length, 'participante', 'participantes');
     let conversas = raizes(k).sort(Margens.porPosicao);
+    const ultima = r => String([r, ...respostas(k, r)].at(-1).criado);
     if (ordem === 'pagina') conversas.sort((a, b) => (a.pagina ?? 1e6) - (b.pagina ?? 1e6));
-    if (ordem === 'recentes') { const ult = r => [r, ...respostas(k, r)].at(-1).criado; conversas.sort((a, b) => String(ult(b)).localeCompare(String(ult(a)))); }
-    if (ordem === 'minhas') conversas = conversas.filter(r => [r, ...respostas(k, r)].some(c => c.autor === Clubes.eu()));
+    if (ordem === 'recentes') conversas.sort((a, b) => ultima(b).localeCompare(ultima(a)));
+    if (ordem === 'antigos') conversas.sort((a, b) => String(a.criado).localeCompare(String(b.criado)));
+    if (soMinhas) conversas = conversas.filter(r => [r, ...respostas(k, r)].some(c => c.autor === Clubes.eu()));
     const revisar = dono ? k.comentarios.filter(c => c.sinalizado) : [];
-    tela.innerHTML = `<div class="leitura mg">${topo(k.nome, `${k.livro_titulo}${k.livro_autor ? ' · ' + k.livro_autor : ''}`, 'lista')}
+    const temArquivo = l?.digital && Arquivos.tem(l.id);
+    // "Ver no livro" só leva a um ponto exato quando o arquivo é o mesmo
+    const item = r => {
+      const exato = Margens.visivel(estadoDe(k, r)) && temArquivo && Margens.mesmoArquivo(r, l.digital.hash);
+      return `<div class="mg-item">${cartaoConversa(k, r)}${exato ? `<button class="mg-ver" data-mg="ver-livro" data-c="${k.id}" data-v="${r.id}">Ver no livro</button>` : ''}</div>`;
+    };
+    const comPonto = conversas.filter(r => r.pos?.hash);
+    const nota = !comPonto.length || !l ? '' : !temArquivo && !lePapel(k, l) ? 'Para ver os trechos, associe o seu PDF ou EPUB.'
+      : temArquivo && comPonto.some(r => !Margens.mesmoArquivo(r, l.digital.hash)) ? 'Comentários de outra edição: acompanhe pelo capítulo.' : '';
+    tela.innerHTML = `<div class="leitura mg mg-clube-pagina">
+      <button class="voltar" data-mg="lista">${traco('voltar')}Voltar</button>
+      <header class="mg-cabeca"><div><h1>${esc(k.nome)}</h1><p>${gente}</p></div>
+        <button class="mg-mais" data-mg="opcoes" data-c="${k.id}" aria-label="Opções do clube" aria-haspopup="dialog">•••</button></header>
       ${falha ? `<p class="erro" role="alert">${explicar(falha)}</p>` : ''}
-      ${cartaoLeitura(k, l)}
-      <div class="mg-gente">${k.membros.map(m => `<button data-pf="${m.usuario}" aria-label="Ver perfil de ${esc(m.nome)}">${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}${esc(m.nome)}</button>`).join('')}</div>
-      <p class="mg-convite">Convite: <b>${esc(k.codigo)}</b> <button data-mg="copiar" data-v="${esc(k.codigo)}">Copiar</button></p>
-      ${novidades(k).map(n => `<button class="mg-aviso" data-mg="conversa" data-c="${k.id}" data-v="${n.raiz}">${esc(n.texto)}</button>`).join('')}
-      ${revisar.length ? `<p class="mg-aviso">${plural1(revisar.length, 'aviso de spoiler', 'avisos de spoiler')} para você revisar.</p>
-        ${revisar.map(c => `<button class="mg-cartao mg-oculto" data-mg="conversa" data-c="${k.id}" data-v="${c.pai || c.id}"><small>${esc(Margens.onde(c, true))}</small><p>Abrir para revisar</p></button>`).join('')}` : ''}
+      ${cartaoLivro(k, l)}
+      ${secaoProgresso(k, l)}
+      <button class="mg-gente" data-mg="participantes" data-c="${k.id}" aria-haspopup="dialog">
+        <span class="mg-pilha">${k.membros.slice(0, 5).map(m => avatarDe(k, { autor: m.usuario, autor_nome: m.nome })).join('')}</span>
+        <span>${esc(nomesEmLinha(k.membros))}</span><i aria-hidden="true">›</i></button>
 
-      <button class="botao sec" data-mg="escrever" data-c="${k.id}">Adicionar comentário</button>
-      ${Clubes.rascunhos().filter(r => r.clube_id === k.id).map(cartaoRascunho).join('')}
-
-      <h2>Comentários da leitura</h2>
-      <div class="mg-filtros" role="group" aria-label="Organizar">${ORDENS.map(([v, t]) => `<button data-mg="ordem" data-v="${v}" aria-pressed="${ordem === v}">${t}</button>`).join('')}</div>
-      ${conversas.map(r => cartaoConversa(k, r)).join('') || '<p class="fraco">Ainda não há comentários.</p>'}
-
-      <details class="mg-ajustes"><summary>Ajustes do clube</summary>
-        ${opcoesDeLeitura(p)}
-        <label class="marcar"><input type="checkbox" data-mg-muda="mudo" data-v="${k.id}" ${p.mudos.includes(k.id) ? 'checked' : ''}> Silenciar novidades deste clube</label>
-        ${dono && k.membros.length > 1 ? `<h3>Participantes</h3>${k.membros.filter(m => m.usuario !== k.dono).map(m => `<div class="mg-membro">${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}<span>${esc(m.nome)}</span><button data-mg="remover-membro" data-c="${k.id}" data-v="${m.usuario}">Remover</button></div>`).join('')}` : ''}
-        ${dono ? `<button class="botao sec" data-mg="novo-codigo" data-v="${k.id}">Gerar novo código de convite</button>` : ''}
-        ${dono ? `<button class="botao perigo" data-mg="apagar-clube" data-v="${k.id}">Apagar o clube</button>`
-        : `<button class="botao perigo" data-mg="sair-clube" data-v="${k.id}">Sair do clube</button>`}
-      </details>
+      <section class="mg-bloco mg-comentarios">
+        <div class="mg-linha"><h2>Comentários</h2><button class="mg-pequeno" data-mg="escrever" data-c="${k.id}">+ Comentar</button></div>
+        <div class="mg-filtros" role="group" aria-label="Quais comentários">
+          <button data-mg="escopo" data-v="" aria-pressed="${!soMinhas}">Todos</button>
+          <button data-mg="escopo" data-v="1" aria-pressed="${soMinhas}">Meus comentários</button>
+          <button data-mg="filtrar" aria-haspopup="dialog">Filtrar</button></div>
+        ${ordem !== 'capitulo' ? `<p class="mg-ativo">Ordem: ${ORDENS.find(o => o[0] === ordem)[1]} <button data-mg="limpar-filtro">Limpar</button></p>` : ''}
+        ${novidades(k).map(n => `<button class="mg-aviso" data-mg="conversa" data-c="${k.id}" data-v="${n.raiz}">${esc(n.texto)}</button>`).join('')}
+        ${revisar.length ? `<p class="mg-aviso">${plural1(revisar.length, 'aviso de spoiler', 'avisos de spoiler')} para você revisar.</p>
+          ${revisar.map(c => `<button class="mg-cartao mg-oculto" data-mg="conversa" data-c="${k.id}" data-v="${c.pai || c.id}"><small>${esc(Margens.onde(c, true))}</small><p>Abrir para revisar</p></button>`).join('')}` : ''}
+        ${Clubes.rascunhos().filter(r => r.clube_id === k.id).map(cartaoRascunho).join('')}
+        ${nota ? `<p class="fraco">${nota}</p>` : ''}
+        ${conversas.map(item).join('') || `<p class="fraco">${soMinhas ? 'Você ainda não comentou.' : 'Ainda não há comentários.'}</p>`}
+      </section>
     </div>`;
   }
+
+  /* ---------- janelas do clube ---------- */
+  const fecharBotao = '<button class="botao sec" data-acao="fechar">Fechar</button>';
+  function folhaOpcoes(cid) {
+    const k = Clubes.clube(cid), dono = k.dono === Clubes.eu();
+    const linha = (mg, texto, classe = '') => `<button class="mg-opcao ${classe}" data-mg="${mg}" data-c="${cid}" data-v="${mg === 'copiar' ? esc(k.codigo) : cid}">${texto}</button>`;
+    abrirFolha(`<div class="d-form mg-folha"><h2>${esc(k.nome)}</h2>
+      <p class="mg-convite">Convite: <b>${esc(k.codigo)}</b></p>
+      ${linha('copiar', 'Copiar convite')}${linha('compartilhar', 'Compartilhar convite')}${linha('participantes', 'Participantes')}${linha('ajustes', 'Ajustes do clube')}
+      ${dono ? linha('novo-codigo', 'Gerar novo código de convite') + linha('apagar-clube', 'Apagar o clube', 'perigo') : linha('sair-clube', 'Sair do clube', 'perigo')}
+      ${fecharBotao}</div>`);
+  }
+  function folhaParticipantes(cid) {
+    const k = Clubes.clube(cid), dono = k.dono === Clubes.eu();
+    abrirFolha(`<div class="d-form mg-folha"><h2>Participantes</h2>
+      ${k.membros.map(m => `<div class="mg-membro"><button class="mg-autor" data-pf="${m.usuario}" aria-label="Ver perfil de ${esc(m.nome)}">${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}<span>${esc(m.nome)}${m.usuario === k.dono ? ' <small>responsável</small>' : ''}</span></button>
+        ${dono && m.usuario !== k.dono ? `<button class="mg-remover" data-mg="remover-membro" data-c="${cid}" data-v="${m.usuario}">Remover</button>` : ''}</div>`).join('')}
+      ${fecharBotao}</div>`);
+  }
+  function folhaAjustes(cid) {
+    const p = prefs();
+    abrirFolha(`<div class="d-form mg-folha mg-ajustes"><h2>Ajustes do clube</h2>${opcoesDeLeitura(p)}
+      <label class="marcar"><input type="checkbox" data-mg-muda="mudo" data-v="${cid}" ${p.mudos.includes(cid) ? 'checked' : ''}> Silenciar novidades deste clube</label>${fecharBotao}</div>`);
+  }
+  const folhaFiltrar = () => abrirFolha(`<div class="d-form mg-folha"><h2>Filtrar</h2>
+    ${ORDENS.map(([v, nome]) => `<button class="mg-opcao" data-mg="ordem" data-v="${v}" aria-pressed="${ordem === v}">${nome}</button>`).join('')}${fecharBotao}</div>`);
+  const folhaEstante = cid => abrirFolha(`<div class="d-form mg-folha"><h2>Usar um livro da minha estante</h2>
+    <label>Meu exemplar<select data-mg-muda="exemplar" data-v="${cid}"><option value="">Escolher…</option>${dados.livros.map(x => `<option value="${x.id}">${esc(x.titulo)}</option>`).join('')}</select></label>${fecharBotao}</div>`);
 
   const opcoesDeLeitura = p => `<label>Mostrar comentários dos amigos no leitor<select data-mg-muda="modo">
       ${[['nao', 'Desativado'], ['liberados', 'Só os que já posso ler'], ['novas', 'Os que já posso ler e avisar novidades']].map(([v, t]) => `<option value="${v}" ${p.modo === v ? 'selected' : ''}>${t}</option>`).join('')}</select></label>
@@ -431,7 +502,24 @@ const Conversas = (() => {
         return;
       }
       if (acao === 'catalogo') return acessoDoCatalogo(Clubes.clube(cid))?.abrir();
-      if (acao === 'ordem') { ordem = v; return desenhar(); }
+      if (acao === 'ordem') { ordem = v; fechar(); return desenhar(); }
+      if (acao === 'limpar-filtro') { ordem = 'capitulo'; return desenhar(); }
+      if (acao === 'escopo') { soMinhas = !!v; return desenhar(); }
+      if (acao === 'filtrar') return folhaFiltrar();
+      if (acao === 'opcoes') return folhaOpcoes(cid);
+      if (acao === 'participantes') return folhaParticipantes(cid);
+      if (acao === 'ajustes') return folhaAjustes(cid);
+      if (acao === 'progresso') return folhaProgresso(cid);
+      if (acao === 'estante') return folhaEstante(cid);
+      if (acao === 'compartilhar') {
+        const k = Clubes.clube(cid), texto = `Entre no clube “${k.nome}” no Minhas Leituras com o código ${k.codigo}: ${location.origin}${location.pathname}`;
+        if (navigator.share) return void navigator.share({ text: texto }).catch(() => {});
+        return void navigator.clipboard?.writeText(texto).then(() => avisarSalvo('Convite copiado'), () => avisarSalvo('Não consegui copiar'));
+      }
+      if (acao === 'ver-livro') {
+        const k = Clubes.clube(cid), raiz = k.comentarios.find(c => c.id === v);
+        return Leitor.abrir(meuLivro(k).id, raiz.pos);
+      }
       if (acao === 'copiar') return void navigator.clipboard?.writeText(v).then(() => avisarSalvo('Convite copiado'), () => avisarSalvo('Não consegui copiar'));
       if (acao === 'escrever') return folhaEscrever(cid, { livroId: meuLivro(Clubes.clube(cid))?.id });
       if (acao === 'conversa') { painelAtual = { raiz: v }; return folhaConversa(cid, v); }
@@ -458,19 +546,19 @@ const Conversas = (() => {
       }
       if (acao === 'enviar') { b.disabled = true; await Clubes.publicar(Clubes.rascunhos().find(r => r.id === v)); avisarSalvo('✓ Publicado'); return depois(); }
       if (acao === 'descartar') { if (confirm('Descartar este rascunho?')) { Clubes.descartar(v); depois(); } return; }
-      if (acao === 'sair-clube') { if (!confirm('Sair do clube? Você deixa de ver as conversas. O que você já publicou continua lá para os outros; apague antes o que não quiser deixar.')) return; await Clubes.sairDo(v); aberto = ''; return desenhar(); }
+      if (acao === 'sair-clube') { if (!confirm('Sair do clube? Você deixa de ver as conversas. O que você já publicou continua lá para os outros; apague antes o que não quiser deixar.')) return; await Clubes.sairDo(v); fechar(); aberto = ''; return desenhar(); }
       if (acao === 'remover-membro') {
         const m = Clubes.clube(cid).membros.find(x => x.usuario === v);
         if (!confirm(`Remover ${m.nome} do clube? A pessoa deixa de ver as conversas; o que já escreveu continua. Quem tem o código do convite consegue entrar de novo.`)) return;
-        await Clubes.remover(cid, v); avisarSalvo('Participante removido'); return desenhar();
+        await Clubes.remover(cid, v); fechar(); avisarSalvo('Participante removido'); return desenhar();
       }
       if (acao === 'novo-codigo') {
         if (!confirm('Gerar um novo código? O código atual deixa de funcionar. Quem já está no clube continua.')) return;
         try { await Clubes.trocarCodigo(v); }
         catch (erro) { return avisarSalvo(erro.semBanco ? 'Falta colar o trecho novo no Supabase.' : explicar(erro)); }
-        desenhar(); return avisarSalvo('✓ Código novo');
+        fechar(); desenhar(); return avisarSalvo('✓ Código novo');
       }
-      if (acao === 'apagar-clube') { if (!confirm('Apagar o clube e todas as conversas dele, de todos os participantes? Isso não pode ser desfeito.')) return; await Clubes.apagarClube(v); aberto = ''; return desenhar(); }
+      if (acao === 'apagar-clube') { if (!confirm('Apagar o clube e todas as conversas dele, de todos os participantes? Isso não pode ser desfeito.')) return; await Clubes.apagarClube(v); fechar(); aberto = ''; return desenhar(); }
       if (acao === 'do-livro') { const l = livro(v); if (l) { aba = 'minha'; abrirClubes(); } return; }
       if (acao === 'do-diario') {
         const r = registro(v); if (!r) return;
@@ -488,12 +576,12 @@ const Conversas = (() => {
   });
 
   document.addEventListener('change', e => {
+    if (e.target.dataset.mgMuda === 'exemplar' && folha.open) folha.close();
     const campo = e.target.dataset.mgMuda;
     if (!campo) return;
     if (campo === 'obra') return void (e.target.closest('form').querySelector('.mg-obra').hidden = !!e.target.value);
     const { value: v, checked } = e.target, alvo = e.target.dataset.v;
-    if (campo === 'capitulo') { const l = livro(alvo); l.capituloAtual = numero(v) || 0; salvar(); }
-    else if (campo === 'exemplar') guardarPrefs({ livros: { ...prefs().livros, [alvo]: v } });
+    if (campo === 'exemplar') guardarPrefs({ livros: { ...prefs().livros, [alvo]: v } });
     else if (campo === 'modo') guardarPrefs({ modo: v });
     else if (campo === 'mudo') guardarPrefs({ mudos: checked ? [...new Set([...prefs().mudos, alvo])] : prefs().mudos.filter(x => x !== alvo) });
     else guardarPrefs({ [campo]: checked });
@@ -515,6 +603,14 @@ const Conversas = (() => {
     e.preventDefault();
     const tipo = f.dataset.mgForm, d = new FormData(f), botao = f.querySelector('.dourado');
     if (botao.disabled) return;
+    if (tipo === 'progresso') {
+      const l = meuLivro(Clubes.clube(f.dataset.c)), pagina = numero(d.get('pagina') || '') || 0;
+      if (!l.digital && l.paginas && pagina > l.paginas) return mostrarFalha(f, `O livro tem ${l.paginas} páginas.`);
+      l.capituloAtual = numero(d.get('capitulo') || '') || 0;
+      if (!l.digital) l.pagina = pagina;
+      salvar(); folha.close(); desenhar(); pintar();
+      return avisarSalvo('✓ Progresso salvo');
+    }
     const texto = String(d.get('texto') || '').trim();
     let c;
     if (tipo === 'publicar') { c = doFormulario(f); if (!c.texto && !c.cor) return mostrarFalha(f, 'Escreva o comentário.'); }

@@ -10,10 +10,6 @@
 .mg-clube b{display:block;font-size:17px}
 .mg-quem{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:14px}
 .mg-avatar{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none;display:inline-grid;place-items:center;background:var(--color-primary);color:var(--color-on-primary);font-weight:800;font-size:13px}
-.mg-gente{display:flex;flex-wrap:wrap;gap:10px;font-size:13px}
-.mg-gente span{display:inline-flex;align-items:center;gap:6px}
-.mg-gente .mg-avatar{display:inline-grid}
-.mg-gente img.mg-avatar{display:block}
 .mg-convite{font-size:14px;color:var(--color-text-secondary)}
 .mg-convite b{letter-spacing:.08em;color:var(--color-text);user-select:all}
 .mg-convite button,.mg-acoes button,.mg-reacoes button,.mg-msg>button,.mg-para button{min-height:40px;padding:0 12px;border:1px solid var(--color-border);border-radius:var(--radius-pill);color:var(--color-text);font-size:13px}
@@ -86,8 +82,53 @@ dialog:has(.mg-folha):focus,dialog:has(.mg-folha):focus-visible{outline:none;box
 .mg-membro button{min-height:40px;padding:0 14px;border:1px solid var(--color-border);border-radius:var(--radius-pill);color:var(--color-danger);font-size:13px}
 .mg-tinta{position:absolute;inset:0;pointer-events:none;z-index:2}
 .mg-tinta i{position:absolute;border-radius:2px;opacity:.3;mix-blend-mode:multiply}
-.mg-leitura{display:flex;flex-direction:column;gap:10px;margin:0 0 18px}
-.mg-leitura h2{margin:0;overflow-wrap:anywhere}
-.mg-leitura p{margin:0}
-.mg-leitura .l-link{min-height:44px}
 #folha .mg-obra[hidden]{display:none}
+/* página do clube */
+.mg-cabeca{display:flex;align-items:center;gap:10px;margin:4px 0 14px;text-shadow:0 1px 8px #000d}
+.mg-cabeca>div{flex:1;min-width:0}
+#tela .mg-cabeca h1{margin:0;font:700 1.45rem/1.25 var(--font-ui);letter-spacing:0;text-transform:none;overflow-wrap:anywhere}
+.mg-cabeca p{margin:2px 0 0;font-size:13px;color:var(--color-text-secondary)}
+.mg-mais{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);letter-spacing:1px}
+/* superfície só onde a galáxia passa atrás do texto */
+.mg-livro,.mg-bloco,.mg-gente{background:#0a1124d9;border-radius:var(--radius-m)}
+.mg-livro{padding:14px}
+.mg-obra-topo{display:flex;gap:14px;align-items:flex-start}
+.mg-obra-topo .capa{width:72px;height:108px;flex:none}
+.mg-obra-topo>div:last-child{flex:1;min-width:0}
+#tela .mg-obra-topo h2{margin:0;font:700 1.1rem/1.3 var(--font-editorial);letter-spacing:0;text-transform:none;overflow-wrap:anywhere}
+.mg-obra-topo p{margin:4px 0 0;font-size:13px;color:var(--color-text-secondary)}
+.mg-livro-acoes{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:12px}
+.mg-livro-acoes p{margin:0}
+#tela .mg-livro-acoes .dourado,#tela .mg-livro-acoes .botao{width:auto;min-height:44px;margin:0;padding:0 20px;font-size:14px}
+.mg-livro-acoes .l-link,.mg-ativo button{min-height:40px}
+.mg-bloco{margin-top:10px;padding:12px 14px}
+.mg-bloco>p{margin:4px 0 0;font-size:14px}
+.mg-bloco .barra{height:5px;margin:8px 0 0;border-radius:var(--radius-s);background:#2a3556;overflow:hidden}
+.mg-bloco .barra i{display:block;height:100%;background:linear-gradient(90deg,#d99a14,#ffe39a)}
+.mg-linha{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#tela .mg-linha h2{margin:0;font:700 1.05rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none}
+.mg-pequeno{flex:none;min-height:40px;padding:0 14px;border:1px solid var(--color-border);border-radius:var(--radius-pill);color:var(--color-primary);font-size:13px;font-weight:700}
+.mg-gente{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;margin-top:10px;padding:8px 14px;text-align:left;color:var(--color-text);font-size:14px}
+.mg-gente>span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
+.mg-gente i{font-style:normal;color:var(--color-primary)}
+.mg-pilha{display:flex;flex:none}
+.mg-pilha .mg-avatar{border:2px solid #0a1124;margin-left:-8px}
+.mg-pilha .mg-avatar:first-child{margin-left:0}
+.mg-comentarios .mg-filtros{margin-top:10px}
+.mg-comentarios>.fraco{margin-top:12px}
+.mg-ativo{margin:6px 0 0;font-size:13px;color:var(--color-text-secondary)}
+.mg-ativo button{color:var(--color-primary-soft);text-decoration:underline;margin-left:6px}
+.mg-quem>span:last-child{min-width:0}
+.mg-quem b,.mg-quem small{display:block}
+.mg-ver{min-height:40px;padding:0 6px;color:var(--color-primary-soft);font-size:13px;text-decoration:underline}
+.mg-opcao{display:block;width:100%;min-height:48px;text-align:left;color:var(--color-text);border-bottom:1px solid var(--color-border);font-size:15px}
+.mg-opcao.perigo{color:var(--color-danger)}
+.mg-opcao[aria-pressed=true]{color:var(--color-primary);font-weight:700}
+.mg-membro .mg-autor{flex:1;min-width:0}
+.mg-membro small{color:var(--color-text-secondary);font-size:12px}
+#tela .mg-livro-acoes .l-link{width:auto;margin:0;padding:0;text-align:left}
+@media (max-width:360px){
+  #tela .mg-cabeca h1{font-size:1.2rem!important}
+  .mg-obra-topo .capa{width:56px;height:84px}
+  #tela .mg-obra-topo h2{font-size:.98rem}
+}
