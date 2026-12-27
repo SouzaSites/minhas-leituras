@@ -200,6 +200,8 @@ const Vocab = (() => {
       const outro = lido.sentidos.length === 1 && /^(?:vide|ver|veja|o mesmo que)\s+([\p{L}-]+)\.?$/iu.exec(lido.sentidos[0].definicao)?.[1];
       if (outro) { const la = await wiki(outro); if (la.sentidos.some(s => !/^(vide|ver|veja)\s/i.test(s.definicao))) lido = la; else lido.sentidos = []; }
       if (!lido.sentidos.length) {
+        const reserva = lerDicionarioAberto(await pedir('https://api.dicionario-aberto.net/word/' + encodeURIComponent(nome), buscar));
+        if (reserva.sentidos.length) return { estado: 'ok', palavra: nome, ...reserva, de: '', forma: '', fonte: fonteDe('aberto', nome) };
         const c = candidatos(nome);
         if (c.length) { const la = await wiki(...c); if (la.sentidos.length) { lido = la; de = nome; } }
       }
@@ -213,15 +215,6 @@ const Vocab = (() => {
     } catch (e) { return { estado: 'erro', ocupado: !!e.ocupado, palavra: nome, sentidos: [] }; }
   }
 
-  /* O dicionário de 1913 não entra sozinho: só quando a pessoa pede. */
-  async function consultarAntigo(palavra, buscar = fetch) {
-    const nome = chave(palavra);
-    try {
-      const lido = lerDicionarioAberto(await pedir('https://api.dicionario-aberto.net/word/' + encodeURIComponent(nome), buscar));
-      return lido.sentidos.length ? { estado: 'ok', palavra: nome, ...lido, antigo: true, fonte: fonteDe('aberto', nome) } : { estado: 'nao', antigo: true, palavra: nome, sentidos: [] };
-    } catch { return { estado: 'erro', antigo: true, palavra: nome, sentidos: [] }; }
-  }
-
   /* Outros dicionários só como ligação para abrir no navegador: os termos deles não deixam copiar para dentro do app. */
   const comparar = palavra => {
     const p = chave(palavra), semAcento = p.normalize('NFD').replace(/\p{M}/gu, '').replace(/\s+/g, '-');
@@ -230,7 +223,7 @@ const Vocab = (() => {
       ['Priberam', `https://dicionario.priberam.org/${encodeURIComponent(p)}`]];
   };
 
-  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, consultarAntigo, comparar, candidatos };
+  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, comparar, candidatos };
 })();
 
 if (typeof module !== 'undefined') module.exports = Vocab;

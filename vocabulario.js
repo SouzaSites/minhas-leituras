@@ -70,8 +70,7 @@ function cartaoDoSentido(s) {
     ${s.exemplo ? `<p class="voc-extra"><b>Exemplo</b><i>${esc(s.exemplo)}</i></p>` : ''}
     ${fonteHtml(s.fonte)}</article>`;
 }
-const fonteHtml = f => !f?.url ? '' : `<p class="voc-fonte">Fonte: <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)}</a> · ${esc(f.licenca)}${ehAntiga(f) ? ' · definição de 1913' : ''}</p>`;
-const ehAntiga = f => f?.nome === Vocab.FONTES.aberto.nome;
+const fonteHtml = f => !f?.url ? '' : `<p class="voc-fonte">Fonte: <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)}</a> · ${esc(f.licenca)}</p>`;
 const compararHtml = palavra => `<p class="voc-comparar">Ver também em ${Vocab.comparar(palavra).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>`;
 const entenderHtml = termos => termos?.length ? `<div class="voc-entender"><span>Entender:</span>${termos.map(t => `<button type="button" data-voc="termo" data-v="${esc(t)}">${esc(t)}</button>`).join('')}<p id="voc-termo" aria-live="polite"></p></div>` : '';
 
@@ -97,18 +96,17 @@ async function entenderTermo(termo) {
   if (el.isConnected) el.innerHTML = r.estado === 'ok' ? `<b>${esc(r.palavra)}:</b> ${esc(r.sentidos[0].definicao)}` : 'Não consegui consultar essa palavra agora.';
 }
 
-async function consultarPalavra(antigo = false, exata = false) {
+async function consultarPalavra() {
   const campo = document.getElementById('voc-palavra'), palavra = Vocab.limpar(campo?.value), meu = ++form.pedido, este = form;
   if (!palavra) return mostrarErro('voc-erro', 'Escreva a palavra.');
   document.getElementById('voc-erro').hidden = true;
   if (!navigator.onLine) return mostrarResultado('<p class="voc-aviso">Você está sem internet, e a consulta precisa de conexão. Salve a palavra como pendente e pesquise depois.</p>');
   mostrarResultado(`<p class="voc-carregando" role="status">Consultando “${esc(palavra)}”…</p>`);
-  const r = await (antigo ? Vocab.consultarAntigo : Vocab.consultar)(palavra);
+  const r = await Vocab.consultar(palavra);
   if (form !== este || meu !== form.pedido || !document.getElementById('voc-form')) return;
   form.resultado = r;
-  if (r.estado === 'erro') return mostrarResultado(`<p class="voc-aviso">${r.ocupado ? 'O dicionário recebeu pedidos demais. Espere um instante.' : 'A consulta falhou.'} O que você digitou continua aqui. <button type="button" class="voc-ligacao" data-voc="${antigo ? 'antigo' : 'consultar'}">Tentar de novo</button></p>${compararHtml(palavra)}`);
-  if (r.estado === 'nao') return mostrarResultado(`<p class="voc-aviso">Não encontrei “${esc(palavra)}” no ${antigo ? 'dicionário antigo' : 'Wikcionário'}. Confira a grafia, ou salve como pendente e escreva o significado depois.</p>
-    ${antigo ? '' : '<button type="button" class="voc-ligacao" data-voc="antigo">Procurar no dicionário antigo (1913)</button>'}${compararHtml(palavra)}`);
+  if (r.estado === 'erro') return mostrarResultado(`<p class="voc-aviso">${r.ocupado ? 'O dicionário recebeu pedidos demais. Espere um instante.' : 'A consulta falhou.'} O que você digitou continua aqui. <button type="button" class="voc-ligacao" data-voc="consultar">Tentar de novo</button></p>${compararHtml(palavra)}`);
+  if (r.estado === 'nao') return mostrarResultado(`<p class="voc-aviso">Não encontrei “${esc(palavra)}” nos dicionários consultados. Confira a grafia, ou salve como pendente e escreva o significado depois.</p>${compararHtml(palavra)}`);
   // flexão: mostra o verbete da palavra de origem, avisando, e deixa voltar ao que se digitou
   if (r.de) campo.value = r.palavra;
   const varios = r.sentidos.length > 1, frase = document.getElementById('voc-contexto')?.value.trim() || form.frase;
@@ -224,7 +222,6 @@ function folhaVer(rid) {
     <h2>${esc(p.palavra)}</h2>
     ${Vocab.pendente(p) ? '<p class="voc-aviso">Pendente de consulta: ainda sem significado.</p>' : cartaoDoSentido(p)}
     ${!Vocab.pendente(p) && p.fonte?.nome === 'Escrito por você' ? '<p class="voc-fonte">Significado escrito por você.</p>' : ''}
-    ${ehAntiga(p.fonte) ? `<button class="voc-ligacao" data-voc="atual" data-v="${p.id}">Buscar uma definição atual</button>` : ''}
     ${Vocab.pendente(p) ? '' : compararHtml(p.palavra)}
     ${p.ocorrencias.length ? `<h3>Onde apareceu</h3><ul>${p.ocorrencias.map(o => `<li>${esc(ocorrenciaTexto(o)) || 'Sem livro'}${o.contexto ? `<q>${esc(o.contexto)}</q>` : ''}</li>`).join('')}</ul>` : ''}
     <p class="fraco">${Vocab.STATUS_VOCAB[p.status]}${p.revisadaEm ? ` · revisada em ${new Date(p.revisadaEm).toLocaleDateString('pt-BR')}` : ''} · guardada em ${new Date(p.criado).toLocaleDateString('pt-BR')}</p>
@@ -270,10 +267,8 @@ document.addEventListener('click', e => {
   if (a === 'voltar') { vista = 'diario'; desenhar(); return scrollTo(0, 0); }
   if (a === 'nova') return folhaPalavra();
   if (a === 'consultar') return consultarPalavra();
-  if (a === 'antigo') return consultarPalavra(true);
   if (a === 'termo') return entenderTermo(v);
   if (a === 'manter') { document.getElementById('voc-palavra').value = v; b.closest('.voc-aviso').remove(); return document.querySelector('.voc-achado h3')?.replaceChildren(v); }
-  if (a === 'atual') { const p = Vocab.lista(dados).find(x => x.id === v); folhaPalavra({ rid: v, livroId: p.ocorrencias[0]?.livro, pagina: p.ocorrencias[0]?.pagina || '' }); return consultarPalavra(); }
   if (a === 'base') { document.getElementById('voc-palavra').value = v; document.getElementById('voc-definicao').value = ''; return consultarPalavra(); }
   if (a === 'sentido') return escolherSentido(+v);
   if (a === 'usar-frase') { document.getElementById('voc-contexto').value = form.frase; return b.remove(); }
