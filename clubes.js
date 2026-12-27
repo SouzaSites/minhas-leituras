@@ -116,10 +116,11 @@ const Clubes = (() => {
     exigir(await nuvem.from('membros').delete().eq('clube_id', cid).eq('usuario', usuarioId));
     await carregar([cid]);
   }
+  const trocarCodigo = cid => chamar('trocar_codigo', { p_clube: cid }, cid);
   async function apagarClube(cid) {
     exigir(await nuvem.from('clubes').delete().eq('id', cid));
     await carregar();
   }
 
-  return { eu, ligado, lista, clube, carregar, esquecer, rascunhos, guardarRascunho, descartar, publicar, editar, excluir, reagir, criar, entrar, sinalizar, revisar, sairDo, remover, apagarClube };
+  return { eu, ligado, lista, clube, carregar, esquecer, rascunhos, guardarRascunho, descartar, publicar, editar, excluir, reagir, criar, entrar, sinalizar, revisar, sairDo, remover, trocarCodigo, apagarClube };
 })();

@@ -153,6 +153,7 @@ const Conversas = (() => {
         ${opcoesDeLeitura(p)}
         <label class="marcar"><input type="checkbox" data-mg-muda="mudo" data-v="${k.id}" ${p.mudos.includes(k.id) ? 'checked' : ''}> Silenciar novidades deste clube</label>
         ${dono && k.membros.length > 1 ? `<h3>Participantes</h3>${k.membros.filter(m => m.usuario !== k.dono).map(m => `<div class="mg-membro">${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}<span>${esc(m.nome)}</span><button data-mg="remover-membro" data-c="${k.id}" data-v="${m.usuario}">Remover</button></div>`).join('')}` : ''}
+        ${dono ? `<button class="botao sec" data-mg="novo-codigo" data-v="${k.id}">Gerar novo código de convite</button>` : ''}
         ${dono ? `<button class="botao perigo" data-mg="apagar-clube" data-v="${k.id}">Apagar o clube</button>`
         : `<button class="botao perigo" data-mg="sair-clube" data-v="${k.id}">Sair do clube</button>`}
       </details>
@@ -415,6 +416,12 @@ const Conversas = (() => {
         const m = Clubes.clube(cid).membros.find(x => x.usuario === v);
         if (!confirm(`Remover ${m.nome} do clube? A pessoa deixa de ver as conversas; o que já escreveu continua. Quem tem o código do convite consegue entrar de novo.`)) return;
         await Clubes.remover(cid, v); avisarSalvo('Participante removido'); return desenhar();
+      }
+      if (acao === 'novo-codigo') {
+        if (!confirm('Gerar um novo código? O código atual deixa de funcionar. Quem já está no clube continua.')) return;
+        try { await Clubes.trocarCodigo(v); }
+        catch (erro) { return avisarSalvo(erro.semBanco ? 'Falta colar o trecho novo no Supabase.' : explicar(erro)); }
+        desenhar(); return avisarSalvo('✓ Código novo');
       }
       if (acao === 'apagar-clube') { if (!confirm('Apagar o clube e todas as conversas dele, de todos os participantes? Isso não pode ser desfeito.')) return; await Clubes.apagarClube(v); aberto = ''; return desenhar(); }
       if (acao === 'do-livro') { const l = livro(v); if (l) { aba = 'minha'; abrirClubes(); } return; }
