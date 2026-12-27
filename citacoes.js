@@ -19,7 +19,7 @@ const CITACOES = (() => {
     edicao: 'Enviada por quem leu; tradução e página não informadas', direitos: 'Trecho curto com crédito', protegida: true }));
   const herbert = [
     ['herbert-medo', 'Duna', 'Não terei medo. O medo mata a mente. O medo é a pequena morte que leva à aniquilação total.', 'Coragem', 'deserto'],
-    ['herbert-misterio', '', 'O mistério da vida não é um problema a ser resolvido, mas uma realidade a ser vivenciada.', 'Reflexão', 'noite'],
+    ['herbert-misterio', 'Duna', 'O mistério da vida não é um problema a ser resolvido, mas uma realidade a ser vivenciada.', 'Reflexão', 'deserto'],
     ['herbert-sonhos', 'Duna', 'Sonhos rendem boas histórias, mas tudo o que importa acontece quando estamos acordados.', 'Inspiração', 'deserto'],
     ['herbert-destruir', 'Duna', 'O poder de destruir uma coisa é o controle absoluto sobre ela.', 'Reflexão', 'deserto'],
     ['herbert-poder', 'Duna', 'Não é que o poder corrompa; ele é magnético para os corruptíveis.', 'Reflexão', 'deserto'],
