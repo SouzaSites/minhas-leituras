@@ -49,11 +49,11 @@
 /* ---------- tipografia ---------- */
 #tela h1:not(.ini h1),#tela .titulo-pagina{font:var(--text-page);letter-spacing:-.01em;color:var(--color-text);text-transform:none}
 #tela .secao h2,#tela .colecao-topo h2,#tela .b-fila h2,dialog:not(#gloria) h2{font:var(--text-section);letter-spacing:0;color:var(--color-text)}
-#tela .popular span,#tela .b-item b,#tela blockquote{font-family:var(--font-editorial)}
+#tela .popular span,#tela .b-item b,#tela blockquote,#tela .ini-cartao h2{font-family:var(--font-editorial)}
 #tela .popular span{font-weight:700}
 
 /* ---------- botões ---------- */
-#tela .dourado,#tela .botao:not(.sec,.perigo,.contorno,.sair),dialog:not(#gloria) .dourado,dialog:not(#gloria) .botao:not(.sec,.perigo,.contorno,.sair){
+#tela .dourado,#tela .botao:not(.sec,.perigo,.contorno,.sair),dialog:not(#gloria) .dourado,dialog:not(#gloria) .botao:not(.sec,.perigo,.contorno,.sair),#tela .ini-play{
   min-height:48px;border:0;border-radius:var(--radius-pill);background:var(--gradient-primary);color:var(--color-on-primary);font-weight:800;box-shadow:0 6px 16px #f5bd3226}
 #tela .botao.sec,#tela .contorno,#tela .contorno-b,#tela .ini-sec,#tela .secundario,dialog:not(#gloria) .botao.sec,dialog:not(#gloria) .contorno{
   min-height:48px;border-radius:var(--radius-pill);background:var(--color-surface-elevated);border:1px solid var(--color-border);color:var(--color-text);font-weight:700;box-shadow:none}
@@ -75,9 +75,9 @@ input[type=checkbox],input[type=radio]{accent-color:var(--color-primary)}
 [role=alert]:not([hidden]):not(:empty)::before{content:'⚠ '}
 
 /* ---------- cartões ---------- */
-#tela :is(.cartao-ceu,.bloco,.painel,.j-colecao,.d-dia:not(.ini .d-dia)){
+#tela :is(.cartao-ceu,.bloco,.painel,.j-colecao,.ini-meta,.ini-diario>button,.d-dia){
   background-color:var(--color-surface);background-image:none;border:1px solid var(--color-border);border-radius:var(--radius-card);box-shadow:var(--shadow-card)}
-#tela :is(.j-nivel,.retro-porta){border-radius:var(--radius-hero);border-color:var(--color-border-accent)}
+#tela :is(.j-nivel,.ini-cartao,.retro-porta){border-radius:var(--radius-hero);border-color:var(--color-border-accent)}
 
 /* ---------- progresso ---------- */
 #tela .barra,dialog .barra{height:6px;border-radius:var(--radius-pill);background:var(--color-track);overflow:hidden}
