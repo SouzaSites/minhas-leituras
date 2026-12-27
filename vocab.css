@@ -74,3 +74,12 @@
 .est-palavras ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px}
 .est-palavras li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--color-border)}
 @media (max-width:360px){#tela .voc-filtros{grid-template-columns:1fr 1fr}#tela .voc-filtros select:first-child{grid-column:1/-1}}
+
+.voc-frase{margin:0;padding-left:10px;border-left:2px solid var(--color-border-accent);font-size:14px;font-style:italic;color:#c6cede;overflow-wrap:anywhere}
+.voc-frase b{display:block;font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#8d99b3}
+.voc-entender{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:13px;color:#aeb8cc}
+#folha .voc-entender button{width:auto;min-height:36px;margin:0;padding:0 12px;border-radius:var(--radius-pill);border:1px solid var(--color-border);font-size:14px;color:var(--color-text)}
+.voc-entender p{flex-basis:100%;margin:0;font-size:14px;line-height:1.45;color:#e4e9f5}
+.voc-entender p:empty{display:none}
+.voc-comparar{margin:6px 0 0;font-size:12px;color:#8d99b3}
+.voc-comparar a{color:var(--color-primary-soft);text-decoration:underline;padding:4px 0;display:inline-block}
