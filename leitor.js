@@ -300,7 +300,7 @@ const Leitor = (() => {
   function abrirConversa(rid) {
     const k = rid && Conversas.clubesDoLivro(atual()).find(x => x.comentarios.some(c => c.id === rid));
     const b = document.createElement('button');
-    Object.assign(b.dataset, k ? { mg: 'conversa', c: k.id, v: rid } : { mg: 'aqui' });
+    Object.assign(b.dataset, k ? { mg: 'conversa', c: k.id, v: rid, balao: '1' } : { mg: 'aqui' });
     b.hidden = true; document.body.append(b); b.click(); b.remove();
   }
   const contexto = () => aberto && { id: aberto.id, hash: aberto.hash, formato: aberto.formato, motor: aberto.motor, el: aberto.el, pos: aberto.pos };

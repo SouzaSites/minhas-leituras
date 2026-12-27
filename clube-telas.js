@@ -5,7 +5,7 @@ const Conversas = (() => {
   const REACOES = [['gostei', 'Gostei', '♥'], ['concordo', 'Concordo', '✓'], ['interessante', 'Interessante', '✦']];
   const ORDENS = [['capitulo', 'Capítulo'], ['pagina', 'Página'], ['recentes', 'Mais recentes'], ['antigos', 'Mais antigos']];
   let aberto = '', ordem = 'capitulo', soMinhas = false, falha = null, carregandoClubes = false;
-  let painelAtual = null; // { clube, raiz, para }
+  let painelAtual = null; // { clube, raiz, para, noTrecho: aberta pelo balão, com a passagem na tela }
 
   const ico = `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${BALAO}"/></svg>`;
   const prefs = () => ({ modo: 'liberados', ocultar: true, revelar: true, revelados: [], vistos: {}, livros: {}, mudos: [], fisico: {}, ...dados.margens });
@@ -446,7 +446,8 @@ const Conversas = (() => {
     const k = Clubes.clube(cid), raiz = k?.comentarios.find(c => c.id === rid);
     if (!raiz) { if (folha.open) folha.close(); return; }
     const antes = folha.open && painelAtual?.raiz === rid ? folha.querySelector('textarea')?.value : '';
-    painelAtual = { clube: cid, raiz: rid, para: painelAtual?.raiz === rid ? painelAtual.para : null };
+    const noTrecho = !!painelAtual?.noTrecho && !!Leitor.aberto();
+    painelAtual = { clube: cid, raiz: rid, para: painelAtual?.raiz === rid ? painelAtual.para : null, noTrecho };
     const est = estadoDe(k, raiz), l = meuLivro(k), visivel = Margens.visivel(est);
     const pendente = Clubes.rascunhos().find(r => r.pai === rid);
     const aqui = l && Margens.mesmoArquivo(raiz, l.digital?.hash);
@@ -462,9 +463,10 @@ const Conversas = (() => {
         ${camposSpoiler(pendente || {})}
         <p class="erro" role="alert" hidden>${pendente ? 'Sua resposta ainda não foi publicada. Toque em Enviar para tentar de novo.' : ''}</p>
         <button class="dourado">Enviar</button></form>` : ''}
-      ${aqui ? `<button class="botao sec" data-mg="trecho" data-v="${rid}">Voltar ao trecho</button>` : raiz.pos?.hash ? '<p class="fraco">Não foi possível localizar esta passagem na sua edição. Você pode consultar a conversa por aqui.</p>' : ''}
+      ${noTrecho ? `<div class="mg-rodape"><button class="botao sec" data-mg="clube" data-v="${cid}">Abrir no clube</button><button class="botao sec" data-acao="fechar">Voltar ao livro</button></div>`
+      : `${aqui ? `<button class="botao sec" data-mg="trecho" data-v="${rid}">Voltar ao trecho</button>` : raiz.pos?.hash ? '<p class="fraco">Não foi possível localizar esta passagem na sua edição. Você pode consultar a conversa por aqui.</p>' : ''}
       <button class="botao sec" data-mg="clube" data-v="${cid}">Abrir no clube</button>
-      <button class="botao sec" data-acao="fechar">${Leitor.aberto() ? 'Voltar ao livro' : 'Fechar'}</button></div>`);
+      <button class="botao sec" data-acao="fechar">${Leitor.aberto() ? 'Voltar ao livro' : 'Fechar'}</button>`}</div>`);
   }
 
   function folhaEditar(k, c) {
@@ -620,9 +622,9 @@ const Conversas = (() => {
       }
       if (acao === 'copiar') return void navigator.clipboard?.writeText(v).then(() => avisarSalvo('Convite copiado'), () => avisarSalvo('Não consegui copiar'));
       if (acao === 'escrever') return folhaEscrever(cid, { livroId: meuLivro(Clubes.clube(cid))?.id });
-      if (acao === 'conversa') { painelAtual = { raiz: v }; return folhaConversa(cid, v); }
-      if (acao === 'menu-leitor') return folhaDoLeitor();
-      if (acao === 'aqui') { const lista = aquiNaTela(contexto()); if (lista.length === 1) { painelAtual = {}; return folhaConversa(lista[0].k.id, lista[0].r.id); } return folhaLista(lista, 'Comentários do trecho'); }
+      if (acao === 'conversa') { painelAtual = { raiz: v, noTrecho: !!b.dataset.balao || !!painelAtual?.noTrecho }; return folhaConversa(cid, v); }
+      if (acao === 'menu-leitor') { painelAtual = {}; return folhaDoLeitor(); }
+      if (acao === 'aqui') { const lista = aquiNaTela(contexto()); painelAtual = { noTrecho: true }; if (lista.length === 1) return folhaConversa(lista[0].k.id, lista[0].r.id); return folhaLista(lista, 'Comentários do trecho'); }
       if (acao === 'ponto') return folhaEscrever('', referencia(contexto()));
       if (acao === 'revelar') { guardarPrefs({ revelados: [...new Set([...prefs().revelados, v])] }); return reabrir(); }
       if (acao === 'responder') { painelAtual.para = v; reabrir(); return folha.querySelector('textarea')?.focus(); }

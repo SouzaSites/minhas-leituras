@@ -186,3 +186,7 @@ dialog:not(#gloria) .mg-folha .mg-tema.ceu-terra{background:#000 url(terra.jpg) 
 dialog:not(#gloria) .mg-folha .mg-tema[aria-pressed=true]{border-color:var(--color-primary)}
 .mg-palco .ini-fundo.pronto{opacity:.6;filter:saturate(1.6) brightness(1.1)}
 dialog:not(#gloria) .mg-folha .mg-tema{display:flex;align-items:center;justify-content:center}
+
+/* conversa aberta pelo balão: as duas saídas lado a lado, mais discretas que o Enviar */
+#folha .mg-rodape{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+#folha .mg-rodape button{min-height:40px;width:auto;margin:0;padding:0 8px;background:transparent;border:1px solid var(--color-border);font-size:13px;font-weight:600;color:var(--color-text-secondary)}
