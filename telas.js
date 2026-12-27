@@ -40,6 +40,7 @@ function desenhar() {
   window.cenaUniverso?.(vista || l ? 'galaxia'
     : { estante: 'magnetar', buscar: 'buraco', minha: 'terra', retro: 'galaxia', ajustes: 'telescopio' }[aba]);
   queueMicrotask(pulsarRelogio); // a barra de sessão acompanha a tela
+  setTimeout(adiantarImagens, 800);
   if (vista === 'leitura') return telaCronometro();
   if (vista === 'historico') return telaHistorico();
   if (vista === 'calendario') return telaCalendario();
@@ -234,4 +235,15 @@ async function gerarImagem() {
   botao.onclick = () => enviar(new File([blob], `retrospectiva-${anoRetro}.png`, { type: 'image/png' }));
   document.getElementById('imagem').append(botao);
   cv.scrollIntoView({ behavior: 'smooth' });
+}
+
+/* Baixa antes da hora o que a próxima aba vai mostrar: o fundo da Estante e as capas dos livros. */
+const imagensAdiantadas = new Map();
+function adiantarImagens() {
+  ['nebulosa.jpg', ...dados.livros.slice(0, 60).map(l => l.capa)].forEach(u => {
+    if (!u || u.startsWith('data:') || imagensAdiantadas.has(u)) return;
+    const img = new Image();
+    img.src = u;
+    imagensAdiantadas.set(u, img);
+  });
 }

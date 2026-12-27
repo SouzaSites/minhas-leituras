@@ -1,5 +1,5 @@
 // Guarda o app no celular para abrir sem internet (a busca continua precisando dela).
-const CACHE = 'leituras-v173';
+const CACHE = 'leituras-v174';
 // bibliotecas do leitor: versão fixa, então uma vez baixadas valem para sempre (inclusive sem internet)
 const LEITORES = 'leituras-leitores-1';
 const DE_LEITOR = /^https:\/\/cdn\.jsdelivr\.net\/npm\/(pdfjs-dist@4\.10\.38|epubjs@0\.3\.93|jszip@3\.10\.1)\//;
@@ -9,6 +9,21 @@ const CDN = 'https://cdn.jsdelivr.net/npm/';
 const BIBLIOTECAS = ['pdfjs-dist@4.10.38/legacy/build/pdf.min.mjs', 'pdfjs-dist@4.10.38/legacy/build/pdf.worker.min.mjs', 'jszip@3.10.1/dist/jszip.min.js', 'epubjs@0.3.93/dist/epub.min.js'].map(a => CDN + a);
 // a biblioteca da conta: sem ela, abrindo sem internet o app não voltava a sincronizar sozinho
 const DA_CONTA = CDN + '@supabase/supabase-js@2';
+// capas de livros vêm de fora e não mudam: baixadas uma vez, abrem direto do aparelho
+const CAPAS = 'leituras-capas-1', MAX_CAPAS = 300;
+const DE_CAPA = /^https:\/\/([a-z0-9-]+\.mzstatic\.com|covers\.openlibrary\.org|books\.google\.com|books\.googleusercontent\.com)\//;
+async function capaGuardada(pedido) {
+  const caixa = await caches.open(CAPAS), tem = await caixa.match(pedido.url);
+  if (tem) return tem;
+  let r;
+  try { r = await fetch(pedido.url, { mode: 'cors', credentials: 'omit' }); }
+  catch { return fetch(pedido); } // servidor sem liberação: mostra normalmente, só não guarda
+  if (r.ok) caixa.put(pedido.url, r.clone()).then(async () => {
+    const todas = await caixa.keys();
+    await Promise.all(todas.slice(0, Math.max(0, todas.length - MAX_CAPAS)).map(k => caixa.delete(k)));
+  }).catch(() => {});
+  return r;
+}
 // se uma falhar, a instalação segue e ela é buscada no primeiro uso
 const guardarBibliotecas = () => caches.open(LEITORES).then(c => Promise.allSettled([...BIBLIOTECAS, DA_CONTA].map(u => c.match(u).then(tem => tem || c.add(u)))));
 
@@ -19,7 +34,7 @@ self.addEventListener('install', e => e.waitUntil(caches.open(CACHE)
   .then(() => self.skipWaiting())));
 
 self.addEventListener('activate', e => e.waitUntil(caches.keys()
-  .then(nomes => Promise.all(nomes.filter(n => n !== CACHE && n !== LEITORES).map(n => caches.delete(n))))
+  .then(nomes => Promise.all(nomes.filter(n => n !== CACHE && n !== LEITORES && n !== CAPAS).map(n => caches.delete(n))))
   .then(() => self.clients.claim())));
 
 self.addEventListener('fetch', e => {
@@ -32,7 +47,11 @@ self.addEventListener('fetch', e => {
     e.waitUntil(nova.catch(() => {}));
     return e.respondWith(guardada.then(tem => tem || nova));
   }
+  if (e.request.destination === 'image' && DE_CAPA.test(e.request.url)) return e.respondWith(capaGuardada(e.request));
   if (new URL(e.request.url).origin !== location.origin) return;
+  // as imagens do app só mudam junto com a versão: a guardada responde sem esperar a internet
+  if (/\.(jpg|png)$/.test(new URL(e.request.url).pathname)) return e.respondWith(caches.open(CACHE)
+    .then(c => c.match(e.request, { ignoreSearch: true })).then(tem => tem || fetch(e.request)));
   // Rede primeiro, para receber atualizações; cache quando estiver offline.
   e.respondWith(fetch(e.request, { cache: 'no-cache' }).then(r => {
     if (r.ok) { const copia = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copia)); }

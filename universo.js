@@ -601,6 +601,7 @@
       pronto(img);
       prontas.delete('terra');
       if (cena === 'terra') { fundo = obter('terra'); if (calmo.matches) desenharCeu(0); }
+      if (L) adiantar(); // a cena da Terra volta para a fila agora que a foto chegou
     };
     img.src = arquivo;
   };
@@ -1122,7 +1123,8 @@
   function medir() {
     const w = innerWidth, h = innerHeight;
     // no celular a barra do navegador muda a altura toda hora: só repinta se precisar
-    if (w === L && h <= A && h > A - 140) return;
+    // mais baixa (teclado aberto) a tela já pintada serve; repintar apagaria todas as cenas prontas
+    if (w === L && h <= A) return;
     L = w; A = h;
     escala = Math.min(devicePixelRatio || 1, 2);
     tela.width = w * escala;
@@ -1142,7 +1144,7 @@
   function adiantar() {
     clearTimeout(espera);
     const falta = ['magnetar', 'buraco', 'terra', 'telescopio', 'galaxia'].find(n => !prontas.has(n));
-    if (falta) espera = setTimeout(() => { if (troca >= 1 || calmo.matches) obter(falta); adiantar(); }, 1500);
+    if (falta) espera = setTimeout(() => { if (troca >= 1 || calmo.matches) obter(falta); adiantar(); }, 350);
   }
 
   // Chamado pelo app a cada troca de tela.
