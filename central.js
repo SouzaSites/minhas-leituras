@@ -201,6 +201,16 @@ function recentes(t) {
     <button class="cal-registrar" data-l="historico" data-v="${est.livro}">Ver histórico completo</button></section>`;
 }
 
+function palavrasDoAno(ano) {
+  const v = Vocab.doAno(dados, ano), n = v.descobertas.length;
+  if (!n && !v.aprendidas.length) return '';
+  const livros = v.porLivro.map(x => ({ ...x, l: livro(x.livro) })).filter(x => x.l && (!est.livro || x.livro === est.livro)).slice(0, 3);
+  return `<section class="est-palavras"><h2>Palavras em ${ano}</h2>
+    <p><span><b>${n}</b>${n === 1 ? 'descoberta' : 'descobertas'}</span><span><b>${v.aprendidas.length}</b>${v.aprendidas.length === 1 ? 'aprendida' : 'aprendidas'}</span></p>
+    ${livros.length ? `<ul>${livros.map(x => `<li><span>${esc(x.l.titulo)}</span><b>${x.quantas}</b></li>`).join('')}</ul>` : ''}
+    <button class="cal-registrar" data-voc="abrir">Abrir vocabulário</button></section>`;
+}
+
 /* ---------- a tela ---------- */
 function telaCentral() {
   if (est.livro && !livro(est.livro)) est.livro = '';
@@ -226,6 +236,7 @@ function telaCentral() {
     ${vazio ? '' : evolucao(p, c, atual, antes, feitosAtual, feitosAntes)}
     ${lendoAgora()}
     ${vazio ? '' : ritmo(t) + recentes(t)}
+    ${palavrasDoAno(+p.de.slice(0, 4))}
   </div>`;
   est.animar = false;
 }

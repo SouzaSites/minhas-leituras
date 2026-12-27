@@ -46,6 +46,7 @@ function desenhar() {
   if (vista === 'calendario') return telaCalendario();
   if (vista === 'estatisticas') return telaCentral();
   if (vista === 'diario') return telaDiario();
+  if (vista === 'vocabulario') return telaVocabulario();
   if (vista === 'clubes') return Conversas.telaClubes();
   if (vista === 'perfil') return Perfil.telaPerfil();
   if (l) return telaLivro(l);

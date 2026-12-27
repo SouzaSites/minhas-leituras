@@ -252,6 +252,7 @@ const Leitor = (() => {
       <button data-lt="apagar-marca" data-v="${m.id}" aria-label="Remover">×</button></div>`).join('');
     painel('Marcadores', `<div class="lt-lista">${de('marcador') || '<p class="fraco">Nenhum marcador ainda.</p>'}</div>
       <h3>Destaques</h3><div class="lt-lista">${de('destaque') || '<p class="fraco">Selecione um trecho para destacar.</p>'}</div>
+      <button class="botao sec" data-voc="nova">Adicionar palavra</button>
       <button class="botao sec" data-lt="anotar-pagina">Anotar sobre este ponto</button>
       <button class="botao sec" data-mg="menu-leitor">Comentários do clube</button>
       <button class="botao sec" data-lt="livro">Ver o livro e o diário</button>`);
@@ -313,7 +314,9 @@ const Leitor = (() => {
     el.classList.toggle('acima', !!sel?.embaixo);
     if (!sel) return;
     // fica embaixo, longe do trecho selecionado
-    el.innerHTML = `<div class="lt-cores">${Object.entries(CORES_DESTAQUE).map(([k, c]) => `<button data-lt="destacar" data-v="${k}" style="--c:${c}" aria-label="Destacar em ${k}"></button>`).join('')}</div>
+    // palavra ou expressão curta: dá para consultar e guardar
+    const curta = sel.texto.trim().split(/\s+/).length <= 4 && !!Vocab.limpar(sel.texto);
+    el.innerHTML = `${curta ? `<div class="lt-voc">${botao('significado', 'Consultar significado', 'Significado')}${botao('palavra', 'Salvar no vocabulário', 'Guardar palavra')}</div>` : ''}<div class="lt-cores">${Object.entries(CORES_DESTAQUE).map(([k, c]) => `<button data-lt="destacar" data-v="${k}" style="--c:${c}" aria-label="Destacar em ${k}"></button>`).join('')}</div>
       <div>${botao('anotar', 'Anotar', 'Anotar')}${botao('diario', 'Adicionar ao diário', 'Diário')}${botao('copiar', 'Copiar', 'Copiar')}${Conversas.clubesDoLivro(atual()).length ? botao('comentar', 'Comentar no clube', 'Comentar') : ''}</div>`;
   }
   const soltarSelecao = () => { aberto.motor?.limparSelecao(); aoSelecionar(null); };
@@ -379,6 +382,12 @@ const Leitor = (() => {
     if (a === 'anotar') { novaMarca({ tipo: 'destaque', cor: 'dourado', texto: s.texto.slice(0, 600), pos: posDe(s), capitulo: s.capitulo || '', pct: s.pct, nota: '' }); soltarSelecao(); return folhaMarca(dados.marcas.at(-1).id); }
     if (a === 'diario') { paraDiario('citacao', s.texto, s); return soltarSelecao(); }
     if (a === 'comentar') { soltarSelecao(); return Conversas.comentarSelecao(s); }
+    if (a === 'significado') {
+      const pos = aberto.formato === 'epub' ? { cfi: s.cfi, pct: s.pct, capitulo: s.capitulo } : { pagina: s.pagina, pct: s.pct };
+      soltarSelecao();
+      return folhaPalavra({ palavra: s.texto, livroId: aberto.id, pagina: s.pagina ? String(s.pagina) : '', pos, frase: s.frase || '' });
+    }
+    if (a === 'palavra') { const c = contexto(); soltarSelecao(); return guardarDoLeitor(s, c); }
     if (a === 'copiar') { navigator.clipboard?.writeText(s.texto.slice(0, 600)).then(() => avisarSalvo('Trecho copiado'), () => avisarSalvo('Não consegui copiar')); return soltarSelecao(); }
   });
 

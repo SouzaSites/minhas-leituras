@@ -399,3 +399,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 @media (max-height:700px){.retro-tela{gap:8px;padding-top:8px;padding-bottom:8px}.retro-conta{font-size:88px}.ab-ano{font-size:112px}.md-principal svg,.md-principal img{width:150px}.ho-astro{width:64px;height:64px}.su-orbita{width:90px;height:90px}.su-orbita i:nth-child(3){inset:32px}.da-selo{width:118px;height:118px}
   #retro .retro-tela h2{font-size:24px}.co-capa{width:min(40vw,26vh)}
   .en-carta{padding:10px 12px 36px}.en-capa,.en-carta.primeiro .en-capa{width:min(84px,14vh)}.en.lendo .en-frente{height:64px}.da-capa{width:min(40vw,24vh)}}
+
+/* palavras do ano */
+#retro .pa-nuvem{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin:18px 0;padding:0;list-style:none;max-width:340px}
+#retro .pa-nuvem li{padding:6px 14px;border-radius:999px;border:1px solid #ffe29a55;background:#0b1222cc;font:700 17px var(--font-editorial);color:#ffe29a;overflow-wrap:anywhere}

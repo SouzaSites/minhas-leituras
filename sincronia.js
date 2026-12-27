@@ -2,7 +2,7 @@
 //   dados.atualizado = última mudança feita aqui
 //   dados.enviado    = versão que sabemos estar igual na conta
 const Sincronia = (() => {
-  const LISTAS = ['livros', 'sessoes', 'colecoes', 'diario', 'marcas'];
+  const LISTAS = ['livros', 'sessoes', 'colecoes', 'diario', 'marcas', 'vocabulario'];
   const vazio = d => !LISTAS.some(k => d[k]?.length) && !d.cronometro;
 
   /* Junta duas cópias sem perder registro de nenhuma. Nos repetidos e nos ajustes, vale a `principal`. */
@@ -12,7 +12,9 @@ const Sincronia = (() => {
       const meus = principal[k] || [], ids = new Set(meus.map(x => x.id));
       const deLa = new Map((outra[k] || []).map(x => [x.id, x]));
       const maisNovo = x => (deLa.get(x.id)?.modificado || 0) > (x.modificado || 0) ? deLa.get(x.id) : x;
-      r[k] = [...meus.map(maisNovo), ...(outra[k] || []).filter(x => !ids.has(x.id))];
+      // no vocabulário as ocorrências das duas cópias se somam
+      const mescla = k === 'vocabulario' ? x => deLa.has(x.id) ? Vocab.juntarRegistro(x, deLa.get(x.id)) : x : maisNovo;
+      r[k] = [...meus.map(mescla), ...(outra[k] || []).filter(x => !ids.has(x.id))];
     }
     // no mesmo livro digital, ler atrasado num aparelho não apaga o avanço do outro
     r.livros = r.livros.map(l => {

@@ -300,6 +300,19 @@ function miolodaMemoria() {
       <p>${esc([l?.titulo, l?.autor || m.autor].filter(Boolean).join(' · '))}${m.pagina ? ` · p. ${esc(m.pagina)}` : ''}</p></article>
     <button class="retro-ligacao" data-retro="citacao" data-v="">Escolher outra</button>${salvarCena('memoria')}`;
 }
+/* As palavras descobertas no ano. Com menos de três não há o que contar. */
+function cenaPalavras(r) {
+  const v = Vocab.doAno(dados, r.ano), n = v.descobertas.length;
+  if (n < 3) return null;
+  const livros = v.porLivro.map(x => ({ ...x, l: livro(x.livro) })).filter(x => x.l).slice(0, 3);
+  return { id: 'palavras', arte: 'memoria', html: `
+    <p class="rotulo">Vocabulário</p>
+    <h2 class="sobe" ${atraso(100)}><b class="retro-conta" data-ate="${n}" data-como="num">${numero(n)}</b> palavras novas</h2>
+    ${v.aprendidas.length ? `<p class="retro-legenda sobe" ${atraso(350)}><b>${v.aprendidas.length}</b> ${plural2(v.aprendidas.length, 'já marcada como aprendida', 'já marcadas como aprendidas')}.</p>` : ''}
+    <ul class="pa-nuvem">${v.descobertas.slice(-8).map((p, i) => `<li class="sobe" ${atraso(500 + i * 90)}>${esc(p.palavra)}</li>`).join('')}</ul>
+    ${livros.length ? `<p class="retro-nota sobe" ${atraso(1200)}>Quem mais trouxe palavras: ${livros.map(x => `<b>${esc(x.l.titulo)}</b> (${x.quantas})`).join(', ')}.</p>` : ''}` };
+}
+
 function cenaMemoria(r) {
   if (!r.memorias.length) return null;
   return { id: 'memoria', arte: 'memoria', html: `<div class="mm" id="mm">${miolodaMemoria()}</div>` };
@@ -389,7 +402,7 @@ function montarTelas(r) {
     rica && r.segundos > 0 && cenaSuspense('suspense', 'Agora, o tempo que você passou dentro das histórias.', 'Respire. Lá vem.'),
     cenaTempo(r), cenaPaginas(r), cenaOfensiva(r), cenaMes(r), cenaCapitulos(r), cenaQuiz(r), cenaGeneros(r), cenaHorario(r),
     r.top.length >= 2 && cenaSuspense('suspense-livros', `${r.lidos.length} livros passaram pelas suas mãos.`, 'Alguns ficaram muito mais tempo.'),
-    cenaTop(r), cenaDoAno(r), cenaGaleria(r), cenaMemoria(r), cenaMedalhas(r), cenaPerfil(r), cenaConstelacao(r), cenaFim(r),
+    cenaTop(r), cenaDoAno(r), cenaGaleria(r), cenaPalavras(r), cenaMemoria(r), cenaMedalhas(r), cenaPerfil(r), cenaConstelacao(r), cenaFim(r),
   ].filter(Boolean);
 }
 

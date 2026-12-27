@@ -56,7 +56,7 @@ function telaCronometro() {
       <div><div class="digitos" data-relogio role="timer"></div><small id="meta-hoje"></small></div>
     </div>
     <div class="l-progresso">${barraLivro(l, l.pagina || 0)}<button class="l-link" data-l="ver-livro">Abrir o livro e o diário</button></div>
-    <div class="d-acoes"><button class="contorno" data-d="novo" data-v="anotacao">Anotar</button><button class="contorno" data-d="novo" data-v="citacao">Guardar citação</button></div>
+    <div class="d-acoes"><button class="contorno" data-d="novo" data-v="anotacao">Anotar</button><button class="contorno" data-d="novo" data-v="citacao">Guardar citação</button><button class="contorno d-palavra" data-voc="nova">Adicionar palavra</button></div>
     <div class="l-controles">
       <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
       <button class="contorno" data-l="finalizar">${traco('fim')}Finalizar</button>

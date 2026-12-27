@@ -93,6 +93,7 @@ function telaDiario() {
     <div class="d-acoes"><button class="dourado" data-d="novo" data-v="anotacao">+ Nova anotação</button>
       <button class="contorno" data-d="novo" data-v="citacao">Salvar citação</button>
       <button class="contorno" data-d="novo" data-v="reflexao">Escrever reflexão</button></div>
+    <button class="d-vocabulario" data-voc="abrir">Vocabulário<small>${Vocab.lista(dados).length ? plural(Vocab.lista(dados).length, 'palavra', 'palavras') : 'guarde palavras novas'} ›</small></button>
     ${!todos.length ? `<section class="cartao-ceu d-vazio">${tracos(ASPAS)}<h2>Seu diário literário começa aqui.</h2>
         <p>Guarde frases e pensamentos que merecem ser lembrados.</p><button class="dourado" data-d="novo" data-v="citacao">Salvar primeira citação</button></section>`
     : `${cartaoDoDia()}

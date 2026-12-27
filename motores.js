@@ -110,8 +110,19 @@ async function MotorEpub(palco, buffer, op) {
   });
   tela_.on('selected', (cfi, c) => {
     const texto = c.window.getSelection().toString().trim();
-    if (texto) op.onSelecao({ cfi, texto, pct: atual?.pct || 0, capitulo: atual?.capitulo || '' });
+    if (texto) op.onSelecao({ cfi, texto, pct: atual?.pct || 0, capitulo: atual?.capitulo || '', frase: fraseDaSelecao(c) });
   });
+
+  /* A frase do próprio parágrafo, para quem quiser guardá-la com a palavra. */
+  function fraseDaSelecao(c) {
+    try {
+      const faixa = c.window.getSelection().getRangeAt(0);
+      const bloco = faixa.startContainer.parentElement.closest('p,li,blockquote,h1,h2,h3,h4,td,div') || c.document.body;
+      const antes = c.document.createRange();
+      antes.selectNodeContents(bloco); antes.setEnd(faixa.startContainer, faixa.startOffset);
+      return Vocab.fraseEm(bloco.textContent, antes.toString().length);
+    } catch { return ''; }
+  }
 
   const percentual = loc => {
     if (mapaPronto) return livroEp.locations.percentageFromCfi(loc.start.cfi) || 0;
@@ -480,7 +491,9 @@ async function MotorPdf(palco, buffer, op) {
   function entregarSelecao() {
     if (!selecao) return;
     const linhas = porLinha(marcadas()), pag = selecao.f.el.getBoundingClientRect();
-    op.onSelecao({ pagina: selecao.f.n, texto: marcadas().map(p => p.t).join(' '), pct: posicao().pct,
+    const todas = selecao.f.palavras.map(p => p.t);
+    op.onSelecao({ frase: Vocab.fraseEm(todas.join(' '), todas.slice(0, selecao.a).join(' ').length + (selecao.a ? 1 : 0)),
+      pagina: selecao.f.n, texto: marcadas().map(p => p.t).join(' '), pct: posicao().pct,
       rects: linhas.slice(0, 60).map(r => [r.x, r.y, r.w, r.h].map(v => +v.toFixed(4))),
       embaixo: pag.top + (linhas[linhas.length - 1].y * pag.height) > innerHeight * .55 });
   }
