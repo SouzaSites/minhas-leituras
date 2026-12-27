@@ -139,7 +139,7 @@ function metaInicio() {
       <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27"/><circle class="cheio" cx="32" cy="32" r="27" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/></svg>
       ${feita ? `<em aria-hidden="true">✓</em>` : p ? `<em aria-hidden="true">${p}%</em>` : traco24(RELOGIO)}</div>
     <div class="ini-meta-texto"><span>Meta de hoje</span><b>${min} de ${dados.meta} min</b>
-      <small>${feita ? 'Meta de hoje concluída' : 'Minutos de leitura'}</small></div></section>`;
+      ${feita ? '<small>Meta de hoje concluída</small>' : ''}</div></section>`;
 }
 
 /* O anel parte de onde estava quando o progresso muda. */

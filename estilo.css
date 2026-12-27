@@ -1352,7 +1352,7 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .ini-meta.hoje-faixa,nav.ini-atalhos,.ini-diario{border-radius:var(--radius-card);border:1px solid transparent;box-shadow:0 10px 24px #0007;background:
   linear-gradient(165deg,#111d3df0,#080e22f2) padding-box,
   linear-gradient(165deg,#8fb8ff59,#2a355680 35%,#2a355680 70%,#f5cf7040) border-box}
-.ini-meta.hoje-faixa{display:flex;align-items:center;gap:16px;margin:14px 0 0;padding:14px 16px;border-radius:var(--radius-hero)}
+.ini-meta.hoje-faixa{display:flex;align-items:center;gap:16px;margin:20px 0 0;padding:14px 16px;border-radius:var(--radius-hero)}
 .ini-anel{position:relative;width:68px;height:68px;flex:none;display:grid;place-items:center}
 .ini-anel>svg:first-child{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke-width:6}
 .ini-anel circle{stroke:#22305a}
@@ -1366,7 +1366,7 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .ini-meta-texto b{font-size:22px;line-height:1.25;font-variant-numeric:tabular-nums}
 .ini-meta-texto small{font-size:12px;color:var(--color-text-secondary)}
 .ini-meta.feita small{color:var(--color-primary)}
-nav.ini-atalhos{position:static;display:grid;grid-template-columns:repeat(4,1fr);margin:10px 0 0;padding:0;overflow:hidden;backdrop-filter:none;z-index:auto}
+nav.ini-atalhos{position:static;display:grid;grid-template-columns:repeat(4,1fr);margin:16px 0 0;padding:0;overflow:hidden;backdrop-filter:none;z-index:auto}
 nav.ini-atalhos button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:64px;padding:8px 2px;opacity:1;background:none;border:0;border-radius:0;color:var(--color-text);transition:background-color .2s}
 nav.ini-atalhos button+button{background:linear-gradient(#34426c,#34426c) left center/1px 56% no-repeat}
 nav.ini-atalhos button::before{content:none}
@@ -1376,7 +1376,7 @@ nav.ini-atalhos button:active{background-color:#ffffff12}
 nav.ini-atalhos button:active svg{transform:scale(.84)}
 .ini button:focus-visible{outline-offset:-2px}
 body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
-.ini-diario{margin-top:10px;overflow:hidden}
+.ini-diario{margin-top:16px;overflow:hidden}
 .ini-diario>button{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 16px;text-align:left;background:none;border:0;border-radius:0;color:var(--color-text)}
 .ini-diario>button:active{background:#ffffff0f}
 .ini-diario>button>svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--color-primary);stroke-width:1.7;transition:transform .15s}
@@ -1395,6 +1395,9 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini .escolha p{-webkit-line-clamp:2}
 /* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
 .ini-respiro{height:190px}
+/* com o diário na tela, a pausa vem logo depois dele, para o título não passar por cima da estrela */
+.ini-diario+.secao{margin-top:124px}
+.ini-diario~.ini-respiro{height:80px}
 .ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
 .ini-baixo{border-top:1px solid #b48cff33;padding-top:4px}
 .ini .popular{background:var(--color-surface)}
@@ -1412,6 +1415,8 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 #tela .ini .ini-cartao.livro,#tela .ini-cartao.livro{grid-template-columns:minmax(0,1fr) clamp(100px,33vw,136px);gap:18px 14px;padding:18px 18px 16px;
   border:0;border-radius:var(--radius-hero);background:#080e22;box-shadow:0 18px 38px -10px #000d;overflow:hidden;isolation:isolate}
 .ini-cartao.livro.ativo{border:0}
+/* no carrossel a sombra era cortada na borda e deixava uma faixa reta */
+#tela .ini .ini-trilho .ini-cartao.livro{box-shadow:none}
 .ini-cena,.ini-veu,.ini-aro,.ini-borda{position:absolute;pointer-events:none;display:block}
 .ini-cena{z-index:-3;top:0;right:0;bottom:0;width:84%;overflow:hidden;transition:opacity .25s}
 .ini-arte{width:100%;height:100%;object-fit:cover;object-position:50% 100%;transform:scale(1.32);transform-origin:50% 100%;filter:blur(1.2px) saturate(1.5) brightness(1.15);animation:ini-cena .25s ease-out}

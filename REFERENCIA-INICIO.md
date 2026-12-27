@@ -12,6 +12,7 @@ Manter, salvo pedido explícito:
 - esfera azul, esfera roxa, fundo galáctico, paleta e navegação inferior.
 
 Pedido em 2026-12-27 (segunda versão): o cartão do livro é um cartaz, com a arte da capa de ponta a ponta à direita, véu azul, capa grande com luz própria e barra terminando antes da capa. Sem contorno dourado; a borda direita pega a cor da capa.
+Aprovado, com refinamentos: vãos de 20/16/16 px entre cartão, meta, atalhos e diário; a meta não repete "Minutos de leitura"; a pausa da estrela roxa vem logo depois do diário.
 
 Ajustes permitidos: texto cortado, sobreposição, título longo, legibilidade.
 Regras: "Iniciar leitura" sem progresso; ofensiva quando houver; setas do carrossel só com mais de um livro.
