@@ -86,20 +86,92 @@ const Conversas = (() => {
       <div class="mg-acoes"><button data-mg="enviar" data-v="${r.id}">Publicar agora</button><button data-mg="descartar" data-v="${r.id}">Descartar</button></div></article>`;
   }
 
+  /* A capa é a do próprio exemplar; sem ele, a que o responsável compartilhou. */
+  const capaDoClube = k => meuLivro(k)?.capa || k.capa_livro || '';
+  const CORES_CLUBE = [['azul', 'Azul', '#1c4f8c'], ['dourado', 'Dourado', '#8a6a1c'], ['roxo', 'Roxo', '#4b2d83'], ['verde', 'Verde', '#1f5c48'], ['vinho', 'Vinho', '#6e2438']];
+  const CEUS = [['nebulosa', 'Nebulosa'], ['terra', 'Terra']];
+  function fundoDoClube(k) {
+    const [tipo, v] = String(k.capa || '').split(':');
+    if (tipo === 'cor') return { classe: 'cor', estilo: `--tom:${CORES_CLUBE.find(c => c[0] === v)?.[2] || '#1c4f8c'}` };
+    if (tipo === 'cosmico' && CEUS.some(c => c[0] === v)) return { classe: `ceu ceu-${v}`, estilo: '' };
+    return { classe: 'obra', estilo: '' };
+  }
+
+  /* Só contagem e data: o aviso nunca conta o que foi escrito. */
+  function atividade(k) {
+    if (prefs().mudos.includes(k.id)) return '';
+    let respostasNovas = 0, novos = 0;
+    raizes(k).forEach(r => [r, ...respostas(k, r)].forEach(c => {
+      if (c.autor === Clubes.eu() || c.apagado || Date.parse(c.criado) <= (prefs().vistos[r.id] || 0)) return;
+      if (c.pai) respostasNovas++; else novos++;
+    }));
+    const n = respostasNovas + novos;
+    if (n) return `<em class="mg-novo">${novos ? plural1(n, 'novidade', 'novidades') : plural1(n, 'nova resposta', 'novas respostas')}</em>`;
+    const ultima = k.comentarios.filter(c => !c.apagado).map(c => String(c.criado)).sort().at(-1);
+    if (!ultima) return '';
+    const dias = Math.round((new Date().setHours(0, 0, 0, 0) - new Date(ultima).setHours(0, 0, 0, 0)) / 86400000);
+    return `<small class="mg-quando">Última atividade ${dias <= 0 ? 'hoje' : dias === 1 ? 'ontem' : 'em ' + quandoFoi(ultima)}</small>`;
+  }
+
+  function cartaoClube(k) {
+    const l = meuLivro(k), capaUrl = capaDoClube(k), f = fundoDoClube(k), autor = k.livro_autor || l?.autor, sobra = k.membros.length - 4;
+    return `<article class="mg-card ${f.classe}" style="${f.estilo}" data-mg="clube" data-v="${k.id}">
+      <div class="mg-card-corpo">
+        <div class="mg-palco">${capaUrl && f.classe === 'obra' ? '<canvas class="ini-fundo" width="7" height="9" aria-hidden="true"></canvas>' : ''}${capaInicio({ capa: capaUrl, titulo: k.livro_titulo })}</div>
+        <div class="mg-card-texto"><h3>${esc(k.nome)}</h3><p class="mg-card-livro">${esc(k.livro_titulo)}</p>${autor ? `<p class="mg-card-autor">${esc(autor)}</p>` : ''}
+          <div class="mg-card-gente"><span class="mg-pilha">${k.membros.slice(0, 4).map(m => avatarDe(k, { autor: m.usuario, autor_nome: m.nome })).join('')}${sobra > 0 ? `<span class="mg-avatar mais">+${sobra}</span>` : ''}</span>
+            <small>${plural1(k.membros.length, 'participante', 'participantes')}</small></div>
+          ${atividade(k)}</div>
+      </div>
+      <button class="mg-abrir" aria-label="Abrir o clube ${esc(k.nome)}">Abrir clube <span aria-hidden="true">›</span></button>
+    </article>`;
+  }
+
   function telaClubes() {
     if (aberto && Clubes.clube(aberto)) return telaUm(Clubes.clube(aberto));
     const todos = Clubes.lista(), pendentes = Clubes.rascunhos();
-    tela.innerHTML = `<div class="leitura mg">${topo('Clubes de leitura', 'Conversas nas margens, só entre quem foi convidado.', 'sair-tela')}
+    const convite = '<button class="botao sec mg-convidar" data-mg="convite">Entrar com convite</button>';
+    const lista = todos.length ? `<div class="mg-titulo"><h2>Seus clubes</h2><button class="mg-criar" data-mg="novo-clube">+ Criar clube</button></div>
+      <div class="mg-lista">${todos.map(cartaoClube).join('')}</div>${convite}`
+      : carregandoClubes ? '<p class="fraco">Carregando…</p>'
+        : `<section class="mg-vazio"><span class="mg-estante" aria-hidden="true"><i></i><i></i><i></i></span><h2>Seus clubes</h2>
+          <p>Crie um clube para ler com amigos ou entre usando um convite.</p><button class="dourado" data-mg="novo-clube">Criar clube</button>${convite}</section>`;
+    tela.innerHTML = `<div class="leitura mg mg-clubes">${topo('Clubes de leitura', 'Seus livros e conversas em grupo.', 'sair-tela')}
       ${!Clubes.ligado() ? '<p class="fraco">Entre na sua conta para usar os clubes.</p>' : `
       ${falha ? `<p class="erro" role="alert">${explicar(falha)}</p>` : ''}
-      <button class="dourado" data-mg="novo-clube">Criar clube</button>
-      <button class="botao sec" data-mg="convite">Entrar com um convite</button>
-      ${todos.map(k => {
-        const n = prefs().mudos.includes(k.id) ? 0 : raizes(k).reduce((a, r) => a + novas(k, r), 0);
-        return `<button class="mg-cartao mg-clube" data-mg="clube" data-v="${k.id}"><b>${esc(k.nome)}</b><small>${esc(k.livro_titulo)} · ${plural1(k.membros.length, 'pessoa', 'pessoas')}</small>${n ? `<em>${plural1(n, 'novidade', 'novidades')}</em>` : ''}</button>`;
-      }).join('') || `<p class="fraco">${carregandoClubes ? 'Carregando…' : 'Você ainda não está em nenhum clube.'}</p>`}
+      ${lista}
       ${pendentes.map(cartaoRascunho).join('')}`}
     </div>`;
+    pintarFundos();
+  }
+
+  /* ---------- a capa do clube, escolhida pelo responsável ---------- */
+  function folhaCapa(cid) {
+    const k = Clubes.clube(cid);
+    if (!k || k.dono !== Clubes.eu()) return;
+    const atual = k.capa || '';
+    const opcao = (valor, nome, classe = '', estilo = '') => `<button class="mg-tema ${classe}" style="${estilo}" data-mg="usar-capa" data-c="${cid}" data-v="${valor}" aria-pressed="${atual === valor}">${nome}</button>`;
+    abrirFolha(`<div class="d-form mg-folha"><h2>Capa do clube</h2>
+      ${k.capa === undefined ? '<p class="fraco">Para escolher a capa, falta colar o arquivo clubes-3.sql no Supabase.</p>' : `
+      <p class="fraco">Vale para todos os participantes.</p>
+      <div class="mg-temas">${opcao('', 'Capa do livro', 'livro')}</div>
+      <h3>Cor</h3><div class="mg-temas">${CORES_CLUBE.map(([v, nome, cor]) => opcao('cor:' + v, nome, 'cor', `--tom:${cor}`)).join('')}</div>
+      <h3>Tema cósmico</h3><div class="mg-temas">${CEUS.map(([v, nome]) => opcao('cosmico:' + v, nome, `ceu ceu-${v}`)).join('')}</div>
+      <p class="erro" role="alert" hidden></p>`}
+      ${fecharBotao}</div>`);
+  }
+  /* A capa do livro que os colegas veem: o endereço público ou uma miniatura da foto. */
+  async function capaParaDividir(k) {
+    const c = meuLivro(k)?.capa || '';
+    if (/^https?:/.test(c)) return c.replace(/^http:/, 'https:');
+    if (!c) return null;
+    try {
+      const img = await createImageBitmap(await (await fetch(c)).blob()), cv = document.createElement('canvas');
+      cv.width = Math.min(240, img.width); cv.height = Math.round(cv.width * img.height / img.width);
+      cv.getContext('2d').drawImage(img, 0, 0, cv.width, cv.height);
+      const url = cv.toDataURL('image/jpeg', .75);
+      return url.length <= 60000 ? url : null;
+    } catch { return null; }
   }
 
   function cartaoConversa(k, raiz) {
@@ -147,7 +219,7 @@ const Conversas = (() => {
       ${!l && dados.livros.length ? botao('l-link', 'estante', 'Usar um livro da minha estante') : ''}`;
     const autor = k.livro_autor || l?.autor;
     return `<section class="mg-livro" aria-label="Livro do clube">
-      <div class="mg-obra-topo">${capa(l || {})}<div><h2>${esc(k.livro_titulo)}</h2>${autor ? `<p>${esc(autor)}</p>` : ''}
+      <div class="mg-obra-topo">${capa(l?.capa ? l : { capa: k.capa_livro })}<div><h2>${esc(k.livro_titulo)}</h2>${autor ? `<p>${esc(autor)}</p>` : ''}
         ${l && l.titulo !== k.livro_titulo ? `<p>Seu exemplar: ${esc(l.titulo)}</p>` : ''}</div></div>
       <div class="mg-livro-acoes">${acoes}${catalogo ? botao('botao sec', 'catalogo', esc(catalogo.rotulo)) : ''}</div>
     </section>`;
@@ -241,7 +313,7 @@ const Conversas = (() => {
     abrirFolha(`<div class="d-form mg-folha"><h2>${esc(k.nome)}</h2>
       <p class="mg-convite">Convite: <b>${esc(k.codigo)}</b></p>
       ${linha('copiar', 'Copiar convite')}${linha('compartilhar', 'Compartilhar convite')}${linha('participantes', 'Participantes')}${linha('ajustes', 'Ajustes do clube')}
-      ${dono ? linha('novo-codigo', 'Gerar novo código de convite') + linha('apagar-clube', 'Excluir clube', 'perigo') : linha('sair-clube', 'Sair do clube', 'perigo')}
+      ${dono ? linha('capa-clube', 'Capa do clube') + linha('novo-codigo', 'Gerar novo código de convite') + linha('apagar-clube', 'Excluir clube', 'perigo') : linha('sair-clube', 'Sair do clube', 'perigo')}
       ${fecharBotao}</div>`);
   }
   /* A confirmação diz o que some de verdade, contado no momento. */
@@ -526,6 +598,14 @@ const Conversas = (() => {
       if (acao === 'filtrar') return folhaFiltrar();
       if (acao === 'opcoes') return folhaOpcoes(cid);
       if (acao === 'participantes') return folhaParticipantes(cid);
+      if (acao === 'capa-clube') return folhaCapa(v);
+      if (acao === 'usar-capa') {
+        const f = b.closest('.mg-folha'), erro = f.querySelector('.erro');
+        erro.hidden = true; b.disabled = true;
+        try { await Clubes.mudarCapa(cid, v, v ? null : await capaParaDividir(Clubes.clube(cid))); }
+        catch (e) { b.disabled = false; return mostrarFalha(f, e.semBanco ? 'Falta colar o arquivo clubes-3.sql no Supabase.' : explicar(e)); }
+        fechar(); desenhar(); return avisarSalvo('✓ Capa do clube');
+      }
       if (acao === 'ajustes') return folhaAjustes(cid);
       if (acao === 'progresso') return folhaProgresso(cid);
       if (acao === 'estante') return folhaEstante(cid);
