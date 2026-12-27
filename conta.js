@@ -120,6 +120,7 @@ async function sair() {
   await nuvem.auth.signOut();
   usuario = null;
   Clubes.esquecer();
+  Perfil.esquecer();
   substituir({});
   aba = 'estante'; livroAberto = null;
   desenhar();

@@ -69,6 +69,7 @@ const Conversas = (() => {
     catch (e) { falha = e; }
     carregandoClubes = false;
     redesenhar();
+    Perfil.agendar();
   }
   const redesenhar = () => { if (vista === 'clubes' && !Leitor.aberto() && !document.activeElement?.matches('#tela input, #tela textarea, #tela select')) desenhar(); };
 
@@ -165,7 +166,7 @@ const Conversas = (() => {
     tela.innerHTML = `<div class="leitura mg">${topo(k.nome, `${k.livro_titulo}${k.livro_autor ? ' · ' + k.livro_autor : ''}`, 'lista')}
       ${falha ? `<p class="erro" role="alert">${explicar(falha)}</p>` : ''}
       ${cartaoLeitura(k, l)}
-      <div class="mg-gente">${k.membros.map(m => `<span>${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}${esc(m.nome)}</span>`).join('')}</div>
+      <div class="mg-gente">${k.membros.map(m => `<button data-pf="${m.usuario}" aria-label="Ver perfil de ${esc(m.nome)}">${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}${esc(m.nome)}</button>`).join('')}</div>
       <p class="mg-convite">Convite: <b>${esc(k.codigo)}</b> <button data-mg="copiar" data-v="${esc(k.codigo)}">Copiar</button></p>
       ${novidades(k).map(n => `<button class="mg-aviso" data-mg="conversa" data-c="${k.id}" data-v="${n.raiz}">${esc(n.texto)}</button>`).join('')}
       ${revisar.length ? `<p class="mg-aviso">${plural1(revisar.length, 'aviso de spoiler', 'avisos de spoiler')} para você revisar.</p>
@@ -265,7 +266,7 @@ const Conversas = (() => {
       ${p.revelar ? `<button data-mg="revelar" data-v="${c.id}">Revelar mesmo assim</button>` : ''}${revisao(c, dono)}</article>`;
     const reacoes = k.reacoes.filter(r => r.comentario_id === c.id);
     return `<article class="mg-msg ${raiz ? 'resposta' : ''}" ${c.cor ? `style="--marca:${CORES_DESTAQUE[c.cor]}"` : ''}>
-      <header>${avatarDe(k, c)}<b>${esc(c.autor_nome)}</b><small>${quandoFoi(c.criado)}${c.editado ? ' · editado' : ''}</small></header>
+      <header>${Leitor.aberto() || !k.membros.some(m => m.usuario === c.autor) ? `${avatarDe(k, c)}<b>${esc(c.autor_nome)}</b>` : `<button class="mg-autor" data-pf="${c.autor}" aria-label="Ver perfil de ${esc(c.autor_nome)}">${avatarDe(k, c)}<b>${esc(c.autor_nome)}</b></button>`}<small>${quandoFoi(c.criado)}${c.editado ? ' · editado' : ''}</small></header>
       ${c.apagado ? '<p class="fraco">Comentário removido pelo autor.</p>' : `
       ${c.spoiler && c.spoiler_ref?.obs ? `<small class="mg-obs">Spoiler: ${esc(c.spoiler_ref.obs)}</small>` : ''}
       <p>${c.para ? `<em>@${esc(c.para)}</em> ` : ''}${esc(c.texto || 'Destacou este trecho.')}</p>
@@ -556,5 +557,5 @@ const Conversas = (() => {
     }
   });
 
-  return { abrirClubes, telaClubes, ligarLeitor, desligarLeitor, pintar, comentarSelecao, clubesDoLivro, atualizar, prefs };
+  return { abrirClubes, telaClubes, ligarLeitor, desligarLeitor, pintar, comentarSelecao, clubesDoLivro, atualizar, prefs, meuCartao };
 })();

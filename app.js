@@ -19,6 +19,7 @@ let resultados = [], termo = '', aviso = '', pedido = 0;
 function salvar() {
   dados.atualizado = Math.max(Date.now(), (dados.atualizado || 0) + 1); // cada mudança é uma versão nova
   agendarEnvio();
+  if (typeof Perfil !== 'undefined') Perfil.agendar();
   try { localStorage.setItem(CHAVE, JSON.stringify(dados)); }
   catch { alert('Não foi possível salvar: o armazenamento está cheio.'); }
   if (typeof vigiarJornada === 'function') vigiarJornada();

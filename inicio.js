@@ -14,7 +14,7 @@ function topoInicio() {
   const o = Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now());
   const nome = (dados.perfil.nome || '').trim();
   return `<header class="ini-topo">
-    <button class="mini" data-aba="ajustes" aria-label="Seu perfil">${avatar()}</button>
+    <button class="mini" data-pf="eu" aria-label="Abrir meu perfil">${avatar()}</button>
     <div class="ini-ola"><h1>${saudacao()}${nome ? `, <span>${esc(nome)}</span>` : ''}</h1>
       ${contaNova() ? '' : `<button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
         ${o.atual ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button>`}</div>
