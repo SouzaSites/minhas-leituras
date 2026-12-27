@@ -4,7 +4,7 @@
 #folha .voc-linha button{flex:none;min-height:48px;padding:0 14px}
 #folha .voc-form h3,#folha .voc-detalhe h2{margin:0;font:800 30px/1.15 var(--font-editorial);color:var(--color-primary);text-align:left;overflow-wrap:anywhere}
 .voc-achado{display:flex;flex-direction:column;gap:8px;margin:4px 0 12px}
-.voc-sentidos{display:flex;flex-direction:column;gap:6px;max-height:34vh;overflow-y:auto}
+.voc-sentidos{display:flex;flex-direction:column;gap:6px}
 #folha .voc-sentidos button{display:flex;flex-direction:column;gap:2px;width:100%;padding:10px 12px;text-align:left;border-radius:var(--radius-m);border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);font-size:15px;line-height:1.45}
 #folha .voc-sentidos button[aria-pressed=true]{border-color:var(--color-primary);box-shadow:inset 3px 0 0 var(--color-primary)}
 .voc-classe{display:block;font-size:12px;font-style:italic;color:#aeb8cc}
@@ -83,3 +83,16 @@
 .voc-entender p:empty{display:none}
 .voc-comparar{margin:6px 0 0;font-size:12px;color:#8d99b3}
 .voc-comparar a{color:var(--color-primary-soft);text-decoration:underline;padding:4px 0;display:inline-block}
+
+/* janela enxuta: um sentido à vista, o resto recolhido, e o Salvar sempre ao alcance */
+.voc-nota{margin:6px 0 0;font-size:12px;color:#8d99b3}
+#folha .voc-form details summary{min-height:44px;display:flex;align-items:center;font-size:14px;color:var(--color-primary-soft);cursor:pointer}
+.voc-outros[open]>.voc-sentidos{margin-bottom:6px}
+.voc-onde{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:8px;align-items:end}
+#folha .voc-onde label{margin-top:8px}
+.voc-onde .voc-lugar{margin:0 0 8px;font-size:13px}
+/* o rodapé cobre toda a margem da janela, para nada aparecer por trás dele */
+#folha:has(.voc-form){padding-bottom:0}
+#folha .voc-rodape{position:sticky;bottom:0;z-index:2;display:grid;grid-template-columns:1fr auto;gap:8px;margin:8px -20px 0;padding:10px 20px calc(14px + env(safe-area-inset-bottom));background:#121c31;border-top:1px solid var(--color-border)}
+#folha .voc-rodape button{min-height:48px;margin:0;width:auto;padding:0 14px;font-size:14px}
+@media (max-width:360px){#folha .voc-rodape button{font-size:13px;padding:0 10px}}

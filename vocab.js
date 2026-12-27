@@ -177,6 +177,41 @@ const Vocab = (() => {
     return r.json();
   };
 
+  /* ---------- organizar os sentidos para a tela ---------- */
+  const VAZIAS = new Set('para como algo alguem alguém pessoa outra outro onde sobre entre quando mais menos muito pouco essa esse esta este isso aquele aquela pela pelo pelos pelas seus suas você ambos estar esta fazer sentido'.split(' '));
+  /* As palavras de conteúdo, pelo começo: "vitrines" e "vitrine" contam como a mesma. */
+  const raizes = texto => new Set((String(texto || '').toLocaleLowerCase('pt-BR').match(/\p{L}{4,}/gu) || []).filter(p => !VAZIAS.has(p)).map(p => p.normalize('NFD').replace(/\p{M}/gu, '').slice(0, 5)));
+  const REGIONAL = /^\((?!figurado|por extensão|brasil\)|informal|popular)[^)]*(portugal|trás-os|açores|madeira|minho|angola|moçambique|antigo|arcaico|desusado|obsoleto|raro|regional)/i;
+
+  /* Junta o que é quase a mesma coisa (sem perder nenhum texto), deixa regionais e antigos por último
+     e, havendo uma frase, traz para a frente o sentido que tem palavras em comum com ela. */
+  function organizar(sentidos, frase = '', palavra = '') {
+    const lista = [];
+    for (const s of sentidos) {
+      const r = raizes(s.definicao);
+      const igual = lista.find(x => {
+        if (x.classe !== s.classe) return false;
+        const comuns = [...r].filter(w => x.r.has(w)).length;
+        return x.definicao.toLocaleLowerCase('pt-BR') === s.definicao.toLocaleLowerCase('pt-BR')
+          || (comuns >= 2 && comuns / (r.size + x.r.size - comuns) >= .6)
+          || (comuns >= 1 && r.size <= 3 && x.r.size <= 3); // duas frases curtas sobre a mesma coisa
+      });
+      if (!igual) { lista.push({ ...s, r }); continue; }
+      if (!igual.definicao.toLocaleLowerCase('pt-BR').includes(s.definicao.toLocaleLowerCase('pt-BR'))) igual.definicao += '; ' + s.definicao;
+      igual.exemplo ||= s.exemplo;
+      igual.termos = [...new Set([...(igual.termos || []), ...(s.termos || [])])].slice(0, 3);
+      r.forEach(w => igual.r.add(w));
+    }
+    lista.sort((a, b) => REGIONAL.test(a.definicao) - REGIONAL.test(b.definicao));
+    const daPalavra = raizes(palavra), daFrase = [...raizes(frase)].filter(w => !daPalavra.has(w));
+    const pontos = s => { const t = raizes(`${s.definicao} ${s.exemplo || ''}`); return daFrase.filter(w => t.has(w)).length; };
+    let melhor = 0;
+    lista.forEach((s, i) => { if (pontos(s) > pontos(lista[melhor])) melhor = i; });
+    const combina = daFrase.length > 0 && lista.length > 0 && pontos(lista[melhor]) > 0;
+    if (combina) lista.unshift(...lista.splice(melhor, 1));
+    return { lista: lista.map(({ r, ...s }) => s), combina };
+  }
+
   /* { estado: 'ok'|'nao'|'erro', palavra, sentidos, sinonimos, fonte, base, de, forma }.
      `de` é o que se digitou quando o verbete mostrado é o de outra palavra (flexão). */
   async function consultar(palavra, buscar = fetch) {
@@ -211,6 +246,9 @@ const Vocab = (() => {
         if (la.sentidos.length && !soForma(la)) { forma = lido.sentidos[0].definicao; de = nome; lido = la; }
       }
       if (!lido.sentidos.length) return { estado: 'nao', palavra: nome, sentidos: [] };
+      // "futuro do subjuntivo do verbo namorar" não é significado de namorar, se há significados
+      const deVerdade = lido.sentidos.filter(s => !/^forma/i.test(s.classe));
+      if (deVerdade.length) lido = { ...lido, sentidos: deVerdade };
       return { estado: 'ok', ...lido, palavra: de ? lido.titulo : nome, de, forma, fonte: fonteDe('wikcionario', lido.titulo) };
     } catch (e) { return { estado: 'erro', ocupado: !!e.ocupado, palavra: nome, sentidos: [] }; }
   }
@@ -223,7 +261,7 @@ const Vocab = (() => {
       ['Priberam', `https://dicionario.priberam.org/${encodeURIComponent(p)}`]];
   };
 
-  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, comparar, candidatos };
+  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, comparar, candidatos, organizar };
 })();
 
 if (typeof module !== 'undefined') module.exports = Vocab;

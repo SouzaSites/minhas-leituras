@@ -34,21 +34,23 @@ function folhaPalavra({ palavra = '', livroId, pagina, pos, frase = '', rid, edi
     <div class="voc-linha"><label>Palavra<input id="voc-palavra" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${esc(p?.palavra || Vocab.limpar(palavra))}" ${editar ? 'readonly' : ''}></label>
       ${editar ? '' : '<button type="button" class="contorno" data-voc="consultar">Consultar</button>'}</div>
     <div id="voc-resultado" aria-live="polite"></div>
-    <label>Significado<textarea id="voc-definicao" rows="3" maxlength="800" placeholder="Consulte, ou escreva com suas palavras">${esc(v.definicao)}</textarea></label>
+    <details id="voc-meu" ${editar || p?.definicao || !palavra ? 'open' : ''}><summary>${editar ? 'Significado' : 'Escrever o significado com minhas palavras'}</summary>
+      <textarea id="voc-definicao" rows="3" maxlength="800" aria-label="Significado" placeholder="Consulte, ou escreva aqui">${esc(v.definicao)}</textarea></details>
     ${editar ? `<label>Classe gramatical<input id="voc-classe" maxlength="40" value="${esc(v.classe)}"></label>
       <label>Sinônimos<input id="voc-sinonimos" maxlength="200" value="${esc((v.sinonimos || []).join(', '))}"></label>
       <label>Exemplo<textarea id="voc-exemplo" rows="2" maxlength="300">${esc(v.exemplo)}</textarea></label>
       ${p.ocorrencias.map((o, i) => `<fieldset class="voc-oc"><legend>${esc(livro(o.livro)?.titulo || 'Sem livro')}</legend>
         ${o.onde ? `<p class="fraco">${esc(o.onde)}</p>` : `<label>Página<input data-oc="${i}" data-campo="pagina" inputmode="numeric" maxlength="5" value="${esc(o.pagina)}"></label>`}
         <label>Frase em que encontrei<textarea data-oc="${i}" data-campo="contexto" rows="2" maxlength="400">${esc(o.contexto)}</textarea></label></fieldset>`).join('')}`
-      : `<label>Livro<select id="voc-livro"><option value="">Sem livro</option>${dados.livros.map(l => `<option value="${l.id}" ${l.id === atual ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
-      <div id="voc-lugar">${campoDoLugar(atual, pagina ?? aqui.pagina)}</div>
-      <label>Frase em que encontrei (opcional)<textarea id="voc-contexto" rows="2" maxlength="400"></textarea></label>
-      ${frase ? `<button type="button" class="voc-ligacao" data-voc="usar-frase">Usar a frase do livro</button>` : ''}`}
+      : `<div class="voc-onde"><label>Livro<select id="voc-livro"><option value="">Sem livro</option>${dados.livros.map(l => `<option value="${l.id}" ${l.id === atual ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
+      <div id="voc-lugar">${campoDoLugar(atual, pagina ?? aqui.pagina)}</div></div>
+      <details class="voc-contexto"><summary>Frase em que encontrei (opcional)</summary>
+        <textarea id="voc-contexto" rows="2" maxlength="400" aria-label="Frase em que encontrei"></textarea>
+        ${frase ? `<button type="button" class="voc-ligacao" data-voc="usar-frase">Usar a frase do livro</button>` : ''}</details>`}
     <p class="erro" id="voc-erro" role="alert" hidden></p>
-    <button class="dourado">${editar ? 'Salvar alterações' : 'Salvar no vocabulário'}</button>
-    <button type="button" class="botao sec" data-acao="fechar">Fechar</button>
     <p class="voc-privado">Só a palavra é enviada ao dicionário. A frase e o livro ficam com você.</p>
+    <div class="voc-rodape"><button class="dourado">${editar ? 'Salvar alterações' : 'Salvar no vocabulário'}</button>
+      <button type="button" class="botao sec" data-acao="fechar">Fechar</button></div>
   </form>`);
   if (editar) return;
   if (p) mostrarResultado(`<p class="voc-aviso">Você já salvou “${esc(p.palavra)}”${p.ocorrencias[0] ? ` (${esc(ocorrenciaTexto(p.ocorrencias[0]))})` : ''}. Salvar de novo registra mais uma ocorrência, sem duplicar.</p>${p.definicao ? cartaoDoSentido(p) : ''}`);
@@ -76,15 +78,43 @@ const entenderHtml = termos => termos?.length ? `<div class="voc-entender"><span
 
 /* Escolher um sentido preenche os campos; o que a fonte não tem fica de fora. */
 function escolherSentido(i) {
-  const r = form.resultado, s = r.sentidos[i];
+  const r = form.resultado, s = form.lista[i];
   const sinonimos = s.sinonimos || r.sinonimos;
+  form.atual = i;
   form.escolhido = { definicao: s.definicao, classe: s.classe, sinonimos, exemplo: s.exemplo, fonte: r.fonte };
   document.getElementById('voc-definicao').value = s.definicao;
-  document.querySelectorAll('#voc-resultado [data-voc=sentido]').forEach((b, j) => b.setAttribute('aria-pressed', i === j));
-  const extra = document.getElementById('voc-escolhido');
-  if (extra) extra.innerHTML = `${sinonimos.length ? `<p class="voc-extra"><b>Sinônimos</b>${esc(sinonimos.join(', '))}</p>` : '<p class="voc-extra fraco">Sem sinônimos nesta fonte.</p>'}
-    ${s.exemplo ? `<p class="voc-extra"><b>Exemplo</b><i>${esc(s.exemplo)}</i></p>` : '<p class="voc-extra fraco">Sem exemplo nesta fonte.</p>'}
+  const el = document.getElementById('voc-escolhido');
+  if (!el) return;
+  const nota = i === 0 && form.combina && form.lista.length > 1 ? 'Parece ser o sentido da sua frase. Confira.'
+    : form.lista.length > 1 && i === 0 ? 'Primeiro sentido do dicionário. Pode não ser o do seu trecho.' : '';
+  el.innerHTML = `${s.classe ? `<small class="voc-classe">${esc(s.classe)}</small>` : ''}<p class="voc-def">${esc(s.definicao)}</p>
+    ${nota ? `<p class="voc-nota">${nota}</p>` : ''}
+    ${sinonimos.length ? `<p class="voc-extra"><b>Sinônimos</b>${esc(sinonimos.join(', '))}</p>` : ''}
+    ${s.exemplo ? `<p class="voc-extra"><b>Exemplo</b><i>${esc(s.exemplo)}</i></p>` : ''}
     ${entenderHtml(s.termos)}`;
+  document.querySelectorAll('#voc-resultado [data-voc=sentido]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.v === i));
+}
+
+/* Os outros sentidos, recolhidos, com a classe escrita uma vez por grupo. */
+function outrosSentidos() {
+  const lista = form.lista;
+  if (lista.length < 2) return '';
+  const classes = [...new Set(lista.map(s => s.classe))];
+  return `<details class="voc-outros"><summary>Ver outros sentidos (${lista.length - 1})</summary><div class="voc-sentidos">
+    ${classes.map(c => `${c && classes.length > 1 ? `<small class="voc-classe">${esc(c)}</small>` : ''}${lista.map((s, i) => s.classe !== c ? ''
+      : `<button type="button" data-voc="sentido" data-v="${i}" aria-pressed="false"><span>${esc(s.definicao)}</span></button>`).join('')}`).join('')}
+  </div></details>`;
+}
+
+/* Reordena pelo contexto e redesenha a lista; o que a pessoa já escolheu continua escolhido. */
+function mostrarSentidos(manter) {
+  const r = form.resultado, frase = document.getElementById('voc-contexto')?.value.trim() || form.frase;
+  const escolhida = manter && form.escolheu ? form.lista[form.atual]?.definicao : '';
+  Object.assign(form, Vocab.organizar(r.sentidos, frase, r.palavra));
+  const caixa = document.getElementById('voc-caixa');
+  if (!caixa) return;
+  caixa.innerHTML = `<div id="voc-escolhido"></div>${outrosSentidos()}`;
+  escolherSentido(Math.max(0, form.lista.findIndex(s => s.definicao === escolhida)));
 }
 
 /* O significado de uma palavra que apareceu dentro da definição, sem sair da janela. */
@@ -109,24 +139,21 @@ async function consultarPalavra() {
   if (r.estado === 'nao') return mostrarResultado(`<p class="voc-aviso">Não encontrei “${esc(palavra)}” nos dicionários consultados. Confira a grafia, ou salve como pendente e escreva o significado depois.</p>${compararHtml(palavra)}`);
   // flexão: mostra o verbete da palavra de origem, avisando, e deixa voltar ao que se digitou
   if (r.de) campo.value = r.palavra;
-  const varios = r.sentidos.length > 1, frase = document.getElementById('voc-contexto')?.value.trim() || form.frase;
+  form.escolheu = false;
   mostrarResultado(`<div class="voc-achado">
     ${r.de ? `<p class="voc-aviso">“${esc(palavra)}” ${r.forma ? `é ${esc(r.forma)}` : 'não tem verbete próprio'}. Mostrando “${esc(r.palavra)}”. <button type="button" class="voc-ligacao" data-voc="manter" data-v="${esc(palavra)}">Guardar como “${esc(palavra)}”</button></p>` : ''}
     <h3>${esc(r.palavra)}</h3>
-    ${frase ? `<p class="voc-frase"><b>Na sua frase</b>${esc(frase)}</p>` : ''}
-    ${varios ? `<p class="fraco">${r.sentidos.length} sentidos. Escolha o que combina com o texto.</p>` : ''}
-    <div class="voc-sentidos">${r.sentidos.map((s, i) => `<button type="button" data-voc="sentido" data-v="${i}" aria-pressed="false">${s.classe ? `<small class="voc-classe">${esc(s.classe)}</small>` : ''}<span>${esc(s.definicao)}</span></button>`).join('')}</div>
-    <div id="voc-escolhido"></div>
-    ${r.base && !r.de ? `<button type="button" class="voc-ligacao" data-voc="base" data-v="${esc(r.base)}">Consultar “${esc(r.base)}”</button>` : ''}
+    <div id="voc-caixa"></div>
+    ${r.base && !r.de && Vocab.chave(r.base) !== Vocab.chave(r.palavra) ? `<button type="button" class="voc-ligacao" data-voc="base" data-v="${esc(r.base)}">Consultar “${esc(r.base)}”</button>` : ''}
     ${fonteHtml(r.fonte)}${compararHtml(r.palavra)}</div>`);
-  if (!varios) escolherSentido(0);
+  mostrarSentidos();
+  document.getElementById('voc-meu').open = false;
 }
 
 function salvarPalavra() {
   const val = i => document.getElementById(i)?.value.trim() || '';
   const palavra = Vocab.limpar(val('voc-palavra'));
   if (!palavra) return mostrarErro('voc-erro', 'Escreva a palavra.');
-  if (form.resultado?.estado === 'ok' && form.resultado.sentidos.length > 1 && !val('voc-definicao')) return mostrarErro('voc-erro', 'Escolha um dos sentidos, ou apague a consulta escrevendo o seu.');
   const definicao = val('voc-definicao'), e = form.escolhido || {};
   // se o texto foi reescrito, não se atribui ao dicionário
   const daFonte = definicao && definicao === (e.definicao || '').trim();
@@ -270,8 +297,8 @@ document.addEventListener('click', e => {
   if (a === 'termo') return entenderTermo(v);
   if (a === 'manter') { document.getElementById('voc-palavra').value = v; b.closest('.voc-aviso').remove(); return document.querySelector('.voc-achado h3')?.replaceChildren(v); }
   if (a === 'base') { document.getElementById('voc-palavra').value = v; document.getElementById('voc-definicao').value = ''; return consultarPalavra(); }
-  if (a === 'sentido') return escolherSentido(+v);
-  if (a === 'usar-frase') { document.getElementById('voc-contexto').value = form.frase; return b.remove(); }
+  if (a === 'sentido') { form.escolheu = true; escolherSentido(+v); b.closest('details').open = false; return document.getElementById('voc-escolhido').scrollIntoView({ block: 'nearest' }); }
+  if (a === 'usar-frase') { document.getElementById('voc-contexto').value = form.frase; b.remove(); if (form.resultado?.estado === 'ok') mostrarSentidos(true); return; }
   if (a === 'ver') return folhaVer(v);
   if (a === 'editar') return folhaPalavra({ rid: v, editar: true });
   if (a === 'outra') return folhaPalavra({ rid: v });
@@ -308,5 +335,6 @@ document.addEventListener('input', e => {
 document.addEventListener('change', e => {
   const f = e.target.dataset?.vocFiltro;
   if (f) { vc[f] = e.target.value; document.getElementById('voc-lista').innerHTML = listaPalavras(); }
+  if (e.target.id === 'voc-contexto' && form?.resultado?.estado === 'ok') mostrarSentidos(true);
   if (e.target.id === 'voc-livro') { const aqui = lugarAtual(e.target.value); document.getElementById('voc-lugar').innerHTML = campoDoLugar(e.target.value, aqui.pagina); }
 });
