@@ -1,5 +1,7 @@
 // Catálogo da Citação do Dia. Só entra frase conferida no texto da fonte e de obra em domínio público
 // (autor morto há mais de 70 anos). A grafia foi atualizada; as palavras são as do original.
+// Exceção aceita pelo dono do app em 2026-12-27: trecho curto de obra protegida, com crédito, copiado do exemplar
+// (nunca de memória). Marcar 'protegida: true' (sem compartilhar), edição, tradução e página.
 // Para acrescentar: conferir na fonte, preencher todos os campos. Imagem própria: "imagem: 'arquivo.jpg', credito: '…'".
 const CITACOES = (() => {
   const WS = 'https://pt.wikisource.org/wiki/';
@@ -34,8 +36,11 @@ const CITACOES = (() => {
       'Segue o teu destino,\nRega as tuas plantas,\nAma as tuas rosas.'),
     c('camoes-mudanca', 'Luís de Camões', 'Sonetos', 'Página:Obras completas de Luis de Camões II (1843).djvu/103', 'Obras completas, 1843, vol. II', 'Reflexão', 'colinas',
       'Mudam-se os tempos, mudam-se as vontades,\nMuda-se o ser, muda-se a confiança:\nTodo o mundo é composto de mudança,\nTomando sempre novas qualidades.'),
+    // redação citada na imprensa; falta conferir no exemplar (edição e tradução)
+    { id: 'herbert-medo', autor: 'Frank Herbert', obra: 'Duna', texto: 'O medo é o assassino da mente.', arte: 'deserto', categoria: 'Coragem', idioma: 'pt',
+      fonte: 'https://www.em.com.br/emfoco/?p=279734', edicao: 'Redação citada na imprensa, ainda não conferida no livro', direitos: 'Trecho curto com crédito', protegida: true },
   ];
 })();
 
 /* Escolha manual do responsável: data local → id. Ex.: { '2027-01-01': 'pessoa-mar' }. Vale depois de publicar. */
-const AGENDA_CITACOES = {};
+const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo' };

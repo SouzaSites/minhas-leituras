@@ -90,6 +90,21 @@ const ArteCitacao = (() => {
           for (let i = 0; i < 8; i++) { g.save(); g.translate(r() * L, A * y + 26 * u); g.scale(5, 1); luz(0, 0, (8 + r() * 14) * u, '#e8d2d8', .2); g.restore(); }
         });
       },
+      deserto() {
+        const h = A * .62;
+        faixa([[0, '#2a1630'], [.4, '#7a3340'], [.62, '#d0713f'], [.8, '#f2ab62']], 0, h + 40 * u);
+        estrelas(70, h * .35); luz(L * .68, h - 46 * u, 150 * u, '#ffd9a0', .7); disco(L * .68, h - 46 * u, 22 * u, '#ffeac2');
+        /* dunas: cada uma com um lado na luz e outro na sombra */
+        const duna = (y, pico, alto, luzCor, sombra) => {
+          g.fillStyle = luzCor; g.beginPath(); g.moveTo(0, A); g.lineTo(0, y); g.bezierCurveTo(pico * .4, y, pico * .72, y - alto, pico, y - alto); g.bezierCurveTo(pico + (L - pico) * .3, y - alto * .9, pico + (L - pico) * .6, y, L, y - alto * .25); g.lineTo(L, A); g.fill();
+          /* a sombra desce da crista num S e segue até o pé da duna */
+          g.fillStyle = sombra; g.beginPath(); g.moveTo(pico, y - alto); g.bezierCurveTo(pico - 30 * u, y - alto * .2, pico + 70 * u, y + alto * .5, pico + 30 * u, A); g.lineTo(L, A); g.lineTo(L, y - alto * .25); g.bezierCurveTo(pico + (L - pico) * .6, y, pico + (L - pico) * .3, y - alto * .9, pico, y - alto); g.fill();
+        };
+        duna(h + 6 * u, L * .3, 30 * u, '#b8603a', '#8c432f'); duna(h + 56 * u, L * .74, 52 * u, '#a04e30', '#6b2f27');
+        duna(A * .86, L * .36, 66 * u, '#7c3726', '#46201f'); duna(A * .99, L * .8, 48 * u, '#3f1c1b', '#220f13');
+        for (let i = 0; i < 320; i++) { g.globalAlpha = .08 + r() * .3; disco(r() * L, h - 30 * u + r() ** 1.5 * (A - h) * .7, (.3 + r()) * u, '#ffd9a6'); }
+        g.globalAlpha = 1;
+      },
       papel() {
         faixa([[0, '#efe3ca'], [1, '#d9c6a3']]);
         for (let i = 0; i < 30; i++) luz(r() * L, r() * A, (30 + r() * 90) * u, i % 2 ? '#fff8e6' : '#b89a6c', .16);

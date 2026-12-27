@@ -33,9 +33,9 @@ const CitacaoDia = (() => {
         <header><p><b>Citação do dia</b><span>${dataLonga(new Date())}</span></p><button data-cit="fechar" aria-label="Fechar">✕</button></header>
         <div class="cit-meio"><blockquote>${esc(c.texto)}</blockquote></div>
         <footer><p><b>${esc(c.autor)}</b><span>${esc(c.obra)}</span></p>
-          <div class="cit-acoes"><button data-cit="salvar" aria-pressed="${salva(c)}">${salva(c) ? '★ Salva no diário' : '☆ Salvar'}</button><button data-cit="previa">Compartilhar</button></div>
+          <div class="cit-acoes"><button data-cit="salvar" aria-pressed="${salva(c)}">${salva(c) ? '★ Salva no diário' : '☆ Salvar'}</button>${c.protegida ? '' : '<button data-cit="previa">Compartilhar</button>'}</div>
           <button class="cit-seguir" data-cit="fechar">Continuar</button>
-          <details><summary>Fonte</summary><p>${esc(c.edicao)}. ${esc(c.direitos)}. Grafia atualizada. <a href="${esc(c.fonte)}" target="_blank" rel="noopener">Ver o texto original</a>${c.credito ? `<br>Imagem: ${esc(c.credito)}` : ''}</p></details>
+          <details><summary>Fonte</summary><p>${esc(c.edicao)}. ${esc(c.direitos)}.${c.protegida ? '' : ' Grafia atualizada.'}${c.fonte ? ` <a href="${esc(c.fonte)}" target="_blank" rel="noopener">Ver o texto original</a>` : ''}${c.credito ? `<br>Imagem: ${esc(c.credito)}` : ''}</p></details>
         </footer>
       </div>`;
     d.addEventListener('click', e => {
