@@ -19,20 +19,102 @@ const Viagem = (() => {
   };
   const FUNDO = 14; // distância do céu
 
+  /* ---------- o pincel: retângulos com imagem, desenhados pela placa de vídeo ---------- */
+  // modos: 0 normal, 1 clarear (screen), 2 somar. Sem WebGL, o mesmo pedido vai para o canvas comum.
+  function criarPincel(tela) {
+    const gl = tela.getContext('webgl', { alpha: false, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' });
+    if (!gl) {
+      const g = tela.getContext('2d', { alpha: false }), MODOS = ['source-over', 'screen', 'lighter'];
+      return {
+        tipo: '2d', preparar() {}, soltar() {},
+        limpar() { g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.fillStyle = '#04060f'; g.fillRect(0, 0, tela.width, tela.height); },
+        quad(img, x, y, w, h, alfa, modo = 0, giro = 0) {
+          g.globalAlpha = Math.min(1, alfa); g.globalCompositeOperation = MODOS[modo];
+          if (!giro) return g.drawImage(img, x, y, w, h);
+          g.save(); g.translate(x + w / 2, y + h / 2); g.rotate(giro); g.drawImage(img, -w / 2, -h / 2, w, h); g.restore();
+        },
+      };
+    }
+    let prog, pos, uTela, uAlfa, texturas = new Map(), modoAtual = -1;
+    const montar = () => {
+      const parte = (tipo, fonte) => { const x = gl.createShader(tipo); gl.shaderSource(x, fonte); gl.compileShader(x); gl.attachShader(prog, x); };
+      prog = gl.createProgram();
+      parte(gl.VERTEX_SHADER, 'attribute vec4 p;uniform vec2 tela;varying vec2 uv;void main(){uv=p.zw;gl_Position=vec4(p.x/tela.x*2.-1.,1.-p.y/tela.y*2.,0.,1.);}');
+      parte(gl.FRAGMENT_SHADER, 'precision mediump float;uniform sampler2D t;uniform float a;varying vec2 uv;void main(){gl_FragColor=texture2D(t,uv)*a;}');
+      gl.linkProgram(prog); gl.useProgram(prog);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+      pos = gl.getAttribLocation(prog, 'p');
+      gl.enableVertexAttribArray(pos); gl.vertexAttribPointer(pos, 4, gl.FLOAT, false, 0, 0);
+      uTela = gl.getUniformLocation(prog, 'tela'); uAlfa = gl.getUniformLocation(prog, 'a');
+      gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+      gl.enable(gl.BLEND);
+      texturas = new Map(); modoAtual = -1;
+    };
+    montar();
+    tela.addEventListener('webglcontextlost', ev => ev.preventDefault());
+    tela.addEventListener('webglcontextrestored', () => { montar(); desenhar(); });
+    const textura = img => {
+      let t = texturas.get(img);
+      if (t) { gl.bindTexture(gl.TEXTURE_2D, t); return t; }
+      t = gl.createTexture();
+      gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+      for (const [k, v] of [[gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE], [gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
+      texturas.set(img, t);
+      return t;
+    };
+    const v = new Float32Array(16);
+    return {
+      tipo: 'webgl',
+      preparar: textura, // envia para a placa assim que a imagem chega, e não no meio da viagem
+      soltar() { texturas.forEach(t => gl.deleteTexture(t)); texturas.clear(); },
+      limpar() { gl.viewport(0, 0, tela.width, tela.height); gl.uniform2f(uTela, tela.width, tela.height); gl.clearColor(4 / 255, 6 / 255, 15 / 255, 1); gl.clear(gl.COLOR_BUFFER_BIT); },
+      quad(img, x, y, w, h, alfa, modo = 0, giro = 0) {
+        textura(img);
+        if (modo !== modoAtual) { modoAtual = modo; gl.blendFunc(gl.ONE, [gl.ONE_MINUS_SRC_ALPHA, gl.ONE_MINUS_SRC_COLOR, gl.ONE][modo]); }
+        const cx = x + w / 2, cy = y + h / 2, c = Math.cos(giro), sn = Math.sin(giro);
+        for (let i = 0; i < 4; i++) {
+          const u = i & 1, t = i >> 1, dx = (u - .5) * w, dy = (t - .5) * h;
+          v[i * 4] = cx + dx * c - dy * sn; v[i * 4 + 1] = cy + dx * sn + dy * c; v[i * 4 + 2] = u; v[i * 4 + 3] = t;
+        }
+        gl.uniform1f(uAlfa, Math.min(1, alfa));
+        gl.bufferData(gl.ARRAY_BUFFER, v, gl.DYNAMIC_DRAW);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      },
+    };
+  }
+
+  /* As luzes e sombras são desenhadas uma vez, pequenas, e depois só esticadas. */
+  const pintados = new Map();
+  function pintado(chave, w, h, como) {
+    let c = pintados.get(chave);
+    if (!c) { c = document.createElement('canvas'); c.width = w; c.height = h; como(c.getContext('2d'), w, h); pintados.set(chave, c); }
+    return c;
+  }
+  const brilho = (chave, paradas, t = 128) => pintado(chave, t, t, g => {
+    const d = g.createRadialGradient(t / 2, t / 2, 0, t / 2, t / 2, t / 2);
+    paradas.forEach(([onde, cor]) => d.addColorStop(onde, cor));
+    g.fillStyle = d; g.fillRect(0, 0, t, t);
+  });
+  const ponto = cor => brilho('ponto' + cor, [[0, cor], [.55, cor], [1, cor + (cor.length === 4 ? '0' : '00')]], 32);
+
   const imagens = new Map();
   function imagem(nome) {
     let i = imagens.get(nome);
     if (!i) {
-      i = new Image(); i.decoding = 'async'; i.src = `arte/${nome}.webp`;
-      i.onload = () => { i.pronta = true; if (e.calmo) desenhar(); };
+      i = new Image(); i.decoding = 'async';
+      const pronta = () => { i.pronta = true; if (e.tela?.isConnected) e.p?.preparar(i); if (e.calmo) desenhar(); };
+      // decodifica fora do desenho, para a viagem não engasgar quando a imagem chegar
+      i.onload = () => i.decode().then(pronta, pronta);
       i.onerror = () => imagens.delete(nome);
+      i.src = `arte/${nome}.webp`;
       imagens.set(nome, i);
     }
     return i;
   }
   const carregarArte = a => { imagem(a); ARTES[a].itens.forEach(x => imagem(x.a)); };
 
-  const e = { tela: null, g: null, W: 0, H: 0, dpr: 1, quadro: 0, antes: 0, relogio: 0, percurso: 0, velocidade: 0,
+  const e = { tela: null, p: null, leve: false, lentos: 0, W: 0, H: 0, dpr: 1, quadro: 0, antes: 0, relogio: 0, percurso: 0, velocidade: 0,
     arte: '', cena: '', cam: [0, 0, 0], voo: null, parado: 0, leitura: 0, calmo: false, pausado: false, estrelas: [], rochas: [] };
 
   // sorteio fixo: o mesmo céu a cada abertura
@@ -47,7 +129,7 @@ const Viagem = (() => {
   }
 
   function medir() {
-    const r = e.tela.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio || 1);
+    const r = e.tela.getBoundingClientRect(), dpr = Math.min(e.leve ? 1 : 1.5, devicePixelRatio || 1); // a arte tem 941 px: mais que isso só custa
     const W = Math.max(1, Math.round(r.width * dpr)), H = Math.max(1, Math.round(r.height * dpr));
     if (W === e.W && H === e.H) return;
     e.tela.width = e.W = W; e.tela.height = e.H = H; e.dpr = dpr;
@@ -56,13 +138,13 @@ const Viagem = (() => {
   /* Uma arte vista pela câmera. z <= 0 afasta; camada perto cresce e se desloca mais que a distante. */
   function pintarArte(arte, cam, alfa) {
     if (alfa <= .003) return;
-    const g = e.g, A = ARTES[arte], M = MIRA[arte], { W, H } = e;
+    const A = ARTES[arte], M = MIRA[arte], { W, H } = e;
     const limite = (v, tam, tela) => Math.min(0, Math.max(tela - tam, v));
     // onde a arte fica na tela: o céu sempre cobre; os astros podem caber inteiros na largura, mais para o alto
     const enquadrar = k => { const x = limite(W / 2 - M.fx * A.w * k, A.w * k, W), y = (H - A.h * k) / 2; return { k, x, y, vx: x + M.vx * A.w * k, vy: y + M.vy * A.h * k }; };
     const ceu = enquadrar(Math.max(W / A.w, H / A.h) * 1.1);
     const astros = M.inteiro ? { k: W / A.w, x: 0, y: -H * .085, vx: W * M.vx, vy: -H * .085 + M.vy * A.h * W / A.w } : ceu;
-    const camada = (nome, x, y, w, h, z, extra, teto) => {
+    const camada = (nome, x, y, w, h, z, extra, teto, modo) => {
       const img = imagem(nome);
       if (!img.pronta) return;
       const beira = !teto && { e: x <= 1, c: y <= 1, d: x + w >= A.w - 1, b: y + h >= A.h - 1 };
@@ -79,119 +161,105 @@ const Viagem = (() => {
         if (beira.c) py = Math.min(py, y0); if (beira.b) py = Math.max(py, y0 + A.h * escala - ph);
       }
       if (px > W || py > H || px + pw < 0 || py + ph < 0) return;
-      g.globalAlpha = alfa * (extra ?? 1);
-      g.drawImage(img, px, py, pw, ph);
+      e.p.quad(img, px, py, pw, ph, alfa * (extra ?? 1), modo);
     };
     camada(arte, 0, 0, A.w, A.h, FUNDO, 1, 1.5);
     const itens = [...A.itens].sort((a, b) => b.z - a.z);
     itens.forEach((it, i) => {
-      if (it.veu) { g.globalCompositeOperation = 'screen'; camada(it.a, it.x, it.y, it.w, it.h, it.z, .55 * Math.max(0, Math.min(1, (it.z - cam[2] - .25) / .9))); g.globalCompositeOperation = 'source-over'; return; }
+      if (it.veu) return camada(it.a, it.x, it.y, it.w, it.h, it.z, .55 * Math.max(0, Math.min(1, (it.z - cam[2] - .25) / .9)), 0, 1);
       // o que está solto flutua um pouco; o sol respira
-      const solto = !e.calmo && it.z < 8 && !/mundos|planeta$|anelado|terra|perto/.test(it.a);
+      const solto = !e.calmo && it.z < 8 && it.x > 1 && it.y > 1 && it.x + it.w < A.w - 1 && it.y + it.h < A.h - 1 && !/mundos|planeta$|anelado|terra|perto/.test(it.a);
       const fx = solto ? Math.sin(e.relogio * .21 + i * 2.1) * 4 : 0, fy = solto ? Math.cos(e.relogio * .17 + i * 1.3) * 5 : 0;
       camada(it.a, it.x + fx, it.y + fy, it.w, it.h, it.z);
       if (it.a === 'sistema-sol') {
         const { k: escala, x: x0, y: y0, vx, vy } = astros;
         const s = it.z / Math.max(.22, it.z - cam[2]), cx = vx + (x0 + (it.x + it.w / 2) * escala - vx) * s, cy = vy + (y0 + (it.y + it.h / 2) * escala - vy) * s, raio = it.w * escala * s * (1.7 + Math.sin(e.relogio * 1.3) * .1);
-        const luz = g.createRadialGradient(cx, cy, raio * .15, cx, cy, raio);
-        luz.addColorStop(0, '#ffc06a8c'); luz.addColorStop(.35, '#e8804a45'); luz.addColorStop(1, '#9a50c000');
-        g.globalAlpha = alfa; g.globalCompositeOperation = 'lighter'; g.fillStyle = luz; g.fillRect(cx - raio, cy - raio, raio * 2, raio * 2); g.globalCompositeOperation = 'source-over';
+        e.p.quad(brilho('sol', [[0, '#ffc06a8c'], [.15, '#ffc06a8c'], [.45, '#e8804a45'], [1, '#9a50c000']]), cx - raio, cy - raio, raio * 2, raio * 2, alfa, 2);
       }
     });
-    g.globalAlpha = 1;
   }
 
   /* Estrelas em três dimensões: passam pela câmera e, na velocidade, viram riscos. */
   function pintarEstrelas() {
-    const g = e.g, { W, H, dpr } = e, cx = W / 2, cy = H * .45, rasto = Math.min(.13, Math.abs(e.velocidade) * .045);
-    g.lineCap = 'round';
-    for (const s of e.estrelas) {
-      const z = (((s.z - e.percurso) % 5) + 5) % 5 + .12;
+    const { W, H, dpr } = e, cx = W / 2, cy = H * .45, rasto = Math.min(.13, Math.abs(e.velocidade) * .045);
+    for (let i = 0; i < e.estrelas.length; i += e.leve ? 2 : 1) {
+      const s = e.estrelas[i], z = (((s.z - e.percurso) % 5) + 5) % 5 + .12;
       const x = cx + s.x / z * W * .55, y = cy + s.y / z * W * .55;
       if (x < 0 || x > W || y < 0 || y > H) continue;
-      const brilho = Math.min(1, (5.12 - z) / 2.5) * Math.min(1, z * 1.4), raio = Math.min(2.1, .42 + s.t * .5 / z) * dpr;
-      g.globalAlpha = brilho * (.75 + Math.sin(e.relogio * 1.7 + s.z * 9) * .25);
+      const luz = Math.min(1, (5.12 - z) / 2.5) * Math.min(1, z * 1.4) * (.75 + Math.sin(e.relogio * 1.7 + s.z * 9) * .25);
+      const raio = Math.min(2.1, .42 + s.t * .5 / z) * dpr;
       if (rasto > .02) {
         const zr = Math.max(z * .82, z + rasto * Math.sign(e.velocidade)); // perto da câmera o risco não dispara
-        g.globalAlpha *= .6; g.strokeStyle = s.cor; g.lineWidth = raio * .8; g.beginPath(); g.moveTo(cx + s.x / zr * W * .55, cy + s.y / zr * W * .55); g.lineTo(x, y); g.stroke();
-      } else { g.fillStyle = s.cor; g.beginPath(); g.arc(x, y, raio * .7, 0, 6.29); g.fill(); }
+        const x2 = cx + s.x / zr * W * .55, y2 = cy + s.y / zr * W * .55, longo = Math.hypot(x2 - x, y2 - y) + raio;
+        e.p.quad(ponto(s.cor), (x + x2) / 2 - longo / 2, (y + y2) / 2 - raio / 2, longo, raio, luz * .7, 0, Math.atan2(y2 - y, x2 - x));
+      } else e.p.quad(ponto(s.cor), x - raio, y - raio, raio * 2, raio * 2, luz);
     }
-    g.globalAlpha = 1;
   }
 
   /* Rochas soltas que passam rente pelas laterais enquanto a câmera atravessa o campo. */
   function pintarRochas(forca) {
     if (forca <= .01) return;
-    const g = e.g, { W, H } = e;
+    const { W, H } = e;
     for (const r of e.rochas) {
       const img = imagem(r.nome);
       if (!img.pronta) continue;
       const z = (((r.z - e.percurso) % 3) + 3) % 3 + .28;
-      const tam = img.naturalWidth * (W / 941) * .8 / z, x = W / 2 + r.x / z * W * .75, y = H * .45 + r.y / z * H * .32;
+      const tam = img.naturalWidth * (W / 941) * .8 / z, alto = tam * img.naturalHeight / img.naturalWidth, x = W / 2 + r.x / z * W * .75, y = H * .45 + r.y / z * H * .32;
       if (x < -tam || x > W + tam || y < -tam || y > H + tam) continue;
-      g.save();
-      g.globalAlpha = forca * Math.min(1, (3.28 - z) / 1.2) * Math.min(1, (z - .28) * 4);
-      g.translate(x, y); g.rotate(r.g + e.relogio * r.v);
-      g.drawImage(img, -tam / 2, -tam / 2, tam, tam * img.naturalHeight / img.naturalWidth);
-      g.restore();
+      e.p.quad(img, x - tam / 2, y - alto / 2, tam, alto, forca * Math.min(1, (3.28 - z) / 1.2) * Math.min(1, (z - .28) * 4), 0, r.g + e.relogio * r.v);
     }
-    g.globalAlpha = 1;
   }
 
   /* Bancos de gás que crescem do fundo e saem pelas laterais: é o que dá a sensação de atravessar. */
   function pintarNuvens(forca) {
     if (forca <= .01) return;
-    const g = e.g, { W, H } = e;
-    g.globalCompositeOperation = 'screen';
-    for (const n of [...e.nuvens].map(n => ({ ...n, p: (((n.z - e.percurso) % 3) + 3) % 3 + .22 })).sort((a, b) => b.p - a.p)) {
+    const { W, H } = e;
+    const nuvens = (e.leve ? e.nuvens.filter((_, i) => i % 2 === 0) : e.nuvens).map(n => ({ ...n, p: (((n.z - e.percurso) % 3) + 3) % 3 + .22 })).sort((a, b) => b.p - a.p);
+    for (const n of nuvens) {
       const img = imagem(n.nome);
       if (!img.pronta) continue;
       const tam = W * .95 / n.p, x = W / 2 + n.x / n.p * W * .6, y = H * .46 + n.y / n.p * H * .3;
       if (x < -tam / 2 || x > W + tam / 2 || y < -tam / 2 || y > H + tam / 2) continue;
-      g.save();
-      g.globalAlpha = forca * Math.min(1, (3.22 - n.p) / 1.3) * Math.min(1, (n.p - .22) * 2.6);
-      g.translate(x, y); g.rotate(n.g);
-      g.drawImage(img, -tam / 2, -tam / 2, tam, tam);
-      g.restore();
+      e.p.quad(img, x - tam / 2, y - tam / 2, tam, tam, forca * Math.min(1, (3.22 - n.p) / 1.3) * Math.min(1, (n.p - .22) * 2.6), 1, n.g);
     }
-    g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
   }
 
   /* A travessia da nebulosa entre um destino e outro: o véu passa pela câmera. */
   function atravessar(p, sentido) {
-    const g = e.g, { W, H } = e, forca = Math.sin(Math.PI * p);
+    const { W, H } = e, forca = Math.sin(Math.PI * p);
     if (forca <= .01) return;
-    const veu = imagem('nebulosa-veu'), ceu = imagem('nebulosa');
     const desenha = (img, s, a, modo) => {
       if (!img.pronta) return;
       const k = Math.max(W / 941, H / 1672) * s;
-      g.globalAlpha = a; g.globalCompositeOperation = modo; g.drawImage(img, W / 2 - 470 * k, H / 2 - 836 * k, 941 * k, 1672 * k);
+      e.p.quad(img, W / 2 - 470 * k, H / 2 - 836 * k, 941 * k, 1672 * k, a, modo);
     };
     const t = sentido < 0 ? 1 - p : p;
-    desenha(ceu, 1.05 + t * .35, Math.pow(forca, 3) * .55, 'source-over');
-    desenha(veu, 1 + t * 1.6, forca * .9, 'screen');
+    desenha(imagem('nebulosa'), 1.05 + t * .35, Math.pow(forca, 3) * .55, 0);
+    desenha(imagem('nebulosa-veu'), 1 + t * 1.6, forca * .9, 1);
     pintarNuvens(Math.min(1, forca * 1.5));
     // um clarão suave no meio da passagem
-    const luz = g.createRadialGradient(W / 2, H * .45, 0, W / 2, H * .45, H * .55);
-    luz.addColorStop(0, '#c9b4ff'); luz.addColorStop(1, '#3b2b7400');
-    g.globalAlpha = Math.pow(forca, 4) * .26; g.globalCompositeOperation = 'screen'; g.fillStyle = luz; g.fillRect(0, 0, W, H);
-    g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
+    const raio = H * .55;
+    e.p.quad(brilho('clarao', [[0, '#c9b4ff'], [1, '#3b2b7400']]), W / 2 - raio, H * .45 - raio, raio * 2, raio * 2, Math.pow(forca, 4) * .26, 1);
   }
 
   /* Escurece só onde e quando há texto para ler. */
   function sombra() {
-    const g = e.g, { W, H } = e, v = e.leitura;
-    let d;
-    if (e.cena === 'abertura' || e.cena === 'fim') {
-      d = g.createLinearGradient(0, 0, 0, H);
-      const ini = e.cena === 'fim' ? .5 : .4;
-      d.addColorStop(0, `rgba(2,4,14,${.3 * v})`); d.addColorStop(ini, 'rgba(2,4,14,0)');
-      d.addColorStop(ini + .24, `rgba(2,4,14,${.72 * v})`); d.addColorStop(1, `rgba(2,4,14,${.88 * v})`);
-    } else {
-      d = g.createRadialGradient(W / 2, H * .48, 0, W / 2, H * .48, H * .6);
-      d.addColorStop(0, `rgba(3,5,18,${.5 * v})`); d.addColorStop(.6, `rgba(3,5,18,${.3 * v})`); d.addColorStop(1, `rgba(3,5,18,${.06 * v})`);
-    }
-    g.fillStyle = d; g.fillRect(0, 0, W, H);
+    const { W, H } = e, tipo = e.cena === 'abertura' || e.cena === 'fim' ? e.cena : 'centro';
+    const w = 96, h = Math.max(2, Math.round(96 * H / W));
+    const veu = pintado(`sombra-${tipo}-${h}`, w, h, g => {
+      let d;
+      if (tipo !== 'centro') {
+        const ini = tipo === 'fim' ? .5 : .4;
+        d = g.createLinearGradient(0, 0, 0, h);
+        d.addColorStop(0, 'rgba(2,4,14,.3)'); d.addColorStop(ini, 'rgba(2,4,14,0)');
+        d.addColorStop(ini + .24, 'rgba(2,4,14,.72)'); d.addColorStop(1, 'rgba(2,4,14,.88)');
+      } else {
+        d = g.createRadialGradient(w / 2, h * .48, 0, w / 2, h * .48, h * .6);
+        d.addColorStop(0, 'rgba(3,5,18,.5)'); d.addColorStop(.6, 'rgba(3,5,18,.3)'); d.addColorStop(1, 'rgba(3,5,18,.06)');
+      }
+      g.fillStyle = d; g.fillRect(0, 0, w, h);
+    });
+    e.p.quad(veu, 0, 0, W, H, e.leitura);
   }
 
   const suave = p => p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
@@ -211,9 +279,7 @@ const Viagem = (() => {
   function desenhar() {
     if (!e.tela?.isConnected) return;
     medir();
-    const g = e.g;
-    g.globalAlpha = 1; g.globalCompositeOperation = 'source-over';
-    g.fillStyle = '#04060f'; g.fillRect(0, 0, e.W, e.H);
+    e.p.limpar();
     const v = e.voo;
     if (v) {
       const p = v.t / v.dur;
@@ -238,6 +304,8 @@ const Viagem = (() => {
     e.antes = agora;
     if (!e.pausado && !d.classList.contains('no-poster')) {
       e.relogio += dt;
+      // se os quadros atrasam em sequência, alivia: menos resolução, menos estrelas e nuvens
+      if (!e.leve) { e.lentos = dt > .024 ? e.lentos + 1 : Math.max(0, e.lentos - 1); if (e.lentos > 30) e.leve = true; }
       const zAntes = e.cam[2];
       let empurrao = 0;
       const v = e.voo;
@@ -272,14 +340,17 @@ const Viagem = (() => {
 
   /* Leva a câmera até a cena. aoChegar avisa quando é hora de mostrar o texto. */
   function ir(dialogo, cena, { sentido = 1, calmo = false, aoChegar } = {}) {
-    if (!e.tela || e.tela.parentNode !== dialogo) {
+    if (!e.tela) {
+      // uma tela só para o app todo: o iPhone limita quantas podem usar a placa de vídeo
       e.tela = document.createElement('canvas');
       e.tela.className = 'retro-ceu-3d';
       e.tela.setAttribute('aria-hidden', 'true');
-      dialogo.prepend(e.tela);
-      e.g = e.tela.getContext('2d', { alpha: false });
-      e.W = e.H = 0; e.arte = ''; e.cena = ''; e.voo = null;
+      e.p = criarPincel(e.tela);
       povoar();
+    }
+    if (e.tela.parentNode !== dialogo) {
+      dialogo.prepend(e.tela);
+      e.W = e.H = 0; e.arte = ''; e.cena = ''; e.voo = null; e.lentos = 0;
     }
     const parada = PARADAS[cena] || PARADAS.vazio, arte = parada[0], antes = e.arte, camDe = [...e.cam];
     Object.assign(e, { calmo, pausado: false, antes: 0 });
@@ -318,8 +389,8 @@ const Viagem = (() => {
     /* Termina a viagem na hora: chega ao destino e mostra o texto. */
     pular() { const v = e.voo; if (!v) return; e.voo = null; e.cam = camParada(); e.leitura = 1; e.velocidade = 0; if (!v.avisou) v.aoChegar?.(); desenhar(); },
     pausar(sim) { e.pausado = sim; e.antes = 0; agendar(); },
-    parar() { cancelAnimationFrame(e.quadro); e.quadro = 0; e.tela?.remove(); e.tela = null; e.arte = ''; },
+    parar() { cancelAnimationFrame(e.quadro); e.quadro = 0; e.p?.soltar(); e.tela?.remove(); e.arte = ''; },
     precarregar: () => carregarArte('abertura'),
-    estado: () => ({ arte: e.arte, cena: e.cena, voando: !!e.voo, pausado: e.pausado, cam: [...e.cam], carregadas: [...imagens.values()].filter(i => i.pronta).length }),
+    estado: () => ({ motor: e.p?.tipo, leve: e.leve, arte: e.arte, cena: e.cena, voando: !!e.voo, pausado: e.pausado, cam: [...e.cam], carregadas: [...imagens.values()].filter(i => i.pronta).length }),
   };
 })();
