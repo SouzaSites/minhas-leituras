@@ -124,13 +124,29 @@ function leituraInicio() {
 }
 
 /* ---------- meta, atalhos e diário ---------- */
+const RELOGIO = 'M12 7v5l3 2M12 3a9 9 0 1 0 .01 0z';
 function metaInicio() {
   const min = Math.floor(segundosDoDia(Date.now()) / 60), p = Math.min(100, Math.floor(min / dados.meta * 100));
   const feita = min >= dados.meta;
   return `<section class="ini-meta hoje-faixa ${feita ? 'feita' : ''}">
-    <div><span>◎ Meta de hoje</span><b>${min} de ${dados.meta} min</b></div>
-    <div class="barra" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>
-    <small>${feita ? '✓ Meta de hoje concluída' : `${p}% da meta`}</small></section>`;
+    <div class="ini-anel" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27"/><circle class="cheio" cx="32" cy="32" r="27" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/></svg>
+      ${feita ? `<em aria-hidden="true">✓</em>` : p ? `<em aria-hidden="true">${p}%</em>` : traco24(RELOGIO)}</div>
+    <div class="ini-meta-texto"><span>Meta de hoje</span><b>${min} de ${dados.meta} min</b>
+      <small>${feita ? 'Meta de hoje concluída' : 'Minutos de leitura'}</small></div></section>`;
+}
+
+/* O anel parte de onde estava quando o progresso muda. */
+let anelAntes = null;
+function andarAnel() {
+  const c = tela.querySelector('.ini-anel .cheio');
+  if (!c) return;
+  const agora = c.style.strokeDashoffset, antes = anelAntes;
+  anelAntes = agora;
+  if (antes === null || antes === agora) return;
+  c.style.strokeDashoffset = antes;
+  c.getBoundingClientRect(); // fixa o ponto de partida antes de mudar
+  c.style.strokeDashoffset = agora;
 }
 
 function atalhosInicio() {
@@ -146,7 +162,18 @@ function diarioInicio() {
   const n = registrosTodos().length;
   return `<section class="ini-diario">
     <button data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">›</i></button>
-    ${n ? cartaoDoDia() : ''}</section>`;
+    ${n ? previaDiario() : ''}</section>`;
+}
+
+/* A prévia é a citação do dia, e respeita quem a desligou. Só aparece na conta de quem escreveu. */
+function previaDiario() {
+  const r = !dados.semCitacaoDia && citacaoDoDia();
+  if (!r) return '';
+  const l = r.livro && livro(r.livro);
+  return `<div class="d-dia" aria-label="Citação do dia">
+    <button class="ini-frase" data-d="ver" data-v="${r.id}" aria-label="Ver citação"><q>${esc(r.texto)}</q></button>
+    <div><cite>${l ? esc(l.titulo) : 'Reflexão geral'}</cite>
+    ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? '<button class="ini-outra" data-d="outra">Outra frase</button>' : ''}</div></div>`;
 }
 
 /* ---------- comportamento ---------- */
@@ -155,6 +182,7 @@ const passoDe = t => t.children.length > 1 ? t.children[1].offsetLeft - t.childr
 function ligarCarrossel() {
   pintarFundos();
   andarBarras();
+  andarAnel();
   const trilho = tela.querySelector('.ini-trilho');
   if (!trilho) return;
   const pontos = () => {
