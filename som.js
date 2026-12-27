@@ -106,16 +106,10 @@ const Som = (() => {
   /* A trilha: quatro acordes em ré, um compasso de 3,6 s cada. */
   const COMPASSO = 3.6;
   const ACORDES = [[50, 57, 62, 66, 76], [47, 54, 59, 62, 73], [43, 50, 59, 66, 69], [45, 52, 57, 64, 71]];
-  const ESTRELAS = [86, 88, 90, 93, 95, 98];
   const MELODIA = [[78, 81], [76, 74], [78, 83], [81, 76]];
   function compasso(c, saida, n, nivel, t) {
     const [baixo, ...acorde] = ACORDES[n % 4], passo = COMPASSO / 8;
     colchao(c, saida, acorde.slice(0, 3), t, COMPASSO + 1.4, nivel >= 3 ? .03 : .022, 700 + nivel * 280);
-    // as estrelas: pontos altos, sempre nos mesmos lugares para o mesmo compasso
-    for (let i = 0; i < (nivel >= 3 ? 3 : 2); i++) {
-      const k = (n * 5 + i * 3) % 8;
-      cristal(c, saida, ESTRELAS[(n * 2 + i * 5) % ESTRELAS.length], t + k * passo + .1, .014, 1.2);
-    }
     if (nivel >= 2) {
       tom(c, saida, { nota: baixo, t, dur: COMPASSO, vol: .09, ataque: .25 });
       const desenho = nivel >= 3 ? [0, 1, 2, 3, 2, 1, 2, 3] : [0, null, 1, null, 2, null, 3, null];
@@ -288,7 +282,6 @@ const Som = (() => {
     if (!m?.entrada || ctx.state !== 'running') return;
     const t = ctx.currentTime + .08;
     [62, 66, 69, 74, 78].forEach((n, i) => piano(ctx, m.entrada, n, t + i * .16, .12, 3.5));
-    cristal(ctx, m.entrada, 90, t + .9, .05, 2);
     colchao(ctx, m.entrada, [50, 57, 69], t, 4.5, .025, 2200);
   }
 
