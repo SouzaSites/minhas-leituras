@@ -1387,3 +1387,11 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini{margin:0 auto}
 @media (max-width:359px){#tela .biblioteca .b-topo h1{font-size:21px}#tela .b-adicionar{padding:0 11px}}
 .ini-ola p,.ini-ola h1{text-shadow:0 1px 8px #000d}
+/* cartão do livro: manchas de cor da capa por baixo de um véu azul-escuro */
+.ini-cartao{overflow:hidden;isolation:isolate;row-gap:12px}
+.ini-fundo{position:absolute;left:-8%;top:-8%;width:116%;height:116%;z-index:-1;pointer-events:none;opacity:0;transition:opacity .35s}
+.ini-fundo.pronto{opacity:1}
+.ini-cartao.comcapa::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(100deg,#070c1ee6 35%,#0a1230b3 100%)}
+.ini-cartao .ini-pag{margin-top:10px}
+.ini-texto,.ini-abrir{transition:opacity .28s}
+.ini-trilho .ini-cartao.fora :is(.ini-texto,.ini-abrir){opacity:.35}

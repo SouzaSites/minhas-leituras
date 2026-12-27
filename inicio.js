@@ -24,9 +24,27 @@ function topoInicio() {
 }
 
 /* ---------- o cartão principal ---------- */
+/* A atmosfera vem da própria capa: reduzida a poucos pontos e esticada, vira só manchas de cor.
+   Usa a imagem que já está na tela, sem filtro de desfoque e sem baixar nada de novo. */
+const fundoCapa = l => l.capa ? '<canvas class="ini-fundo" width="7" height="9" aria-hidden="true"></canvas>' : '';
+function pintarFundos() {
+  tela.querySelectorAll('.ini-fundo').forEach(fundo => {
+    const img = fundo.parentNode.querySelector('.ini-capa img');
+    if (!img) return;
+    const pintar = () => {
+      const meio = document.createElement('canvas');
+      meio.width = 28; meio.height = 36;
+      meio.getContext('2d').drawImage(img, 0, 0, 28, 36);
+      fundo.getContext('2d').drawImage(meio, 0, 0, 7, 9);
+      fundo.classList.add('pronto');
+    };
+    img.complete && img.naturalWidth ? pintar() : img.addEventListener('load', pintar, { once: true });
+  });
+}
+
 function cartaoAtivo(c, l) {
   const ativa = Tempo.rodando(c);
-  return `<article class="ini-cartao ativo ${ativa ? '' : 'pausado'}">
+  return `<article class="ini-cartao ativo ${ativa ? '' : 'pausado'} ${l.capa ? 'comcapa' : ''}">${fundoCapa(l)}
     <div class="ini-texto"><p class="ini-rotulo"><i aria-hidden="true"></i>${ativa ? 'Leitura em andamento' : 'Leitura pausada'}</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || '')}</p>
       <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time></div>
@@ -40,12 +58,15 @@ const jaComecou = l => l.pagina > 0 || l.digital?.pos?.pct > 0 || dados.sessoes.
 
 function cartaoLendo(l) {
   const p = pct(l), comecou = jaComecou(l);
-  return `<article class="ini-cartao" data-livro="${l.id}">
+  // só o que foi registrado de verdade
+  const onde = !comecou ? 'Ainda não iniciado' : Digital.eEpubSo(l) ? esc(Digital.texto(l.digital))
+    : l.pagina > 0 ? `Página ${l.pagina}${l.paginas ? ` de ${l.paginas}` : ''}` : 'Página ainda não informada';
+  const barra = comecou && p > 0;
+  return `<article class="ini-cartao ${l.capa ? 'comcapa' : ''}" data-livro="${l.id}">${fundoCapa(l)}
     <div class="ini-texto"><p class="ini-rotulo">Continue lendo</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || 'Autor não informado')}</p>
-      ${l.paginas || Digital.eEpubSo(l) ? `<p class="ini-pag">${Digital.eEpubSo(l) ? esc(Digital.texto(l.digital)) : `Página ${l.pagina || 0} de ${l.paginas} · ${p}%`}</p>
-        <div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`
-        : `<p class="ini-pag">Página ${l.pagina || 0}</p>`}</div>
+      <p class="ini-pag">${onde}</p>
+      ${barra ? `<div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}</div>
     <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${capaInicio(l)}</button>
     <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}${comecou ? 'Continuar leitura' : 'Iniciar leitura'}</button>
   </article>`;
@@ -110,17 +131,20 @@ function diarioInicio() {
 const passoDe = t => t.children.length > 1 ? t.children[1].offsetLeft - t.children[0].offsetLeft : t.clientWidth;
 
 function ligarCarrossel() {
+  pintarFundos();
   const trilho = tela.querySelector('.ini-trilho');
   if (!trilho) return;
   const pontos = () => {
     const i = Math.round(trilho.scrollLeft / passoDe(trilho));
     inicio.livro = trilho.children[i]?.dataset.livro || '';
     tela.querySelectorAll('.ini-pontos i').forEach((p, j) => p.classList.toggle('on', i === j));
+    [...trilho.children].forEach((c, j) => c.classList.toggle('fora', i !== j));
   };
   // ao voltar para a tela, o carrossel fica no livro que estava
   const i = [...trilho.children].findIndex(c => c.dataset.livro === inicio.livro);
   if (i > 0) { trilho.scrollLeft = i * passoDe(trilho); pontos(); }
   trilho.addEventListener('scroll', pontos, { passive: true });
+  pontos();
 }
 
 document.addEventListener('click', e => {
