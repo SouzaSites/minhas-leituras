@@ -55,6 +55,8 @@
 /* ---------- botões ---------- */
 #tela .dourado,#tela .botao:not(.sec,.perigo,.contorno,.sair),dialog:not(#gloria) .dourado,dialog:not(#gloria) .botao:not(.sec,.perigo,.contorno,.sair),#tela .ini-play{
   min-height:48px;border:0;border-radius:var(--radius-pill);background:var(--gradient-primary);color:var(--color-on-primary);font-weight:800;box-shadow:0 6px 16px #f5bd3226}
+/* na Estante, a ação principal tem o mesmo acabamento dourado do Início */
+#tela .b-adicionar{background:var(--gradient-primary);box-shadow:0 6px 16px #f5bd3226}
 #tela .botao.sec,#tela .contorno,#tela .contorno-b,#tela .ini-sec,#tela .secundario,dialog:not(#gloria) .botao.sec,dialog:not(#gloria) .contorno{
   min-height:48px;border-radius:var(--radius-pill);background:var(--color-surface-elevated);border:1px solid var(--color-border);color:var(--color-text);font-weight:700;box-shadow:none}
 #tela .limpar,#tela .voltar,#tela .cancelar,dialog .cancelar,dialog .limpar{min-height:44px;background:none;border:0;box-shadow:none;color:var(--color-primary-soft)}

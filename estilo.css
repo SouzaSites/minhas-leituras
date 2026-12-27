@@ -1065,12 +1065,12 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .b-situacoes{display:flex;gap:6px;overflow-x:auto;margin-top:8px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}
 .b-situacoes::after{content:'';flex:0 0 24px}
 .b-situacoes button{flex:none;min-height:38px;padding:0 14px;border-radius:var(--radius-pill);font-size:13px;background:var(--color-surface);border:1px solid var(--color-border);transition:background-color .2s,color .2s}
-.b-situacoes button[aria-pressed=true]{font-weight:800;color:#ffe29a;background:#3a2d0c;border-color:var(--color-primary-soft)}
+.b-situacoes button[aria-pressed=true]{font-weight:800;color:var(--color-on-primary);background:var(--color-primary);border-color:var(--color-primary)}
 .b-barra-topo{display:flex;align-items:center;gap:8px;margin:8px 0 12px}
 .b-visoes{display:flex;gap:2px;margin-right:auto;padding:2px;border-radius:var(--radius-pill);background:var(--color-surface);border:1px solid var(--color-border)}
 .b-visoes button{display:grid;place-items:center;width:38px;height:38px;border-radius:var(--radius-pill);color:#a9b4cc}
 .b-visoes button.b-outras{width:30px}
-.b-visoes button[aria-pressed=true]{background:var(--color-primary-soft);color:var(--color-on-primary)}
+.b-visoes button[aria-pressed=true]{background:var(--color-primary);color:var(--color-on-primary)}
 .b-visoes svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .b-barra-topo .d-ativos{margin:0}
 .b-menu{display:flex;align-items:center;gap:14px;width:100%;min-height:60px;margin-top:8px;padding:8px 14px;text-align:left;border-radius:var(--radius-m);background:#0a1124;border:1px solid var(--color-border)}
@@ -1107,7 +1107,7 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .b-legenda small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:12px;color:#a9b4cc}
 .b-mais{flex:none;width:36px;height:40px;color:#c6cede;font-size:13px;letter-spacing:1px}
 .b-barra{display:block;height:3px;margin-top:6px;border-radius:3px;background:#ffffff1f;overflow:hidden}
-.b-barra i{display:block;height:100%;background:var(--color-primary)}
+.b-barra i{display:block;height:100%;background:var(--gradient-progress)}
 .b-status{display:block;margin-top:4px;font-size:12px;color:#a9b4cc}
 .b-status.lendo,.b-status.lido{color:var(--color-primary-soft)}
 .b-prateleira{grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:0;row-gap:18px}
