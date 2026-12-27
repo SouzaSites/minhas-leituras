@@ -93,7 +93,7 @@ function cartaoLendo(l) {
   return `<article class="ini-cartao livro ${l.capa ? 'comcapa' : ''}" data-livro="${l.id}">${cenaCapa(l)}
     <div class="ini-texto"><p class="ini-rotulo">Continue lendo</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || 'Autor não informado')}</p>
-      <p class="ini-pag">${onde}</p>
+      <p class="ini-pag ${comecou ? '' : 'novo'}">${onde}</p>
       ${barra ? `<div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}</div>
     <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${fundoCapa(l)}${capaInicio(l)}</button>
     <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}${comecou ? 'Continuar leitura' : 'Iniciar leitura'}</button>

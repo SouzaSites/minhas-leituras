@@ -1418,8 +1418,9 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 /* no carrossel a sombra era cortada na borda e deixava uma faixa reta */
 #tela .ini .ini-trilho .ini-cartao.livro{box-shadow:none}
 .ini-cena,.ini-veu,.ini-aro,.ini-borda{position:absolute;pointer-events:none;display:block}
-.ini-cena{z-index:-3;top:0;right:0;bottom:0;width:84%;overflow:hidden;transition:opacity .25s}
-.ini-arte{width:100%;height:100%;object-fit:cover;object-position:50% 100%;transform:scale(1.32);transform-origin:50% 100%;filter:blur(1.2px) saturate(1.5) brightness(1.15);animation:ini-cena .25s ease-out}
+.ini-cena{z-index:-3;top:0;right:0;bottom:0;width:84%;overflow:hidden;transition:opacity .25s;
+  -webkit-mask-image:linear-gradient(90deg,#0000,#0007 34%,#000 72%);mask-image:linear-gradient(90deg,#0000,#0007 34%,#000 72%)}
+.ini-arte{width:100%;height:100%;object-fit:cover;object-position:50% 100%;transform:scale(1.32);transform-origin:50% 100%;filter:blur(9px) saturate(1.4) brightness(1.08);animation:ini-cena .25s ease-out}
 .ini-cartao.livro:not(.comcapa) .ini-cena,.ini-cartao.livro:not(.comcapa) .ini-borda{display:none}
 .ini-veu{z-index:-2;inset:0;background:
   linear-gradient(0deg,#080e22 0,#080e22d9 58px,#080e2200 48%),
@@ -1428,13 +1429,14 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 /* contorno: discreto à esquerda, com a cor da capa à direita */
 .ini-cartao.livro::after{content:'';position:absolute;inset:0;border-radius:inherit;border:1px solid #9db4ef30;pointer-events:none;z-index:-1}
 .ini-borda{inset:0;border-radius:inherit;-webkit-mask-image:linear-gradient(90deg,#0000 40%,#000 92%);mask-image:linear-gradient(90deg,#0000 40%,#000 92%)}
-.ini-aro{inset:0;border-radius:inherit;padding:1.5px;background-size:cover;background-position:50% 100%;filter:saturate(1.8) brightness(1.5);
+.ini-aro{inset:0;border-radius:inherit;padding:1.5px;background-size:cover;background-position:50% 100%;filter:blur(1px) saturate(1.15) brightness(.95);opacity:.45;
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
 .ini-cartao.livro .ini-texto{display:flex;flex-direction:column;justify-content:flex-start;min-width:0;text-shadow:0 1px 10px #000c}
 .ini-cartao.livro .ini-rotulo{font-size:11px;margin:0 0 16px;letter-spacing:.1em}
 #tela .ini-cartao.livro h2{font-size:clamp(1.3rem,6.4vw,1.65rem);line-height:1.14;-webkit-line-clamp:3}
 .ini-cartao.livro .ini-autor{margin:8px 0 0;font-size:13px;color:#c9d2ee}
 .ini-cartao.livro .ini-pag{margin:auto 0 8px;padding-top:18px;font-size:13px;font-weight:600;color:#eef1fb}
+.ini-cartao.livro .ini-pag.novo{margin:16px 0 0;padding:0;font-weight:500;color:#aeb9dc}
 .ini-cartao.livro .barra{height:4px;margin:0;border-radius:4px;background:#ffffff26;overflow:hidden}
 .ini-cartao.livro .barra i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#d99a14,#ffe39a);transition:width .3s}
 .ini-cartao.livro .ini-tempo{margin:auto 0 0;padding-top:14px}
