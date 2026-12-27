@@ -1303,9 +1303,9 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 /* a abertura deixa o canto direito livre para a estrela azul (ela fica a cerca de 20% da altura da tela) */
 .ini-topo{display:flex;align-items:flex-start;justify-content:flex-start;gap:12px;margin:0;box-sizing:border-box;
   min-height:clamp(150px,calc(21vh + 44px - env(safe-area-inset-top)),230px)}
-.ini-topo .mini{flex:none}
+.ini-topo .mini{flex:none;position:relative;z-index:1}
 .ini-ola{position:relative;max-width:54%;min-width:0;isolation:isolate}
-.ini-ola::before{content:'';position:absolute;inset:-16px -24px -10px -60px;z-index:-1;background:radial-gradient(closest-side,#000a,#0000)}
+.ini-ola::before{content:'';position:absolute;inset:-16px -24px -10px -60px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,#000a,#0000)}
 .ini-ola h1{margin:0;font:600 1.25rem/1.3 var(--font-ui);overflow-wrap:anywhere;letter-spacing:0;text-transform:none}
 .ini-ola h1 span{display:inline-block;font-weight:700;color:#fff3d6}
 .ini-ola p{margin:4px 0 10px;font-size:13px;color:var(--color-text-secondary)}
