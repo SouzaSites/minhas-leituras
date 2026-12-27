@@ -17,6 +17,15 @@ const CITACOES = (() => {
     ['ness-selvagem', 'Histórias são o que há de mais selvagem. Histórias perseguem, mordem e caçam.', 'Criatividade'],
   ].map(([id, texto, categoria]) => ({ id, texto, categoria, autor: 'Patrick Ness', obra: 'Sete Minutos Depois da Meia-Noite', arte: 'arvore', idioma: 'pt', fonte: '',
     edicao: 'Enviada por quem leu; tradução e página não informadas', direitos: 'Trecho curto com crédito', protegida: true }));
+  const herbert = [
+    ['herbert-medo', 'Duna', 'Não terei medo. O medo mata a mente. O medo é a pequena morte que leva à aniquilação total.', 'Coragem', 'deserto'],
+    ['herbert-misterio', '', 'O mistério da vida não é um problema a ser resolvido, mas uma realidade a ser vivenciada.', 'Reflexão', 'noite'],
+    ['herbert-sonhos', 'Duna', 'Sonhos rendem boas histórias, mas tudo o que importa acontece quando estamos acordados.', 'Inspiração', 'deserto'],
+    ['herbert-destruir', 'Duna', 'O poder de destruir uma coisa é o controle absoluto sobre ela.', 'Reflexão', 'deserto'],
+    ['herbert-poder', 'Duna', 'Não é que o poder corrompa; ele é magnético para os corruptíveis.', 'Reflexão', 'deserto'],
+    ['herbert-profecia', 'Duna', 'É com essa profecia que eles nos escravizam.', 'Reflexão', 'deserto'],
+  ].map(([id, obra, texto, categoria, arte]) => ({ id, obra, texto, categoria, arte, autor: 'Frank Herbert', idioma: 'pt', fonte: '',
+    edicao: 'Enviada por quem leu; tradução e página não informadas', direitos: 'Trecho curto com crédito', protegida: true }));
   // a ordem alterna autores e temas
   const lista = [
     c('pessoa-mar', 'Fernando Pessoa', '“Mar Português”, Mensagem', 'Página:Mensagem.djvu/68', 'Mensagem (1934)', 'Coragem', 'mar',
@@ -45,17 +54,15 @@ const CITACOES = (() => {
       'Segue o teu destino,\nRega as tuas plantas,\nAma as tuas rosas.'),
     c('camoes-mudanca', 'Luís de Camões', 'Sonetos', 'Página:Obras completas de Luis de Camões II (1843).djvu/103', 'Obras completas, 1843, vol. II', 'Reflexão', 'colinas',
       'Mudam-se os tempos, mudam-se as vontades,\nMuda-se o ser, muda-se a confiança:\nTodo o mundo é composto de mudança,\nTomando sempre novas qualidades.'),
-    // redação citada na imprensa; falta conferir no exemplar (edição e tradução)
-    { id: 'herbert-medo', autor: 'Frank Herbert', obra: 'Duna', texto: 'O medo é o assassino da mente.', arte: 'deserto', categoria: 'Coragem', idioma: 'pt',
-      fonte: 'https://www.em.com.br/emfoco/?p=279734', edicao: 'Redação citada na imprensa, ainda não conferida no livro', direitos: 'Trecho curto com crédito', protegida: true },
     // redação como o dono do app lembra; falta conferir no livro
     { id: 'king-multidoes', autor: 'Stephen King', obra: 'A Vida de Chuck', texto: 'Você é vasto, você contém multidões.', arte: 'noite', categoria: 'Inspiração', idioma: 'pt',
       fonte: '', edicao: 'Como lembrada por quem leu, ainda não conferida no livro. A imagem das multidões vem de Walt Whitman', direitos: 'Trecho curto com crédito', protegida: true },
   ];
   ness.forEach((q, i) => lista.splice(2 + i * 4, 0, q)); // espalhadas, para não virem em dias seguidos
+  herbert.forEach((q, i) => lista.splice(1 + i * 4, 0, q));
   return lista;
 })();
 
 /* Escolha manual do responsável: data local → id. Ex.: { '2027-01-01': 'pessoa-mar' }. Vale depois de publicar. */
 const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo', '2026-12-29': 'king-multidoes',
-  '2026-12-30': 'ness-acoes', '2026-12-31': 'ness-historias', '2027-01-02': 'ness-selvagem' };
+  '2026-12-30': 'ness-acoes', '2026-12-31': 'ness-historias', '2027-01-01': 'herbert-misterio', '2027-01-02': 'ness-selvagem' };
