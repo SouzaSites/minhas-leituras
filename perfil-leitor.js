@@ -4,6 +4,7 @@ const Perfil = (() => {
   let ver = { quem: '', como: false, volta: null, periodo: 'mes' };
   let outros = {}; // uid -> linha do banco, ou { erro }
   let semBanco = false, espera = 0;
+  const CENTRO = .4; // altura do centro do túnel no cabeçalho
 
   const eu = () => Clubes.eu();
   const inicial = nome => esc(String(nome || '?').charAt(0).toUpperCase());
@@ -56,6 +57,42 @@ const Perfil = (() => {
     if (!proprio) carregar(quem); else agendar();
   }
 
+  /* ---------- o túnel do cabeçalho: a imagem fica parada e as estrelas vêm do centro ---------- */
+  const Tunel = (() => {
+    const calmo = matchMedia('(prefers-reduced-motion: reduce)');
+    const tela2d = document.createElement('canvas');
+    tela2d.className = 'pf-estrelas'; tela2d.setAttribute('aria-hidden', 'true');
+    const nova = z => ({ a: Math.random() * 6.2832, r: .06 + Math.random() * .3, z: z ?? 1, v: .06 + Math.random() * .08, t: .5 + Math.random() * .7 });
+    const estrelas = Array.from({ length: 70 }, () => nova(.15 + Math.random() * .85));
+    let quadro = 0, antes = 0;
+    function desenharEstrelas(agora) {
+      quadro = 0;
+      if (!tela2d.isConnected || document.hidden || calmo.matches) return;
+      const passo = Math.min(.05, (agora - (antes || agora)) / 1000); antes = agora;
+      const w = tela2d.clientWidth, h = tela2d.clientHeight, dpr = Math.min(2, devicePixelRatio || 1);
+      if (tela2d.width !== Math.round(w * dpr)) tela2d.width = Math.round(w * dpr);
+      if (tela2d.height !== Math.round(h * dpr)) tela2d.height = Math.round(h * dpr);
+      const g = tela2d.getContext('2d'), cx = w / 2, cy = h * CENTRO, alcance = Math.max(w, h) * .2;
+      g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h); g.lineCap = 'round';
+      for (const e of estrelas) {
+        e.z -= e.v * passo;
+        const d = e.r * alcance / e.z, x = cx + Math.cos(e.a) * d, y = cy + Math.sin(e.a) * d;
+        if (e.z < .08 || x < 0 || x > w || y < 0 || y > h) { Object.assign(e, nova()); continue; }
+        // aparece devagar no fundo e some perto da borda
+        const borda = Math.min(1, Math.min(x, w - x, y, h - y) / 40), luz = Math.min(1, (1 - e.z) * 3) * borda;
+        const rastro = d * .965;
+        g.strokeStyle = `rgba(226,235,255,${(.85 * luz).toFixed(3)})`; g.lineWidth = e.t * (.6 + (1 - e.z) * 1.4);
+        g.beginPath(); g.moveTo(cx + Math.cos(e.a) * rastro, cy + Math.sin(e.a) * rastro); g.lineTo(x, y); g.stroke();
+      }
+      quadro = requestAnimationFrame(desenharEstrelas);
+    }
+    const ligar = () => { if (!quadro) { antes = 0; quadro = requestAnimationFrame(desenharEstrelas); } };
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) ligar(); });
+    calmo.addEventListener('change', () => { tela2d.width = 0; ligar(); });
+    /* A tela é redesenhada, mas o mesmo canvas (e as mesmas estrelas) volta para o cabeçalho. */
+    return { encaixar() { const capa = tela.querySelector('.pf-capa'); if (capa) { capa.append(tela2d); ligar(); } } };
+  })();
+
   /* ---------- peças ---------- */
   const secao = (titulo, corpo, extra = '') => `<section class="pf-secao"><div class="cabecalho"><h2>${titulo}</h2>${extra}</div>${corpo}</section>`;
 
@@ -87,7 +124,7 @@ const Perfil = (() => {
 
   const clubesHtml = (titulo, lista) => lista.length ? secao(titulo, lista.map(k => `<button class="pf-clube" data-mg="clube" data-v="${k.id}"><b>${esc(k.nome)}</b><small>${esc(k.livro_titulo)}</small><i aria-hidden="true">›</i></button>`).join('')) : '';
 
-  const cabeca = (nome, fotoHtml, v) => `<header class="pf-topo">${fotoHtml}<h1>${esc(nome)}</h1>
+  const cabeca = (nome, fotoHtml, v) => `<div class="pf-capa" aria-hidden="true"><img src="tunel.avif" alt=""></div><header class="pf-topo">${fotoHtml}<h1>${esc(nome)}</h1>
     ${v.nivel ? `<p class="pf-nivel">Nível ${v.nivel.numero} · ${esc(v.nivel.nome)}</p>` : ''}
     ${v.bio ? `<p class="pf-bio">${esc(v.bio)}</p>` : ''}
     ${v.desde ? `<p class="fraco">No app desde ${mesPorExtenso(v.desde.slice(0, 7))}</p>` : ''}</header>`;
@@ -97,12 +134,31 @@ const Perfil = (() => {
   /* O que outra pessoa vê: só o que veio em `v`. A prévia usa esta mesma função. */
   function visaoDeFora(nome, avatarUrl, v, uid) {
     const comuns = Clubes.lista().filter(k => k.membros.some(m => m.usuario === uid));
-    const corpo = atividadeHtml(v) + medalhasHtml(v.conquistas, false) + livrosHtml(v.livros);
+    const corpo = medalhasHtml(v.conquistas, false) + atividadeHtml(v) + livrosHtml(v.livros);
     return `${cabeca(nome, foto(avatarUrl, nome), v)}${corpo || (v.bio || v.nivel ? '' : '<p class="fraco centro">Este leitor não compartilhou outras informações.</p>')}
       ${clubesHtml('Clubes em comum', comuns)}`;
   }
 
+  /* Uma linha por preferência: o toque na linha inteira muda o interruptor. */
+  const GRUPOS = [
+    ['Informações pessoais', [['bio', 'Biografia', 'Sua descrição pessoal'], ['desde', 'Data de entrada', 'Quando você entrou no app']]],
+    ['Perfil de leitor', [['nivel', 'Nível de leitor', 'Seu nível e título atual'], ['conquistas', 'Conquistas em destaque', 'Medalhas que você destacou'],
+      ['estatisticas', 'Estatísticas', 'Horas, páginas e livros lidos'], ['ofensiva', 'Ofensiva', 'Sua sequência de leitura']]],
+    ['Leitura', [['livros', 'Livros atuais', 'Livros que você está lendo'], ['progresso', 'Progresso dos livros', 'Sua página ou posição atual']]],
+  ];
+  const visibilidade = mostrar => `<section class="pf-secao pf-privacidade" aria-labelledby="pf-vis">
+    <h2 id="pf-vis">Visibilidade do perfil</h2>
+    <p class="pf-sobre">Escolha quais informações os participantes dos seus clubes podem ver. Nome e foto aparecem sempre.</p>
+    ${GRUPOS.map(([titulo, itens]) => `<h3>${titulo}</h3>${itens.map(([k, nome, sobre]) => `<label class="pf-chave"><span><b>${nome}</b><small>${sobre}</small></span>
+      <input type="checkbox" role="switch" data-pf-muda="${k}" ${mostrar[k] ? 'checked' : ''} ${k === 'progresso' && !mostrar.livros ? 'disabled' : ''}></label>`).join('')}`).join('')}
+    ${semBanco ? '<p class="erro">Falta ativar os perfis no banco para os outros verem.</p>' : ''}
+  </section>`;
+
   function tela_() {
+    pintarPerfil();
+    Tunel.encaixar();
+  }
+  function pintarPerfil() {
     if (ver.quem) {
       const k = Clubes.lista().find(x => x.membros.some(m => m.usuario === ver.quem)), m = k?.membros.find(x => x.usuario === ver.quem);
       const p = outros[ver.quem];
@@ -122,19 +178,16 @@ const Perfil = (() => {
     const n = Jornada.nivel(somaSeg(dados.sessoes) / 60);
     tela.innerHTML = `<div class="leitura pf">${voltar()}
       ${cabeca(meu.nome, foto(dados.perfil?.foto, meu.nome), tudo)}
-      <div class="pf-botoes"><button class="botao sec" data-pf-acao="editar">Editar perfil</button><button class="l-link" data-pf-acao="como">Visualizar como outro leitor</button></div>
+      <div class="pf-botoes"><button class="botao sec" data-pf-acao="editar">Editar perfil</button></div>
       <input type="file" id="foto-perfil" accept="image/*" hidden>
-      <div class="pf-progresso"><div class="barra" role="progressbar" aria-label="Progresso para o próximo nível" aria-valuenow="${Math.floor(n.parte)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${n.parte}%"></i></div>
-        <small>${n.prox ? `Faltam ${horas(Math.ceil(n.prox.minutos - n.minutos) * 60)} de leitura para ${n.prox.nome}` : 'Último nível alcançado'}</small></div>
-      ${atividadeHtml(tudo)}
       ${medalhasHtml(tudo.conquistas, true)}
+      <section class="pf-secao"><div class="pf-progresso"><div class="barra" role="progressbar" aria-label="Progresso para o próximo nível" aria-valuenow="${Math.floor(n.parte)}" aria-valuemin="0" aria-valuemax="100"><i style="width:${n.parte}%"></i></div>
+        <small>${n.prox ? `Faltam ${horas(Math.ceil(n.prox.minutos - n.minutos) * 60)} de leitura para ${n.prox.nome}` : 'Último nível alcançado'}</small></div></section>
+      ${atividadeHtml(tudo)}
       ${livrosHtml(tudo.livros)}
       ${clubesHtml('Meus clubes', Clubes.lista())}
-      <details class="pf-secao pf-privacidade"><summary>O que os outros veem</summary>
-        <p class="fraco">Seu nome e sua foto aparecem para quem divide um clube com você. O resto só se você marcar. Notas, arquivos, histórico e e-mail nunca aparecem.</p>
-        ${PerfilRegras.OPCOES.map(([k, t]) => `<label class="marcar"><input type="checkbox" data-pf-muda="${k}" ${mostrar[k] ? 'checked' : ''} ${k === 'progresso' && !mostrar.livros ? 'disabled' : ''}> ${t}</label>`).join('')}
-        ${semBanco ? '<p class="erro">Falta ativar os perfis no banco para os outros verem.</p>' : ''}
-      </details></div>`;
+      ${visibilidade(mostrar)}
+      <button class="l-link pf-como" data-pf-acao="como">Visualizar como outro leitor ›</button></div>`;
   }
 
   /* ---------- editar ---------- */
@@ -174,9 +227,9 @@ const Perfil = (() => {
     if (!k) return;
     dados.perfil.mostrar = { ...dados.perfil.mostrar, [k]: e.target.checked };
     salvar();
-    const aberto = document.querySelector('.pf-privacidade');
-    e.target.blur(); desenhar();
-    if (aberto) document.querySelector('.pf-privacidade').open = true;
+    // sem redesenhar: o interruptor desliza e o foco fica onde está
+    if (k === 'livros') tela.querySelector('[data-pf-muda=progresso]').disabled = !e.target.checked;
+    avisarSalvo('✓ Salvo');
   });
 
   document.addEventListener('submit', e => {
