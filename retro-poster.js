@@ -1,6 +1,7 @@
 // O pôster da retrospectiva, desenhado aqui mesmo: nada é enviado a lugar nenhum.
 const FORMATOS_POSTER = { vertical: { nome: 'Vertical', h: 1920 }, retrato: { nome: 'Retrato', h: 1350 } };
 const MODELOS_POSTER = {
+  sistema: { nome: 'Sistema', arte: true, fundo: ['#060a1f', '#03040c'], nuvens: ['#2a3f8f', '#6b3fc4'], destaque: '#f5bd32', claro: '#ffe29a', caixa: '#0b1230c4', borda: '#e7c77b55' },
   galaxia: { nome: 'Galáxia', fundo: ['#0b1533', '#04060f'], nuvens: ['#2a3f8f', '#4a2f7a'], destaque: '#f5bd32', claro: '#ffe29a', caixa: '#101c3be6', borda: '#e7c77b55' },
   eclipse: { nome: 'Eclipse', fundo: ['#0c0a07', '#000000'], nuvens: ['#5a3d08', '#2b1d05'], destaque: '#f5bd32', claro: '#ffe9ae', caixa: '#14100ae6', borda: '#f5bd3255' },
   nebulosa: { nome: 'Nebulosa', fundo: ['#14103a', '#07071c'], nuvens: ['#3b5bd6', '#8a3fbf'], destaque: '#9fd4ff', claro: '#e4d8ff', caixa: '#1a1648e6', borda: '#9b7bff66' },
@@ -12,7 +13,7 @@ const CHAVE_POSTER = ano => `leituras-retro-poster-${ano}`;
 const lerPoster = () => {
   let g = {};
   try { g = JSON.parse(localStorage.getItem(CHAVE_POSTER(retro.ano))) || {}; } catch { /* escolha padrão */ }
-  return { formato: 'vertical', modelo: 'galaxia', nome: true, livro: '', titulo: '', ocultas: [], ...g };
+  return { formato: 'vertical', modelo: 'sistema', nome: true, livro: '', titulo: '', ocultas: [], ...g };
 };
 const guardarPoster = muda => localStorage.setItem(CHAVE_POSTER(retro.ano), JSON.stringify({ ...lerPoster(), ...muda }));
 const tituloEscolhido = r => { const e = lerPoster().titulo; return e === 'nenhum' ? r.titulos[0] : r.titulos.find(t => t.id === e) || r.titulos[0]; };
@@ -144,6 +145,10 @@ async function pintarPoster(cv, c, formato, modelo) {
     blocos.splice(blocos.indexOf(alvo), 1); fora.push(alvo.nome);
   }
   // fundo
+  if (m.arte) {
+    await Viagem.retrato(g, W, H);
+    g.fillStyle = 'rgba(3,5,18,.34)'; g.fillRect(0, 0, W, H);
+  } else {
   const grad = g.createLinearGradient(0, 0, 0, H);
   grad.addColorStop(0, m.fundo[0]); grad.addColorStop(1, m.fundo[1]);
   g.fillStyle = grad; g.fillRect(0, 0, W, H);
@@ -161,6 +166,7 @@ async function pintarPoster(cv, c, formato, modelo) {
   g.globalAlpha = 1; g.strokeStyle = m.borda; g.lineWidth = 2;
   [520, 640].forEach(r => { g.beginPath(); g.ellipse(W / 2, 190, r, r * .34, -.18, 0, 7); g.globalAlpha = .45; g.stroke(); });
   g.globalAlpha = 1;
+  }
 
   const sobra = H - topo - pe - alturas();
   const vao = Math.min(baixo ? 34 : 54, Math.max(minimo, sobra / Math.max(1, blocos.length - 1)));

@@ -35,9 +35,11 @@ function janelaRetro() {
   d.id = 'retro';
   d.innerHTML = `<div class="retro-ceu-fundo" aria-hidden="true"></div>
     <div class="retro-topo"><div class="retro-passos" role="img"></div>
+      <button class="retro-pausa" data-retro="pausa" aria-label="Pausar animação" aria-pressed="false">❚❚</button>
       <button class="retro-som" data-retro="som"></button>
       <button class="retro-x" data-retro="fechar" aria-label="Fechar retrospectiva">×</button></div>
     <div class="retro-palco"></div>
+    <button class="retro-pular" data-retro="pular">Pular viagem ›</button>
     <div class="retro-nav"><button data-retro="voltar" aria-label="Voltar">‹ Voltar</button><button data-retro="avancar">Avançar <i aria-hidden="true">↑</i></button></div>`;
   d.addEventListener('keydown', e => {
     if (e.target.matches('input, select, textarea')) return;
@@ -64,23 +66,40 @@ function janelaRetro() {
   d.addEventListener('pointerdown', e => { puxando = e.target.closest('.en-aba') ? e.clientY : null; });
   d.addEventListener('pointermove', e => { if (puxando !== null && puxando - e.clientY > 28) { puxando = null; abrirEnvelope(); } });
   d.addEventListener('pointerup', () => { puxando = null; });
-  d.addEventListener('close', () => { Som.parar(); d.querySelector('.retro-palco').replaceChildren(); d.querySelectorAll('.retro-fundo, .retro-exemplar').forEach(x => x.remove()); });
+  d.addEventListener('close', () => { if (d.open) return; Som.parar(); Viagem.parar(); d.querySelector('.retro-palco').replaceChildren(); d.querySelectorAll('.retro-luz, .retro-exemplar').forEach(x => x.remove()); });
   document.body.append(d);
   return d;
 }
 
-/* O fundo de cada cena entra por cima do anterior, que some logo depois. */
-function trocarFundo(d, t) {
-  const antigos = [...d.querySelectorAll('.retro-fundo')], novo = document.createElement('div'), arte = ARTE[t.arte];
-  novo.className = `retro-fundo f-${t.id} ${t.ceu ? 'ceu-' + t.ceu : ''}`;
-  novo.setAttribute('aria-hidden', 'true');
-  novo.innerHTML = `${arte ? `<img class="retro-arte" src="${esc(arte)}" alt="" onerror="this.remove()">` : ''}${t.borrao ? `<img class="retro-borrao" src="${esc(t.borrao)}" alt="" onerror="this.remove()">` : ''}<i></i><i></i><i></i>`;
+/* A luz com a cor da capa, sobre a viagem, na cena do livro do ano. O resto do fundo é a viagem (retro-viagem.js). */
+function trocarLuz(d, t) {
+  d.querySelectorAll('.retro-luz').forEach(x => x.remove());
+  if (!t.capaCor && t.id !== 'top5' && t.id !== 'horario') return;
+  const luz = document.createElement('div');
+  luz.className = `retro-luz f-${t.id} ${t.ceu ? 'ceu-' + t.ceu : ''}`;
+  luz.setAttribute('aria-hidden', 'true');
   if (t.capaCor) {
-    novo.style.setProperty('--capa', Estante.corGenero(t.capaCor.genero));
-    corDaCapa(t.capaCor).then(c => { if (c) novo.style.setProperty('--capa', c); });
+    luz.style.setProperty('--capa', Estante.corGenero(t.capaCor.genero));
+    corDaCapa(t.capaCor).then(c => { if (c) luz.style.setProperty('--capa', c); });
   }
-  d.insertBefore(novo, d.querySelector('.retro-topo'));
-  antigos.forEach(a => setTimeout(() => a.remove(), 700));
+  d.insertBefore(luz, d.querySelector('.retro-topo'));
+}
+
+/* Enquanto a câmera viaja, o texto espera; ao chegar, ele entra e os números começam a contar. */
+function chegar(d, t) {
+  d.classList.remove('voando');
+  const tela = d.querySelector('.retro-tela');
+  if (tela?.dataset.tela === t.id) animarCena(tela, t, retro.calmo);
+}
+
+function pausarRetro(sim) {
+  const d = janelaRetro(), b = d.querySelector('.retro-pausa');
+  retro.parada = sim;
+  d.classList.toggle('pausado', sim);
+  Viagem.pausar(sim);
+  b.setAttribute('aria-pressed', sim);
+  b.setAttribute('aria-label', sim ? 'Continuar animação' : 'Pausar animação');
+  b.textContent = sim ? '▶' : '❚❚';
 }
 
 function mostrarRetro(mover = true, sentido = 1) {
@@ -95,15 +114,16 @@ function mostrarRetro(mover = true, sentido = 1) {
   passos.innerHTML = retro.telas.map((_, i) => `<i class="${i < retro.passo ? 'on' : i === retro.passo ? 'on agora' : ''}"></i>`).join('');
   passos.setAttribute('aria-label', `Cena ${retro.passo + 1} de ${retro.telas.length}`);
   const palco = d.querySelector('.retro-palco');
-  if (mover && !poster) trocarFundo(d, t);
-  palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela ${mover ? (sentido < 0 ? 'desce' : 'entra') : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
+  const mudouDeCena = mover && !poster;
+  if (mudouDeCena) { pausarRetro(false); trocarLuz(d, t); d.classList.toggle('voando', !retro.calmo); }
+  palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
   d.querySelector('.retro-nav [data-retro=voltar]').disabled = !retro.passo;
   d.querySelector('.retro-nav [data-retro=avancar]').disabled = retro.passo === retro.telas.length - 1;
   if (mover) { palco.scrollTop = 0; d.focus({ preventScroll: true }); }
   if (retro.passo > 0 && retro.passo < retro.telas.length - 1) retro.memoria[retro.ano] = retro.passo;
   if (poster) { if (poster === 'resumo') Som.encerrar(); desenharPoster(); }
   else {
-    if (mover) animarCena(palco.firstElementChild, t, retro.calmo);
+    if (mudouDeCena) Viagem.ir(d, t.id, { sentido, calmo: retro.calmo, aoChegar: () => chegar(d, t) });
     if (Som.tocando()) Som.tocarMusica(Som.nivelDaTela(t.id));
   }
   botaoDoSom();
@@ -176,6 +196,8 @@ function livroNaRetro(lid) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-retro]');
   if (!b) {
+    // tocar durante a viagem pula para a chegada
+    if (e.target.closest('#retro.voando')) return Viagem.pular();
     // um toque em qualquer lugar da abertura também avança
     if (e.target.closest('#retro .retro-tela[data-tela=abertura]')) andarRetro(1);
     return;
@@ -184,6 +206,8 @@ document.addEventListener('click', e => {
   const sairDoLivro = () => d().querySelector('.retro-exemplar')?.remove();
   if (acao === 'abrir') return abrirRetro();
   if (acao === 'avancar') return andarRetro(1);
+  if (acao === 'pausa') return pausarRetro(!retro.parada);
+  if (acao === 'pular') return Viagem.pular();
   if (acao === 'voltar') return andarRetro(-1);
   if (acao === 'retomar') { retro.passo = Math.min(retro.memoria[retro.ano], retro.telas.length - 1); return mostrarRetro(); }
   if (acao === 'rever') { Object.assign(retro, { passo: 0 }, estadoDasCenas()); delete retro.memoria[retro.ano]; retro.telas = montarTelas(retro.r); mostrarRetro(); return musicaDaRetro(); }

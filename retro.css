@@ -24,10 +24,6 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .retro-x{font-size:28px;line-height:1}
 .retro-palco{z-index:1;flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column;overscroll-behavior:contain;scrollbar-width:none}
 .retro-tela{width:min(100%,460px);margin:auto;padding:16px 22px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
-.retro-tela.entra{animation:r-entra .55s cubic-bezier(.2,.8,.2,1)}
-.retro-tela.desce{animation:r-desce .55s cubic-bezier(.2,.8,.2,1)}
-@keyframes r-entra{from{opacity:0;transform:translateY(9vh)}}
-@keyframes r-desce{from{opacity:0;transform:translateY(-9vh)}}
 .retro-nav{z-index:2;display:flex;justify-content:space-between;flex:none;width:min(100%,460px);margin:0 auto;padding:4px 14px calc(env(safe-area-inset-bottom) + 10px)}
 .retro-nav button{min-height:48px;padding:0 14px;font-size:15px;color:#fff;text-shadow:0 1px 3px #000,0 0 12px #000}
 .retro-nav button:disabled{opacity:.28}
@@ -39,44 +35,19 @@ dialog#retro[open]{display:flex;flex-direction:column}
 #retro button:focus-visible,#retro select:focus-visible,#retro input:focus-visible+span{outline:2px solid var(--color-primary);outline-offset:2px}
 #retro:focus{outline:none}
 
-/* ---------- fundos: três camadas por cena, cada uma com seu desenho ---------- */
-#retro .retro-fundo{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;animation:r-fundo .7s ease;--c1:#2b52c9;--c2:#6b3fc4;--c3:#f5bd32}
+/* ---------- o fundo é a viagem ---------- */
+#retro .retro-ceu-3d{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
+#retro .retro-luz{position:absolute;inset:0;z-index:0;pointer-events:none;animation:r-fundo 1.4s ease}
 @keyframes r-fundo{from{opacity:0}}
-.retro-fundo i{position:absolute;display:block}
-/* campo de estrelas andando devagar */
-.retro-fundo i:nth-of-type(1){inset:-320px 0 0;opacity:.8;background-size:310px 310px;animation:r-estrelas 90s linear infinite;
-  background-image:radial-gradient(1.3px 1.3px at 31px 47px,#fff,transparent),radial-gradient(1px 1px at 141px 22px,#cfe0ff,transparent),radial-gradient(1.5px 1.5px at 253px 118px,#ffe29a,transparent),radial-gradient(1px 1px at 88px 190px,#fff,transparent),radial-gradient(1px 1px at 201px 236px,#fff,transparent),radial-gradient(1.2px 1.2px at 24px 281px,#d9c9ff,transparent),radial-gradient(.9px .9px at 286px 294px,#fff,transparent)}
-@keyframes r-estrelas{to{transform:translateY(310px)}}
-/* duas nebulosas em arco, uma em cima e outra embaixo */
-.retro-fundo i:nth-of-type(2),.retro-fundo i:nth-of-type(3){left:-55%;width:210%;aspect-ratio:1;border-radius:50%;
-  background:radial-gradient(closest-side,transparent 52%,var(--c1) 61%,transparent 66%,var(--c2) 74%,color-mix(in srgb,var(--c2) 40%,transparent) 79%,transparent 82%,color-mix(in srgb,var(--c3) 75%,transparent) 88%,transparent 96%)}
-.retro-fundo i:nth-of-type(2){bottom:calc(100% - 17vh);animation:r-arco 9s ease-in-out infinite alternate}
-.retro-fundo i:nth-of-type(3){top:calc(100% - 14vh);animation:r-arco 11s ease-in-out -4s infinite alternate}
-@keyframes r-arco{from{transform:translateY(-3vh) scale(.94) rotate(-5deg)}to{transform:translateY(3vh) scale(1.08) rotate(6deg)}}
-.retro-arte,.retro-borrao{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.retro-borrao{inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);filter:blur(30px) brightness(.34) saturate(1.3);animation:r-aproxima 12s ease-out both}
-@keyframes r-aproxima{from{transform:scale(1.18)}}
-.f-comeco{--c3:#ffd566}
-.f-dias,.f-constelacao{--c1:#1d3f9e;--c2:#33246e;--c3:#4f7bd9}
-.f-dias i:nth-of-type(n+2),.f-constelacao i:nth-of-type(n+2){opacity:.45}
-.f-suspense,.f-suspense-livros{--c1:#4a2aa0;--c2:#1c2f7a;--c3:#8a5cf0}
-.f-tempo{--c1:#1f56d6;--c2:#4b2fae;--c3:#ffd566}
-.f-paginas{--c1:#8b6a2c;--c2:#2b3f86;--c3:#ffe9ae}
-.f-ofensiva,.f-medalhas{--c1:#7a4a12;--c2:#4a2a86;--c3:#ffd566}
-.f-mes,.f-capitulos{--c1:#17618f;--c2:#3c2f9a;--c3:#6fe0d0}
-.f-quiz,.f-genero{--c1:#8a2f9c;--c2:#2f46b8;--c3:#ff9ac0}
-.f-top5,.f-memoria{--c1:#12275c;--c2:#1b1f52;--c3:#e7c77b}
-.f-top5 i:nth-of-type(n+2),.f-memoria i:nth-of-type(n+2){opacity:.5}
-.f-destaque{--c1:var(--capa,#3b5bd6);--c2:var(--capa,#6b3fc4)}
-.f-destaque::after{content:'';position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 40%,color-mix(in srgb,var(--capa,#6b3fc4) 55%,transparent),transparent 75%);transition:opacity .8s;opacity:.55}
-.f-destaque.aceso::after,.f-top5.aceso::after{content:'';position:absolute;inset:0;opacity:1;background:radial-gradient(70% 45% at 50% 40%,#f5bd3240,transparent 75%);animation:r-fundo 1s}
-#retro[data-cena=destaque]:has(.da.aberto) .f-destaque::after{opacity:1}
-/* o céu do horário: do amanhecer à madrugada */
-.ceu-manha{--c1:#ff9a6b;--c2:#5a78d6;--c3:#ffe29a;background:linear-gradient(#20325f,#7d5a86 60%,#d98a5c)}
-.ceu-tarde{--c1:#4aa3e0;--c2:#3b5bd6;--c3:#ffd566;background:linear-gradient(#123a78,#2f6fae 65%,#b9793f)}
-.ceu-noite{--c1:#2b3f9e;--c2:#4a2a86;--c3:#f5bd32;background:linear-gradient(#070b1e,#161a46 60%,#3a2458)}
-.ceu-madrugada{--c1:#12204f;--c2:#22164a;--c3:#9fc4ff;background:linear-gradient(#01030a,#0a1030 70%,#171440)}
-.ceu-manha i:nth-of-type(1),.ceu-tarde i:nth-of-type(1){opacity:.2}
+.retro-luz.f-destaque::after{content:'';position:absolute;inset:0;background:radial-gradient(70% 45% at 50% 40%,color-mix(in srgb,var(--capa,#6b3fc4) 55%,transparent),transparent 75%);mix-blend-mode:screen;transition:opacity .8s;opacity:.4}
+.retro-luz.f-destaque.aceso::after,.retro-luz.f-top5.aceso::after{content:'';position:absolute;inset:0;opacity:1;background:radial-gradient(70% 45% at 50% 40%,#f5bd3240,transparent 75%);animation:r-fundo 1s}
+#retro[data-cena=destaque]:has(.da.aberto) .f-destaque::after{opacity:.85}
+/* o céu do horário: só um tom por cima da viagem */
+.retro-luz.f-horario{opacity:.34;mix-blend-mode:screen}
+.ceu-manha{background:linear-gradient(transparent 35%,#d98a5c)}
+.ceu-tarde{background:linear-gradient(transparent 35%,#b9793f)}
+.ceu-noite{background:linear-gradient(transparent 35%,#4a2a86)}
+.ceu-madrugada{background:linear-gradient(transparent 35%,#1c2a6e)}
 
 /* ---------- textos ---------- */
 #retro .rotulo{color:var(--color-primary);letter-spacing:.16em;text-transform:uppercase;font-size:12px}
@@ -353,8 +324,6 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .cs .estrela.olhando{fill:#fff;stroke:#ffffff66;stroke-width:1.4}
 
 /* ---------- final ---------- */
-.fi-leque{position:relative;width:100%;height:clamp(132px,21vh,180px);flex:none}
-.fi-leque>div{position:absolute;left:50%;top:10px;width:clamp(60px,10vh,88px);transform:translate(calc(-50% + var(--i) * 40px),calc(var(--i) * var(--i) * 3px)) rotate(calc(var(--i) * 7deg));animation:r-pousa .8s cubic-bezier(.2,.9,.2,1) var(--a) backwards}
 .fi-numeros{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;width:100%}
 .fi-numeros li{min-width:96px;display:flex;flex-direction:column;padding:8px 12px;border-radius:14px;background:#0d1733cc;border:1px solid #ffffff1c;font-size:12px;color:#c0cade;animation:r-sobe .5s ease var(--a) backwards}
 .fi-numeros b{font:800 22px var(--font-editorial);color:#ffe29a}
@@ -406,3 +375,28 @@ dialog#retro[open]{display:flex;flex-direction:column}
 
 /* o navegador barrou a música */
 #retro .retro-som.barrado{display:inline-flex;align-items:center;gap:6px;width:auto;padding:0 12px;border-radius:999px;border:1px solid #ffe29a66;color:#ffe29a;font-size:13px;font-weight:700;white-space:nowrap}
+
+/* ---------- a viagem ---------- */
+#retro .retro-tela{transition:opacity .8s ease}
+#retro.voando .retro-tela{opacity:0;transition:none}
+#retro.voando .retro-tela *,#retro.pausado .retro-tela *{animation-play-state:paused!important}
+#retro .retro-tela :is(h2,p,.retro-conta,li){text-shadow:0 1px 3px #000c,0 0 18px #000a}
+.retro-pausa{flex:none;width:40px;height:44px;font-size:12px;letter-spacing:-1px;color:#fff;text-shadow:0 0 8px #000}
+.retro-pular{display:none;position:absolute!important;right:14px;bottom:calc(env(safe-area-inset-bottom) + 68px);z-index:3;min-height:40px;padding:0 16px;border-radius:var(--radius-pill);border:1px solid #ffffff30;background:#05081ca6;color:#fff;font-size:13px;font-weight:700}
+#retro.voando .retro-pular{display:block}
+#retro.calmo .retro-pausa,#retro.no-poster :is(.retro-pausa,.retro-pular){visibility:hidden}
+/* abertura e encerramento deixam a arte à mostra: o texto fica embaixo */
+#retro .retro-tela:is([data-tela=abertura],[data-tela=fim]){min-height:100%;justify-content:flex-end}
+
+#retro .retro-tela[data-tela=fim]{gap:8px;padding-bottom:4px}
+#retro .retro-tela[data-tela=fim]:not(.parada){animation:r-fundo 1.4s ease 2.6s backwards}
+#retro .retro-tela[data-tela=fim] h2{font-size:24px}
+#retro [data-tela=fim] .retro-legenda{font-size:14px}
+#retro .fi-numeros{flex-wrap:nowrap;gap:6px}
+#retro .fi-numeros li{min-width:0;flex:1;padding:6px 2px;font-size:11px;line-height:1.3}
+#retro .fi-numeros b{font-size:17px;white-space:nowrap}
+.fi-botoes{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;width:100%}
+#retro .fi-botoes :is(.dourado,.retro-botao){margin:0;min-height:46px;max-width:none;font-size:14px;padding:0 8px}
+.fi-baixo .retro-ligacao{min-height:36px}
+
+#retro .retro-tela[data-tela=abertura]{overflow:clip}

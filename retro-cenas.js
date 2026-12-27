@@ -1,10 +1,6 @@
 // As cenas da retrospectiva. Cada uma devolve o seu desenho e, se precisar, o que acontece ao entrar.
 // Só aparecem as que têm dados de verdade para contar.
 
-/* Arte própria por cena: ponha o arquivo na pasta arte/, escreva o caminho aqui,
-   inclua em ARQUIVOS no sw.js e aumente a versão. Sem arquivo, vale o desenho em CSS. */
-const ARTE = { abertura: '', comeco: '', dias: '', tempo: '', paginas: '', ofensiva: '', mes: '', capitulos: '', quiz: '', generos: '', horario: '', top5: '', 'livro-do-ano': '', galeria: '', memoria: '', medalhas: '', perfil: '', constelacao: '', encerramento: '' };
-
 const MESES_CURTOS = 'jan fev mar abr mai jun jul ago set out nov dez'.split(' ');
 const atraso = ms => `style="--a:${Math.round(ms)}ms"`;
 /* Capa que nunca estica: se a imagem faltar, fica uma lombada com o título. */
@@ -22,9 +18,12 @@ const conta = (valor, como = 'num', extra = '') => `<b class="retro-conta ${extr
 function contar(el, duracao = 1600) {
   const ate = +el.dataset.ate, formato = FORMATOS_DE_CONTA[el.dataset.como], inicio = performance.now();
   el.innerHTML = formato(0);
+  let antes = inicio, corrido = 0;
   const passo = agora => {
     if (!el.isConnected) return;
-    const p = Math.min(1, Math.max(0, (agora - inicio) / duracao)), suave = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+    if (!retro.parada) corrido += agora - antes;
+    antes = agora;
+    const p = Math.min(1, Math.max(0, corrido / duracao)), suave = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
     el.innerHTML = formato(p < 1 ? Math.floor(ate * suave) : ate);
     if (p < 1) requestAnimationFrame(passo); else el.classList.add('chegou');
   };
@@ -39,7 +38,7 @@ function cenaAbertura(r) {
     <p class="ab-frase">Um ano entre páginas</p>
     <b class="ab-ano" data-ano="${r.ano}">${r.ano}</b>
     <p class="ab-sub">${r.parcial ? 'Prévia: o ano ainda está sendo escrito.' : 'Sua Retrospectiva de Leitura'}</p>
-    <button class="dourado ab-ir" data-retro="avancar">Começar retrospectiva</button>
+    <button class="dourado ab-ir" data-retro="avancar">Iniciar viagem</button>
     ${parou ? `<button class="retro-ligacao" data-retro="retomar">Continuar de onde parei</button>` : ''}
     <p class="ab-desliza" aria-hidden="true"><i></i>deslize para cima</p>` };
 }
@@ -379,17 +378,15 @@ function cenaConstelacao(r) {
 }
 
 function cenaFim(r) {
-  const capas = (r.concluidos.length ? r.concluidos : r.lidos.map(x => x.livro)).slice(0, 7);
   const numeros = [r.segundos > 0 && [r.segundos >= 3600 ? `${Math.floor(r.segundos / 3600)} h` : `${Math.floor(r.segundos / 60)} min`, 'lendo'],
     r.dias > 0 && [r.dias, plural2(r.dias, 'dia', 'dias')], r.concluidos.length && [r.concluidos.length, plural2(r.concluidos.length, 'livro', 'livros')],
     r.paginas > 0 && [numero(r.paginas), 'páginas'], r.sequencia?.dias > 1 && [r.sequencia.dias, 'em sequência']].filter(Boolean);
   return { id: 'fim', arte: 'encerramento', html: `
-    <div class="fi-leque">${capas.map((l, i) => `<div style="--i:${i - (capas.length - 1) / 2};--a:${200 + i * 120}ms">${capaR(l)}</div>`).join('')}</div>
     <h2 class="sobe" ${atraso(700)}>${r.parcial ? 'Que ano está sendo.' : 'Que ano de leitura.'}</h2>
     <p class="retro-legenda sobe" ${atraso(900)}>${r.parcial ? 'Ainda há capítulos pela frente.' : 'Seu próximo capítulo começa em breve.'}</p>
     <ul class="fi-numeros">${numeros.map(([n, t], i) => `<li ${atraso(1100 + i * 120)}><b>${n}</b>${t}</li>`).join('')}</ul>
-    <button class="dourado" data-retro="poster" data-v="resumo">Salvar retrospectiva</button>
-    <button class="retro-botao" data-retro="poster" data-v="resumo">Compartilhar</button>
+    <div class="fi-botoes"><button class="dourado" data-retro="poster" data-v="resumo">Salvar retrospectiva</button>
+    <button class="retro-botao" data-retro="poster" data-v="resumo">Compartilhar</button></div>
     <div class="fi-baixo"><button class="retro-ligacao" data-retro="rever">Rever</button><button class="retro-ligacao" data-retro="fechar">Voltar ao aplicativo</button></div>` };
 }
 
@@ -460,7 +457,7 @@ const ACOES_DA_CENA = {
     const e = retro.env, n = retro.r.top.length;
     if (!e.pos) e.pos = n; else if (e.pos > 1) e.pos--; else e.fase = 'todos';
     trocarMiolo('en', miolodoEnvelope());
-    if (e.fase !== 'todos' && e.pos === 1) { Som.revelar(); document.querySelector('#retro .retro-fundo:last-of-type')?.classList.add('aceso'); }
+    if (e.fase !== 'todos' && e.pos === 1) { Som.revelar(); document.querySelector('#retro .retro-luz')?.classList.add('aceso'); }
   },
   selo(v, b, caixa) {
     retro.selo = true;
