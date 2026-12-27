@@ -173,11 +173,11 @@ function telaEstante() {
     ${leituraInicio()}
     ${contaNova() ? '' : metaInicio() + atalhosInicio() + diarioInicio()}
 
+    ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Explore livros', `<div class="fila ${dados.livros.length ? 'destaques' : ''}" id="escolhas"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>`, setas('rolar', 'escolhas'))}
     ${!dados.livros.length ? '' : secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
       <div class="capas previa">${lista.map(l => `<button data-acao="abrir" data-v="${l.id}">
           ${l.capa ? capa(l, 'cheia') : `<div class="capa cheia semfoto">${esc(l.titulo)}</div>`}<span>${esc(l.titulo)}</span></button>`).join('')}
         <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ›</button>')}
-    ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Explore livros', `<div class="fila ${dados.livros.length ? 'destaques' : ''}" id="escolhas"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>`, setas('rolar', 'escolhas'))}
     <div class="ini-baixo">
     ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
     ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('girar'))}

@@ -1398,6 +1398,8 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 /* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
 .ini-diario+.secao{margin-top:116px}
 .ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
+/* as setas passam por cima da esfera azul durante a rolagem: um fundo próprio as mantém visíveis */
+.ini .secao .setas button{background:#0b1430d9}
 .ini .secao h2,.ini .secao .cabecalho p{text-shadow:0 1px 3px #000e,0 0 14px #050a1a}
 /* minha estante: uma fileira só, que desliza */
 .ini .capas.previa{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 30px) / 3.5);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:2px}
