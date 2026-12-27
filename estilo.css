@@ -1398,7 +1398,7 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini .ini-diario+.secao{margin-top:124px}
 .ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
 /* sem linhas entre as seções: o céu é fixo e elas acabavam atravessando as esferas; o vão já separa */
-.ini .secao{margin-top:44px;padding-top:0;border-top:0}
+.ini .secao{margin-top:48px;padding-top:0;border-top:0}
 .ini .secao h2,.ini .secao .cabecalho p{text-shadow:0 1px 3px #000f,0 0 12px #050a1a,0 0 22px #050a1a}
 .ini .secao .cabecalho p{color:#cdd5ee}
 .ini .secao .setas button{background:#0b1430d9}
@@ -1533,3 +1533,8 @@ dialog#citacao-dia.cit{position:fixed;inset:0;border-radius:0!important;padding:
   .biblioteca .b-barra-topo{gap:6px}.biblioteca .b-barra-topo .cal-filtrar{padding:0 12px}.biblioteca .b-barra-topo .cal-filtrar:not(.b-organizar) span{display:none}}
 @media (max-width:359px){.biblioteca .b-visoes button{width:31px}.biblioteca .b-visoes button.b-outras{width:22px}.biblioteca .b-barra-topo .b-organizar svg{display:none}.biblioteca .b-barra-topo .cal-filtrar{padding:0 10px}
   #tela .biblioteca .b-topo h1{font-size:18px}#tela .biblioteca .b-topo{gap:6px}}
+/* respiro da tela inicial: o que é do mesmo assunto fica perto; assuntos diferentes se afastam */
+.ini .ini-passos{margin-top:-6px}
+.ini .ini-meta.hoje-faixa{margin-top:28px}
+.ini nav.ini-atalhos{margin-top:22px}
+.ini .ini-diario{margin-top:22px}
