@@ -26,6 +26,11 @@ const CITACOES = (() => {
     ['herbert-profecia', 'Duna', 'É com essa profecia que eles nos escravizam.', 'Reflexão', 'deserto'],
   ].map(([id, obra, texto, categoria, arte]) => ({ id, obra, texto, categoria, arte, autor: 'Frank Herbert', idioma: 'pt', fonte: '',
     edicao: 'Enviada por quem leu; tradução e página não informadas', direitos: 'Trecho curto com crédito', protegida: true }));
+  const chuck = [
+    ['king-universo', 'A cada ano da sua vida, esse mundo dentro da sua cabeça vai ficar maior, mais brilhante, mais detalhado e complexo. Vai ser um universo inteiro.', 'Inspiração', 'noite'],
+    ['king-sol', 'Você tem um raio de sol brilhante bem à sua frente, e eu sei que você vai entrar direto nele.', 'Esperança', 'entardecer'],
+  ].map(([id, texto, categoria, arte]) => ({ id, texto, categoria, arte, autor: 'Stephen King', obra: 'A Vida de Chuck', idioma: 'pt', fonte: '',
+    edicao: 'Enviada por quem leu; tradução e página não informadas', direitos: 'Trecho curto com crédito', protegida: true }));
   // a ordem alterna autores e temas
   const lista = [
     c('pessoa-mar', 'Fernando Pessoa', '“Mar Português”, Mensagem', 'Página:Mensagem.djvu/68', 'Mensagem (1934)', 'Coragem', 'mar',
@@ -60,9 +65,10 @@ const CITACOES = (() => {
   ];
   ness.forEach((q, i) => lista.splice(2 + i * 4, 0, q)); // espalhadas, para não virem em dias seguidos
   herbert.forEach((q, i) => lista.splice(1 + i * 4, 0, q));
+  chuck.forEach((q, i) => lista.splice(7 + i * 11, 0, q));
   return lista;
 })();
 
 /* Escolha manual do responsável: data local → id. Ex.: { '2027-01-01': 'pessoa-mar' }. Vale depois de publicar. */
 const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo', '2026-12-29': 'king-multidoes',
-  '2026-12-30': 'ness-acoes', '2026-12-31': 'ness-historias', '2027-01-01': 'herbert-misterio', '2027-01-02': 'ness-selvagem' };
+  '2026-12-30': 'ness-acoes', '2026-12-31': 'ness-historias', '2027-01-01': 'herbert-misterio', '2027-01-02': 'ness-selvagem', '2027-01-03': 'king-sol', '2027-01-04': 'king-universo' };
