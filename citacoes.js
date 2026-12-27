@@ -59,9 +59,9 @@ const CITACOES = (() => {
       'Segue o teu destino,\nRega as tuas plantas,\nAma as tuas rosas.'),
     c('camoes-mudanca', 'Luís de Camões', 'Sonetos', 'Página:Obras completas de Luis de Camões II (1843).djvu/103', 'Obras completas, 1843, vol. II', 'Reflexão', 'colinas',
       'Mudam-se os tempos, mudam-se as vontades,\nMuda-se o ser, muda-se a confiança:\nTodo o mundo é composto de mudança,\nTomando sempre novas qualidades.'),
-    // redação como o dono do app lembra; falta conferir no livro
-    { id: 'king-multidoes', autor: 'Stephen King', obra: 'A Vida de Chuck', texto: 'Você é vasto, você contém multidões.', arte: 'noite', categoria: 'Inspiração', idioma: 'pt',
-      fonte: '', edicao: 'Como lembrada por quem leu, ainda não conferida no livro. A imagem das multidões vem de Walt Whitman', direitos: 'Trecho curto com crédito', protegida: true },
+    // redação enviada pelo dono do app
+    { id: 'king-multidoes', autor: 'Stephen King', obra: 'A Vida de Chuck', texto: 'Eu sou maravilhoso, mereço ser maravilhoso e contenho multidões.', arte: 'noite', categoria: 'Inspiração', idioma: 'pt',
+      fonte: '', edicao: 'Enviada por quem leu; tradução e página não informadas. A imagem das multidões vem de Walt Whitman', direitos: 'Trecho curto com crédito', protegida: true },
   ];
   ness.forEach((q, i) => lista.splice(2 + i * 4, 0, q)); // espalhadas, para não virem em dias seguidos
   herbert.forEach((q, i) => lista.splice(1 + i * 4, 0, q));
