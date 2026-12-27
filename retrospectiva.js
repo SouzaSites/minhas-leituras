@@ -112,15 +112,20 @@ function mostrarRetro(mover = true, sentido = 1) {
 function botaoDoSom(ligado = Som.tocando()) {
   const b = document.querySelector('#retro .retro-som');
   if (!b) return;
-  b.setAttribute('aria-label', ligado ? 'Desligar música' : 'Ligar música');
+  const barrado = !ligado && retro.barrado;
+  b.classList.toggle('barrado', !!barrado);
+  b.setAttribute('aria-label', barrado ? 'Ativar som' : ligado ? 'Desligar música' : 'Ligar música');
   b.setAttribute('aria-pressed', ligado);
   b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z${ligado ? 'M16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12' : 'M16 9l6 6M22 9l-6 6'}"/></svg>`;
+  if (barrado) b.insertAdjacentText('beforeend', 'Ativar som');
 }
 
 /* A música só começa a partir de um toque. Se o navegador barrar, o botão fica ali para tentar de novo. */
 async function musicaDaRetro() {
   if (!Som.prefs().musica || retro.pausada || retro.poster === 'resumo') return botaoDoSom();
-  botaoDoSom(await Som.tocarMusica(Som.nivelDaTela(retro.telas[retro.passo].id)));
+  const tocou = await Som.tocarMusica(Som.nivelDaTela(retro.telas[retro.passo].id));
+  retro.barrado = !tocou && !retro.pausada && Som.prefs().musica;
+  botaoDoSom(tocou);
 }
 window.retroSemSom = () => { retro.pausada = true; botaoDoSom(false); };
 

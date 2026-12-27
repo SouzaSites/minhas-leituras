@@ -403,3 +403,6 @@ dialog#retro[open]{display:flex;flex-direction:column}
 /* palavras do ano */
 #retro .pa-nuvem{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 10px;margin:18px 0;padding:0;list-style:none;max-width:340px}
 #retro .pa-nuvem li{padding:6px 14px;border-radius:999px;border:1px solid #ffe29a55;background:#0b1222cc;font:700 17px var(--font-editorial);color:#ffe29a;overflow-wrap:anywhere}
+
+/* o navegador barrou a música */
+#retro .retro-som.barrado{display:inline-flex;align-items:center;gap:6px;width:auto;padding:0 12px;border-radius:999px;border:1px solid #ffe29a66;color:#ffe29a;font-size:13px;font-weight:700;white-space:nowrap}

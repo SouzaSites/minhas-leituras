@@ -5,8 +5,8 @@
 const Som = (() => {
   const TRILHA_GRAVADA = '';
   const CHAVE = 'leituras-audio', CHAVE_TOCADAS = 'leituras-audio-tocadas';
-  const PADRAO = { efeitos: true, musica: true, volEfeitos: 70, volMusica: 55 };
-  const GANHO = { efeitos: 2.4, musica: 2.2 }; // para o alto-falante do celular ouvir bem, ainda sem estourar
+  const PADRAO = { efeitos: true, musica: true, volEfeitos: 70, volMusica: 55, noSilencioso: true };
+  const GANHO = { efeitos: 2.4, musica: 4.5 }; // para o alto-falante do celular ouvir bem, ainda sem estourar
   const guarda = typeof localStorage !== 'undefined' ? localStorage : null;
 
   /* ---------- preferências (ficam neste aparelho) ---------- */
@@ -15,7 +15,7 @@ const Som = (() => {
   const volume = (v, padrao) => Number.isFinite(+v) && v !== null && v !== '' ? Math.min(100, Math.max(0, Math.round(+v))) : padrao;
   function prefs() {
     const p = { ...PADRAO, ...ler(CHAVE, {}) };
-    return { efeitos: p.efeitos !== false, musica: p.musica !== false, volEfeitos: volume(p.volEfeitos, PADRAO.volEfeitos), volMusica: volume(p.volMusica, PADRAO.volMusica) };
+    return { efeitos: p.efeitos !== false, musica: p.musica !== false, volEfeitos: volume(p.volEfeitos, PADRAO.volEfeitos), volMusica: volume(p.volMusica, PADRAO.volMusica), noSilencioso: p.noSilencioso !== false };
   }
   function mudar(muda) {
     gravar(CHAVE, { ...prefs(), ...muda });
@@ -129,15 +129,30 @@ const Som = (() => {
 
   /* ---------- tocar de verdade ---------- */
   let ctx = null, busEfeitos, busMusica, livre = 0, musica = null, gravada = null;
+  let velho = false, pendente = null, soltura = 0;
+
+  /* O "canal" do áudio no iPhone. Em "ambient" (o padrão) o modo silencioso deixa o app mudo;
+     em "playback" o som sai como mídia, mas pode pausar a música de outro app. Por isso
+     "playback" vale só enquanto o app está tocando. */
+  function canal(tocar) {
+    const s = typeof navigator !== 'undefined' && navigator.audioSession;
+    // com a leitura na tela de bloqueio ligada, quem manda no canal é o player
+    if (!s || navigator.mediaSession?.metadata) return;
+    try { s.type = tocar && prefs().noSilencioso ? 'playback' : 'ambient'; } catch { /* aparelho sem isso */ }
+  }
+  function soltarCanal(segundos) {
+    clearTimeout(soltura);
+    soltura = setTimeout(() => { if (!musica) canal(false); }, segundos * 1000);
+  }
 
   function contexto() {
     if (ctx) return ctx;
     const Ctx = typeof window !== 'undefined' && (window.AudioContext || window.webkitAudioContext);
     if (!Ctx) return null;
     try {
-      // no iPhone, "ambient" respeita o modo silencioso e não corta a música de outro app
-      if (navigator.audioSession) navigator.audioSession.type = 'ambient';
+      canal(false); // só de abrir o app, a música de outro app não para
       ctx = new Ctx();
+      livre = 0;
       const limite = ctx.createDynamicsCompressor();
       limite.threshold.value = -10; limite.ratio.value = 8;
       limite.connect(ctx.destination);
@@ -150,8 +165,14 @@ const Som = (() => {
 
   /* Chamado dentro de um toque: é o que os navegadores exigem para liberar o som. */
   function destravar() {
+    // o iPhone às vezes volta do segundo plano "tocando" e mudo: depois de uma saída, começa de novo
+    if (velho && ctx) { try { ctx.close().catch(() => {}); } catch { /* já fechado */ } ctx = null; }
+    velho = false;
     const c = contexto();
-    if (!c || c.state === 'running') return;
+    if (!c) return;
+    // um som de conquista que o navegador barrou toca neste toque
+    if (pendente) { const p = pendente; pendente = null; if (Date.now() - p.quando < 30000) soar(p.tipo); }
+    if (c.state === 'running') return;
     try {
       c.resume().catch(() => {});
       const s = c.createBufferSource();
@@ -169,20 +190,32 @@ const Som = (() => {
 
   async function soar(tipo) {
     try {
-      if (!await pronto()) return false;
+      clearTimeout(soltura);
+      canal(true);
+      if (!await pronto()) { soltarCanal(0); return false; }
       // um depois do outro, nunca por cima
       const t = Math.max(ctx.currentTime + .06, livre);
       livre = t + efeito(ctx, busEfeitos, tipo, t) + .15;
+      soltarCanal(livre - ctx.currentTime + .5);
       return true;
     } catch { return false; }
   }
 
   function conquista(medalha, chaves) {
     if (!estreia(chaves) || !prefs().efeitos) return Promise.resolve(false);
-    return soar(raridade(medalha));
+    const tipo = raridade(medalha);
+    return soar(tipo).then(ok => { if (!ok) pendente = { tipo, quando: Date.now() }; return ok; });
   }
 
-  const testar = medalha => soar(raridade(medalha));
+  /* Não basta mandar tocar: confere se o relógio do áudio andou mesmo. */
+  async function testar(medalha) {
+    if (!await soar(raridade(medalha))) return false;
+    const antes = ctx.currentTime;
+    await new Promise(ok => setTimeout(ok, 300));
+    if (ctx && ctx.currentTime > antes) return true;
+    velho = true;
+    return false;
+  }
   /* Um efeito dentro de uma cena respeita a preferência dos efeitos. */
   const efeitoNaCena = medalha => prefs().efeitos ? soar(raridade(medalha)) : Promise.resolve(false);
 
@@ -205,6 +238,8 @@ const Som = (() => {
     if (musica) { musica.nivel = nivel; return pronto(); }
     const c = contexto();
     if (!c) return false;
+    clearTimeout(soltura);
+    canal(true);
     const m = musica = { nivel, n: 0, saida: c.createGain(), timer: 0, proximo: 0 };
     if (!await pronto() || musica !== m) { if (musica === m) musica = null; return false; }
     try {
@@ -231,6 +266,7 @@ const Som = (() => {
     if (!m) return;
     musica = null;
     clearInterval(m.timer); clearTimeout(m.fim);
+    soltarCanal(segundos + .3);
     if (!ctx) return;
     const agora = ctx.currentTime, g = m.saida.gain;
     g.cancelScheduledValues(agora); g.setValueAtTime(g.value, agora); g.linearRampToValueAtTime(0, agora + Math.max(.03, segundos));
@@ -266,7 +302,7 @@ const Som = (() => {
     return true;
   }
 
-  const suspender = () => { parar(.05); ctx?.suspend().catch(() => {}); };
+  const suspender = () => { parar(.05); velho = true; ctx?.suspend().catch(() => {}); };
 
   return { PADRAO, GANHO, revelar, DURACAO, COMPASSO, prefs, mudar, raridade, estreia, nivelDaTela, efeito, compasso, eco,
     destravar, conquista, testar, efeitoNaCena, tocarMusica, parar, encerrar, previa, suspender, tocando: () => !!musica && ctx?.state === 'running' };
@@ -285,8 +321,13 @@ if (typeof document !== 'undefined') {
     if (!b) return;
     const p = Som.prefs();
     if (b.dataset.audio === 'efeito') {
-      if (!p.efeitos) return avisarSalvo('Os sons de conquistas estão desligados.');
-      if (!await Som.testar('ouro')) avisarSalvo('O navegador não liberou o som.');
+      const aviso = t => { const el = document.querySelector('[data-som-aviso]'); if (el) el.textContent = t; };
+      if (!p.efeitos) return aviso('Os sons de conquistas estão desligados. Marque a caixa acima para testar.');
+      if (!p.volEfeitos) return aviso('O volume dos efeitos está em 0%. Aumente a barra acima.');
+      aviso('Tocando…');
+      aviso(await Som.testar('ouro')
+        ? 'O som foi tocado. Não ouviu? Aperte o botão de aumentar volume na lateral enquanto testa de novo, e confira se há fone ou caixa Bluetooth conectados.'
+        : 'O som não saiu. Toque em “Testar som” outra vez; se continuar, feche o app por completo e abra de novo.');
     } else {
       if (Som.tocando()) return Som.parar(.4);
       if (!p.musica) return avisarSalvo('A música da retrospectiva está desligada.');
@@ -308,8 +349,11 @@ function ajustesDeAudio() {
   const p = Som.prefs();
   const chave = (campo, nome) => `<label class="d-opcao"><input type="checkbox" data-som="${campo}" ${p[campo] ? 'checked' : ''}> ${nome}</label>`;
   const barra = (campo, nome) => `<label class="som-volume"><span>${nome}</span><output>${p[campo]}%</output><input type="range" min="0" max="100" step="5" value="${p[campo]}" data-som="${campo}"></label>`;
-  return `${chave('efeitos', 'Sons de conquistas')}${barra('volEfeitos', 'Volume dos efeitos')}
+  // só onde o aparelho deixa escolher (iPhone)
+  const silencioso = navigator.audioSession ? chave('noSilencioso', 'Tocar mesmo com o celular no silencioso') : '';
+  return `${silencioso}${chave('efeitos', 'Sons de conquistas')}${barra('volEfeitos', 'Volume dos efeitos')}
     <button class="botao sec" data-audio="efeito">Testar som</button>
+    <p class="fraco" data-som-aviso role="status"></p>
     ${chave('musica', 'Música da retrospectiva')}${barra('volMusica', 'Volume da música')}
     <button class="botao sec" data-audio="musica">Ouvir prévia da música</button>`;
 }
