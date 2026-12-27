@@ -7,13 +7,13 @@ const RetroContas = (() => {
   const J = typeof Jornada !== 'undefined' ? Jornada : require('./jornada.js');
 
   const PERIODOS = [
-    { id: 'madrugada', nome: 'Madrugada', de: '00h', ate: '05h59', titulo: 'Leitor da Madrugada' },
-    { id: 'manha', nome: 'Manhã', de: '06h', ate: '11h59', titulo: 'Leitor da Manhã' },
-    { id: 'tarde', nome: 'Tarde', de: '12h', ate: '17h59', titulo: 'Leitor da Tarde' },
-    { id: 'noite', nome: 'Noite', de: '18h', ate: '23h59', titulo: 'Leitor da Noite' },
+    { id: 'madrugada', nome: 'Madrugada', de: '00h', ate: '05h59', titulo: 'Leitor da madrugada' },
+    { id: 'manha', nome: 'Manhã', de: '06h', ate: '11h59', titulo: 'Leitor matutino' },
+    { id: 'tarde', nome: 'Tarde', de: '12h', ate: '17h59', titulo: 'Leitor vespertino' },
+    { id: 'noite', nome: 'Noite', de: '18h', ate: '23h59', titulo: 'Leitor noturno' },
   ];
   /* Mínimos para afirmar alguma coisa sobre os hábitos. */
-  const MINIMOS = { horarioSessoes: 3, horarioSegundos: 1800, tituloSessoes: 5, tituloParte: .5, generoLivros: 3, variedade: 4, sequencia: 14, nota: 3 };
+  const MINIMOS = { horarioSessoes: 3, horarioSegundos: 1800, tituloSessoes: 5, tituloParte: .5, generoLivros: 3, variedade: 4, sequencia: 14, nota: 3, rotinaDias: 20, rotinaParte: .4, volumeLivros: 3, volumePaginas: 450 };
 
   const bissexto = a => new Date(a, 1, 29).getMonth() === 1;
   const empatados = (lista, valor) => { const max = Math.max(0, ...lista.map(valor)); return max > 0 ? lista.filter(x => valor(x) === max) : []; };
@@ -50,20 +50,72 @@ const RetroContas = (() => {
     return { lista, total, sessoes: contadas, favoritos: suficiente ? empatados(lista, p => Math.round(p.segundos)) : [] };
   }
 
-  /* Títulos de leitor: só aparecem quando há dados que os sustentem. */
-  function titulos({ horario, generos, comGenero, sequencia }) {
+  /* Perfis de leitor, em ordem de prioridade. Só aparecem quando há dados que os sustentem. */
+  function titulos({ horario, generos, comGenero, sequencia, dias = 0, decorridos = 365, concluidos = [] }) {
     const saida = [];
     const h = horario.favoritos[0];
     if (h && horario.favoritos.length === 1 && h.parte >= MINIMOS.tituloParte && horario.sessoes >= MINIMOS.tituloSessoes)
-      saida.push({ id: 'horario', nome: h.titulo, porque: `${Math.round(h.parte * 100)}% do seu tempo de leitura foi nesse período.` });
+      saida.push({ id: 'horario', simbolo: h.id, nome: h.titulo, porque: `${Math.round(h.parte * 100)}% do seu tempo de leitura foi registrado entre ${h.de} e ${h.ate}.` });
     const g = generos[0];
     if (g && g.quantos >= MINIMOS.generoLivros && g.quantos / comGenero >= MINIMOS.tituloParte)
-      saida.push({ id: 'genero', nome: `Explorador de ${g.nome}`, porque: `${g.quantos} de ${comGenero} livros concluídos com gênero.` });
-    if (generos.length >= MINIMOS.variedade)
-      saida.push({ id: 'variedade', nome: 'Constelação de Leituras', porque: `Você concluiu livros de ${generos.length} gêneros diferentes.` });
+      saida.push({ id: 'genero', simbolo: 'genero', nome: `Leitor de ${g.nome}`, porque: `${g.quantos} de ${comGenero} livros concluídos com gênero são desse.` });
+    const grandes = concluidos.filter(l => l.paginas >= MINIMOS.volumePaginas).length;
+    if (grandes >= MINIMOS.volumeLivros)
+      saida.push({ id: 'volumes', simbolo: 'volumes', nome: 'Leitor de grandes volumes', porque: `Você concluiu ${grandes} livros com ${MINIMOS.volumePaginas} páginas ou mais.` });
+    if (dias >= MINIMOS.rotinaDias && dias / decorridos >= MINIMOS.rotinaParte)
+      saida.push({ id: 'rotina', simbolo: 'rotina', nome: 'Leitor de rotina', porque: `Você leu em ${dias} dos ${decorridos} dias do período.` });
     if (sequencia && sequencia.dias >= MINIMOS.sequencia)
-      saida.push({ id: 'sequencia', nome: 'Guardião da Sequência', porque: `${sequencia.dias} dias seguidos lendo.` });
+      saida.push({ id: 'sequencia', simbolo: 'sequencia', nome: 'Guardião da sequência', porque: `${sequencia.dias} dias seguidos lendo.` });
+    if (generos.length >= MINIMOS.variedade)
+      saida.push({ id: 'variedade', simbolo: 'variedade', nome: 'Leitor de muitos mundos', porque: `Você concluiu livros de ${generos.length} gêneros diferentes.` });
     return saida;
+  }
+
+  /* A mesma ordem "aleatória" toda vez que o mesmo ano é aberto. */
+  function sorteio(semente) {
+    let x = semente % 2147483646 + 1;
+    return () => (x = (x * 16807) % 2147483647) / 2147483647;
+  }
+  const embaralhar = (lista, sorte) => lista.map(v => [sorte(), v]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  const NOMES_MES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split(' ');
+  const maiusc = t => t.charAt(0).toUpperCase() + t.slice(1);
+
+  /* Perguntas sobre o próprio ano: só quando há três alternativas de verdade e uma resposta sem empate. */
+  function quiz({ ano, lidos, meses, generos, conclusoesEm }) {
+    const sorte = sorteio(ano * 31 + lidos.length), saida = [];
+    const pergunta = (id, texto, ordenados, valor, opcao, explica) => {
+      if (ordenados.length < 3 || valor(ordenados[0]) === valor(ordenados[1])) return;
+      const opcoes = embaralhar([ordenados[0], ...embaralhar(ordenados.slice(1), sorte).slice(0, 2)], sorte);
+      saida.push({ id, pergunta: texto, opcoes: opcoes.map(opcao), certa: opcoes.indexOf(ordenados[0]), explica: explica(ordenados[0]) });
+    };
+    const horas = s => s >= 3600 ? `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min` : `${Math.floor(s / 60)} min`;
+    pergunta('livro', 'Qual destes livros ficou mais tempo com você?', lidos, x => Math.round(x.segundos), x => ({ texto: x.livro.titulo, livro: x.livro }),
+      x => `${x.livro.titulo}: ${horas(x.segundos)} de leitura.`);
+    pergunta('mes', 'Em qual mês você mais leu?', meses.filter(m => m.segundos > 0).sort((a, b) => b.segundos - a.segundos), m => Math.round(m.segundos),
+      m => ({ texto: maiusc(NOMES_MES[m.mes]) }), m => `${maiusc(NOMES_MES[m.mes])}: ${horas(m.segundos)} de leitura.`);
+    pergunta('genero', 'Qual gênero apareceu mais nos livros que você terminou?', generos, g => g.quantos, g => ({ texto: g.nome }),
+      g => `${g.nome}: ${g.quantos} livros concluídos.`);
+    const primeiros = [...conclusoesEm].sort((a, b) => a.em - b.em).filter((x, i, l) => l.findIndex(y => y.livro === x.livro) === i);
+    pergunta('primeiro', 'Qual foi o primeiro livro que você terminou no ano?', primeiros, x => T.dia(x.em), x => ({ texto: x.livro.titulo, livro: x.livro }),
+      x => `${x.livro.titulo}, em ${new Date(x.em).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })}.`);
+    return saida.slice(0, 3);
+  }
+
+  /* Os acontecimentos reais do ano, cada um no seu mês. */
+  function capitulos({ meses, mesesDestaque, mesesComLeitura, sequencia, maisLongo, conclusoesEm, ano }) {
+    const porMes = new Map();
+    const por = (mes, item) => (porMes.get(mes) || porMes.set(mes, []).get(mes)).push(item);
+    if (mesesComLeitura > 1 && mesesDestaque.length === 1) por(mesesDestaque[0].mes, { rotulo: 'O mês em que você mais leu', valor: 'tempo', numero: mesesDestaque[0].segundos });
+    if (sequencia && sequencia.dias > 2 && sequencia.ate.startsWith(ano + '-')) por(+sequencia.ate.slice(5, 7) - 1, { rotulo: 'Sua maior sequência terminou aqui', valor: 'dias', numero: sequencia.dias });
+    if (maisLongo.length === 1) {
+      const c = conclusoesEm.find(x => x.livro === maisLongo[0]);
+      if (c) por(new Date(c.em).getMonth(), { rotulo: 'O livro mais longo que você terminou', valor: 'paginas', numero: maisLongo[0].paginas, livro: maisLongo[0] });
+    }
+    const quantos = meses.map((_, m) => conclusoesEm.filter(x => new Date(x.em).getMonth() === m));
+    const max = Math.max(...quantos.map(q => q.length));
+    if (max > 1 && quantos.filter(q => q.length === max).length === 1)
+      por(quantos.findIndex(q => q.length === max), { rotulo: 'O mês em que você mais terminou livros', valor: 'livros', numero: max, livro: quantos.find(q => q.length === max)[0].livro });
+    return [...porMes].sort((a, b) => a[0] - b[0]).map(([mes, itens]) => ({ mes, itens }));
   }
 
   /* Cada livro concluído é uma estrela. Os do mesmo gênero ficam juntos, sempre no mesmo lugar. */
@@ -140,16 +192,32 @@ const RetroContas = (() => {
       .sort((a, b) => (b.doAno ? 1 : 0) - (a.doAno ? 1 : 0) || (b.favorita ? 1 : 0) - (a.favorita ? 1 : 0) || (b.criado || 0) - (a.criado || 0));
 
     const horario = periodos(sessoes, n);
+    const mesesDestaque = empatados(meses, m => Math.round(m.segundos)), mesesComLeitura = meses.filter(m => m.segundos > 0).length;
+    const conclusoesEm = concluidos.flatMap(l => E.conclusoes(l).filter(x => T.dia(x) >= de && T.dia(x) <= ate).map(em => ({ livro: l, em })));
+    // a primeira leitura registrada no ano, com o livro dela
+    const primeira = sessoes.filter(s => T.dia(s.inicio).startsWith(n + '-') && livros.some(l => l.id === s.livro)).sort((a, b) => a.inicio - b.inicio)[0];
+    const memorias = diario.filter(r => ['citacao', 'anotacao', 'reflexao'].includes(r.tipo) && (r.texto || '').trim()
+      && (r.criado ? new Date(r.criado).getFullYear() === n : idsDoAno.has(r.livro)))
+      .sort((a, b) => (b.doAno ? 1 : 0) - (a.doAno ? 1 : 0) || (a.tipo === 'citacao' ? 0 : 1) - (b.tipo === 'citacao' ? 0 : 1) || (b.favorita ? 1 : 0) - (a.favorita ? 1 : 0) || (b.criado || 0) - (a.criado || 0));
+    const medalhas = J.CONQUISTAS.filter(c => { const em = dados.conquistas?.[c.id]?.em; return em && new Date(em).getFullYear() === n; })
+      .sort((a, b) => J.PESO[b.medalha] - J.PESO[a.medalha]);
+    // o livro do ano é a sua maior nota; sem nota, não se declara favorito
+    const doAno = empatados(concluidos.filter(l => l.nota >= MINIMOS.nota), l => l.nota);
     return {
       ano: n, parcial: n === hoje.getFullYear() && hoje.getMonth() < 11,
       temDados: t.segundos > 0 || concluidos.length > 0,
       segundos: t.segundos, paginas: t.paginas, sessoes: t.sessoes, dias: t.dias, datas: t.datas,
       totalDias, decorridos, concluidos, conclusoes: conclusoes.length, releituras, lidos, meses,
-      mesesDestaque: empatados(meses, m => Math.round(m.segundos)), mesesComLeitura: meses.filter(m => m.segundos > 0).length,
+      mesesDestaque, mesesComLeitura, memorias, medalhas, doAno,
+      primeira: primeira && { sessao: primeira, livro: livros.find(l => l.id === primeira.livro) },
+      top: lidos.filter(x => x.segundos > 0).slice(0, 5),
+      estrelas: t.datas.map(data => ({ data, segundos: mapa.get(data).segundos, livros: [...new Set(mapa.get(data).sessoes.map(x => x.s.livro))] })),
+      quiz: quiz({ ano: n, lidos: lidos.filter(x => x.segundos > 0), meses, generos, conclusoesEm }),
+      capitulos: capitulos({ ano: n, meses, mesesDestaque, mesesComLeitura, sequencia, maisLongo, conclusoesEm }),
       sequencia, horario, generos, comGenero,
       generosDestaque: empatados(generos, g => g.quantos),
       destaque: lidos[0] || null, maisLongo, melhores, citacoes,
-      titulos: titulos({ horario, generos, comGenero, sequencia }),
+      titulos: titulos({ horario, generos, comGenero, sequencia, dias: t.dias, decorridos, concluidos }),
       ceu: ceu(concluidos),
     };
   }
@@ -161,7 +229,7 @@ const RetroContas = (() => {
     return `${d} ${d === 1 ? 'dia' : 'dias'}${r ? ` e ${r} ${r === 1 ? 'hora' : 'horas'}` : ''}`;
   }
 
-  return { PERIODOS, MINIMOS, ano, anos, periodos, titulos, ceu, equivale };
+  return { PERIODOS, MINIMOS, ano, anos, periodos, titulos, quiz, capitulos, sorteio, ceu, equivale };
 })();
 
 if (typeof module !== 'undefined') module.exports = RetroContas;

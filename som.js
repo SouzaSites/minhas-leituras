@@ -32,7 +32,7 @@ const Som = (() => {
     return novas.length > 0;
   }
   // quão cheia a música fica em cada tela da retrospectiva
-  const NIVEL_DA_TELA = { vazio: 1, abertura: 1, tempo: 2, dias: 2, livros: 2, paginas: 2, fim: 2, destaque: 4 };
+  const NIVEL_DA_TELA = { vazio: 1, abertura: 1, suspense: 1, 'suspense-livros': 2, comeco: 2, tempo: 2, dias: 2, paginas: 2, fim: 2, destaque: 4 };
   const nivelDaTela = id => NIVEL_DA_TELA[id] || 3;
 
   /* ---------- síntese: as funções recebem o contexto, então também servem para gravar amostras ---------- */
@@ -183,6 +183,8 @@ const Som = (() => {
   }
 
   const testar = medalha => soar(raridade(medalha));
+  /* Um efeito dentro de uma cena respeita a preferência dos efeitos. */
+  const efeitoNaCena = medalha => prefs().efeitos ? soar(raridade(medalha)) : Promise.resolve(false);
 
   async function faixaGravada() {
     if (!TRILHA_GRAVADA) return null;
@@ -267,7 +269,7 @@ const Som = (() => {
   const suspender = () => { parar(.05); ctx?.suspend().catch(() => {}); };
 
   return { PADRAO, GANHO, revelar, DURACAO, COMPASSO, prefs, mudar, raridade, estreia, nivelDaTela, efeito, compasso, eco,
-    destravar, conquista, testar, tocarMusica, parar, encerrar, previa, suspender, tocando: () => !!musica && ctx?.state === 'running' };
+    destravar, conquista, testar, efeitoNaCena, tocarMusica, parar, encerrar, previa, suspender, tocando: () => !!musica && ctx?.state === 'running' };
 })();
 
 if (typeof module !== 'undefined') module.exports = Som;

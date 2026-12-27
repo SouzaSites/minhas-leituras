@@ -20,7 +20,9 @@ const tituloEscolhido = r => { const e = lerPoster().titulo; return e === 'nenhu
 /* Exatamente o que vai para a imagem. */
 function conteudoPoster(r, o) {
   const fora = new Set(o.ocultas);
-  const destaque = o.livro === 'nenhum' ? null : r.lidos.find(x => x.livro.id === o.livro) || r.destaque;
+  // sem escolha própria, vale o livro do ano revelado na apresentação
+  const doAno = livroDoAno(r);
+  const destaque = o.livro === 'nenhum' ? null : r.lidos.find(x => x.livro.id === (o.livro || doAno?.livro.id)) || r.destaque;
   const numeros = [
     !fora.has('horas') && r.segundos > 0 && [r.segundos >= 3600 ? `${numero(Math.floor(r.segundos / 3600))} h` : `${Math.floor(r.segundos / 60)} min`, 'de leitura'],
     !fora.has('paginas') && r.paginas > 0 && [numero(r.paginas), plural2(r.paginas, 'página', 'páginas')],
@@ -170,7 +172,147 @@ async function pintarPoster(cv, c, formato, modelo) {
 }
 
 /* ---------- prévia e personalização ---------- */
+/* ---------- imagens de uma cena só (1080 x 1920) ---------- */
+const NOME_DA_CENA = { ofensiva: 'Minha maior ofensiva', generos: 'Meus gêneros', top5: 'Meu top de livros', livro: 'Meu livro do ano', memoria: 'Uma lembrança', galeria: 'Histórias que terminei', constelacao: 'Minha constelação' };
+
+async function pintarCena(cv, tipo) {
+  const r = retro.r, W = 1080, H = 1920, m = MODELOS_POSTER[lerPoster().modelo];
+  await Promise.all(['800 40px Fraunces', '700 40px Archivo', 'italic 700 40px Fraunces'].map(f => document.fonts.load(f).catch(() => {})));
+  cv.width = W; cv.height = H;
+  const g = cv.getContext('2d');
+  const letra = (tam, serifa, italico) => { g.font = `${italico ? 'italic ' : ''}${serifa ? 800 : 700} ${tam}px ${serifa ? 'Fraunces, Georgia, serif' : 'Archivo, system-ui, sans-serif'}`; };
+  const quebrar = (t, larg, max) => {
+    const linhas = [];
+    for (const paragrafo of String(t).split('\n')) {
+      let linha = '';
+      for (let palavra of paragrafo.split(/\s+/).filter(Boolean)) {
+        while (g.measureText(palavra).width > larg) { let n = palavra.length; while (n > 1 && g.measureText(palavra.slice(0, n)).width > larg) n--; if (linha) { linhas.push(linha); linha = ''; } linhas.push(palavra.slice(0, n)); palavra = palavra.slice(n); }
+        const teste = linha ? linha + ' ' + palavra : palavra;
+        if (g.measureText(teste).width <= larg) linha = teste; else { linhas.push(linha); linha = palavra; }
+      }
+      if (linha) linhas.push(linha);
+    }
+    if (linhas.length <= max) return linhas;
+    return [...linhas.slice(0, max - 1), linhas[max - 1].replace(/.{1,2}$/, '') + '…'];
+  };
+  /* escreve centralizado (ou à esquerda), quebrando em linhas; devolve onde terminou */
+  const texto = (t, x, y, { tam, cor = '#f5f1e8', serifa, italico, larg = 920, max = 1, alinhar = 'center', passo = 1.22, espaco = 0 }) => {
+    letra(tam, serifa, italico);
+    g.fillStyle = cor; g.textAlign = alinhar; g.letterSpacing = espaco + 'px';
+    const linhas = quebrar(t, larg, max);
+    linhas.forEach((l, i) => g.fillText(l, x, y + i * tam * passo));
+    g.letterSpacing = '0px';
+    return y + (linhas.length - 1) * tam * passo;
+  };
+  const capa = async (l, x, y, w) => {
+    const h = w * 1.5, img = await capaPoster(l);
+    g.save(); g.shadowColor = '#000a'; g.shadowBlur = 30; g.shadowOffsetY = 14;
+    g.beginPath(); g.roundRect(x, y, w, h, 14); g.fillStyle = m.caixa; g.fill(); g.restore();
+    g.save(); g.beginPath(); g.roundRect(x, y, w, h, 14); g.clip();
+    if (img) { const e = Math.max(w / img.width, h / img.height); g.drawImage(img, x + (w - img.width * e) / 2, y + (h - img.height * e) / 2, img.width * e, img.height * e); }
+    else {
+      const grad = g.createLinearGradient(x, y, x + w, y + h); grad.addColorStop(0, m.nuvens[0]); grad.addColorStop(1, m.nuvens[1]);
+      g.fillStyle = grad; g.fillRect(x, y, w, h);
+      texto(l.titulo, x + w / 2, y + h * .4, { tam: Math.max(14, w / 9), serifa: true, larg: w - 16, max: 4 });
+    }
+    g.restore();
+    g.beginPath(); g.roundRect(x, y, w, h, 14); g.strokeStyle = m.borda; g.lineWidth = 2; g.stroke();
+  };
+
+  const fundo = g.createLinearGradient(0, 0, 0, H); fundo.addColorStop(0, m.fundo[0]); fundo.addColorStop(1, m.fundo[1]);
+  g.fillStyle = fundo; g.fillRect(0, 0, W, H);
+  [[880, 160, 700, m.nuvens[0]], [120, H - 260, 760, m.nuvens[1]]].forEach(([x, y, raio, cor]) => {
+    const n = g.createRadialGradient(x, y, 0, x, y, raio); n.addColorStop(0, cor + '80'); n.addColorStop(1, cor + '00');
+    g.fillStyle = n; g.fillRect(0, 0, W, H);
+  });
+  const sorte = RetroContas.sorteio(r.ano);
+  for (let i = 0; i < 200; i++) { g.globalAlpha = .18 + sorte() * .55; g.fillStyle = i % 9 ? '#fff' : m.claro; g.beginPath(); g.arc(sorte() * W, sorte() * H, sorte() * 1.9 + .5, 0, 7); g.fill(); }
+  g.globalAlpha = 1;
+  texto(`RETROSPECTIVA ${r.ano}`, 540, 130, { tam: 30, cor: m.claro, espaco: 8 });
+  const titulo = t => texto(t, 540, 240, { tam: 72, serifa: true, max: 2 });
+
+  if (tipo === 'ofensiva') {
+    titulo('Minha maior ofensiva');
+    const n = Math.min(45, r.sequencia.dias), pontos = Array.from({ length: n }, (_, i) => { const a = Math.PI * (1.15 - (n === 1 ? .5 : i / (n - 1)) * 1.3); return [540 + 420 * Math.cos(a), 980 - 420 * Math.sin(a)]; });
+    g.strokeStyle = m.destaque; g.lineWidth = 4; g.beginPath(); pontos.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke();
+    g.shadowColor = m.destaque; g.shadowBlur = 24; g.fillStyle = m.claro; pontos.forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 12, 0, 7); g.fill(); }); g.shadowBlur = 0;
+    texto(r.sequencia.dias, 540, 1080, { tam: 280, serifa: true, cor: m.claro });
+    texto('dias seguidos lendo', 540, 1180, { tam: 48 });
+    texto(`De ${dataCurta(r.sequencia.de)} a ${dataCurta(r.sequencia.ate)}`, 540, 1270, { tam: 36, cor: '#b5c0d1' });
+  } else if (tipo === 'generos') {
+    titulo('Meus mundos deste ano');
+    const [um, ...resto] = r.generos, livros = r.concluidos.filter(l => l.genero === um.nome).slice(0, 3);
+    for (const [i, l] of livros.entries()) await capa(l, 540 - livros.length * 135 + i * 270 + 10, 420, 250);
+    texto(um.nome, 540, 940, { tam: 100, serifa: true, cor: m.destaque, max: 2 });
+    texto(`${um.quantos} ${plural2(um.quantos, 'livro concluído', 'livros concluídos')}`, 540, 1110, { tam: 40, cor: '#b5c0d1' });
+    resto.slice(0, 5).forEach((x, i) => {
+      texto(`${i + 2}. ${x.nome}`, 140, 1250 + i * 96, { tam: 46, serifa: true, alinhar: 'left', larg: 640 });
+      texto(`${x.quantos}`, 940, 1250 + i * 96, { tam: 46, cor: m.claro, alinhar: 'right' });
+    });
+  } else if (tipo === 'top5') {
+    titulo(`Meu top ${r.top.length}`);
+    for (const [i, x] of r.top.entries()) {
+      const y = 320 + i * 272;
+      g.beginPath(); g.roundRect(70, y, 940, 254, 30); g.fillStyle = m.caixa; g.fill(); g.strokeStyle = i ? m.borda : m.destaque; g.lineWidth = i ? 2 : 5; g.stroke();
+      texto(i + 1, 140, y + 155, { tam: 90, serifa: true, cor: m.destaque });
+      await capa(x.livro, 210, y + 22, 140);
+      const fim = texto(x.livro.titulo, 390, y + 90, { tam: 44, serifa: true, alinhar: 'left', larg: 590, max: 2 });
+      texto(`${tempo(x.segundos)} de leitura`, 390, fim + 70, { tam: 32, cor: m.claro, alinhar: 'left' });
+    }
+    texto('Os livros que mais receberam meu tempo', 540, 1725, { tam: 30, cor: '#b5c0d1' });
+  } else if (tipo === 'livro') {
+    const e = livroDoAno(r), l = e.livro;
+    titulo(e.porNota ? 'Meu livro do ano' : 'O livro que mais recebeu meu tempo');
+    await capa(l, 260, 450, 560);
+    let y = texto(l.titulo, 540, 1440, { tam: 70, serifa: true, max: 3 });
+    if (l.autor) y = texto(l.autor, 540, y + 66, { tam: 40, cor: '#b5c0d1' });
+    if (e.porNota) texto('★'.repeat(l.nota), 540, y + 90, { tam: 56, cor: m.destaque, espaco: 8 });
+  } else if (tipo === 'memoria') {
+    const x = memoriaEscolhida(), l = livro(x.livro);
+    titulo({ citacao: 'Uma frase que guardei', anotacao: 'Uma anotação minha', reflexao: 'Uma reflexão minha' }[x.tipo]);
+    // a página acompanha o tamanho do texto e fica no meio da imagem
+    const longo = x.texto.length > 260, frase = x.tipo === 'citacao' ? `“${x.texto}”` : x.texto, tam = longo ? 42 : 58;
+    letra(tam, true, true);
+    const alto = (quebrar(frase, 780, longo ? 18 : 11).length - 1) * tam * 1.4, caixaH = alto + 380, y = 340 + Math.max(0, (1400 - caixaH) / 2);
+    g.beginPath(); g.roundRect(80, y, 920, caixaH, 30); g.fillStyle = m.caixa; g.fill(); g.strokeStyle = m.borda; g.lineWidth = 2; g.stroke();
+    const fim = texto(frase, 540, y + 140, { tam, serifa: true, italico: true, larg: 780, max: longo ? 18 : 11, passo: 1.4 });
+    if (l) texto([l.titulo, l.autor || x.autor].filter(Boolean).join(' · ') + (x.pagina ? ` · p. ${x.pagina}` : ''), 540, fim + 130, { tam: 32, cor: m.claro, larg: 780, max: 2 });
+  } else if (tipo === 'galeria') {
+    titulo(`${r.concluidos.length} ${plural2(r.concluidos.length, 'história terminada', 'histórias terminadas')}`);
+    const total = r.concluidos.length, col = total <= 4 ? 2 : total <= 9 ? 3 : total <= 16 ? 4 : 5, lista = r.concluidos.slice(0, col * col);
+    const w = Math.min((940 - (col - 1) * 24) / col, (1340 - (col - 1) * 24) / Math.ceil(lista.length / col) / 1.5), linhas = Math.ceil(lista.length / col);
+    const topo = 400 + (1340 - linhas * w * 1.5 - (linhas - 1) * 24) / 2;
+    for (const [i, l] of lista.entries()) {
+      const naLinha = Math.min(col, lista.length - Math.floor(i / col) * col);
+      await capa(l, 540 - (naLinha * w + (naLinha - 1) * 24) / 2 + (i % col) * (w + 24), topo + Math.floor(i / col) * (w * 1.5 + 24), w);
+    }
+    if (total > lista.length) texto(`e mais ${total - lista.length}`, 540, 1790, { tam: 34, cor: m.claro });
+  } else if (tipo === 'constelacao') {
+    titulo('Minha constelação');
+    const p = pontosDaConstelacao(r), X = v => 540 + (v - 50) * 10.4, Y = v => 960 + (v - 50) * 10.4;
+    g.strokeStyle = m.borda; g.lineWidth = 2; g.beginPath(); g.arc(540, 960, 354, 0, 7); g.stroke();
+    MESES_CURTOS.forEach((mes, i) => { const a = (i + .5) / 12 * Math.PI * 2 - Math.PI / 2; texto(mes.toUpperCase(), 540 + 480 * Math.cos(a), 970 + 480 * Math.sin(a), { tam: 30, cor: '#8d99b3' }); });
+    g.strokeStyle = m.destaque; g.lineWidth = 3;
+    p.forEach((b, i) => { if (i && b.n - p[i - 1].n === 1) { g.beginPath(); g.moveTo(X(p[i - 1].x), Y(p[i - 1].y)); g.lineTo(X(b.x), Y(b.y)); g.stroke(); } });
+    g.shadowColor = m.destaque; g.shadowBlur = 20; g.fillStyle = m.claro;
+    p.forEach(e => { g.beginPath(); g.arc(X(e.x), Y(e.y), 5 + e.t * 9, 0, 7); g.fill(); }); g.shadowBlur = 0;
+    texto(`${p.length} dias de leitura, ${p.length} estrelas`, 540, 1620, { tam: 46, serifa: true });
+  }
+  const nome = lerPoster().nome ? nomePublico() : '';
+  if (nome) texto(nome, 540, H - 100, { tam: 36, serifa: true });
+  texto('MINHAS LEITURAS', 540, H - 45, { tam: 22, cor: '#8d99b3', espaco: 8 });
+}
+
 function htmlDoPoster() {
+  if (retro.poster !== 'resumo') return `<section class="retro-tela retro-editor">
+    <p class="rotulo">${NOME_DA_CENA[retro.poster]}</p>
+    <canvas id="retro-canvas" role="img" aria-label="Prévia da imagem"></canvas>
+    <p class="retro-aviso" id="retro-aviso" role="status"></p>
+    <button class="dourado" data-retro="salvar" disabled>Salvar imagem</button>
+    <button class="retro-botao" data-retro="compartilhar" disabled>Compartilhar</button>
+    <p class="retro-nota">${retro.poster === 'memoria' ? 'O texto acima vai dentro da imagem. ' : ''}Criada no seu aparelho. Nada é publicado sem você pedir.</p>
+    <button class="retro-ligacao" data-retro="sair-poster">Voltar à retrospectiva</button>
+  </section>`;
   const r = retro.r, o = lerPoster(), nome = nomePublico();
   const escolha = (campo, rotulo, opcoes) => `<fieldset><legend>${rotulo}</legend><div class="retro-opcoes">${opcoes.map(([v, t]) =>
     `<label><input type="radio" name="p-${campo}" data-poster="${campo}" value="${v}" ${o[campo] === v ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div></fieldset>`;
@@ -202,12 +344,13 @@ async function desenharPoster() {
   botoes().forEach(b => { b.disabled = true; });
   const cv = document.createElement('canvas'), aviso = () => document.getElementById('retro-aviso');
   try {
-    const fora = await pintarPoster(cv, conteudoPoster(retro.r, o), o.formato, o.modelo);
+    const tipo = retro.poster;
+    const fora = tipo === 'resumo' ? await pintarPoster(cv, conteudoPoster(retro.r, o), o.formato, o.modelo) : (await pintarCena(cv, tipo), []);
     const blob = await new Promise(ok => cv.toBlob(ok, 'image/png'));
     if (vez !== vezPoster || !previa.isConnected) return;
     previa.width = cv.width; previa.height = cv.height;
     previa.getContext('2d').drawImage(cv, 0, 0);
-    arquivoPoster = new File([blob], `retrospectiva-${retro.ano}.png`, { type: 'image/png' });
+    arquivoPoster = new File([blob], `retrospectiva-${retro.ano}${tipo === 'resumo' ? '' : '-' + tipo}.png`, { type: 'image/png' });
     aviso().textContent = fora.length ? `Ficaram de fora, para o texto não encolher: ${listar(fora)}. Desmarque algo para abrir espaço.` : '';
     botoes().forEach(b => { b.disabled = false; });
   } catch {

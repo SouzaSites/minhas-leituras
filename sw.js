@@ -1,9 +1,9 @@
 // Guarda o app no celular para abrir sem internet (a busca continua precisando dela).
-const CACHE = 'leituras-v177';
+const CACHE = 'leituras-v178';
 // bibliotecas do leitor: versão fixa, então uma vez baixadas valem para sempre (inclusive sem internet)
 const LEITORES = 'leituras-leitores-1';
 const DE_LEITOR = /^https:\/\/cdn\.jsdelivr\.net\/npm\/(pdfjs-dist@4\.10\.38|epubjs@0\.3\.93|jszip@3\.10\.1)\//;
-const ARQUIVOS = ['./', 'index.html', 'estilo.css', 'design.css', 'app.js', 'diario.js', 'caderno.js', 'cartao-citacao.js', 'citacoes.js', 'citacao-arte.js', 'citacao-dia.js', 'tempo.js', 'leitura.js', 'player.js', 'atividade.js', 'calendario.js', 'som.js', 'retro-contas.js', 'retro-poster.js', 'retrospectiva.js', 'retro.css', 'metricas.js', 'estante.js', 'jornada.js', 'inicio.js', 'conquistas.js', 'biblioteca.js', 'nebulosa.jpg', 'central.js', 'telas.js', 'vitrine.js', 'perfil.js', 'sincronia.js', 'conta.js', 'config.js', 'universo.js', 'terra.jpg', 'anel.jpg', 'manifest.json', 'icone-180.png', 'icone-512.png', 'leitor.css', 'digital.js', 'arquivos.js', 'motores.js', 'leitor.js', 'spoiler.js', 'clubes.js', 'clube-telas.js', 'clube.css', 'perfil-regras.js', 'perfil-leitor.js', 'perfil-leitor.css'];
+const ARQUIVOS = ['./', 'index.html', 'estilo.css', 'design.css', 'app.js', 'diario.js', 'caderno.js', 'cartao-citacao.js', 'citacoes.js', 'citacao-arte.js', 'citacao-dia.js', 'tempo.js', 'leitura.js', 'player.js', 'atividade.js', 'calendario.js', 'som.js', 'retro-contas.js', 'retro-poster.js', 'retro-cenas.js', 'retrospectiva.js', 'retro.css', 'metricas.js', 'estante.js', 'jornada.js', 'inicio.js', 'conquistas.js', 'biblioteca.js', 'nebulosa.jpg', 'central.js', 'telas.js', 'vitrine.js', 'perfil.js', 'sincronia.js', 'conta.js', 'config.js', 'universo.js', 'terra.jpg', 'anel.jpg', 'manifest.json', 'icone-180.png', 'icone-512.png', 'leitor.css', 'digital.js', 'arquivos.js', 'motores.js', 'leitor.js', 'spoiler.js', 'clubes.js', 'clube-telas.js', 'clube.css', 'perfil-regras.js', 'perfil-leitor.js', 'perfil-leitor.css'];
 
 const CDN = 'https://cdn.jsdelivr.net/npm/';
 const BIBLIOTECAS = ['pdfjs-dist@4.10.38/legacy/build/pdf.min.mjs', 'pdfjs-dist@4.10.38/legacy/build/pdf.worker.min.mjs', 'jszip@3.10.1/dist/jszip.min.js', 'epubjs@0.3.93/dist/epub.min.js'].map(a => CDN + a);
