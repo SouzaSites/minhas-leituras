@@ -71,6 +71,9 @@ function desenharFila(nome, itens) {
 function desenharEscolhas(itens) {
   const el = document.getElementById('escolhas');
   if (!el) return;
+  // estante vazia: só as capas, para a sugestão aparecer mais cedo
+  if (!dados.livros.length) return void (el.innerHTML = itens.map((l, i) => `<button class="popular" data-acao="ver" data-v="escolhas:${i}">
+    ${capa(l, 'cheia')}<span>${esc(l.titulo)}</span><small>${esc(l.autor)}</small></button>`).join(''));
   el.innerHTML = itens.map((l, i) => {
     const [, nome, cor] = CATEGORIAS.find(c => c[0] === l.genero) || [0, 'Para você', '#1c4f8c'];
     return `<button class="escolha" style="--cor:${cor}" data-acao="ver" data-v="escolhas:${i}">
@@ -157,13 +160,13 @@ function telaEstante() {
     ${leituraInicio()}
     ${contaNova() ? '' : metaInicio() + atalhosInicio() + diarioInicio()}
 
-    ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Sugestões gerais: escolha gêneros em Ajustes', '<div class="fila destaques" id="escolhas"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'escolhas'))}
+    ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Explore livros', `<div class="fila ${dados.livros.length ? 'destaques' : ''}" id="escolhas"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>`, setas('rolar', 'escolhas'))}
     <div class="ini-respiro" aria-hidden="true"></div>
     <div class="ini-baixo">
     ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
     ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('girar'))}
     ${secao('Explore novos mundos', 'Escolha um assunto', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
-    ${contaNova() ? '' : secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
+    ${!dados.livros.length ? '' : secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
       <div class="capas">${lista.map(l => `<button data-acao="abrir" data-v="${l.id}">
           ${l.capa ? capa(l, 'cheia') : `<div class="capa cheia semfoto">${esc(l.titulo)}</div>`}<span>${esc(l.titulo)}</span></button>`).join('')}
         <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ›</button>')}

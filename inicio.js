@@ -16,7 +16,6 @@ function topoInicio() {
   return `<header class="ini-topo">
     <button class="mini" data-aba="ajustes" aria-label="Seu perfil">${avatar()}</button>
     <div class="ini-ola"><h1>${saudacao()}${nome ? `, <span>${esc(nome)}</span>` : ''}</h1>
-      <p>${contaNova() ? 'Seu espaço de leitura.' : 'Seu universo de leitura'}</p>
       ${contaNova() ? '' : `<button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
         ${o.atual ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button>`}</div>
   </header>`;
@@ -62,9 +61,10 @@ function leituraInicio() {
       <span class="ini-pontos" aria-hidden="true">${lendo.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</span>
       <button data-ini="passo" data-v="1" aria-label="Próximo livro">›</button></div></section>`;
 
-  if (!dados.livros.length) return `<article class="ini-cartao aviso primeiro">
-    <h2>Comece sua primeira leitura</h2><p>Adicione um livro à sua estante para registrar suas leituras.</p>
-    <button class="ini-play" data-b="adicionar" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Adicionar livro</button></article>`;
+  /* Estante vazia: só o cabeçalho de seção, sem cartão de boas-vindas. */
+  if (!dados.livros.length) return secao('Minha estante', 'Nenhum livro adicionado', '',
+    '<div class="setas"><button data-b="adicionar" aria-haspopup="dialog" aria-label="Adicionar livro">＋</button></div>')
+    .replace('class="secao"', 'class="secao ini-vazia"');
   const naFila = dados.livros.some(l => l.status === 'quero');
   const botao = naFila ? '<button class="ini-play" data-ini="fila">Escolher próxima leitura</button>'
     : '<button class="ini-play" data-aba="buscar">Escolher próxima leitura</button>';
