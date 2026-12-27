@@ -47,10 +47,10 @@ const Digital = (() => {
     return { ...a, pos: recente, max: longe };
   }
 
-  const tamanho = n => n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
+  const tamanho = n => n >= 1073741824 ? `${(n / 1073741824).toFixed(1).replace('.', ',').replace(',0', '')} GB` : n >= 1048576 ? `${(n / 1048576).toFixed(1).replace('.', ',')} MB` : `${Math.max(1, Math.round(n / 1024))} KB`;
 
   // o PDF é lido em pedaços e pode ser grande; o EPUB tem de ser aberto inteiro na memória
-  const LIMITES = { pdf: 500 * 1048576, epub: 200 * 1048576 };
+  const LIMITES = { pdf: 1024 * 1048576, epub: 200 * 1048576 };
 
   /* SHA-256 em partes: o navegador só sabe calcular com o arquivo inteiro na memória. */
   const K = new Uint32Array(64), H0 = new Uint32Array(8);

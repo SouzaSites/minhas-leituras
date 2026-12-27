@@ -101,3 +101,9 @@ body.lendo>#abas,body.lendo>#ativa,body.lendo>canvas{display:none!important}
 @media (max-height:500px){ .lt-base{display:flex;align-items:center;gap:8px}.lt-base .lt-linha{flex:1}.lt-progresso{display:none}.lt-aviso,.lt-selecao{bottom:60px} }
 .dg-barra{width:100%;height:8px;accent-color:var(--color-primary)}
 .dg-barra[hidden]{display:none}
+/* escolher arquivo: um botão só; o campo do sistema fica escondido */
+#folha input[type=file][hidden]{display:none}
+.dg-arquivo{margin:10px 0 0;text-align:center;overflow-wrap:anywhere}
+.dg-arquivo b,.dg-arquivo span{display:block}
+.dg-arquivo span{font-size:13px;color:var(--color-text-secondary)}
+.dg-arquivo[hidden]{display:none}

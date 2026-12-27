@@ -256,8 +256,13 @@ function porLinha(palavras) {
 /* ================= PDF ================= */
 async function MotorPdf(palco, buffer, op) {
   const pdfjs = await Bibliotecas.pdf();
-  const tarefa = pdfjs.getDocument(Bibliotecas.opcoesPdf(pdfjs, buffer));
-  const doc = await tarefa.promise;
+  /* O PDF.js guarda na memória tudo o que já leu do arquivo. Em quadrinhos grandes,
+     depois de RECICLAR bytes o documento é reaberto e essa memória volta. */
+  const RECICLAR = 128 * 1048576;
+  let bytesLidos = 0;
+  const abrirDocumento = () => pdfjs.getDocument(Bibliotecas.opcoesPdf(pdfjs, buffer, n => bytesLidos += n));
+  let tarefa = abrirDocumento();
+  let doc = await tarefa.promise;
   const primeira = (await doc.getPage(1)).getViewport({ scale: 1 });
   let prefs = op.prefs, lista = op.marcas, morto = false;
   let pagina = Math.min(doc.numPages, Math.max(1, op.posInicial?.pagina || 1));
@@ -354,7 +359,9 @@ async function MotorPdf(palco, buffer, op) {
       if (f.estado === 'indo') f.estado = '';
     }
   }
-  const soltar = f => { if (!f.estado) return; if (selecao?.f === f) largarSelecao(); f.tarefa?.cancel(); f.estado = ''; f.palavras = null; f.el.innerHTML = ''; try { f.pdf?.cleanup(); } catch { /* ainda desenhando */ } };
+  const soltar = f => { if (!f.estado) return; if (selecao?.f === f) largarSelecao(); f.tarefa?.cancel(); f.estado = ''; f.palavras = null;
+    const cv = f.el.querySelector('canvas'); if (cv) cv.width = cv.height = 0; // o iPhone só devolve a memória assim
+    f.el.innerHTML = ''; try { f.pdf?.cleanup(); } catch { /* ainda desenhando */ } };
 
   /* Só as páginas perto da tela são desenhadas; as distantes são liberadas. */
   const perto = () => {
@@ -364,6 +371,21 @@ async function MotorPdf(palco, buffer, op) {
       topo + f.el.offsetHeight >= de && topo <= ate ? renderizar(f) : soltar(f);
     }
   };
+  let reciclando = false;
+  async function reciclar() {
+    if (reciclando || morto || bytesLidos < RECICLAR || !(buffer instanceof Blob)) return;
+    reciclando = true;
+    try {
+      const nova = abrirDocumento(), novoDoc = await nova.promise;
+      while (!morto && folhas.some(f => f.estado === 'indo')) await new Promise(ok => setTimeout(ok, 100));
+      if (morto) return void nova.destroy();
+      const velha = tarefa;
+      tarefa = nova; doc = novoDoc; bytesLidos = 0;
+      folhas.forEach(f => f.pdf = null); // as já desenhadas continuam na tela
+      velha.destroy();
+    } catch (e) { console.warn('Não consegui reabrir o PDF', e); }
+    finally { reciclando = false; }
+  }
   const posicao = () => ({ pagina, pct: doc.numPages > 1 ? (pagina - 1) / (doc.numPages - 1) : 1, capitulo: '' });
   let quadro = 0;
   const aoRolar = () => {
@@ -375,6 +397,7 @@ async function MotorPdf(palco, buffer, op) {
       const noFim = caixa.scrollTop + caixa.clientHeight >= caixa.scrollHeight - 4;
       const n = noFim ? doc.numPages : folhas.findLast(f => f.el.offsetTop <= meio)?.n || 1;
       perto();
+      reciclar();
       if (n !== pagina) { pagina = n; op.onPos(posicao(), n === doc.numPages); }
     }, 120);
   };
@@ -383,6 +406,7 @@ async function MotorPdf(palco, buffer, op) {
     pagina = Math.min(doc.numPages, Math.max(1, Math.round(n) || 1));
     caixa.scrollTop = folhas[pagina - 1].el.offsetTop - 8;
     perto();
+    reciclar();
     op.onPos(posicao(), pagina === doc.numPages);
   };
 
