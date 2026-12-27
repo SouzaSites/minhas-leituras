@@ -1312,8 +1312,8 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .ini-fogo{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 14px;border-radius:var(--radius-pill);background:var(--color-surface);border:1px solid var(--color-border);color:var(--color-primary-soft);font-size:13px}
 .ini-cartao{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;box-sizing:border-box;padding:18px;border-radius:var(--radius-hero);
   background:linear-gradient(160deg,#101c3ad9,#070c1ee6);border:1px solid var(--color-border);border-top-color:#7fd4ff99;box-shadow:0 -8px 30px -12px #3fb8ff66,0 14px 30px #0009}
-.ini-rotulo{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--color-primary-soft)}
-.ini-cartao h2{margin:0;font:700 21px/1.2 Fraunces,Georgia,serif;color:var(--color-text);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.ini-rotulo{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--color-primary-soft)}
+.ini-cartao h2{margin:0;font:700 21px/1.2 Fraunces,Georgia,serif;color:var(--color-text);display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:break-word;text-wrap:balance}
 .ini-autor{margin:4px 0 0;font-size:13px;color:var(--color-text-secondary)}
 .ini-pag{margin:14px 0 8px;font-size:13px;color:#d6dcf0}
 .ini-texto{min-width:0}
@@ -1387,11 +1387,30 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini{margin:0 auto}
 @media (max-width:359px){#tela .biblioteca .b-topo h1{font-size:21px}#tela .b-adicionar{padding:0 11px}}
 .ini-ola p,.ini-ola h1{text-shadow:0 1px 8px #000d}
-/* cartão do livro: manchas de cor da capa por baixo de um véu azul-escuro */
+/* cartão do livro: a capa ilumina o próprio cartão; o lado do texto fica sempre escuro */
 .ini-cartao{overflow:hidden;isolation:isolate;row-gap:12px}
-.ini-fundo{position:absolute;left:-8%;top:-8%;width:116%;height:116%;z-index:-1;pointer-events:none;opacity:0;transition:opacity .35s}
+.ini-fundo{position:absolute;left:-8%;top:-8%;width:116%;height:116%;z-index:-1;pointer-events:none;opacity:0;filter:saturate(1.7);
+  -webkit-mask-image:radial-gradient(95% 72% at 84% 30%,#000 0,#000c 32%,#0006 62%,#0003 100%);mask-image:radial-gradient(95% 72% at 84% 30%,#000 0,#000c 32%,#0006 62%,#0003 100%);transition:opacity .28s}
 .ini-fundo.pronto{opacity:1}
-.ini-cartao.comcapa::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(100deg,#070c1ee6 35%,#0a1230b3 100%)}
+/* véu azul-marinho e uma poeira de estrelas bem leve */
+.ini-cartao.comcapa::after{content:'';position:absolute;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(1px 1px at 58% 9%,#ffffffb3,transparent),radial-gradient(1px 1px at 66% 58%,#ffffff73,transparent),
+  radial-gradient(1.5px 1.5px at 95% 66%,#ffe7a199,transparent),radial-gradient(1px 1px at 7% 62%,#ffffff59,transparent),
+  linear-gradient(100deg,#070c1ee0 30%,#0a12309e 62%,#0a123059 100%)}
+/* contorno dourado, com um reflexo do lado da capa */
+#tela .ini .ini-cartao,#tela .ini-cartao[data-livro]{border-color:transparent;background:
+  linear-gradient(160deg,#101c3a,#070c1e) padding-box,
+  radial-gradient(70% 45% at 92% 0,#ffe7a1e6,transparent 70%) border-box,
+  linear-gradient(160deg,#f5cf708c,#f5cf7047 55%,#f5cf706b) border-box}
+/* a capa como um livro: lombada clara, miolo aparecendo e sombra */
+.ini-abrir{cursor:pointer}
+.ini-capa img{border-radius:3px 7px 7px 3px;outline:1px solid #ffffff26;outline-offset:-1px;
+  box-shadow:-1px 0 0 #ffffff40,2px 2px 0 -.5px #d8d2c499,0 0 28px -6px #cfe4ff40,10px 18px 28px -6px #000e;transition:transform .2s}
+@media (hover:hover){.ini-abrir:hover .ini-capa img{transform:translateY(-3px)}}
+.ini button:focus-visible{outline:2px solid var(--color-primary-soft);outline-offset:3px}
 .ini-cartao .ini-pag{margin-top:10px}
+.ini-cartao .barra i{transition:width .3s}
 .ini-texto,.ini-abrir{transition:opacity .28s}
 .ini-trilho .ini-cartao.fora :is(.ini-texto,.ini-abrir){opacity:.35}
+.ini-trilho .ini-cartao.fora .ini-fundo{opacity:.2}
+.ini .ini-passos{margin-top:0}

@@ -24,21 +24,43 @@ function topoInicio() {
 }
 
 /* ---------- o cartão principal ---------- */
-/* A atmosfera vem da própria capa: reduzida a poucos pontos e esticada, vira só manchas de cor.
-   Usa a imagem que já está na tela, sem filtro de desfoque e sem baixar nada de novo. */
+/* A atmosfera vem da própria capa: reduzida a poucos pontos e esticada, vira só manchas de cor,
+   mais fortes perto dela. Usa a imagem que já está na tela e guarda o resultado por capa. */
 const fundoCapa = l => l.capa ? '<canvas class="ini-fundo" width="7" height="9" aria-hidden="true"></canvas>' : '';
+const atmosferas = new Map(), larguras = new Map();
+
 function pintarFundos() {
   tela.querySelectorAll('.ini-fundo').forEach(fundo => {
-    const img = fundo.parentNode.querySelector('.ini-capa img');
-    if (!img) return;
+    const img = fundo.parentNode.querySelector('.ini-capa img'), tinta = fundo.getContext('2d');
+    if (!img || !tinta) return; // sem isso, fica o fundo de sempre
+    const chave = img.getAttribute('src');
     const pintar = () => {
-      const meio = document.createElement('canvas');
-      meio.width = 28; meio.height = 36;
-      meio.getContext('2d').drawImage(img, 0, 0, 28, 36);
-      fundo.getContext('2d').drawImage(meio, 0, 0, 7, 9);
+      let cores = atmosferas.get(chave);
+      if (!cores) {
+        const meio = document.createElement('canvas');
+        meio.width = 28; meio.height = 36;
+        meio.getContext('2d').drawImage(img, 0, 0, 28, 36);
+        cores = document.createElement('canvas');
+        cores.width = 7; cores.height = 9;
+        cores.getContext('2d').drawImage(meio, 0, 0, 7, 9);
+        atmosferas.set(chave, cores);
+      }
+      tinta.drawImage(cores, 0, 0);
       fundo.classList.add('pronto');
     };
-    img.complete && img.naturalWidth ? pintar() : img.addEventListener('load', pintar, { once: true });
+    atmosferas.has(chave) || (img.complete && img.naturalWidth) ? pintar() : img.addEventListener('load', pintar, { once: true });
+  });
+}
+
+/* Quando o progresso de um livro muda, a barra parte de onde estava. */
+function andarBarras() {
+  tela.querySelectorAll('.ini-cartao[data-livro] .barra i').forEach(i => {
+    const id = i.closest('[data-livro]').dataset.livro, agora = i.style.width, antes = larguras.get(id);
+    larguras.set(id, agora);
+    if (!antes || antes === agora) return;
+    i.style.width = antes;
+    i.offsetWidth; // fixa o ponto de partida antes de mudar
+    i.style.width = agora;
   });
 }
 
@@ -49,7 +71,7 @@ function cartaoAtivo(c, l) {
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || '')}</p>
       <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time></div>
     ${capaInicio(l)}
-    <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}Voltar ao cronômetro</button>
+    <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}${ativa ? 'Voltar ao cronômetro' : 'Retomar leitura'}</button>
   </article>`;
 }
 
@@ -59,7 +81,7 @@ const jaComecou = l => l.pagina > 0 || l.digital?.pos?.pct > 0 || dados.sessoes.
 function cartaoLendo(l) {
   const p = pct(l), comecou = jaComecou(l);
   // só o que foi registrado de verdade
-  const onde = !comecou ? 'Ainda não iniciado' : Digital.eEpubSo(l) ? esc(Digital.texto(l.digital))
+  const onde = !comecou ? 'Ainda não iniciado' : Digital.eEpubSo(l) ? `${Digital.porcento(l)}% concluído`
     : l.pagina > 0 ? `Página ${l.pagina}${l.paginas ? ` de ${l.paginas}` : ''}` : 'Página ainda não informada';
   const barra = comecou && p > 0;
   return `<article class="ini-cartao ${l.capa ? 'comcapa' : ''}" data-livro="${l.id}">${fundoCapa(l)}
@@ -132,6 +154,7 @@ const passoDe = t => t.children.length > 1 ? t.children[1].offsetLeft - t.childr
 
 function ligarCarrossel() {
   pintarFundos();
+  andarBarras();
   const trilho = tela.querySelector('.ini-trilho');
   if (!trilho) return;
   const pontos = () => {
