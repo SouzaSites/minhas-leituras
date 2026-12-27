@@ -166,7 +166,6 @@ function telaEstante() {
           ${l.capa ? capa(l, 'cheia') : `<div class="capa cheia semfoto">${esc(l.titulo)}</div>`}<span>${esc(l.titulo)}</span></button>`).join('')}
         <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ›</button>')}
     ${dados.livros.length ? '' : escolhasInicio}
-    <div class="ini-respiro" aria-hidden="true"></div>
     <div class="ini-baixo">
     ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
     ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('girar'))}

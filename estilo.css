@@ -1394,12 +1394,14 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini .escolha{background:linear-gradient(160deg,#101c3ab3,#070c1ecc)}
 .ini .escolha p{-webkit-line-clamp:2}
 /* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
-.ini-respiro{height:190px}
 /* com o diário na tela, a pausa vem logo depois dele, para o título não passar por cima da estrela */
-.ini-diario+.secao{margin-top:124px}
-.ini-diario~.ini-respiro{height:80px}
+.ini .ini-diario+.secao{margin-top:124px}
 .ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
-.ini-baixo{border-top:1px solid #b48cff33;padding-top:4px}
+/* sem linhas entre as seções: o céu é fixo e elas acabavam atravessando as esferas; o vão já separa */
+.ini .secao{margin-top:44px;padding-top:0;border-top:0}
+.ini .secao h2,.ini .secao .cabecalho p{text-shadow:0 1px 3px #000f,0 0 12px #050a1a,0 0 22px #050a1a}
+.ini .secao .cabecalho p{color:#cdd5ee}
+.ini .secao .setas button{background:#0b1430d9}
 .ini .popular{background:var(--color-surface)}
 .ini .popular em{top:14px;left:14px;min-width:22px;height:22px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--color-surface);border:1px solid var(--color-border-accent);color:var(--color-primary-soft);font-size:11px}
 .ini.chegando>.ini-cartao,.ini.chegando>.ini-carrossel,.ini.chegando>.ini-meta{animation:ini-entra .4s ease-out both}
