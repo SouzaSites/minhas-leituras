@@ -26,6 +26,12 @@ function topoInicio() {
 /* ---------- o cartão principal ---------- */
 /* A atmosfera vem da própria capa: reduzida a poucos pontos e esticada, vira só manchas de cor,
    mais fortes perto dela. Usa a imagem que já está na tela e guarda o resultado por capa. */
+/* O cenário: a própria capa, ampliada e enquadrada na ilustração (abaixo do título), um véu que a
+   leva até o azul do app e um fio de cor na borda direita. */
+const endereco = u => esc(String(u).replace(/["'\\\s()]/g, c => '%' + c.charCodeAt(0).toString(16).padStart(2, '0')));
+const cenaCapa = l => l.capa ? `<span class="ini-cena" aria-hidden="true"><img class="ini-arte" src="${esc(l.capa)}" alt="" onerror="this.closest('.ini-cartao').classList.remove('comcapa')"></span>
+  <span class="ini-veu" aria-hidden="true"></span><span class="ini-borda" aria-hidden="true"><span class="ini-aro" style="background-image:url('${endereco(l.capa)}')"></span></span>` : '<span class="ini-veu" aria-hidden="true"></span>';
+/* A luz atrás da capa usa as cores dela. */
 const fundoCapa = l => l.capa ? '<canvas class="ini-fundo" width="7" height="9" aria-hidden="true"></canvas>' : '';
 const atmosferas = new Map(), larguras = new Map();
 
@@ -66,11 +72,11 @@ function andarBarras() {
 
 function cartaoAtivo(c, l) {
   const ativa = Tempo.rodando(c);
-  return `<article class="ini-cartao ativo ${ativa ? '' : 'pausado'} ${l.capa ? 'comcapa' : ''}">${fundoCapa(l)}
+  return `<article class="ini-cartao livro ativo ${ativa ? '' : 'pausado'} ${l.capa ? 'comcapa' : ''}">${cenaCapa(l)}
     <div class="ini-texto"><p class="ini-rotulo"><i aria-hidden="true"></i>${ativa ? 'Leitura em andamento' : 'Leitura pausada'}</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || '')}</p>
       <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time></div>
-    ${capaInicio(l)}
+    <div class="ini-palco">${fundoCapa(l)}${capaInicio(l)}</div>
     <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}${ativa ? 'Voltar ao cronômetro' : 'Retomar leitura'}</button>
   </article>`;
 }
@@ -84,12 +90,12 @@ function cartaoLendo(l) {
   const onde = !comecou ? 'Ainda não iniciado' : Digital.eEpubSo(l) ? `${Digital.porcento(l)}% concluído`
     : l.pagina > 0 ? `Página ${l.pagina}${l.paginas ? ` de ${l.paginas}` : ''}` : 'Página ainda não informada';
   const barra = comecou && p > 0;
-  return `<article class="ini-cartao ${l.capa ? 'comcapa' : ''}" data-livro="${l.id}">${fundoCapa(l)}
+  return `<article class="ini-cartao livro ${l.capa ? 'comcapa' : ''}" data-livro="${l.id}">${cenaCapa(l)}
     <div class="ini-texto"><p class="ini-rotulo">Continue lendo</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || 'Autor não informado')}</p>
       <p class="ini-pag">${onde}</p>
       ${barra ? `<div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}</div>
-    <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${capaInicio(l)}</button>
+    <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${fundoCapa(l)}${capaInicio(l)}</button>
     <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}${comecou ? 'Continuar leitura' : 'Iniciar leitura'}</button>
   </article>`;
 }
