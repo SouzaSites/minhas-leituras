@@ -16,33 +16,36 @@ function topoInicio() {
   return `<header class="ini-topo">
     <button class="mini" data-pf="eu" aria-label="Abrir meu perfil">${avatar()}</button>
     <div class="ini-ola"><h1>${saudacao()}${nome ? `, <span>${esc(nome)}</span>` : ''}</h1>
-      ${contaNova() ? '' : `<button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
-        ${o.atual ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button>`}</div>
+      ${o.atual ? `<button class="ini-fogo" data-aba="retro" aria-label="Ofensiva de ${o.atual} ${o.atual === 1 ? 'dia' : 'dias'}. Abrir conquistas"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}</button>` : ''}</div>
   </header>`;
 }
 
-/* ---------- o cartão principal ---------- */
+/* ---------- o livro atual: capa à esquerda; título, progresso e a ação ao lado ---------- */
+const capaAbre = l => `<button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${capaInicio(l)}</button>`;
+
 function cartaoAtivo(c, l) {
   const ativa = Tempo.rodando(c);
   return `<article class="ini-cartao ativo ${ativa ? '' : 'pausado'}">
+    ${capaAbre(l)}
     <div class="ini-texto"><p class="ini-rotulo"><i aria-hidden="true"></i>${ativa ? 'Leitura em andamento' : 'Leitura pausada'}</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || '')}</p>
-      <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time></div>
-    ${capaInicio(l)}
-    <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}Voltar ao cronômetro</button>
+      <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time>
+      <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}Voltar ao cronômetro</button></div>
   </article>`;
 }
 
+/* Já começou? Vale página marcada, posição no arquivo ou alguma sessão registrada. */
+const jaComecou = l => l.pagina > 0 || l.digital?.pos?.pct > 0 || dados.sessoes.some(s => s.livro === l.id);
+
 function cartaoLendo(l) {
-  const p = pct(l);
+  const p = pct(l), comecou = jaComecou(l);
+  const onde = Digital.eEpubSo(l) ? esc(Digital.texto(l.digital)) : l.paginas ? `Página ${l.pagina || 0} de ${l.paginas}` : `Página ${l.pagina || 0}`;
   return `<article class="ini-cartao" data-livro="${l.id}">
-    <div class="ini-texto"><p class="ini-rotulo">Continue lendo</p>
+    ${capaAbre(l)}
+    <div class="ini-texto"><p class="ini-rotulo">${comecou ? 'Continue lendo' : 'Para começar'}</p>
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || 'Autor não informado')}</p>
-      ${l.paginas || Digital.eEpubSo(l) ? `<p class="ini-pag">${Digital.eEpubSo(l) ? esc(Digital.texto(l.digital)) : `Página ${l.pagina || 0} de ${l.paginas} · ${p}%`}</p>
-        <div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>`
-        : `<p class="ini-pag">Página ${l.pagina || 0}</p>`}</div>
-    <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${capaInicio(l)}</button>
-    <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}Continuar leitura</button>
+      ${comecou ? `<p class="ini-pag">${onde}</p>${l.paginas || Digital.eEpubSo(l) ? `<div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}` : ''}
+      <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}${comecou ? 'Continuar leitura' : 'Iniciar leitura'}</button></div>
   </article>`;
 }
 
@@ -79,10 +82,10 @@ function leituraInicio() {
 function metaInicio() {
   const min = Math.floor(segundosDoDia(Date.now()) / 60), p = Math.min(100, Math.floor(min / dados.meta * 100));
   const feita = min >= dados.meta;
-  return `<section class="ini-meta hoje-faixa ${feita ? 'feita' : ''}">
-    <div><span>◎ Meta de hoje</span><b>${min} de ${dados.meta} min</b></div>
+  return `<section class="ini-meta ${feita ? 'feita' : ''}">
+    <div><span>Meta de hoje</span><b>${min} / ${dados.meta} min</b></div>
     <div class="barra" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>
-    <small>${feita ? '✓ Meta de hoje concluída' : `${p}% da meta`}</small></section>`;
+    ${feita ? '<small>✓ Meta de hoje concluída</small>' : ''}</section>`;
 }
 
 function atalhosInicio() {
@@ -97,7 +100,7 @@ function atalhosInicio() {
 function diarioInicio() {
   const n = registrosTodos().length;
   return `<section class="ini-diario">
-    <button data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">›</i></button>
+    <button data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b>${n ? `<small>${plural(n, 'registro', 'registros')}</small>` : ''}</span><i aria-hidden="true">›</i></button>
     ${n ? cartaoDoDia() : ''}</section>`;
 }
 
