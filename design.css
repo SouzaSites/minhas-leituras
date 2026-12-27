@@ -79,7 +79,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--color-primary)}
 /* ---------- cartões ---------- */
 #tela :is(.cartao-ceu,.bloco,.painel,.j-colecao,.d-dia:not(.ini .d-dia)){
   background-color:var(--color-surface);background-image:none;border:1px solid var(--color-border);border-radius:var(--radius-card);box-shadow:var(--shadow-card)}
-#tela :is(.j-nivel,.ini-cartao,.retro-porta){border-radius:var(--radius-hero);border-color:var(--color-border-accent)}
+#tela :is(.j-nivel,.ini-cartao){border-radius:var(--radius-hero);border-color:var(--color-border-accent)}
 
 /* ---------- progresso ---------- */
 #tela .barra,dialog .barra{height:6px;border-radius:var(--radius-pill);background:var(--color-track);overflow:hidden}

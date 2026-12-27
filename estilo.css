@@ -61,10 +61,6 @@ header p::first-letter{text-transform:uppercase}
 .anel b{font-size:28px;line-height:1;color:var(--texto)}
 .anel small{font-size:11px;color:var(--fraco)}
 .painel{background:var(--cartao);border-radius:var(--radius-card);padding:16px;margin-top:12px;border:1px solid #ffffff10}
-.grafico{display:flex;align-items:flex-end;gap:5px;margin-top:12px;height:118px}
-.grafico div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;font-size:11px;color:var(--fraco)}
-.grafico i{width:100%;min-height:4px;border-radius:var(--radius-s);background:#4a4266}
-.grafico .hoje i{background:var(--destaque)}
 .capas{display:grid;grid-template-columns:repeat(3,1fr);gap:14px 12px}
 .capas button{min-width:0;text-align:left}
 .capas span{display:block;font-size:12px;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -466,15 +462,6 @@ dialog label.botao{display:block;text-align:center;cursor:pointer}
 .conquistas .traco{width:20px;height:20px;flex:none;fill:none;stroke:var(--color-primary-soft);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .conquistas .rotulo{margin:0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--color-primary-soft)}
 
-.retrospecto{padding:18px;margin-bottom:14px;overflow:hidden}
-.conquistas .retrospecto{border-color:color-mix(in srgb,var(--color-primary-soft) 33%,transparent);background:radial-gradient(120% 90% at 100% 0,#3a2a6b99,transparent 60%),linear-gradient(165deg,#14203af2,#090f20f5)}
-.retrospecto header b{display:block;font:700 52px/1.05 Fraunces,Georgia,serif;color:var(--color-text)}
-.indicadores{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:14px;border-radius:var(--radius-m);overflow:hidden;background:color-mix(in srgb,var(--color-primary-soft) 15%,transparent)}
-.indicadores>div{display:flex;flex-direction:column;gap:3px;min-width:0;padding:12px;background:#0b1326}
-.indicadores small{font-size:12px;color:#aeb8cc}
-.indicadores strong{font:700 17px/1.25 Fraunces,Georgia,serif;color:var(--color-text);overflow-wrap:anywhere}
-.indicadores strong i{font-style:normal;color:#5d6a86}
-.retrospecto .chamada{margin:14px 0 0;font:italic 15px/1.5 Fraunces,Georgia,serif;color:#d6dbe8}
 .dourado{width:100%;min-height:48px;margin-top:14px;border-radius:var(--radius-pill);font-weight:800;font-size:15px;color:var(--color-on-primary);background:linear-gradient(135deg,#ffe29a,var(--color-primary) 55%,#d99a0b);box-shadow:0 6px 22px color-mix(in srgb,var(--color-primary) 25%,transparent)}
 .dourado:active{transform:scale(.97)}
 
@@ -522,7 +509,7 @@ dialog label.botao{display:block;text-align:center;cursor:pointer}
 
 
 .ganha .status{color:#ffd66b}
-@media (min-width:760px){.medalhas,.metricas{grid-template-columns:repeat(4,minmax(0,1fr))}.indicadores{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:760px){.medalhas,.metricas{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* ---------- página do livro: diário de citações e meu exemplar ---------- */
 .caderno{margin-top:22px;padding:18px;border-radius:var(--radius-card);border:1px solid var(--color-border);background:linear-gradient(180deg,#111c33f7,#0a1222f7);box-shadow:0 12px 30px #0008}
@@ -823,26 +810,7 @@ body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 @media (prefers-reduced-motion:reduce){.entrando .mapa-dias .lido,.entrando .mes-dias .lido>span,.mes-dias.vai,.mes-dias.volta,.cal-detalhe{animation:none}}
 
 /* ---------- retrospectiva guardada e revelações ---------- */
-.retro-porta{margin-top:14px;padding:22px 16px;text-align:center}
-.retro-porta svg{width:34px;height:34px;fill:none;stroke:var(--color-primary);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.retro-porta h2{margin:4px 0}
-.retro-porta p{font-size:13px;color:var(--fraco)}
-.retro-porta .rotulo{color:var(--color-primary)}
-.retro-porta .dourado{margin-top:12px}
-.revela{display:flex;flex-direction:column;min-height:min(560px,70vh);text-align:center}
-.revela-passos{display:flex;gap:4px}
-.revela-passos i{flex:1;height:4px;border-radius:4px;background:#ffffff24}
-.revela-passos i.on{background:var(--color-primary)}
-.revela-meio{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;padding:18px 0;animation:revelar .5s ease-out}
-.revela-meio .rotulo{color:var(--color-primary)}
-.revela-meio b{font-size:56px;line-height:1.05;color:#ffe29a;font-family:Archivo,system-ui,sans-serif;overflow-wrap:anywhere;text-shadow:0 0 24px color-mix(in srgb,var(--color-primary) 33%,transparent)}
-.revela-meio b.longo{font-size:28px}
-.revela-meio .capa.grande{width:120px;height:178px;margin:0}
-.revela-baixo{display:flex;justify-content:space-between}
-.revela-baixo button{min-height:44px;font-size:13px;color:var(--fraco)}
-.revela-baixo button:disabled{opacity:.3}
 @keyframes revelar{from{opacity:0;transform:translateY(14px) scale(.96)}}
-@media (prefers-reduced-motion:reduce){.revela-meio{animation:none}}
 .calendario .cal-topo{justify-content:flex-start;text-align:left}
 @media (max-width:340px){.calendario .cartao-ceu{padding:14px 8px}.cal-abas button{min-width:56px}}
 
@@ -1162,7 +1130,6 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .b-chaves{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:12px;color:#c6cede}
 .b-chaves i{font-style:normal}
 .b-dica{text-align:center;font-size:12px;color:#a9b4cc}
-.revela .b-ceu{width:min(100%,260px);margin:0 auto}
 
 .b-nav{display:flex;justify-content:space-between;align-items:center}
 .b-nav .voltar{margin:0;min-height:44px}

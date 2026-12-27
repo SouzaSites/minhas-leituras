@@ -271,7 +271,6 @@ document.addEventListener('click', e => {
   if (acao === 'esquecer') { localStorage.removeItem(CHAVE_BUSCAS); desenhar(); return; }
   if (acao === 'fechar') return folha.close();
   if (acao === 'recarregar') return desenhar();
-  if (acao === 'imagem') return gerarImagem();
   if (acao === 'exportar') return enviar(new File([JSON.stringify({ ...dados, chaveGoogle: undefined })], `leituras-${dia(Date.now())}.json`, { type: 'application/json' }));
   acoes[acao](v);
   salvar(); desenhar();

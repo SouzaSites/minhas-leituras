@@ -71,7 +71,7 @@ const Jornada = (() => {
     while (liga(d)) { if (lidos.has(d)) atual++; d = ontemDe(d); }
 
     let n = 0, inicio = '', fim = '', anterior = '', melhor = { dias: 0, de: null, ate: null };
-    const anos = {};
+    const anos = {}, porAno = {}; // a sequência inteira vale para o ano em que chegou àquele tamanho
     for (const x of [...new Set([...lidos, ...guardados])].sort()) {
       if (ontemDe(x) !== anterior) { n = 0; inicio = ''; }
       anterior = x;
@@ -79,9 +79,10 @@ const Jornada = (() => {
       n++; inicio ||= x; fim = x;
       if (n > melhor.dias) melhor = { dias: n, de: inicio, ate: fim };
       anos[x.slice(0, 4)] = Math.max(anos[x.slice(0, 4)] || 0, n);
+      if (n > (porAno[x.slice(0, 4)]?.dias || 0)) porAno[x.slice(0, 4)] = { dias: n, de: inicio, ate: fim };
     }
     const estado = lidos.has(hoje) ? 'feito' : atual ? 'aberta' : lidos.size ? 'recomeco' : 'nova';
-    return { atual, recorde: melhor, anos, estado, proximo: MARCOS.find(m => m > atual) || null };
+    return { atual, recorde: melhor, anos, porAno, estado, proximo: MARCOS.find(m => m > atual) || null };
   }
 
   /* Só o dia de ontem pode ser protegido, se havia uma sequência até anteontem. */

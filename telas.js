@@ -60,37 +60,6 @@ function cartao(l, acao = 'abrir', valor = l.id) {
   </div></button>`;
 }
 
-function graficoBarras(valores, rotulos, destaque) {
-  const max = Math.max(...valores, 1);
-  return `<div class="grafico">${valores.map((v, i) => `<div class="${i === destaque ? 'hoje' : ''}">
-    <span>${v ? Math.round(v) : ''}</span><i style="height:${Math.round(v / max * 80)}px"></i><small>${rotulos[i]}</small></div>`).join('')}</div>`;
-}
-
-/* ---------- retrospectiva ---------- */
-function resumo(ano) {
-  const ss = doAno(ano);
-  const somar = chave => ss.reduce((m, s) => m.set(chave(s), (m.get(chave(s)) || 0) + s.segundos), new Map());
-  const ordenar = m => [...m].sort((a, b) => b[1] - a[1]).map(x => x[0]);
-  const comHora = ss.filter(s => !s.semHora);
-  const porHorario = chave => comHora.reduce((m, s) => m.set(chave(s), (m.get(chave(s)) || 0) + s.segundos), new Map());
-  const perfil = ordenar(porHorario(s => { const h = new Date(s.inicio).getHours(); return h < 5 || h >= 18 ? 'Leitor da noite' : h < 12 ? 'Leitor da manhã' : 'Leitor da tarde'; }))[0];
-  const a = Atividade.ano(mapaDe(''), ano);
-  const meses = a.meses.map(m => m.segundos / 3600);
-  const mes = a.melhorMes ?? 0;
-  const ranking = ordenar(somar(s => s.livro)).map(livro).filter(Boolean);
-  return {
-    segundos: a.segundos,
-    paginas: a.paginas,
-    dias: a.dias,
-    maior: Math.max(0, ...ss.map(s => s.segundos)),
-    lidos: lidosNoAno(ano),
-    ranking, top: ranking[0],
-    autor: ordenar(somar(s => livro(s.livro)?.autor || 'Não informado'))[0],
-    meses, mes: new Date(2000, mes).toLocaleDateString('pt-BR', { month: 'long' }), iMes: mes,
-    perfil: perfil || '',
-  };
-}
-
 const NIVEIS = Jornada.NIVEIS; // as regras moram em jornada.js
 
 /* Ícones de linha usados nas Conquistas. */
@@ -119,50 +88,18 @@ const tempo = seg => {
   return !h ? `${min} min` : min % 60 ? `${h} h ${min % 60} min` : `${h} h`;
 };
 
-/* A retrospectiva do ano: os mesmos quatro indicadores, com ou sem leituras. */
-function retrospectiva(r, ano) {
-  const vazio = !r.segundos;
-  const itens = [
-    ['relogio', 'Horas lidas', vazio ? '' : tempo(r.segundos)],
-    ['livro', 'Livro do ano', vazio ? '' : esc(r.top?.titulo || '—')],
-    ['calendario', 'Mês favorito', vazio ? '' : r.mes.charAt(0).toUpperCase() + r.mes.slice(1)],
-    ['lua', 'Horário de leitura', vazio ? '' : r.perfil.replace('Leitor da ', '').replace(/^./, c => c.toUpperCase()) || '—'],
-  ];
-  return `<section class="cartao-ceu retrospecto ${vazio ? 'vazia' : ''}">
-    <header><p class="rotulo">Retrospectiva</p><b>${ano}</b></header>
-    <div class="indicadores">${itens.map(([i, nome, valor]) => `<div>${icone(i)}<small>${nome}</small><strong>${valor || '<i>—</i>'}</strong></div>`).join('')}</div>
-    ${vazio ? `<p class="chamada">Sua história de ${ano} começa na primeira página. Cronometre uma leitura e veja este céu se acender.</p>
-      <button class="dourado" data-aba="${dados.livros.length ? 'minha' : 'buscar'}">Escolher primeiro livro</button>` : ''}
-  </section>`;
-}
-
 let aneisAntes = 0; // o anel parte de onde estava da última vez
 function telaRetro() {
-  const r = resumo(anoRetro), revelada = retroRevelada(anoRetro);
-  const anos = [...new Set([new Date().getFullYear(), ...dados.sessoes.map(s => new Date(s.inicio).getFullYear())])].sort((a, b) => b - a);
-  // em dezembro, a retrospectiva pronta vem primeiro; no resto do tempo ela espera lá embaixo
-  const bloco = !retroAberta(anoRetro) ? retroFechada(anoRetro) : !r.segundos ? retrospectiva(r, anoRetro) : !revelada ? retroPronta(anoRetro) : retrospectiva(r, anoRetro);
-  const noAlto = retroAberta(anoRetro) && !!r.segundos && !revelada;
   tela.innerHTML = `<div class="conquistas">
     <h1>Conquistas</h1>
     <p class="j-sub">Sua jornada de leitura</p>
-    ${noAlto ? bloco : ''}
+    ${cartaoRetro()}
     ${cartaoNivel()}
     ${cartaoOfensiva()}
     ${cartaoMetas()}
     <nav class="j-atalhos" aria-label="Mais sobre suas leituras"><button data-cal>${icone('calendario')}<span>Calendário</span></button>
       <button data-est>${iconeGrafico()}<span>Estatísticas</span></button><button data-l="historico">${icone('relogio')}<span>Histórico</span></button></nav>
     ${colecaoMedalhas()}
-    ${anos.length > 1 ? `<div class="chips">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
-    ${noAlto ? '' : bloco}
-    ${r.segundos && revelada ? `
-    <button class="botao sec" data-r="abrir">✦ Rever as revelações</button>
-    <section class="painel"><div class="linha"><b>Horas por mês</b><span class="fraco">${tempo(r.maior)} na maior sessão</span></div>
-      ${graficoBarras(r.meses, 'JFMAMJJASOND', r.iMes)}</section>
-    <h2>Seus livros do ano</h2>${r.ranking.slice(0, 3).map(l => cartao(l)).join('')}
-    <p class="centro">${r.lidos.length} ${r.lidos.length === 1 ? 'terminado' : 'terminados'} em ${anoRetro} · autor do ano: <b>${esc(r.autor)}</b></p>
-    <button class="botao" data-acao="imagem">Gerar imagem para compartilhar</button>
-    <div id="imagem"></div>` : ''}
   </div>`;
 
   const { parte } = Jornada.nivel(minutosLidos()), arco = tela.querySelector('.arco');
@@ -181,61 +118,6 @@ const carregar = src => new Promise(ok => {
   img.onerror = () => ok(null);
   img.src = src + (src.startsWith('data:') ? '' : (src.includes('?') ? '&' : '?') + 'cors=1');
 });
-
-async function gerarImagem() {
-  const r = resumo(anoRetro);
-  const capas = await Promise.all(r.ranking.slice(0, 4).map(l => carregar(l.capa)));
-  const cv = document.createElement('canvas');
-  cv.width = 900; cv.height = 1600;
-  const g = cv.getContext('2d');
-  const texto = (t, x, y, tam, cor = '#f6f0e4', larg = 820, alinhar = 'center') => {
-    g.fillStyle = cor; g.textAlign = alinhar;
-    g.font = `800 ${tam}px Fraunces, Georgia, serif`;
-    g.fillText(t, x, y, larg);
-  };
-  const caixa = (x, y, w, h, cor) => { g.fillStyle = cor; g.beginPath(); g.roundRect(x, y, w, h, 28); g.fill(); };
-  const fundo = g.createLinearGradient(0, 0, 0, 1600);
-  fundo.addColorStop(0, '#3b1d4f'); fundo.addColorStop(1, '#120f1c');
-  g.fillStyle = fundo; g.fillRect(0, 0, 900, 1600);
-  const ceuDoAno = Estante.estrelas(r.lidos.map(l => ({ ...l, status: 'lido' })));
-  ceuDoAno.forEach((p, i) => {
-    const x = 40 + p.x * 8.2, y = 20 + p.y * 3.2;
-    if (i) { const a = ceuDoAno[i - 1]; g.strokeStyle = '#e9d8a633'; g.beginPath(); g.moveTo(40 + a.x * 8.2, 20 + a.y * 3.2); g.lineTo(x, y); g.stroke(); }
-    g.fillStyle = p.cor; g.globalAlpha = .55; g.beginPath(); g.arc(x, y, 6, 0, 7); g.fill(); g.globalAlpha = 1;
-  });
-  texto('Retrospectiva', 450, 130, 64, '#ffbe0b');
-  texto(anoRetro, 450, 300, 180);
-
-  caixa(50, 360, 800, 330, '#1d1928');
-  if (capas[0]) g.drawImage(capas[0], 80, 390, 180, 270);
-  const x = capas[0] ? 290 : 90;
-  texto('Livro do ano', x, 450, 34, '#ffbe0b', 530, 'left');
-  texto(r.top?.titulo || '—', x, 520, 48, '#f6f0e4', 530, 'left');
-  texto(r.top?.autor || '', x, 575, 30, '#a9a2b8', 530, 'left');
-
-  [[r.paginas.toLocaleString('pt-BR'), 'páginas'], [r.lidos.length, 'livros lidos'],
-   [horas(r.segundos), 'horas lendo'], [r.dias, 'dias de leitura']]
-    .forEach(([n, nome], i) => {
-      const cx = 50 + (i % 2) * 410, cy = 720 + Math.floor(i / 2) * 210;
-      const amarelo = i === 0 || i === 3;
-      caixa(cx, cy, 390, 190, amarelo ? '#ffbe0b' : '#f6f0e4');
-      texto(n, cx + 195, cy + 105, 86, '#1a1420', 350);
-      texto(nome, cx + 195, cy + 155, 28, '#1a1420');
-    });
-  texto(r.perfil, 450, 1205, 56, '#ffbe0b');
-  texto(`Autor do ano: ${r.autor}`, 450, 1265, 32);
-  const restantes = capas.slice(1).filter(Boolean);
-  restantes.forEach((img, i) => g.drawImage(img, 450 - restantes.length * 95 + i * 190 + 10, 1300, 170, 250));
-  texto('Minhas Leituras', 450, 1585, 26, '#a9a2b8');
-
-  document.getElementById('imagem').replaceChildren(cv);
-  const botao = document.createElement('button');
-  botao.className = 'botao sec'; botao.textContent = 'Compartilhar ou salvar';
-  const blob = await new Promise(ok => cv.toBlob(ok));
-  botao.onclick = () => enviar(new File([blob], `retrospectiva-${anoRetro}.png`, { type: 'image/png' }));
-  document.getElementById('imagem').append(botao);
-  cv.scrollIntoView({ behavior: 'smooth' });
-}
 
 /* Baixa antes da hora o que a próxima aba vai mostrar: o fundo da Estante e as capas dos livros. */
 const imagensAdiantadas = new Map();

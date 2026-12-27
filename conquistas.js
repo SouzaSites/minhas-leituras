@@ -266,7 +266,7 @@ function conferirJornada() {
 /* Nunca interrompe: espera o cronômetro parar e as janelas fecharem. */
 function celebrar() {
   const f = dados.aCelebrar;
-  if (!f || dados.cronometro || folha.open || document.getElementById('gloria')?.open) return;
+  if (!f || dados.cronometro || folha.open || document.getElementById('gloria')?.open || document.getElementById('retro')?.open) return;
   if (!f.recuperadas && !f.ids.length && f.nivel === null && !f.recorde) return;
   const porPeso = (a, b) => Jornada.PESO[b.medalha] - Jornada.PESO[a.medalha];
   let itens = [], resumo = '';
