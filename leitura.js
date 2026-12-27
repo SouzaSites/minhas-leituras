@@ -32,7 +32,9 @@ const barraLivro = (l, pagina) => Digital.eEpubSo(l)
   ? `<div class="barra"><i style="width:${Math.min(100, pagina / l.paginas * 100)}%"></i></div><p class="fraco">Página ${pagina} de ${l.paginas} · ${Math.min(100, Math.round(pagina / l.paginas * 100))}%</p>`
   : `<p class="fraco">Página ${pagina}</p>`;
 
-function irParaCronometro(livroId) {
+let voltaDoCron = null; // 'clubes' quando o cronômetro foi aberto de dentro de um clube
+function irParaCronometro(livroId, volta = null) {
+  voltaDoCron = volta;
   if (!dados.cronometro) preparo = { livro: livroId || porPrioridade()[0]?.id || null, pagina: null };
   vista = 'leitura';
   desenhar(); scrollTo(0, 0);
@@ -289,7 +291,7 @@ function salvarSessao() {
   fecho = null;
   localStorage.removeItem(CHAVE_BATIMENTO);
   salvar(); folha.close();
-  if (!Leitor.aberto()) { vista = null; livroAberto = l.id; }
+  if (!Leitor.aberto()) { vista = voltaDoCron; if (!voltaDoCron) livroAberto = l.id; }
   desenhar(); if (!Leitor.aberto()) scrollTo(0, 0);
   avisarSalvo('✓ Sessão salva');
   if (terminou) folhaAvaliar(l.id, true);
@@ -309,7 +311,7 @@ function descartar() {
   dados.cronometro = null;
   fecho = null;
   localStorage.removeItem(CHAVE_BATIMENTO);
-  salvar(); folha.close(); vista = null; desenhar();
+  salvar(); folha.close(); vista = voltaDoCron; desenhar();
 }
 
 /* ---------- registro manual e edição ---------- */
@@ -441,7 +443,7 @@ document.addEventListener('click', e => {
   if (acao === 'iniciar') return iniciar();
   if (acao === 'preparar') return irParaCronometro(v);
   if (acao === 'abrir') return irParaCronometro();
-  if (acao === 'voltar') { vista = null; desenhar(); return scrollTo(0, 0); }
+  if (acao === 'voltar') { vista = vista === 'leitura' ? voltaDoCron : null; desenhar(); return scrollTo(0, 0); }
   if (acao === 'historico') { vista = 'historico'; livroAberto = null; filtroHistorico.livro = v || ''; desenhar(); return scrollTo(0, 0); }
   if (acao === 'registrar') return folhaRegistro(v || filtroHistorico.livro);
   if (acao === 'editar') return folhaRegistro(null, v);

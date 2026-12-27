@@ -86,3 +86,8 @@ dialog:has(.mg-folha):focus,dialog:has(.mg-folha):focus-visible{outline:none;box
 .mg-membro button{min-height:40px;padding:0 14px;border:1px solid var(--color-border);border-radius:var(--radius-pill);color:var(--color-danger);font-size:13px}
 .mg-tinta{position:absolute;inset:0;pointer-events:none;z-index:2}
 .mg-tinta i{position:absolute;border-radius:2px;opacity:.3;mix-blend-mode:multiply}
+.mg-leitura{display:flex;flex-direction:column;gap:10px;margin:0 0 18px}
+.mg-leitura h2{margin:0;overflow-wrap:anywhere}
+.mg-leitura p{margin:0}
+.mg-leitura .l-link{min-height:44px}
+#folha .mg-obra[hidden]{display:none}

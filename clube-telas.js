@@ -8,7 +8,7 @@ const Conversas = (() => {
   let painelAtual = null; // { clube, raiz, para }
 
   const ico = `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${BALAO}"/></svg>`;
-  const prefs = () => ({ modo: 'liberados', ocultar: true, revelar: true, revelados: [], vistos: {}, livros: {}, mudos: [], ...dados.margens });
+  const prefs = () => ({ modo: 'liberados', ocultar: true, revelar: true, revelados: [], vistos: {}, livros: {}, mudos: [], fisico: {}, ...dados.margens });
   const guardarPrefs = p => { dados.margens = { ...prefs(), ...p }; salvar(); };
   const uid = () => crypto.randomUUID();
   const quandoFoi = t => new Date(t).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' });
@@ -121,6 +121,40 @@ const Conversas = (() => {
     }).slice(-4);
   }
 
+  /* Obras de domínio público ou licenciadas: quando houver um catálogo autorizado, ele responde aqui
+     com { rotulo, abrir() }. Hoje não há nenhum, e o app não distribui arquivos. */
+  const acessoDoCatalogo = () => null;
+
+  /* O caminho até a leitura: o arquivo de cada pessoa é só dela; o clube guarda apenas a obra. */
+  function cartaoLeitura(k, l) {
+    const d = l?.digital, temArquivo = d && Arquivos.tem(l.id), fisico = l && !d && (prefs().fisico[k.id] || l.pagina > 0 || dados.sessoes.some(s => s.livro === l.id));
+    const botao = (classe, mg, texto) => `<button class="${classe}" data-mg="${mg}" data-c="${k.id}">${texto}</button>`;
+    const catalogo = acessoDoCatalogo(k);
+    let corpo;
+    if (temArquivo) corpo = `${d.pos ? `<p class="fraco">${esc(Digital.texto(d))}</p>` : ''}${botao('dourado', 'ler', d.pos ? 'Continuar leitura' : 'Abrir livro')}`;
+    else if (d) corpo = `<p class="fraco">O seu arquivo não está neste aparelho.</p>${botao('dourado', 'arquivo', 'Adicionar PDF ou EPUB')}`;
+    else if (fisico) corpo = `${botao('dourado', 'cronometro', 'Abrir cronômetro')}
+      <button class="botao sec" data-l="registrar" data-v="${l.id}">Registrar progresso</button>
+      ${botao('l-link', 'arquivo', 'Associar meu PDF ou EPUB')}`;
+    else corpo = `<p class="fraco">Ainda não associou um arquivo?</p>${botao('dourado', 'arquivo', 'Adicionar PDF ou EPUB')}${botao('botao sec', 'fisico', 'Estou lendo o livro físico')}`;
+    return `<section class="mg-leitura" aria-label="Sua leitura">
+      ${l && l.titulo !== k.livro_titulo ? `<p class="fraco">Seu exemplar: ${esc(l.titulo)}</p>` : ''}${corpo}
+      ${catalogo ? botao('botao sec', 'catalogo', esc(catalogo.rotulo)) : ''}
+      ${l ? `<div class="mg-ponto"><label>Estou no capítulo<input type="number" min="0" max="999" inputmode="numeric" data-mg-muda="capitulo" data-v="${l.id}" value="${l.capituloAtual || ''}"></label></div>`
+      : dados.livros.length ? `<div class="mg-ponto"><label>Ou use um livro da sua estante<select data-mg-muda="exemplar" data-v="${k.id}"><option value="">Escolher…</option>${dados.livros.map(x => `<option value="${x.id}">${esc(x.titulo)}</option>`).join('')}</select></label></div>` : ''}
+    </section>`;
+  }
+
+  /* Cria na estante da pessoa a obra do clube, sem arquivo, para quem lê no papel. */
+  function guardarObra(k) {
+    const novo = { id: id(), titulo: k.livro_titulo, autor: k.livro_autor || '', isbn: k.livro_isbn || '', descricao: '', capa: '', paginas: 0,
+      pagina: 0, nota: 0, anotacoes: '', status: 'lendo', adicionado: Date.now() };
+    dados.livros.unshift(novo);
+    return novo;
+  }
+
+  const usarExemplar = (cid, livroId) => guardarPrefs({ livros: { ...prefs().livros, [cid]: livroId } });
+
   function telaUm(k) {
     const l = meuLivro(k), p = prefs(), dono = k.dono === Clubes.eu();
     let conversas = raizes(k).sort(Margens.porPosicao);
@@ -130,19 +164,14 @@ const Conversas = (() => {
     const revisar = dono ? k.comentarios.filter(c => c.sinalizado) : [];
     tela.innerHTML = `<div class="leitura mg">${topo(k.nome, `${k.livro_titulo}${k.livro_autor ? ' · ' + k.livro_autor : ''}`, 'lista')}
       ${falha ? `<p class="erro" role="alert">${explicar(falha)}</p>` : ''}
+      ${cartaoLeitura(k, l)}
       <div class="mg-gente">${k.membros.map(m => `<span>${avatarDe(k, { autor: m.usuario, autor_nome: m.nome })}${esc(m.nome)}</span>`).join('')}</div>
       <p class="mg-convite">Convite: <b>${esc(k.codigo)}</b> <button data-mg="copiar" data-v="${esc(k.codigo)}">Copiar</button></p>
       ${novidades(k).map(n => `<button class="mg-aviso" data-mg="conversa" data-c="${k.id}" data-v="${n.raiz}">${esc(n.texto)}</button>`).join('')}
       ${revisar.length ? `<p class="mg-aviso">${plural1(revisar.length, 'aviso de spoiler', 'avisos de spoiler')} para você revisar.</p>
         ${revisar.map(c => `<button class="mg-cartao mg-oculto" data-mg="conversa" data-c="${k.id}" data-v="${c.pai || c.id}"><small>${esc(Margens.onde(c, true))}</small><p>Abrir para revisar</p></button>`).join('')}` : ''}
 
-      <div class="mg-ponto">
-        ${l ? `<p class="fraco">Seu ponto em “${esc(l.titulo)}” decide o que aparece.</p>
-          <label>Estou no capítulo<input type="number" min="0" max="999" inputmode="numeric" data-mg-muda="capitulo" data-v="${l.id}" value="${l.capituloAtual || ''}"></label>`
-        : `<p class="fraco">Este livro não está na sua estante. Escolha o seu exemplar para o app saber até onde você chegou.</p>
-          <label>Meu exemplar<select data-mg-muda="exemplar" data-v="${k.id}"><option value="">Escolher…</option>${dados.livros.map(x => `<option value="${x.id}">${esc(x.titulo)}</option>`).join('')}</select></label>`}
-      </div>
-      <button class="dourado" data-mg="escrever" data-c="${k.id}">Adicionar comentário</button>
+      <button class="botao sec" data-mg="escrever" data-c="${k.id}">Adicionar comentário</button>
       ${Clubes.rascunhos().filter(r => r.clube_id === k.id).map(cartaoRascunho).join('')}
 
       <h2>Comentários da leitura</h2>
@@ -168,10 +197,11 @@ const Conversas = (() => {
   /* ---------- criar e entrar ---------- */
   function folhaClube(novo) {
     const livros = dados.livros;
-    if (novo && !livros.length) return abrirFolha('<div class="d-form"><p>Adicione um livro à estante antes de criar um clube.</p><button class="botao sec" data-acao="fechar">Fechar</button></div>');
     abrirFolha(`<form class="d-form mg-folha" data-mg-form="${novo ? 'criar' : 'entrar'}" novalidate><h2>${novo ? 'Criar clube' : 'Entrar com um convite'}</h2>
       ${novo ? `<label>Nome do clube<input name="nome" maxlength="60" required></label>
-        <label>Livro<select name="livro">${livros.map(l => `<option value="${l.id}">${esc(l.titulo)}</option>`).join('')}</select></label>`
+        ${livros.length ? `<label>Livro<select name="livro" data-mg-muda="obra">${livros.map(l => `<option value="${l.id}">${esc(l.titulo)}</option>`).join('')}<option value="">Outro livro (digitar os dados)</option></select></label>` : ''}
+        <div class="mg-obra" ${livros.length ? 'hidden' : ''}><label>Título do livro<input name="titulo" maxlength="200"></label>
+          <label>Autor<input name="autor" maxlength="200"></label><label>ISBN (opcional)<input name="isbn" maxlength="20" inputmode="numeric"></label></div>`
       : '<label>Código do convite<input name="codigo" maxlength="12" autocapitalize="characters" autocomplete="off" required></label>'}
       <p class="fraco">Os participantes veem seu nome (“${esc(dados.perfil?.nome || 'Leitor')}”), sua foto e o que você publicar. Estante, tempos, notas e arquivos continuam só seus.</p>
       <p class="erro" role="alert" hidden></p><button class="dourado">${novo ? 'Criar' : 'Entrar'}</button>
@@ -385,6 +415,21 @@ const Conversas = (() => {
       if (acao === 'clube') return abrirClube(v);
       if (acao === 'novo-clube') return folhaClube(true);
       if (acao === 'convite') return folhaClube(false);
+      if (acao === 'ler') return Leitor.abrir(meuLivro(Clubes.clube(cid)).id); // ao fechar, a pessoa volta para o clube
+      if (acao === 'arquivo') {
+        const k = Clubes.clube(cid);
+        return Arquivos.escolherPara(meuLivro(k)?.id || '', { titulo: k.livro_titulo, autor: k.livro_autor, isbn: k.livro_isbn },
+          livroId => { usarExemplar(cid, livroId); desenhar(); });
+      }
+      if (acao === 'fisico' || acao === 'cronometro') {
+        const k = Clubes.clube(cid), l = meuLivro(k) || guardarObra(k);
+        guardarPrefs({ livros: { ...prefs().livros, [cid]: l.id }, fisico: { ...prefs().fisico, [cid]: true } });
+        if (l.status === 'quero') { mudarStatus(l, 'lendo'); salvar(); }
+        irParaCronometro(l.id, 'clubes');
+        if (dados.cronometro && dados.cronometro.livro !== l.id) avisarSalvo('Você já tem outra leitura em andamento.');
+        return;
+      }
+      if (acao === 'catalogo') return acessoDoCatalogo(Clubes.clube(cid))?.abrir();
       if (acao === 'ordem') { ordem = v; return desenhar(); }
       if (acao === 'copiar') return void navigator.clipboard?.writeText(v).then(() => avisarSalvo('Convite copiado'), () => avisarSalvo('Não consegui copiar'));
       if (acao === 'escrever') return folhaEscrever(cid, { livroId: meuLivro(Clubes.clube(cid))?.id });
@@ -444,6 +489,7 @@ const Conversas = (() => {
   document.addEventListener('change', e => {
     const campo = e.target.dataset.mgMuda;
     if (!campo) return;
+    if (campo === 'obra') return void (e.target.closest('form').querySelector('.mg-obra').hidden = !!e.target.value);
     const { value: v, checked } = e.target, alvo = e.target.dataset.v;
     if (campo === 'capitulo') { const l = livro(alvo); l.capituloAtual = numero(v) || 0; salvar(); }
     else if (campo === 'exemplar') guardarPrefs({ livros: { ...prefs().livros, [alvo]: v } });
@@ -477,15 +523,17 @@ const Conversas = (() => {
       const antigo = Clubes.rascunhos().find(r => r.pai === raiz.id);
       c = { id: antigo?.id || uid(), clube_id: k.id, pai: raiz.id, para: para?.autor_nome || '', texto, ...lerSpoiler(f, raiz.pos) };
     } else if (tipo === 'criar' && !String(d.get('nome')).trim()) return mostrarFalha(f, 'Dê um nome ao clube.');
+    else if (tipo === 'criar' && !livro(d.get('livro')) && !String(d.get('titulo')).trim()) return mostrarFalha(f, 'Escreva o título do livro.');
     else if (tipo === 'entrar' && !String(d.get('codigo')).trim()) return mostrarFalha(f, 'Escreva o código.');
     botao.disabled = true;
     try {
       if (tipo === 'criar' || tipo === 'entrar') {
         const eu = await meuCartao();
         if (tipo === 'criar') {
-          const l = livro(d.get('livro'));
+          const escolhido = livro(d.get('livro'));
+          const l = escolhido || { titulo: String(d.get('titulo')).trim(), autor: String(d.get('autor')).trim(), isbn: String(d.get('isbn')).trim() };
           const k = await Clubes.criar({ p_nome: String(d.get('nome')).trim(), p_titulo: l.titulo.slice(0, 200), p_autor: (l.autor || '').slice(0, 200), p_isbn: (l.isbn || '').slice(0, 20), p_meu_nome: eu.nome, p_avatar: eu.foto });
-          guardarPrefs({ livros: { ...prefs().livros, [k.id]: l.id } });
+          if (escolhido) usarExemplar(k.id, escolhido.id);
           return abrirClube(k.id);
         }
         const k = await Clubes.entrar({ p_codigo: String(d.get('codigo')).trim(), p_nome: eu.nome, p_avatar: eu.foto });

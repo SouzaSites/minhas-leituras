@@ -66,6 +66,7 @@ const Arquivos = (() => {
   const locais = new Set();   // ids de livros com arquivo neste aparelho
   let pendente = null;        // arquivo examinado, esperando a confirmação
   let destino = '';           // id do livro, quando é para associar
+  let ligacao = null;         // { padrao, pronto } quando quem pediu o arquivo foi um clube
 
   const tem = id => locais.has(id);
   Cofre.chaves('arquivos').then(ks => { ks.forEach(k => locais.add(k)); if (ks.length && typeof desenhar === 'function') desenhar(); }).catch(() => {});
@@ -205,14 +206,15 @@ const Arquivos = (() => {
 
   function folhaConfirmar() {
     const { meta, formato, tamanho, nome } = pendente;
-    const titulo = meta.titulo || nome.replace(/\.(pdf|epub)$/i, '');
+    const padrao = ligacao?.padrao || {};
+    const titulo = meta.titulo || padrao.titulo || nome.replace(/\.(pdf|epub)$/i, '');
     const campo = (n, rotulo, v, extra = '') => `<label>${rotulo}<input name="${n}" value="${esc(v)}" ${extra}></label>`;
     abrirFolha(`<form id="dg-form" class="d-form" novalidate><h2>Conferir o livro</h2>
       ${meta.capa ? `<img class="dg-capa" src="${esc(meta.capa)}" alt="Prévia da capa">` : '<p class="fraco">O arquivo não traz capa.</p>'}
       <p class="fraco">${Digital.FORMATOS[formato]} · ${Digital.tamanho(tamanho)}${meta.paginas ? ' · ' + meta.paginas + ' páginas' : ''}</p>
-      ${campo('titulo', 'Título', titulo)}${campo('autor', 'Autor', meta.autor)}
+      ${campo('titulo', 'Título', titulo)}${campo('autor', 'Autor', meta.autor || padrao.autor || '')}
       ${campo('editora', 'Editora (opcional)', meta.editora || '')}
-      <div class="l-dupla">${campo('idioma', 'Idioma', meta.idioma || '')}${campo('isbn', 'ISBN (opcional)', meta.isbn || '', 'inputmode="numeric" maxlength="20"')}</div>
+      <div class="l-dupla">${campo('idioma', 'Idioma', meta.idioma || '')}${campo('isbn', 'ISBN (opcional)', meta.isbn || padrao.isbn || '', 'inputmode="numeric" maxlength="20"')}</div>
       <p class="erro" id="dg-erro" role="alert" hidden></p><p class="fraco" id="dg-andamento" role="status"></p><progress class="dg-barra" id="dg-barra" max="1" aria-label="Guardando o arquivo" hidden></progress>
       <div class="d-salvar"><button class="dourado">Adicionar à estante</button><button type="button" class="cancelar" data-acao="fechar">Cancelar</button></div></form>`);
   }
@@ -262,8 +264,15 @@ const Arquivos = (() => {
       pagina: 0, nota: 0, anotacoes: '', status: 'quero', adicionado: Date.now(), digital: exemplarDigital(p, true) });
     pendente = null;
     salvar(); folha.close();
-    vista = null; livroAberto = novo; desenhar(); scrollTo(0, 0);
+    if (ligacao) ligar(novo);
+    else { vista = null; livroAberto = novo; desenhar(); scrollTo(0, 0); }
     avisarSalvo('✓ Na sua estante');
+  }
+
+  function ligar(livroId) {
+    const { pronto } = ligacao;
+    ligacao = null;
+    pronto(livroId);
   }
 
   /* Liga o arquivo a um exemplar que já existe, sem mexer no histórico dele. */
@@ -279,7 +288,9 @@ const Arquivos = (() => {
     if (so && (outro || !antes)) { l.paginas = p.meta.paginas || 0; l.pagina = 0; }
     l.capa ||= p.meta.capa || '';
     pendente = null; destino = '';
-    salvar(); folha.close(); desenhar();
+    salvar(); folha.close();
+    if (ligacao) ligar(livroId);
+    desenhar();
     avisarSalvo('✓ Arquivo neste aparelho');
   }
 
@@ -304,8 +315,7 @@ const Arquivos = (() => {
     const b = e.target.closest('[data-dig]');
     if (!b) return;
     const { dig: acao, v } = b.dataset;
-    if (acao === 'importar') return folhaEscolher();
-    if (acao === 'associar') return folhaEscolher(v);
+    if (acao === 'importar' || acao === 'associar') { ligacao = null; return folhaEscolher(acao === 'associar' ? v : ''); }
     if (acao === 'gerenciar') return folhaGerenciar(v);
     if (acao === 'vincular') return associar(v);
     if (acao === 'outra' && pendente) return criar(pendente.campos);
@@ -323,8 +333,12 @@ const Arquivos = (() => {
   document.addEventListener('drop', e => {
     const arquivo = e.dataTransfer?.files[0];
     if (!arquivo || e.target.matches('input[type=file]') || !/\.(pdf|epub)$/i.test(arquivo.name)) return;
-    e.preventDefault(); destino = ''; receber(arquivo);
+    e.preventDefault(); destino = ''; ligacao = null; receber(arquivo);
   });
 
-  return { tem, receber, escolher: folhaEscolher, esquecer, examinar, erroDe };
+  /* Pedido de um clube: `pronto` recebe o livro que ficou com o arquivo. */
+  const escolher = livroId => { ligacao = null; folhaEscolher(livroId); };
+  const escolherPara = (livroId, padrao, pronto) => { folhaEscolher(livroId); ligacao = { padrao, pronto }; };
+
+  return { tem, receber, escolher, escolherPara, esquecer, examinar, erroDe };
 })();
