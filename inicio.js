@@ -63,8 +63,7 @@ function leituraInicio() {
       <button data-ini="passo" data-v="1" aria-label="Próximo livro">›</button></div></section>`;
 
   if (!dados.livros.length) return `<article class="ini-cartao aviso primeiro">
-    ${traco24('M4 6c2.500-1 5-1 7 1v12c-2-1.500-4.500-1.500-7-.5zM11 7c1.200-1.200 2.700-1.700 4-1.800M11 19c2-1.500 4.500-1.500 7-.5v-7M18 3l.9 2.600 2.600.9-2.600.9L18 10l-.9-2.600-2.600-.9 2.600-.9z')}
-    <h2>Comece sua primeira leitura</h2><p>Adicione um livro à estante e acompanhe suas leituras.</p>
+    <h2>Comece sua primeira leitura</h2><p>Adicione um livro à sua estante para registrar suas leituras.</p>
     <button class="ini-play" data-b="adicionar" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Adicionar livro</button></article>`;
   const naFila = dados.livros.some(l => l.status === 'quero');
   const botao = naFila ? '<button class="ini-play" data-ini="fila">Escolher próxima leitura</button>'
