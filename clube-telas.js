@@ -307,6 +307,7 @@ const Conversas = (() => {
     const todas = ligado ? doLivro(l) : [];
     c.motor.conversas(todas.filter(({ r }) => Margens.mesmoArquivo(r, c.hash)).map(({ k, r }) => ({
       id: r.id, pos: r.pos, n: 1 + respostas(k, r).length, nova: prefs().modo === 'novas' && !prefs().mudos.includes(k.id) && novas(k, r) > 0, onde: Margens.onde(r),
+      cor: r.cor && !r.apagado && r.autor !== Clubes.eu() ? r.cor : '', // o meu destaque o leitor já pinta
     })));
     // no PDF, o que tem página já ganhou balão na margem: o botão flutuante fica para o resto
     const aqui = ligado ? aquiNaTela(c).filter(({ r }) => !(c.formato === 'pdf' && Margens.mesmoArquivo(r, c.hash))) : [];

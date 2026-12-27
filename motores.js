@@ -59,7 +59,7 @@ async function MotorEpub(palco, buffer, op) {
   palco.innerHTML = '<div class="lt-epub"></div>';
   const caixa = palco.firstChild;
   let prefs = op.prefs, atual = op.posInicial || null, desenhadas = [], morto = false, mapaPronto = false;
-  let trecho = null, conversas = [], sublinhadas = []; // o pedaço na tela e as conversas do clube
+  let trecho = null, conversas = [], sublinhadas = [], tingidas = []; // o pedaço na tela e as conversas do clube
 
   // allowScriptedContent: sem isso o iPhone não avisa toques nem seleções; o que executaria já foi removido acima
   const tela_ = livroEp.renderTo(caixa, { width: '100%', height: '100%', flow: 'paginated', spread: 'none', allowScriptedContent: true });
@@ -142,6 +142,7 @@ async function MotorEpub(palco, buffer, op) {
     desenhadas.forEach(cfi => tela_.annotations.remove(cfi, 'highlight'));
     desenhadas = [];
     for (const m of lista.filter(x => x.tipo === 'destaque' && x.pos.cfi)) {
+      if (tingidas.includes(m.pos.cfi)) { tela_.annotations.remove(m.pos.cfi, 'highlight'); tingidas = tingidas.filter(x => x !== m.pos.cfi); }
       tela_.annotations.highlight(m.pos.cfi, {}, () => op.onAbrirMarca(m.id), 'lt-hl', { fill: CORES_DESTAQUE[m.cor], 'fill-opacity': '0.38', 'mix-blend-mode': 'normal' });
       desenhadas.push(m.pos.cfi);
     }
@@ -149,13 +150,25 @@ async function MotorEpub(palco, buffer, op) {
 
   /* Sublinhado pontilhado nas passagens com conversa: não muda o texto de lugar. */
   function sublinhar(lista) {
-    const assinatura = JSON.stringify(lista.map(c => [c.pos.cfi, c.nova]));
-    if (assinatura === JSON.stringify(conversas.map(c => [c.pos.cfi, c.nova]))) return;
+    const assinatura = JSON.stringify(lista.map(c => [c.pos.cfi, c.nova, c.cor]));
+    if (assinatura === JSON.stringify(conversas.map(c => [c.pos.cfi, c.nova, c.cor]))) return;
     sublinhadas.forEach(cfi => { try { tela_.annotations.remove(cfi, 'underline'); } catch { /* já saiu */ } });
     sublinhadas = [];
+    tingidas.forEach(cfi => { try { tela_.annotations.remove(cfi, 'highlight'); } catch { /* já saiu */ } });
+    tingidas = [];
     conversas = lista;
+    const trechos = new Map();
     for (const c of lista.filter(x => x.pos.cfi)) {
+      const g = trechos.get(c.pos.cfi);
+      if (!g) trechos.set(c.pos.cfi, { ...c });
+      else { g.id = ''; g.nova ||= c.nova; g.cor ||= c.cor; } // várias no mesmo trecho: o toque abre a lista
+    }
+    for (const c of trechos.values()) {
       try {
+        if (CORES_DESTAQUE[c.cor] && !desenhadas.includes(c.pos.cfi) && !tingidas.includes(c.pos.cfi)) {
+          tela_.annotations.highlight(c.pos.cfi, {}, () => {}, 'mg-hl', { fill: CORES_DESTAQUE[c.cor], 'fill-opacity': '0.3', 'mix-blend-mode': 'normal' });
+          tingidas.push(c.pos.cfi);
+        }
         tela_.annotations.underline(c.pos.cfi, {}, () => op.onConversa(c.id), 'mg-sub', { stroke: c.nova ? '#f5bd32' : '#7aa8ff', 'stroke-opacity': '.95', 'stroke-width': '2', 'stroke-dasharray': '2 3' });
         sublinhadas.push(c.pos.cfi);
       } catch { /* posição que este arquivo não tem */ }
@@ -282,6 +295,16 @@ async function MotorPdf(palco, buffer, op) {
   let conversas = [];
   const balonar = f => {
     f.el.querySelector('.mg-margem')?.remove();
+    f.el.querySelector('.mg-tinta')?.remove();
+    const tintas = conversas.filter(x => x.pos.pagina === f.n && CORES_DESTAQUE[x.cor] && x.pos.rects?.length);
+    if (tintas.length) {
+      const tinta = document.createElement('div');
+      tinta.className = 'mg-tinta';
+      tinta.setAttribute('aria-hidden', 'true');
+      tinta.innerHTML = tintas.map(c => c.pos.rects.map(([x, y, w, h]) =>
+        `<i style="left:${x * 100}%;top:${y * 100}%;width:${w * 100}%;height:${h * 100}%;background:${CORES_DESTAQUE[c.cor]}"></i>`).join('')).join('');
+      f.el.append(tinta);
+    }
     const grupos = [];
     for (const c of conversas.filter(x => x.pos.pagina === f.n).sort((a, b) => (a.pos.rects?.[0]?.[1] || 0) - (b.pos.rects?.[0]?.[1] || 0))) {
       const y = c.pos.rects?.[0]?.[1] ?? 0, g = grupos[grupos.length - 1];
