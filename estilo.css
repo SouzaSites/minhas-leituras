@@ -1393,21 +1393,13 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini .ini-diario .d-dia .ini-outra{min-height:44px;flex:none;background:none;border:0;font-size:12px;font-weight:700;color:var(--color-primary)}
 .ini .escolha{background:linear-gradient(160deg,#101c3ab3,#070c1ecc)}
 .ini .escolha p{-webkit-line-clamp:2}
-/* ritmo das seções: o mesmo vão e uma linha só entre elas */
-.ini .secao{margin-top:28px;padding-top:22px}
 /* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
-.ini-diario+.secao{margin-top:116px}
+.ini-respiro{height:190px}
+/* com o diário na tela, a pausa vem logo depois dele, para o título não passar por cima da estrela */
+.ini-diario+.secao{margin-top:124px}
+.ini-diario~.ini-respiro{height:80px}
 .ini-baixo .escolha,.ini-baixo .popular{border-color:#b48cff3d}
-/* as setas passam por cima da esfera azul durante a rolagem: um fundo próprio as mantém visíveis */
-.ini .secao .setas button{background:#0b1430d9}
-.ini .secao h2,.ini .secao .cabecalho p{text-shadow:0 1px 3px #000e,0 0 14px #050a1a}
-/* minha estante: uma fileira só, que desliza */
-.ini .capas.previa{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 30px) / 3.5);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:2px}
-.ini .capas.previa::-webkit-scrollbar{display:none}
-.ini .capas.previa button{scroll-snap-align:start;align-self:start}
-@media (min-width:700px){.ini .capas.previa{grid-auto-columns:calc((100% - 50px) / 5.5)}}
-.ini .categorias.curtas button:nth-child(n+5){display:none}
-.ini-mais{display:block;width:100%;min-height:46px;margin-top:12px;background:#0b1430cc;border:1px solid var(--color-border-accent);border-radius:var(--radius-pill);color:var(--color-primary-soft);font-weight:700}
+.ini-baixo{border-top:1px solid #b48cff33;padding-top:4px}
 .ini .popular{background:var(--color-surface)}
 .ini .popular em{top:14px;left:14px;min-width:22px;height:22px;padding:0;border-radius:50%;display:grid;place-items:center;background:var(--color-surface);border:1px solid var(--color-border-accent);color:var(--color-primary-soft);font-size:11px}
 .ini.chegando>.ini-cartao,.ini.chegando>.ini-carrossel,.ini.chegando>.ini-meta{animation:ini-entra .4s ease-out both}

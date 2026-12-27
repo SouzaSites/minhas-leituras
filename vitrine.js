@@ -150,19 +150,6 @@ const secao = (titulo, sub, corpo, extra = '') => `<section class="secao">
   <div class="cabecalho"><div><h2>${titulo}</h2>${sub ? `<p class="fraco">${sub}</p>` : ''}</div>${extra}</div>${corpo}</section>`;
 const setas = (acao, alvo = '') => `<div class="setas"><button data-acao="${acao}" data-v="-1" data-alvo="${alvo}" aria-label="Anterior">‹</button><button data-acao="${acao}" data-v="1" data-alvo="${alvo}" aria-label="Próximo">›</button></div>`;
 
-/* Na tela inicial as categorias começam em quatro; a escolha vale enquanto o app estiver aberto. */
-let todasCategorias = false;
-const rotuloCategorias = () => todasCategorias ? 'Mostrar menos' : 'Ver todas as categorias';
-document.addEventListener('click', e => {
-  const b = e.target.closest('[data-ini-cat]');
-  if (!b) return;
-  todasCategorias = !todasCategorias;
-  document.getElementById('mundos').classList.toggle('curtas', !todasCategorias);
-  b.textContent = rotuloCategorias();
-  b.setAttribute('aria-expanded', todasCategorias);
-  if (!todasCategorias) b.closest('.secao').scrollIntoView({ block: 'start' });
-});
-
 function telaEstante() {
   const lista = dados.livros.filter(l => l.status === filtro);
   const generos = dados.perfil.generos?.length;
@@ -174,15 +161,15 @@ function telaEstante() {
     ${contaNova() ? '' : metaInicio() + atalhosInicio() + diarioInicio()}
 
     ${secao('Escolhas para você', generos ? 'Com base nos seus gêneros favoritos' : 'Explore livros', `<div class="fila ${dados.livros.length ? 'destaques' : ''}" id="escolhas"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>`, setas('rolar', 'escolhas'))}
-    ${!dados.livros.length ? '' : secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
-      <div class="capas previa">${lista.map(l => `<button data-acao="abrir" data-v="${l.id}">
-          ${l.capa ? capa(l, 'cheia') : `<div class="capa cheia semfoto">${esc(l.titulo)}</div>`}<span>${esc(l.titulo)}</span></button>`).join('')}
-        <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ›</button>')}
+    <div class="ini-respiro" aria-hidden="true"></div>
     <div class="ini-baixo">
     ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
     ${secao('Clássicos para ler', 'Histórias que atravessam o tempo', '<div class="carrossel" id="classicos"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('girar'))}
-    ${secao('Explore novos mundos', 'Escolha um assunto', `<div class="categorias ${todasCategorias ? '' : 'curtas'}" id="mundos">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>
-      <button class="ini-mais" data-ini-cat aria-controls="mundos" aria-expanded="${todasCategorias}">${rotuloCategorias()}</button>`)}
+    ${secao('Explore novos mundos', 'Escolha um assunto', `<div class="categorias">${CATEGORIAS.map(([g, n, cor]) => `<button data-acao="genero" data-v="${g}" style="--cor:${cor}"><span>${n}</span><div class="leque" id="g${g}"></div></button>`).join('')}</div>`)}
+    ${!dados.livros.length ? '' : secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
+      <div class="capas">${lista.map(l => `<button data-acao="abrir" data-v="${l.id}">
+          ${l.capa ? capa(l, 'cheia') : `<div class="capa cheia semfoto">${esc(l.titulo)}</div>`}<span>${esc(l.titulo)}</span></button>`).join('')}
+        <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ›</button>')}
     </div></div>`;
 
   ligarCarrossel();
