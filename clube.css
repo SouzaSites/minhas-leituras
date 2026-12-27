@@ -80,3 +80,7 @@ dialog:has(.mg-folha):focus,dialog:has(.mg-folha):focus-visible{outline:none;box
 #folha .mg-folha h2{margin-top:0}
 /* publicar e enviar ficam à vista mesmo com o teclado aberto */
 #folha form.mg-folha .dourado{position:sticky;bottom:0;z-index:2}
+.mg-ajustes h3{margin:16px 0 4px;font-size:14px}
+.mg-membro{display:flex;align-items:center;gap:10px;min-height:48px;font-size:14px}
+.mg-membro span:not(.mg-avatar){flex:1;min-width:0;overflow-wrap:anywhere}
+.mg-membro button{min-height:40px;padding:0 14px;border:1px solid var(--color-border);border-radius:var(--radius-pill);color:var(--color-danger);font-size:13px}
