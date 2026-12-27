@@ -39,8 +39,11 @@ const CITACOES = (() => {
     // redação citada na imprensa; falta conferir no exemplar (edição e tradução)
     { id: 'herbert-medo', autor: 'Frank Herbert', obra: 'Duna', texto: 'O medo é o assassino da mente.', arte: 'deserto', categoria: 'Coragem', idioma: 'pt',
       fonte: 'https://www.em.com.br/emfoco/?p=279734', edicao: 'Redação citada na imprensa, ainda não conferida no livro', direitos: 'Trecho curto com crédito', protegida: true },
+    // redação como o dono do app lembra; falta conferir no livro
+    { id: 'king-multidoes', autor: 'Stephen King', obra: 'A Vida de Chuck', texto: 'Você é vasto, você contém multidões.', arte: 'noite', categoria: 'Inspiração', idioma: 'pt',
+      fonte: '', edicao: 'Como lembrada por quem leu, ainda não conferida no livro. A imagem das multidões vem de Walt Whitman', direitos: 'Trecho curto com crédito', protegida: true },
   ];
 })();
 
 /* Escolha manual do responsável: data local → id. Ex.: { '2027-01-01': 'pessoa-mar' }. Vale depois de publicar. */
-const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo' };
+const AGENDA_CITACOES = { '2026-12-28': 'herbert-medo', '2026-12-29': 'king-multidoes' };
