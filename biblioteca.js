@@ -5,6 +5,7 @@ const POR_PAGINA = 40;
 const SITUACOES = [['todos', 'Todos'], ['lendo', 'Lendo'], ['quero', 'Quero ler'], ['lido', 'Concluídos'], ['abandonado', 'Abandonados']];
 const ORDENS = [['recentes', 'Adicionados recentemente'], ['titulo', 'Título de A a Z'], ['autor', 'Autor de A a Z'], ['leitura', 'Última leitura'], ['progresso', 'Maior progresso'], ['nota', 'Melhor avaliação'], ['conclusao', 'Data de conclusão']];
 const VISOES = [['grade', 'Grade', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'], ['lista', 'Lista', 'M4 6h16M4 12h16M4 18h16'],
+  ['cosmica', 'Estante Cósmica', 'M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6zM3 20h18'],
   ['prateleira', 'Prateleira', 'M3 20h18M6 20V6h3v14M11 20V4h3v16M16 20l2-13 3 .5-2 12.500'], ['ceu', 'Constelação', 'M5 17l5-7 5 4 4-9M5 17h.01M10 10h.01M15 14h.01M19 5h.01']];
 const LUPA = 'M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14M20 20l-4-4';
 const CORES_COLECAO = ['#e9c873', '#7fb2ff', '#b48cff', '#4fd1a5', '#ff94bd', '#cfd8e6'];
@@ -23,7 +24,8 @@ function situacaoLivro(l) {
   const p = Estante.progresso(l);
   const barra = l.status === 'lendo' && p !== null ? `<span class="b-barra" aria-hidden="true"><i style="width:${p}%"></i></span>` : '';
   const texto = l.status === 'lendo' && Digital.eEpubSo(l) ? esc(Digital.texto(l.digital))
-    : l.status === 'lendo' ? (l.paginas ? `Página ${l.pagina || 0} de ${l.paginas} · ${p}%` : `Página ${l.pagina || 0}`)
+    : l.status === 'lendo' && !l.pagina ? (dados.sessoes.some(s => s.livro === l.id) ? 'Página não informada' : 'Ainda não iniciado')
+    : l.status === 'lendo' ? (l.paginas ? `Página ${l.pagina} de ${l.paginas} · ${p}%` : `Página ${l.pagina}`)
     : l.status === 'lido' ? `✓ Concluído${l.nota ? ' · ' + l.nota + '★' : ''}` : STATUS[l.status];
   return `${barra}<small class="b-status ${l.status}">${texto}</small>`;
 }
@@ -36,7 +38,8 @@ function cartaoEstante(l, visao) {
   const menu = `<button class="b-mais" data-b="acoes" data-v="${l.id}" aria-label="Ações de ${esc(l.titulo)}">•••</button>`;
   if (visao === 'lista') return `<article class="b-linha"><button data-b="abrir" data-v="${l.id}">${capaLivro(l)}
     <span><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}${seloFormato(l)}</small>${situacaoLivro(l)}</span></button>${botaoFavorito(l)}${menu}</article>`;
-  return `<article class="b-item"><div class="b-quadro"><button data-b="abrir" data-v="${l.id}" aria-label="${esc(l.titulo)}">${capaLivro(l)}</button>${botaoFavorito(l)}</div>
+  const luz = visao === 'cosmica' && l.capa ? '<canvas class="ini-fundo b-luz" width="7" height="9" aria-hidden="true"></canvas>' : '';
+  return `<article class="b-item"><div class="b-quadro"><button data-b="abrir" data-v="${l.id}" aria-label="${esc(l.titulo)}">${capaLivro(l)}</button>${luz}${botaoFavorito(l)}</div>
     <div class="b-legenda"><button data-b="abrir" data-v="${l.id}"><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}${seloFormato(l)}</small></button>${menu}</div>
     ${situacaoLivro(l)}</article>`;
 }
@@ -61,12 +64,13 @@ function telaColecao() {
     <div class="b-busca">${tracos(LUPA)}<input type="search" id="b-busca" aria-label="Buscar na minha estante" placeholder="Buscar na minha estante" value="${esc(bib.busca)}" enterkeyhint="search" autocomplete="off">
       <button data-b="limpar-busca" aria-label="Limpar busca" ${bib.busca ? '' : 'hidden'}>×</button></div>
     <div class="b-situacoes" role="group" aria-label="Situação">${SITUACOES.map(([k, t]) => `<button data-b="status" data-v="${k}" aria-pressed="${bib.status === k}">${t}</button>`).join('')}</div>
-    <div class="b-barra-topo"><div class="b-visoes" role="group" aria-label="Visualização">${VISOES.slice(0, 2).map(([k, t, d]) => `<button data-b="visao" data-v="${k}" aria-pressed="${visao === k}" aria-label="${t}" title="${t}">${tracos(d)}</button>`).join('')}
+    <div class="b-barra-topo"><div class="b-visoes" role="group" aria-label="Visualização">${VISOES.slice(0, 3).map(([k, t, d]) => `<button data-b="visao" data-v="${k}" aria-pressed="${visao === k}" aria-label="${t}" title="${t}">${tracos(d)}</button>`).join('')}
         <button class="b-outras" data-b="visoes" aria-haspopup="dialog" aria-pressed="${visao === 'prateleira' || visao === 'ceu'}" aria-label="Mais visualizações" title="Mais visualizações">${tracos('M6 9l6 6 6-6')}</button></div>
       <button class="cal-filtrar b-organizar" data-b="organizar" aria-haspopup="dialog">${icone('pilha')}Organizar</button>
       <button class="cal-filtrar" data-b="filtros" aria-haspopup="dialog" aria-label="Filtros${filtros.length ? `, ${filtros.length} em uso` : ''}">${desenho('ajustes')}<span>Filtros</span>${filtros.length ? '<i aria-hidden="true"></i>' : ''}</button></div>
     <div id="b-lista">${listaEstante()}</div>`}
   </div>`;
+  pintarFundos();
   if (bib.voltar) { bib.voltar = false; const y = bib.rolagem; requestAnimationFrame(() => scrollTo(0, y)); }
 }
 
@@ -95,7 +99,7 @@ function listaEstante() {
   return `${topo}<div class="b-${visao}">${parte.map(l => cartaoEstante(l, visao)).join('')}</div>
     ${achados.length > parte.length ? `<button class="d-exportar" data-b="mais">Mostrar mais (${achados.length - parte.length})</button>` : ''}`;
 }
-const refazerLista = () => { const el = document.getElementById('b-lista'); if (el) el.innerHTML = listaEstante(); };
+const refazerLista = () => { const el = document.getElementById('b-lista'); if (el) { el.innerHTML = listaEstante(); pintarFundos(); } };
 
 /* ---------- constelação ---------- */
 function desenhoCeu(estrelas, escolhida) {
@@ -172,7 +176,7 @@ const folhaOrganizar = () => folhaMenu('Organizar',
   + itemMenu('data-b="aba" data-v="colecoes"', icone('pilha'), 'Coleções', 'Seus livros em grupos')
   + itemMenu('data-b="aba" data-v="fila"', icone('ampulheta'), 'Próximas leituras', 'A ordem do que vem depois'));
 
-const SOBRE_VISOES = { grade: 'Capas em destaque', lista: 'Um livro por linha', prateleira: 'Só as capas, como numa estante', ceu: 'Os concluídos viram estrelas' };
+const SOBRE_VISOES = { grade: 'Capas em destaque', lista: 'Um livro por linha', cosmica: 'Prateleiras com a luz de cada capa', prateleira: 'Só as capas, como numa estante', ceu: 'Os concluídos viram estrelas' };
 const folhaVisoes = () => folhaMenu('Visualização',
   VISOES.map(([k, t, d]) => itemMenu(`data-b="visao" data-v="${k}"`, tracos(d), t, SOBRE_VISOES[k], prefEstante().visao === k)).join(''));
 

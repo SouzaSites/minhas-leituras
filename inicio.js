@@ -37,7 +37,7 @@ const atmosferas = new Map(), larguras = new Map();
 
 function pintarFundos() {
   tela.querySelectorAll('.ini-fundo').forEach(fundo => {
-    const img = fundo.parentNode.querySelector('.ini-capa img'), tinta = fundo.getContext('2d');
+    const img = fundo.parentNode.querySelector('.ini-capa img, .b-capa img'), tinta = fundo.getContext('2d');
     if (!img || !tinta) return; // sem isso, fica o fundo de sempre
     const chave = img.getAttribute('src');
     const pintar = () => {
