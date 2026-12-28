@@ -63,6 +63,7 @@ function janelaRetro() {
   }, { passive: true });
   // puxar a aba do envelope
   let puxando = null;
+  d.addEventListener('pointerdown', e => { if (e.target.closest('.retro-palco :is(button, [data-sem-gesto], [data-retro], .ca-livro), .retro-exemplar')) retro.corrido = 0; });
   d.addEventListener('pointerdown', e => { puxando = e.target.closest('.en-aba') ? e.clientY : null; });
   d.addEventListener('pointermove', e => { if (puxando !== null && puxando - e.clientY > 28) { puxando = null; abrirEnvelope(); } });
   d.addEventListener('pointerup', () => { puxando = null; });
@@ -92,6 +93,36 @@ function chegar(d, t) {
   if (tela?.dataset.tela === t.id) animarCena(tela, t, retro.calmo);
 }
 
+/* Cada cena tem o seu tempo, que a barrinha do alto vai enchendo; no fim dele, a próxima entra sozinha.
+   As que pedem um toque (quiz, envelope, selo, frase) esperam mais. */
+const SEGUNDOS = { abertura: 9, mes: 10, capitulos: 10, genero: 10, horario: 10, galeria: 10, constelacao: 10, medalhas: 9, perfil: 9, quiz: 14, top5: 14, destaque: 14, memoria: 14 };
+let tempoDaCena = 0;
+
+/* O tempo para enquanto a câmera viaja, na pausa, no pôster, num livro aberto e no meio do quiz. */
+function tempoCorre(d, t) {
+  return !retro.calmo && !retro.parada && !retro.semAuto && !retro.poster && retro.passo < retro.telas.length - 1
+    && !d.classList.contains('voando') && !d.querySelector('.retro-exemplar')
+    && !(t.id === 'quiz' && retro.quiz.i >= 0 && retro.quiz.i < retro.r.quiz.length);
+}
+function correrTempo() {
+  cancelAnimationFrame(tempoDaCena);
+  let antes = performance.now();
+  const passo = agora => {
+    const d = document.getElementById('retro');
+    if (!d?.open) return;
+    const dt = Math.min(.1, Math.max(0, (agora - antes) / 1000)); // voltar de outro app não pula cenas
+    antes = agora;
+    tempoDaCena = requestAnimationFrame(passo);
+    const t = retro.telas[retro.passo], barra = d.querySelector('.retro-passos i.agora');
+    if (!barra) return;
+    const dura = SEGUNDOS[t.id] || 7;
+    if (tempoCorre(d, t)) retro.corrido += dt;
+    barra.style.setProperty('--p', Math.min(1, retro.corrido / dura));
+    if (retro.corrido >= dura) andarRetro(1);
+  };
+  tempoDaCena = requestAnimationFrame(passo);
+}
+
 function pausarRetro(sim) {
   const d = janelaRetro(), b = d.querySelector('.retro-pausa');
   retro.parada = sim;
@@ -115,7 +146,7 @@ function mostrarRetro(mover = true, sentido = 1) {
   passos.setAttribute('aria-label', `Cena ${retro.passo + 1} de ${retro.telas.length}`);
   const palco = d.querySelector('.retro-palco');
   const mudouDeCena = mover && !poster;
-  if (mudouDeCena) { pausarRetro(false); trocarLuz(d, t); d.classList.toggle('voando', !retro.calmo); }
+  if (mudouDeCena) { retro.corrido = 0; pausarRetro(false); trocarLuz(d, t); d.classList.toggle('voando', !retro.calmo); }
   palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
   d.querySelector('.retro-nav [data-retro=voltar]').disabled = !retro.passo;
   d.querySelector('.retro-nav [data-retro=avancar]').disabled = retro.passo === retro.telas.length - 1;
@@ -168,6 +199,7 @@ function abrirRetro(ano = anoRetro) {
   d.tabIndex = -1;
   if (!d.open) d.showModal();
   mostrarRetro();
+  correrTempo();
   Som.parar(.1);
   musicaDaRetro();
 }
@@ -196,10 +228,9 @@ function livroNaRetro(lid) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-retro]');
   if (!b) {
-    // tocar durante a viagem pula para a chegada
-    if (e.target.closest('#retro.voando')) return Viagem.pular();
-    // um toque em qualquer lugar da abertura também avança
-    if (e.target.closest('#retro .retro-tela[data-tela=abertura]')) andarRetro(1);
+    // tocar no lado direito avança, no esquerdo volta; o que se toca dentro da cena não troca de página
+    if (e.target.closest('#retro') && !retro.poster && !e.target.closest('button, a, input, select, textarea, label, [data-sem-gesto], .retro-exemplar, .ca-livro, .retro-topo'))
+      andarRetro(e.clientX < innerWidth / 2 ? -1 : 1);
     return;
   }
   const acao = b.dataset.retro, v = b.dataset.v, d = () => janelaRetro();

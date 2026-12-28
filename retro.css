@@ -16,8 +16,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .retro-passos{display:flex;gap:3px;flex:1;min-width:0}
 .retro-passos i{flex:1;height:3px;border-radius:3px;background:#ffffff2b;overflow:hidden}
 .retro-passos i.on{background:var(--color-primary)}
-.retro-passos i.agora{background:linear-gradient(90deg,var(--color-primary) 50%,#ffffff2b 50%) 0 0/200% 100%;animation:r-passo 1.2s ease-out forwards}
-@keyframes r-passo{from{background-position:100% 0}to{background-position:0 0}}
+.retro-passos i.agora{background:linear-gradient(90deg,var(--color-primary) calc(var(--p,0) * 100%),#ffffff4d 0)}
 .retro-som,.retro-x{width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;color:#dbe2f2}
 .retro-som[aria-pressed=true]{color:var(--color-primary)}
 .retro-som svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -91,8 +90,6 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .ab-sub{font-size:14px;color:#c0cade;animation:r-sobe .8s ease .6s backwards}
 .ab-ir{animation:r-sobe .8s ease .8s backwards}
 .ab-desliza{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;color:#9aa6c0;margin-top:8px}
-.ab-desliza i{width:11px;height:11px;border:2px solid currentColor;border-width:2px 0 0 2px;transform:rotate(45deg);animation:r-seta 1.6s ease-in-out infinite}
-@keyframes r-seta{50%{margin-top:-7px;margin-bottom:7px;opacity:.4}}
 
 /* ---------- começo do ano ---------- */
 .co-capa{width:min(52vw,200px,30vh);animation:r-mergulho 1.2s cubic-bezier(.2,.8,.2,1) .15s backwards}
@@ -148,7 +145,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 @keyframes r-estala{from{opacity:0;transform:scale(0)}60%{transform:scale(2)}}
 .of-arco>div{position:absolute;inset:auto 0 4%;display:flex;flex-direction:column;align-items:center}
 .of-arco>div span{font:800 22px var(--font-editorial)}
-.of-medalha{display:flex;align-items:center;gap:10px;font-size:13px;animation:r-medalha 1s cubic-bezier(.2,.9,.2,1) 2s backwards}
+.of-medalha{display:flex;align-items:center;gap:10px;font-size:13px;animation:r-medalha .5s ease-out .5s backwards}
 .of-medalha svg,.of-medalha img{width:56px;height:56px}
 
 /* ---------- mês ---------- */
@@ -269,7 +266,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 /* ---------- livro do ano ---------- */
 .da,.da-antes,.da-depois{width:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
 .da:not(.aberto) .da-depois,.da.aberto .da-antes{display:none}
-.da-selo{width:150px;height:150px;margin:18px 0;border-radius:47% 53% 50% 50%;font-size:60px;color:#5a3a05;background:radial-gradient(circle at 35% 30%,#ffeeb8,#f5bd32 45%,#8a5a0c);box-shadow:inset 0 0 0 10px #b98117,0 16px 40px #000c,0 0 60px #f5bd3255;animation:r-medalha 1.2s cubic-bezier(.2,.9,.2,1) .4s backwards}
+.da-selo{width:min(76vw,290px);margin:6px 0;padding:0;line-height:0;border-radius:50%;animation:r-surge .6s cubic-bezier(.2,.8,.2,1) backwards}
 .da-capa{width:min(48vw,200px,28vh);animation:r-chega 1.6s cubic-bezier(.2,.8,.2,1) backwards}
 .da-capa .rc{box-shadow:0 0 70px color-mix(in srgb,var(--color-primary) 40%,transparent),0 24px 50px #000c}
 @keyframes r-chega{from{opacity:0;transform:scale(.45);filter:blur(10px) brightness(2)}}
@@ -298,12 +295,13 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .retro-frases small{display:block;margin-bottom:4px;font:700 10px var(--font-ui,inherit);letter-spacing:.14em;text-transform:uppercase;color:var(--color-primary)}
 
 /* ---------- medalhas ---------- */
-.md-principal{animation:r-medalha 1.4s cubic-bezier(.2,.9,.2,1) backwards;filter:drop-shadow(0 18px 30px #000c) drop-shadow(0 0 40px #f5bd3260)}
+.md-principal{animation:r-medalha .5s cubic-bezier(.2,.8,.2,1) backwards;filter:drop-shadow(0 18px 30px #000c) drop-shadow(0 0 40px #f5bd3260)}
 .md-principal svg,.md-principal img{width:min(56vw,220px);height:auto}
-@keyframes r-medalha{from{opacity:0;transform:perspective(700px) rotateY(-540deg) scale(.3)}}
+@keyframes r-medalha{from{opacity:0;transform:scale(.7)}}
+@keyframes r-surge{from{opacity:0;transform:scale(.8)}}
 .md-nome{font:800 24px var(--font-editorial)}.md-nome small{display:block;margin-top:4px;font:400 13px var(--font-ui,inherit);color:#c0cade}
 .md-resto{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
-.md-resto span{display:flex;flex-direction:column;align-items:center;gap:4px;width:70px;font-size:10px;line-height:1.25;color:#c0cade;animation:r-medalha 1s ease var(--a) backwards}
+.md-resto span{display:flex;flex-direction:column;align-items:center;gap:4px;width:70px;font-size:10px;line-height:1.25;color:#c0cade;animation:r-medalha .4s ease-out var(--a) backwards}
 .md-resto svg,.md-resto img{width:52px;height:52px}
 .md-resto>b{align-self:center;color:#ffe29a}
 
@@ -365,7 +363,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 /* no computador a apresentação fica numa coluna, com o céu em volta */
 @media (min-width:760px){.retro-tela{padding:24px}.retro-editor canvas{max-height:64vh}}
 /* telas baixas: tudo encolhe um pouco antes de precisar rolar */
-@media (max-height:700px){.retro-tela{gap:8px;padding-top:8px;padding-bottom:8px}.retro-conta{font-size:88px}.ab-ano{font-size:112px}.md-principal svg,.md-principal img{width:150px}.ho-astro{width:64px;height:64px}.su-orbita{width:90px;height:90px}.su-orbita i:nth-child(3){inset:32px}.da-selo{width:118px;height:118px}
+@media (max-height:700px){.retro-tela{gap:8px;padding-top:8px;padding-bottom:8px}.retro-conta{font-size:88px}.ab-ano{font-size:112px}.md-principal svg,.md-principal img{width:150px}.ho-astro{width:64px;height:64px}.su-orbita{width:90px;height:90px}.su-orbita i:nth-child(3){inset:32px}.da-selo{width:200px}
   #retro .retro-tela h2{font-size:24px}.co-capa{width:min(40vw,26vh)}
   .en-carta{padding:10px 12px 36px}.en-capa,.en-carta.primeiro .en-capa{width:min(84px,14vh)}.en.lendo .en-frente{height:64px}.da-capa{width:min(40vw,24vh)}}
 
@@ -400,3 +398,20 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .fi-baixo .retro-ligacao{min-height:36px}
 
 #retro .retro-tela[data-tela=abertura]{overflow:clip}
+
+.da-selo svg{width:100%;height:auto;overflow:visible;animation:r-flutua 4.5s ease-in-out infinite}
+.da-selo:active svg{scale:.94}
+.pl-halo{transform-box:fill-box;transform-origin:center;animation:r-halo 3s ease-in-out infinite}
+.pl-brilho{transform-box:fill-box;transform-origin:center;animation:r-pisca 2.4s ease-in-out infinite}
+.pl-brilho.b{animation-delay:.8s}.pl-brilho.c{animation-delay:1.5s}
+@keyframes r-flutua{50%{transform:translateY(-8px)}}
+@keyframes r-halo{50%{transform:scale(1.1);opacity:.75}}
+@keyframes r-pisca{50%{opacity:.25;transform:scale(.6)}}
+
+/* a navegação é pelo toque nos lados: os botões ficam só para teclado e leitor de tela */
+#retro :is(.retro-nav,.retro-pular){position:absolute!important;width:1px;height:1px;min-height:0;padding:0;overflow:hidden;clip-path:inset(50%)}
+#retro :is(.retro-nav:focus-within,.retro-pular:focus-visible){width:auto;height:auto;left:0;right:0;bottom:env(safe-area-inset-bottom);overflow:visible;clip-path:none;margin:0 auto;z-index:3}
+#retro .retro-palco{padding-bottom:env(safe-area-inset-bottom)}
+#retro{-webkit-user-select:none;user-select:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#retro :is(input,textarea){-webkit-user-select:text;user-select:text}
+#retro.calmo .retro-passos i.agora{background:var(--color-primary)}

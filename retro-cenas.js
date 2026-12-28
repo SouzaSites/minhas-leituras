@@ -40,7 +40,7 @@ function cenaAbertura(r) {
     <p class="ab-sub">${r.parcial ? 'Prévia: o ano ainda está sendo escrito.' : 'Sua Retrospectiva de Leitura'}</p>
     <button class="dourado ab-ir" data-retro="avancar">Iniciar viagem</button>
     ${parou ? `<button class="retro-ligacao" data-retro="retomar">Continuar de onde parei</button>` : ''}
-    <p class="ab-desliza" aria-hidden="true"><i></i>deslize para cima</p>` };
+    <p class="ab-desliza" aria-hidden="true">toque à direita para avançar, à esquerda para voltar</p>` };
 }
 
 function cenaComeco(r) {
@@ -246,6 +246,30 @@ function cenaTop(r) {
 }
 
 /* ---------- o livro do ano ---------- */
+/* O que guarda a surpresa: um planeta dourado, com anel passando por trás e pela frente. */
+const PLANETA_DO_ANO = `<svg viewBox="-110 -90 220 180" aria-hidden="true">
+  <defs>
+    <radialGradient id="pl-halo"><stop offset=".35" stop-color="#f5bd32" stop-opacity=".45"/><stop offset=".65" stop-color="#8a5cf0" stop-opacity=".18"/><stop offset="1" stop-color="#8a5cf0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="pl-corpo" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#fff3c4"/><stop offset=".28" stop-color="#f5bd32"/><stop offset=".62" stop-color="#a85f12"/><stop offset=".86" stop-color="#3d1c4a"/><stop offset="1" stop-color="#160b30"/></radialGradient>
+    <radialGradient id="pl-borda" cx=".42" cy=".4" r=".62"><stop offset=".78" stop-color="#9fb6ff" stop-opacity="0"/><stop offset="1" stop-color="#b79bff" stop-opacity=".85"/></radialGradient>
+    <linearGradient id="pl-anel" x1="0" x2="1"><stop offset="0" stop-color="#7f8dff" stop-opacity=".25"/><stop offset=".3" stop-color="#ffe29a"/><stop offset=".55" stop-color="#fff7da"/><stop offset=".8" stop-color="#d99a2b"/><stop offset="1" stop-color="#8a5cf0" stop-opacity=".3"/></linearGradient>
+    <clipPath id="pl-disco"><circle r="46"/></clipPath>
+  </defs>
+  <circle class="pl-halo" r="88" fill="url(#pl-halo)"/>
+  <g transform="rotate(-16)" fill="none" stroke="url(#pl-anel)">
+    <path d="M-92 0A92 26 0 0 1 92 0" stroke-width="7" opacity=".55"/><path d="M-76 0A76 20 0 0 1 76 0" stroke-width="2.5" opacity=".45"/>
+  </g>
+  <circle r="46" fill="url(#pl-corpo)"/>
+  <g clip-path="url(#pl-disco)" transform="rotate(-16)" fill="none" stroke-linecap="round">
+    <path d="M-52-20Q0-6 52-24" stroke="#fff0b8" stroke-width="5" opacity=".22"/><path d="M-52-2Q0 16 52-4" stroke="#6b2f0c" stroke-width="8" opacity=".3"/>
+    <path d="M-50 20Q0 36 50 16" stroke="#ffd066" stroke-width="3" opacity=".2"/>
+  </g>
+  <circle r="46" fill="url(#pl-borda)"/>
+  <g transform="rotate(-16)" fill="none" stroke="url(#pl-anel)">
+    <path d="M92 0A92 26 0 0 1-92 0" stroke-width="7"/><path d="M76 0A76 20 0 0 1-76 0" stroke-width="2.5" opacity=".75"/>
+  </g>
+  <g fill="#fff6d8"><path class="pl-brilho" d="M62-58q2 10 12 12q-10 2-12 12q-2-10-12-12q10-2 12-12z"/><path class="pl-brilho b" d="M-70 38q1 6 7 7q-6 1-7 7q-1-6-7-7q6-1 7-7z"/><circle class="pl-brilho c" cx="-58" cy="-50" r="2.2"/></g>
+</svg>`;
 const CHAVE_DO_ANO = ano => `leituras-retro-doano-${ano}`;
 function livroDoAno(r) {
   if (r.doAno.length) return { livro: r.doAno.find(l => l.id === localStorage.getItem(CHAVE_DO_ANO(r.ano))) || r.doAno[0], porNota: true };
@@ -259,8 +283,8 @@ function cenaDoAno(r) {
   return { id: 'destaque', arte: 'livro-do-ano', capaCor: l, borrao: l.capa, html: `
     <div class="da ${retro.selo ? 'aberto' : ''}" id="da">
       <div class="da-antes"><p class="su-frase">${e.porNota ? 'E o seu livro do ano é…' : 'Um livro ficou com você.'}</p>
-        <button class="da-selo" data-retro="selo" aria-label="Quebrar o selo e revelar"><span>✦</span></button>
-        <p class="retro-dica">Toque no selo para revelar.</p></div>
+        <button class="da-selo" data-retro="selo" aria-label="Revelar o livro">${PLANETA_DO_ANO}</button>
+        <p class="retro-dica">Toque no planeta para revelar.</p></div>
       <div class="da-depois" ${retro.selo ? '' : 'inert'}>
         <p class="rotulo">${titulo}</p>
         <div class="da-capa">${capaR(l)}</div>
@@ -324,8 +348,8 @@ function cenaMedalhas(r) {
   return { id: 'medalhas', arte: 'medalhas', som: principal.medalha, html: `
     <h2 class="sobe">${m.length} ${plural2(m.length, 'medalha acesa', 'medalhas acesas')} este ano</h2>
     <div class="md-principal">${medalhaArte(principal, true)}</div>
-    <p class="md-nome sobe" ${atraso(900)}>${principal.nome}<small>${principal.descricao}</small></p>
-    ${resto.length ? `<div class="md-resto">${resto.slice(0, 8).map((c, i) => `<span ${atraso(1100 + i * 180)} title="${c.nome}">${medalhaArte(c, true)}<small>${c.nome}</small></span>`).join('')}${resto.length > 8 ? `<b>+${resto.length - 8}</b>` : ''}</div>` : ''}` };
+    <p class="md-nome sobe" ${atraso(150)}>${principal.nome}<small>${principal.descricao}</small></p>
+    ${resto.length ? `<div class="md-resto">${resto.slice(0, 8).map((c, i) => `<span ${atraso(250 + i * 70)} title="${c.nome}">${medalhaArte(c, true)}<small>${c.nome}</small></span>`).join('')}${resto.length > 8 ? `<b>+${resto.length - 8}</b>` : ''}</div>` : ''}` };
 }
 
 const SIMBOLOS_DE_PERFIL = {
