@@ -1,11 +1,9 @@
 // O pôster da retrospectiva, desenhado aqui mesmo: nada é enviado a lugar nenhum.
 const FORMATOS_POSTER = { vertical: { nome: 'Vertical', h: 1920 }, retrato: { nome: 'Retrato', h: 1350 } };
-const MODELOS_POSTER = {
-  sistema: { nome: 'Sistema', arte: true, fundo: ['#060a1f', '#03040c'], nuvens: ['#2a3f8f', '#6b3fc4'], destaque: '#f5bd32', claro: '#ffe29a', caixa: '#0b1230c4', borda: '#e7c77b55' },
-  galaxia: { nome: 'Galáxia', fundo: ['#0b1533', '#04060f'], nuvens: ['#2a3f8f', '#4a2f7a'], destaque: '#f5bd32', claro: '#ffe29a', caixa: '#101c3be6', borda: '#e7c77b55' },
-  eclipse: { nome: 'Eclipse', fundo: ['#0c0a07', '#000000'], nuvens: ['#5a3d08', '#2b1d05'], destaque: '#f5bd32', claro: '#ffe9ae', caixa: '#14100ae6', borda: '#f5bd3255' },
-  nebulosa: { nome: 'Nebulosa', fundo: ['#14103a', '#07071c'], nuvens: ['#3b5bd6', '#8a3fbf'], destaque: '#9fd4ff', claro: '#e4d8ff', caixa: '#1a1648e6', borda: '#9b7bff66' },
-};
+const CORES_POSTER = { nuvens: ['#2a3f8f', '#6b3fc4'], destaque: '#f5bd32', claro: '#ffe29a', caixa: '#0b1230', borda: '#e7c77b55' };
+/* cada modelo é uma das artes; u é o trecho dela que fica no meio */
+const MODELOS_POSTER = Object.fromEntries([['sistema', 'Sistema', .5], ['abertura', 'Abertura', .58], ['aneis', 'Anéis', .66], ['nebulosa', 'Nebulosa', .5], ['asteroides', 'Asteroides', .5]]
+  .map(([v, nome, u]) => [v, { ...CORES_POSTER, nome, u }]));
 const METRICAS_POSTER = [['horas', 'Horas de leitura'], ['paginas', 'Páginas'], ['livros', 'Livros concluídos'], ['dias', 'Dias de leitura'],
   ['ofensiva', 'Maior ofensiva'], ['genero', 'Gênero'], ['capas', 'Capas dos livros']];
 const CHAVE_POSTER = ano => `leituras-retro-poster-${ano}`;
@@ -13,7 +11,9 @@ const CHAVE_POSTER = ano => `leituras-retro-poster-${ano}`;
 const lerPoster = () => {
   let g = {};
   try { g = JSON.parse(localStorage.getItem(CHAVE_POSTER(retro.ano))) || {}; } catch { /* escolha padrão */ }
-  return { formato: 'vertical', modelo: 'sistema', nome: true, livro: '', titulo: '', ocultas: [], ...g };
+  const o = { formato: 'vertical', modelo: 'sistema', nome: true, livro: '', titulo: '', ocultas: [], ...g };
+  if (!MODELOS_POSTER[o.modelo]) o.modelo = 'sistema';
+  return o;
 };
 const guardarPoster = muda => localStorage.setItem(CHAVE_POSTER(retro.ano), JSON.stringify({ ...lerPoster(), ...muda }));
 const tituloEscolhido = r => { const e = lerPoster().titulo; return e === 'nenhum' ? r.titulos[0] : r.titulos.find(t => t.id === e) || r.titulos[0]; };
@@ -45,148 +45,12 @@ const capaPoster = l => {
   return capasCarregadas.get(l.capa);
 };
 
-/* Desenha e devolve o que precisou ficar de fora para o texto não encolher. */
-async function pintarPoster(cv, c, formato, modelo) {
-  const W = 1080, H = FORMATOS_POSTER[formato].h, m = MODELOS_POSTER[modelo];
-  await Promise.all(['800 40px Fraunces', '700 40px Archivo', '800 40px Archivo'].map(f => document.fonts.load(f).catch(() => {})));
-  const imagens = new Map(await Promise.all([c.destaque?.livro, ...c.capas.slice(0, 6)].filter(Boolean).map(async l => [l, await capaPoster(l)])));
-
-  // cada bloco diz a altura que ocupa; o que não couber sai, começando pelo menos importante
-  const blocos = [], fora = [];
-  const g = cv.getContext('2d');
-  cv.width = W; cv.height = H;
-  const letra = (tam, familia = 'Archivo', peso = 700) => { g.font = `${peso} ${tam}px ${familia}, ${familia === 'Fraunces' ? 'Georgia, serif' : 'system-ui, sans-serif'}`; };
-  const texto = (t, x, y, { tam, cor = '#f5f1e8', familia, peso, alinhar = 'center', larg = 940, espaco = 0 }) => {
-    letra(tam, familia, peso);
-    g.fillStyle = cor; g.textAlign = alinhar; g.letterSpacing = espaco + 'px';
-    let s = String(t);
-    if (g.measureText(s).width > larg) { while (s.length > 1 && g.measureText(s + '…').width > larg) s = s.slice(0, -1); s = s.trimEnd() + '…'; }
-    g.fillText(s, x, y);
-    g.letterSpacing = '0px';
-  };
-  const quebrar = (t, tam, larg, max) => {
-    letra(tam, 'Fraunces', 800);
-    const linhas = [''];
-    for (const p of String(t).split(/\s+/)) {
-      const teste = linhas.at(-1) ? linhas.at(-1) + ' ' + p : p;
-      if (g.measureText(teste).width <= larg || !linhas.at(-1)) linhas[linhas.length - 1] = teste;
-      else linhas.push(p);
-    }
-    return linhas.length > max ? [...linhas.slice(0, max - 1), linhas.slice(max - 1).join(' ')] : linhas;
-  };
-  const caixa = (x, y, w, h) => {
-    g.beginPath(); g.roundRect(x, y, w, h, 34);
-    g.fillStyle = m.caixa; g.fill();
-    g.strokeStyle = m.borda; g.lineWidth = 2; g.stroke();
-  };
-  const desenharCapa = (l, x, y, w, h) => {
-    const img = imagens.get(l);
-    g.save(); g.beginPath(); g.roundRect(x, y, w, h, 12); g.clip();
-    if (img) {
-      const e = Math.max(w / img.width, h / img.height);
-      g.drawImage(img, x + (w - img.width * e) / 2, y + (h - img.height * e) / 2, img.width * e, img.height * e);
-    } else { // capa que não veio: uma lombada com o título
-      const grad = g.createLinearGradient(x, y, x + w, y + h);
-      grad.addColorStop(0, m.nuvens[0]); grad.addColorStop(1, m.nuvens[1]);
-      g.fillStyle = grad; g.fillRect(x, y, w, h);
-      const tam = Math.max(15, Math.round(w / 9));
-      quebrar(l.titulo, tam, w - 20, 4).forEach((t, i) => texto(t, x + w / 2, y + h * .36 + i * tam * 1.2, { tam, familia: 'Fraunces', peso: 800, larg: w - 16 }));
-    }
-    g.restore();
-    g.beginPath(); g.roundRect(x, y, w, h, 12); g.strokeStyle = m.borda; g.lineWidth = 2; g.stroke();
-  };
-
-  // no retrato o topo e o destaque são mais baixos, e as linhas viram uma só: a letra continua a mesma
-  const baixo = formato === 'retrato';
-  blocos.push({ h: baixo ? 220 : 250, p: y => {
-    texto('RETROSPECTIVA DE LEITURA', W / 2, y + 36, { tam: 30, cor: m.claro, espaco: 7 });
-    texto(c.ano, W / 2, y + (baixo ? 200 : 222), { tam: baixo ? 172 : 200, familia: 'Fraunces', peso: 800, cor: m.destaque });
-  } });
-  if (c.parcial) blocos.push({ h: 34, p: y => texto('prévia do ano', W / 2, y + 26, { tam: 28, cor: '#b5c0d1' }) });
-  if (c.nome) blocos.push({ h: 58, p: y => texto(c.nome, W / 2, y + 46, { tam: 46, familia: 'Fraunces', peso: 800 }) });
-  if (c.titulo) blocos.push({ h: 40, p: y => texto(`✦  ${c.titulo.toUpperCase()}  ✦`, W / 2, y + 30, { tam: 30, cor: m.destaque, espaco: 3 }) });
-  if (c.destaque) blocos.push({ h: baixo ? 300 : 330, p: y => {
-    const l = c.destaque.livro;
-    caixa(70, y, 940, baixo ? 300 : 330);
-    desenharCapa(l, 105, y + (baixo ? 20 : 35), 174, 260);
-    const x = 320, larg = 650;
-    if (baixo) y -= 15;
-    texto('LIVRO DE DESTAQUE', x, y + 72, { tam: 26, cor: m.destaque, alinhar: 'left', espaco: 4 });
-    const linhas = quebrar(l.titulo, 50, larg, 2);
-    linhas.forEach((t, i) => texto(t, x, y + 140 + i * 60, { tam: 50, familia: 'Fraunces', peso: 800, alinhar: 'left', larg }));
-    const base = y + 140 + (linhas.length - 1) * 60;
-    if (l.autor) texto(l.autor, x, base + 50, { tam: 30, cor: '#b5c0d1', alinhar: 'left', larg });
-    texto(`${tempo(c.destaque.segundos)} de leitura`, x, base + 104, { tam: 34, cor: m.claro, alinhar: 'left', larg });
-  } });
-  for (let i = 0; i < c.numeros.length; i += 2) {
-    const par = c.numeros.slice(i, i + 2);
-    blocos.push({ h: 172, junto: i > 0, p: y => par.forEach(([n, nome], j) => {
-      const larg = par.length === 1 ? 940 : 460, x = 70 + j * 480;
-      caixa(x, y, larg, 172);
-      texto(n, x + larg / 2, y + 100, { tam: 82, familia: 'Fraunces', peso: 800, cor: m.claro, larg: larg - 40 });
-      texto(nome, x + larg / 2, y + 144, { tam: 30, cor: '#c6cede', larg: larg - 30 });
-    }) });
-  }
-  const linhas = baixo && c.linhas.length > 1 ? [c.linhas.join('  ✦  ')] : c.linhas;
-  if (linhas.length) blocos.push({ h: linhas.length * 52 - 8, nome: 'ofensiva e gênero', sai: 1, p: y => linhas.forEach((t, i) =>
-    texto(`✦  ${t}`, W / 2, y + 34 + i * 52, { tam: 36 })) });
-  if (c.capas.length) blocos.push({ h: 220, nome: 'capas', sai: 2, p: y => {
-    const vao = 16, cabem = c.capas.length > 6 ? 5 : c.capas.length, total = cabem * 146 + (cabem - 1) * vao + (c.capas.length > cabem ? 146 + vao : 0);
-    let x = (W - total) / 2;
-    c.capas.slice(0, cabem).forEach(l => { desenharCapa(l, x, y, 146, 220); x += 146 + vao; });
-    if (c.capas.length > cabem) { caixa(x, y, 146, 220); texto(`+${c.capas.length - cabem}`, x + 73, y + 128, { tam: 44, cor: m.claro }); }
-  } });
-
-  const topo = baixo ? 60 : 80, pe = 110, minimo = baixo ? 16 : 26;
-  const alturas = () => blocos.reduce((a, b) => a + b.h, 0);
-  while (alturas() + (blocos.length - 1) * minimo > H - topo - pe) {
-    const alvo = blocos.filter(b => b.sai).sort((a, b) => b.sai - a.sai)[0];
-    if (!alvo) break;
-    blocos.splice(blocos.indexOf(alvo), 1); fora.push(alvo.nome);
-  }
-  // fundo
-  if (m.arte) {
-    await Viagem.retrato(g, W, H);
-    g.fillStyle = 'rgba(3,5,18,.34)'; g.fillRect(0, 0, W, H);
-  } else {
-  const grad = g.createLinearGradient(0, 0, 0, H);
-  grad.addColorStop(0, m.fundo[0]); grad.addColorStop(1, m.fundo[1]);
-  g.fillStyle = grad; g.fillRect(0, 0, W, H);
-  [[880, 180, 620, m.nuvens[0]], [120, H - 320, 680, m.nuvens[1]]].forEach(([x, y, r, cor]) => {
-    const n = g.createRadialGradient(x, y, 0, x, y, r);
-    n.addColorStop(0, cor + '73'); n.addColorStop(1, cor + '00');
-    g.fillStyle = n; g.fillRect(0, 0, W, H);
-  });
-  let semente = c.ano; // as mesmas estrelas a cada vez
-  const sorte = () => (semente = (semente * 16807) % 2147483647) / 2147483647;
-  for (let i = 0; i < 190; i++) {
-    g.globalAlpha = .18 + sorte() * .55; g.fillStyle = i % 9 ? '#ffffff' : m.claro;
-    g.beginPath(); g.arc(sorte() * W, sorte() * H, sorte() * 1.9 + .5, 0, 7); g.fill();
-  }
-  g.globalAlpha = 1; g.strokeStyle = m.borda; g.lineWidth = 2;
-  [520, 640].forEach(r => { g.beginPath(); g.ellipse(W / 2, 190, r, r * .34, -.18, 0, 7); g.globalAlpha = .45; g.stroke(); });
-  g.globalAlpha = 1;
-  }
-
-  const sobra = H - topo - pe - alturas();
-  const vao = Math.min(baixo ? 34 : 54, Math.max(minimo, sobra / Math.max(1, blocos.length - 1)));
-  let y = topo + Math.max(0, (sobra - vao * (blocos.length - 1)) / 2);
-  for (const b of blocos) { b.p(y); y += b.h + vao; }
-  texto('Um universo de histórias.', W / 2, H - 70, { tam: 30, familia: 'Fraunces', peso: 700, cor: m.claro });
-  texto('MINHAS LEITURAS', W / 2, H - 32, { tam: 20, cor: '#8d99b3', espaco: 8 });
-  return fora;
-}
-
-/* ---------- prévia e personalização ---------- */
-/* ---------- imagens de uma cena só (1080 x 1920) ---------- */
-const NOME_DA_CENA = { ofensiva: 'Minha maior ofensiva', generos: 'Meus gêneros', top5: 'Meu top de livros', livro: 'Meu livro do ano', memoria: 'Uma lembrança', galeria: 'Histórias que terminei', constelacao: 'Minha constelação' };
-
-async function pintarCena(cv, tipo) {
-  const r = retro.r, W = 1080, H = 1920, m = MODELOS_POSTER[lerPoster().modelo];
-  await Promise.all(['800 40px Fraunces', '700 40px Archivo', 'italic 700 40px Fraunces'].map(f => document.fonts.load(f).catch(() => {})));
+/* Pincel do pôster: texto que quebra em linhas, capas sem esticar e a arte do fundo com o escurecimento. */
+function riscador(cv, W, H) {
   cv.width = W; cv.height = H;
   const g = cv.getContext('2d');
-  const letra = (tam, serifa, italico) => { g.font = `${italico ? 'italic ' : ''}${serifa ? 800 : 700} ${tam}px ${serifa ? 'Fraunces, Georgia, serif' : 'Archivo, system-ui, sans-serif'}`; };
+  const letra = (tam, serifa, italico) => { g.font = serifa === 'livro' ? `400 ${tam}px Georgia, 'Times New Roman', serif`
+    : `${italico ? 'italic ' : ''}${serifa ? 800 : 700} ${tam}px ${serifa ? 'Fraunces, Georgia, serif' : 'Archivo, system-ui, sans-serif'}`; };
   const quebrar = (t, larg, max) => {
     const linhas = [];
     for (const paragrafo of String(t).split('\n')) {
@@ -202,111 +66,208 @@ async function pintarCena(cv, tipo) {
     return [...linhas.slice(0, max - 1), linhas[max - 1].replace(/.{1,2}$/, '') + '…'];
   };
   /* escreve centralizado (ou à esquerda), quebrando em linhas; devolve onde terminou */
-  const texto = (t, x, y, { tam, cor = '#f5f1e8', serifa, italico, larg = 920, max = 1, alinhar = 'center', passo = 1.22, espaco = 0 }) => {
+  const texto = (t, x, y, { tam, cor = '#f5f1e8', serifa, italico, larg = 920, max = 1, alinhar = 'center', passo = 1.22, espaco = 0, sombra = true }) => {
     letra(tam, serifa, italico);
+    g.save();
     g.fillStyle = cor; g.textAlign = alinhar; g.letterSpacing = espaco + 'px';
+    if (sombra) { g.shadowColor = '#000c'; g.shadowBlur = 18; g.shadowOffsetY = 2; }
     const linhas = quebrar(t, larg, max);
     linhas.forEach((l, i) => g.fillText(l, x, y + i * tam * passo));
-    g.letterSpacing = '0px';
+    g.restore();
     return y + (linhas.length - 1) * tam * passo;
   };
-  const capa = async (l, x, y, w) => {
-    const h = w * 1.5, img = await capaPoster(l);
-    g.save(); g.shadowColor = '#000a'; g.shadowBlur = 30; g.shadowOffsetY = 14;
-    g.beginPath(); g.roundRect(x, y, w, h, 14); g.fillStyle = m.caixa; g.fill(); g.restore();
-    g.save(); g.beginPath(); g.roundRect(x, y, w, h, 14); g.clip();
+  const linha = (x1, y1, x2, y2, cor = '#e7c77b66') => { g.strokeStyle = cor; g.lineWidth = 2; g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); };
+  const capa = (l, img, x, y, w) => {
+    const h = w * 1.5, r = Math.max(6, w * .03);
+    g.save(); g.shadowColor = '#000d'; g.shadowBlur = w * .14; g.shadowOffsetY = w * .06;
+    g.beginPath(); g.roundRect(x, y, w, h, r); g.fillStyle = CORES_POSTER.caixa; g.fill(); g.restore();
+    g.save(); g.beginPath(); g.roundRect(x, y, w, h, r); g.clip();
     if (img) { const e = Math.max(w / img.width, h / img.height); g.drawImage(img, x + (w - img.width * e) / 2, y + (h - img.height * e) / 2, img.width * e, img.height * e); }
-    else {
-      const grad = g.createLinearGradient(x, y, x + w, y + h); grad.addColorStop(0, m.nuvens[0]); grad.addColorStop(1, m.nuvens[1]);
+    else { // capa que não veio: uma lombada com o título
+      const grad = g.createLinearGradient(x, y, x + w, y + h); grad.addColorStop(0, CORES_POSTER.nuvens[0]); grad.addColorStop(1, '#131b3c');
       g.fillStyle = grad; g.fillRect(x, y, w, h);
-      texto(l.titulo, x + w / 2, y + h * .4, { tam: Math.max(14, w / 9), serifa: true, larg: w - 16, max: 4 });
+      texto(l.titulo, x + w / 2, y + h * .4, { tam: Math.max(14, w / 10), serifa: true, larg: w * .84, max: 4, sombra: false });
     }
+    g.fillStyle = '#0000003d'; g.fillRect(x, y, Math.max(3, w * .025), h); // o vinco da lombada
     g.restore();
-    g.beginPath(); g.roundRect(x, y, w, h, 14); g.strokeStyle = m.borda; g.lineWidth = 2; g.stroke();
   };
+  /* a arte cobre tudo; as faixas [altura, opacidade] escurecem só onde há texto */
+  const fundo = async (modelo, faixas) => {
+    await Viagem.retrato(g, W, H, modelo, MODELOS_POSTER[modelo].u);
+    const d = g.createLinearGradient(0, 0, 0, H);
+    faixas.forEach(([p, a]) => d.addColorStop(p, `rgba(3,5,16,${a})`));
+    g.fillStyle = d; g.fillRect(0, 0, W, H);
+  };
+  return { g, letra, quebrar, texto, linha, capa, fundo };
+}
+const fontesDoPoster = () => Promise.all(['800 40px Fraunces', '700 40px Archivo', 'italic 700 40px Fraunces'].map(f => document.fonts.load(f).catch(() => {})));
 
-  const fundo = g.createLinearGradient(0, 0, 0, H); fundo.addColorStop(0, m.fundo[0]); fundo.addColorStop(1, m.fundo[1]);
-  g.fillStyle = fundo; g.fillRect(0, 0, W, H);
-  [[880, 160, 700, m.nuvens[0]], [120, H - 260, 760, m.nuvens[1]]].forEach(([x, y, raio, cor]) => {
-    const n = g.createRadialGradient(x, y, 0, x, y, raio); n.addColorStop(0, cor + '80'); n.addColorStop(1, cor + '00');
-    g.fillStyle = n; g.fillRect(0, 0, W, H);
-  });
-  const sorte = RetroContas.sorteio(r.ano);
-  for (let i = 0; i < 200; i++) { g.globalAlpha = .18 + sorte() * .55; g.fillStyle = i % 9 ? '#fff' : m.claro; g.beginPath(); g.arc(sorte() * W, sorte() * H, sorte() * 1.9 + .5, 0, 7); g.fill(); }
-  g.globalAlpha = 1;
-  texto(`RETROSPECTIVA ${r.ano}`, 540, 130, { tam: 30, cor: m.claro, espaco: 8 });
-  const titulo = t => texto(t, 540, 240, { tam: 72, serifa: true, max: 2 });
+/* Desenha e devolve o que precisou ficar de fora para o texto não encolher. */
+async function pintarPoster(cv, c, formato, modelo) {
+  const W = 1080, H = FORMATOS_POSTER[formato].h, alto = formato === 'vertical', fora = [];
+  await fontesDoPoster();
+  const capasAlem = alto ? c.capas.slice(0, 6) : [];
+  const imagens = new Map(await Promise.all([c.destaque?.livro, ...capasAlem].filter(Boolean).map(async l => [l, await capaPoster(l)])));
+  const { texto, linha, capa, fundo, letra, quebrar } = riscador(cv, W, H);
+  const { claro, destaque } = CORES_POSTER, apagado = '#c3cbe0';
+  await fundo(modelo, alto ? [[0, .78], [.2, .3], [.36, 0], [.52, .2], [.66, .82], [1, .95]] : [[0, .8], [.3, .28], [.55, .5], [.72, .86], [1, .95]]);
+
+  // topo: o ano é o que se lê primeiro
+  texto('RETROSPECTIVA DE LEITURA', W / 2, alto ? 120 : 84, { tam: 28, cor: claro, espaco: 9 });
+  texto(c.ano, W / 2, alto ? 345 : 252, { tam: alto ? 250 : 182, serifa: true, cor: destaque });
+  let y = alto ? 425 : 316;
+  if (c.nome) { texto(c.nome, W / 2, y, { tam: alto ? 50 : 42, serifa: true }); y += alto ? 50 : 42; }
+  const abaixo = [c.titulo, c.parcial ? 'prévia do ano' : ''].filter(Boolean).join('  ·  ');
+  if (abaixo) texto(abaixo, W / 2, y, { tam: 30, cor: claro });
+
+  // meio: a capa do livro de destaque
+  if (c.destaque) {
+    const l = c.destaque.livro, img = imagens.get(l), tem = `${tempo(c.destaque.segundos)} de leitura`;
+    if (alto) {
+      capa(l, img, 370, 540, 340);
+      texto('LIVRO DE DESTAQUE', W / 2, 1122, { tam: 24, cor: destaque, espaco: 6 });
+      const fim = texto(l.titulo, W / 2, 1184, { tam: 50, serifa: true, larg: 900, max: 2, passo: 1.16 });
+      texto([l.autor, tem].filter(Boolean).join('  ·  '), W / 2, fim + 50, { tam: 30, cor: apagado, larg: 900 });
+    } else {
+      capa(l, img, 100, 450, 260);
+      texto('LIVRO DE DESTAQUE', 420, 540, { tam: 23, cor: destaque, alinhar: 'left', espaco: 4 });
+      const fim = texto(l.titulo, 420, 610, { tam: 48, serifa: true, larg: 560, max: 3, alinhar: 'left', passo: 1.16 });
+      if (l.autor) texto(l.autor, 420, fim + 56, { tam: 30, cor: apagado, larg: 560, alinhar: 'left' });
+      texto(tem, 420, fim + (l.autor ? 104 : 58), { tam: 32, cor: claro, larg: 560, alinhar: 'left' });
+    }
+  }
+
+  // os números, separados por fios e sem caixas
+  const n = c.numeros.length;
+  if (n) {
+    const porLinha = c.destaque ? n : Math.min(2, n), fileiras = Math.ceil(n / porLinha);
+    const topo = c.destaque ? (alto ? 1366 : 916) : (alto ? 900 : 620), h = c.destaque ? (alto ? 190 : 168) : 230, larg = 940 / porLinha;
+    linha(70, topo, 1010, topo);
+    linha(70, topo + h * fileiras, 1010, topo + h * fileiras);
+    c.numeros.forEach(([valor, nome], i) => {
+      const na = Math.min(porLinha, n - Math.floor(i / porLinha) * porLinha), l2 = 940 / na, x = 70 + l2 * (i % porLinha), y2 = topo + h * Math.floor(i / porLinha);
+      if (i % porLinha) linha(x, y2 + 30, x, y2 + h - 30, '#ffffff33');
+      let tam = c.destaque ? 74 : 108;
+      letra(tam, true);
+      while (tam > 40 && riscador.medida(cv, valor) > l2 - 30) letra(tam -= 4, true);
+      texto(valor, x + l2 / 2, y2 + h * .52, { tam, serifa: true, cor: claro, larg: l2 - 20 });
+      texto(nome, x + l2 / 2, y2 + h * .8, { tam: 25, cor: apagado, larg: l2 - 16 });
+    });
+  }
+
+  const resumo = c.linhas.join('  ·  ');
+  if (resumo) texto(resumo, W / 2, alto ? 1630 : 1160, { tam: 32, larg: 940 });
+  if (capasAlem.length) {
+    const w = 92, vao = 18, cabem = capasAlem.length, x0 = (W - cabem * w - (cabem - 1) * vao) / 2;
+    capasAlem.forEach((l, i) => capa(l, imagens.get(l), x0 + i * (w + vao), 1668, w));
+  } else if (!alto && c.capas.length) fora.push('capas');
+
+  texto('Minhas Leituras', W / 2, H - 56, { tam: 34, serifa: true, cor: claro });
+  return fora;
+}
+riscador.medida = (cv, t) => cv.getContext('2d').measureText(String(t)).width;
+
+/* ---------- prévia e personalização ---------- */
+/* ---------- imagens de uma cena só (1080 x 1920) ---------- */
+const NOME_DA_CENA = { ofensiva: 'Minha maior ofensiva', generos: 'Meus gêneros', top5: 'Meu top de livros', livro: 'Meu livro do ano', memoria: 'Uma lembrança', galeria: 'Histórias que terminei', constelacao: 'Minha constelação' };
+const ARTE_DA_CENA = { ofensiva: 'aneis', generos: 'asteroides', top5: 'asteroides', livro: 'abertura', memoria: 'nebulosa', galeria: 'nebulosa', constelacao: 'nebulosa' };
+
+async function pintarCena(cv, tipo) {
+  const r = retro.r, W = 1080, H = 1920;
+  await fontesDoPoster();
+  const { g, letra, quebrar, texto, linha, capa: desenharCapa, fundo } = riscador(cv, W, H);
+  const { claro, destaque } = CORES_POSTER;
+  const capa = async (l, x, y, w) => desenharCapa(l, await capaPoster(l), x, y, w);
+  await fundo(ARTE_DA_CENA[tipo], [[0, .82], [.2, .45], [.5, .42], [.8, .72], [1, .92]]);
+  texto(`RETROSPECTIVA ${r.ano}`, 540, 130, { tam: 28, cor: claro, espaco: 9 });
+  const titulo = t => texto(t, 540, 250, { tam: 72, serifa: true, max: 2 });
 
   if (tipo === 'ofensiva') {
     titulo('Minha maior ofensiva');
-    const n = Math.min(45, r.sequencia.dias), pontos = Array.from({ length: n }, (_, i) => { const a = Math.PI * (1.15 - (n === 1 ? .5 : i / (n - 1)) * 1.3); return [540 + 420 * Math.cos(a), 980 - 420 * Math.sin(a)]; });
-    g.strokeStyle = m.destaque; g.lineWidth = 4; g.beginPath(); pontos.forEach(([x, y], i) => i ? g.lineTo(x, y) : g.moveTo(x, y)); g.stroke();
-    g.shadowColor = m.destaque; g.shadowBlur = 24; g.fillStyle = m.claro; pontos.forEach(([x, y]) => { g.beginPath(); g.arc(x, y, 12, 0, 7); g.fill(); }); g.shadowBlur = 0;
-    texto(r.sequencia.dias, 540, 1080, { tam: 280, serifa: true, cor: m.claro });
-    texto('dias seguidos lendo', 540, 1180, { tam: 48 });
-    texto(`De ${dataCurta(r.sequencia.de)} a ${dataCurta(r.sequencia.ate)}`, 540, 1270, { tam: 36, cor: '#b5c0d1' });
+    texto(r.sequencia.dias, 540, 900, { tam: 360, serifa: true, cor: claro });
+    texto('dias seguidos lendo', 540, 1010, { tam: 52, serifa: true });
+    // a fila de dias, na mesma inclinação dos anéis
+    const n = Math.min(30, r.sequencia.dias), ponto = i => { const p = n === 1 ? .5 : i / (n - 1); return [120 + 840 * p, 1300 - 170 * p]; };
+    linha(...ponto(0), ...ponto(n - 1), '#e7c77b99');
+    g.save(); g.shadowColor = destaque; g.shadowBlur = 24; g.fillStyle = claro;
+    for (let i = 0; i < n; i++) { g.beginPath(); g.arc(...ponto(i), 10, 0, 7); g.fill(); }
+    g.restore();
+    texto(`De ${dataCurta(r.sequencia.de)} a ${dataCurta(r.sequencia.ate)}`, 540, 1440, { tam: 38, cor: '#c3cbe0' });
   } else if (tipo === 'generos') {
     titulo('Meus mundos deste ano');
     const [um, ...resto] = r.generos, livros = r.concluidos.filter(l => l.genero === um.nome).slice(0, 3);
-    for (const [i, l] of livros.entries()) await capa(l, 540 - livros.length * 135 + i * 270 + 10, 420, 250);
-    texto(um.nome, 540, 940, { tam: 100, serifa: true, cor: m.destaque, max: 2 });
-    texto(`${um.quantos} ${plural2(um.quantos, 'livro concluído', 'livros concluídos')}`, 540, 1110, { tam: 40, cor: '#b5c0d1' });
-    resto.slice(0, 5).forEach((x, i) => {
-      texto(`${i + 2}. ${x.nome}`, 140, 1250 + i * 96, { tam: 46, serifa: true, alinhar: 'left', larg: 640 });
-      texto(`${x.quantos}`, 940, 1250 + i * 96, { tam: 46, cor: m.claro, alinhar: 'right' });
+    for (const [i, l] of livros.entries()) await capa(l, 540 - livros.length * 135 + i * 270 + 10, 430, 250);
+    texto(um.nome, 540, 990, { tam: 108, serifa: true, cor: destaque, max: 2 });
+    texto(`${um.quantos} ${plural2(um.quantos, 'livro concluído', 'livros concluídos')}`, 540, 1140, { tam: 38, cor: '#c3cbe0' });
+    resto.slice(0, 4).forEach((x, i) => {
+      const y = 1300 + i * 110;
+      linha(140, y - 70, 940, y - 70);
+      texto(`${i + 2}. ${x.nome}`, 140, y, { tam: 44, serifa: true, alinhar: 'left', larg: 660 });
+      texto(`${x.quantos}`, 940, y, { tam: 40, cor: claro, alinhar: 'right' });
     });
   } else if (tipo === 'top5') {
     titulo(`Meu top ${r.top.length}`);
     for (const [i, x] of r.top.entries()) {
-      const y = 320 + i * 272;
-      g.beginPath(); g.roundRect(70, y, 940, 254, 30); g.fillStyle = m.caixa; g.fill(); g.strokeStyle = i ? m.borda : m.destaque; g.lineWidth = i ? 2 : 5; g.stroke();
-      texto(i + 1, 140, y + 155, { tam: 90, serifa: true, cor: m.destaque });
-      await capa(x.livro, 210, y + 22, 140);
-      const fim = texto(x.livro.titulo, 390, y + 90, { tam: 44, serifa: true, alinhar: 'left', larg: 590, max: 2 });
-      texto(`${tempo(x.segundos)} de leitura`, 390, fim + 70, { tam: 32, cor: m.claro, alinhar: 'left' });
+      const y = 340 + i * 272;
+      if (i) linha(90, y - 9, 990, y - 9);
+      texto(i + 1, 140, y + 150, { tam: i ? 76 : 100, serifa: true, cor: destaque });
+      await capa(x.livro, 220, y + 22, 144);
+      const fim = texto(x.livro.titulo, 410, y + 100, { tam: 44, serifa: true, alinhar: 'left', larg: 580, max: 2 });
+      texto(`${tempo(x.segundos)} de leitura`, 410, fim + 64, { tam: 30, cor: claro, alinhar: 'left' });
     }
-    texto('Os livros que mais receberam meu tempo', 540, 1725, { tam: 30, cor: '#b5c0d1' });
+    texto('Os livros que mais receberam meu tempo', 540, 1735, { tam: 30, cor: '#c3cbe0' });
   } else if (tipo === 'livro') {
     const e = livroDoAno(r), l = e.livro;
     titulo(e.porNota ? 'Meu livro do ano' : 'O livro que mais recebeu meu tempo');
-    await capa(l, 260, 450, 560);
-    let y = texto(l.titulo, 540, 1440, { tam: 70, serifa: true, max: 3 });
-    if (l.autor) y = texto(l.autor, 540, y + 66, { tam: 40, cor: '#b5c0d1' });
-    if (e.porNota) texto('★'.repeat(l.nota), 540, y + 90, { tam: 56, cor: m.destaque, espaco: 8 });
+    await capa(l, 250, 470, 580);
+    let y = texto(l.titulo, 540, 1460, { tam: 68, serifa: true, max: 3 });
+    if (l.autor) y = texto(l.autor, 540, y + 66, { tam: 40, cor: '#c3cbe0' });
+    if (e.porNota) texto('★'.repeat(l.nota), 540, y + 90, { tam: 50, cor: destaque, espaco: 10 });
   } else if (tipo === 'memoria') {
     const x = memoriaEscolhida(), l = livro(x.livro);
-    titulo({ citacao: 'Uma frase que guardei', anotacao: 'Uma anotação minha', reflexao: 'Uma reflexão minha' }[x.tipo]);
-    // a página acompanha o tamanho do texto e fica no meio da imagem
-    const longo = x.texto.length > 260, frase = x.tipo === 'citacao' ? `“${x.texto}”` : x.texto, tam = longo ? 42 : 58;
-    letra(tam, true, true);
-    const alto = (quebrar(frase, 780, longo ? 18 : 11).length - 1) * tam * 1.4, caixaH = alto + 380, y = 340 + Math.max(0, (1400 - caixaH) / 2);
-    g.beginPath(); g.roundRect(80, y, 920, caixaH, 30); g.fillStyle = m.caixa; g.fill(); g.strokeStyle = m.borda; g.lineWidth = 2; g.stroke();
-    const fim = texto(frase, 540, y + 140, { tam, serifa: true, italico: true, larg: 780, max: longo ? 18 : 11, passo: 1.4 });
-    if (l) texto([l.titulo, l.autor || x.autor].filter(Boolean).join(' · ') + (x.pagina ? ` · p. ${x.pagina}` : ''), 540, fim + 130, { tam: 32, cor: m.claro, larg: 780, max: 2 });
+    // uma página de livro, do tamanho da frase: a letra diminui até caber inteira
+    const frase = x.tipo === 'citacao' ? `“${x.texto}”` : x.texto, rodape = l ? [l.titulo, [l.autor || x.autor, x.pagina ? `página ${x.pagina}` : ''].filter(Boolean).join(', ')] : [];
+    let tam = x.texto.length < 90 ? 66 : x.texto.length < 260 ? 52 : 42, linhas;
+    for (;;) { letra(tam, 'livro'); linhas = quebrar(frase, 720, 999).length; if ((linhas - 1) * tam * 1.5 <= 1040 || tam <= 18) break; tam -= 2; }
+    const alto = (linhas - 1) * tam * 1.5, max = 999;
+    const hp = alto + tam + 470, y = 200 + Math.max(0, (1540 - hp) / 2);
+    g.save(); g.shadowColor = '#000d'; g.shadowBlur = 60; g.shadowOffsetY = 30;
+    const papel = g.createLinearGradient(90, y, 990, y + hp);
+    papel.addColorStop(0, '#fbf5e6'); papel.addColorStop(1, '#e8dcbf');
+    g.fillStyle = papel; g.beginPath(); g.roundRect(90, y, 900, hp, [10, 26, 26, 10]); g.fill(); g.restore();
+    const vinco = g.createLinearGradient(90, 0, 190, 0); vinco.addColorStop(0, '#0000003d'); vinco.addColorStop(1, '#0000');
+    g.fillStyle = vinco; g.fillRect(90, y, 100, hp);
+    texto({ citacao: 'FRASE QUE GUARDEI', anotacao: 'ANOTAÇÃO MINHA', reflexao: 'REFLEXÃO MINHA' }[x.tipo], 180, y + 100, { tam: 24, cor: '#8a7648', alinhar: 'left', espaco: 6, sombra: false });
+    linha(180, y + 132, 900, y + 132, '#8a764866');
+    const fim = texto(frase, 180, y + 160 + tam, { tam, serifa: 'livro', cor: '#2b2430', larg: 720, max, passo: 1.5, alinhar: 'left', sombra: false });
+    linha(180, fim + 80, 900, fim + 80, '#8a764866');
+    if (rodape[0]) {
+      const f2 = texto(rodape[0], 180, fim + 140, { tam: 36, serifa: true, cor: '#2b2430', alinhar: 'left', larg: 720, max: 2, sombra: false });
+      if (rodape[1]) texto(rodape[1], 180, f2 + 52, { tam: 28, cor: '#6a5f70', alinhar: 'left', larg: 720, sombra: false });
+    }
   } else if (tipo === 'galeria') {
     titulo(`${r.concluidos.length} ${plural2(r.concluidos.length, 'história terminada', 'histórias terminadas')}`);
     const total = r.concluidos.length, col = total <= 4 ? 2 : total <= 9 ? 3 : total <= 16 ? 4 : 5, lista = r.concluidos.slice(0, col * col);
-    const w = Math.min((940 - (col - 1) * 24) / col, (1340 - (col - 1) * 24) / Math.ceil(lista.length / col) / 1.5), linhas = Math.ceil(lista.length / col);
-    const topo = 400 + (1340 - linhas * w * 1.5 - (linhas - 1) * 24) / 2;
+    const w = Math.min((900 - (col - 1) * 28) / col, (1300 - (col - 1) * 28) / Math.ceil(lista.length / col) / 1.5), linhas = Math.ceil(lista.length / col);
+    const topo = 410 + (1300 - linhas * w * 1.5 - (linhas - 1) * 28) / 2;
     for (const [i, l] of lista.entries()) {
       const naLinha = Math.min(col, lista.length - Math.floor(i / col) * col);
-      await capa(l, 540 - (naLinha * w + (naLinha - 1) * 24) / 2 + (i % col) * (w + 24), topo + Math.floor(i / col) * (w * 1.5 + 24), w);
+      await capa(l, 540 - (naLinha * w + (naLinha - 1) * 28) / 2 + (i % col) * (w + 28), topo + Math.floor(i / col) * (w * 1.5 + 28), w);
     }
-    if (total > lista.length) texto(`e mais ${total - lista.length}`, 540, 1790, { tam: 34, cor: m.claro });
+    if (total > lista.length) texto(`e mais ${total - lista.length}`, 540, 1780, { tam: 34, cor: claro });
   } else if (tipo === 'constelacao') {
     titulo('Minha constelação');
     const p = pontosDaConstelacao(r), X = v => 540 + (v - 50) * 10.4, Y = v => 960 + (v - 50) * 10.4;
-    g.strokeStyle = m.borda; g.lineWidth = 2; g.beginPath(); g.arc(540, 960, 354, 0, 7); g.stroke();
-    MESES_CURTOS.forEach((mes, i) => { const a = (i + .5) / 12 * Math.PI * 2 - Math.PI / 2; texto(mes.toUpperCase(), 540 + 480 * Math.cos(a), 970 + 480 * Math.sin(a), { tam: 30, cor: '#8d99b3' }); });
-    g.strokeStyle = m.destaque; g.lineWidth = 3;
-    p.forEach((b, i) => { if (i && b.n - p[i - 1].n === 1) { g.beginPath(); g.moveTo(X(p[i - 1].x), Y(p[i - 1].y)); g.lineTo(X(b.x), Y(b.y)); g.stroke(); } });
-    g.shadowColor = m.destaque; g.shadowBlur = 20; g.fillStyle = m.claro;
-    p.forEach(e => { g.beginPath(); g.arc(X(e.x), Y(e.y), 5 + e.t * 9, 0, 7); g.fill(); }); g.shadowBlur = 0;
-    texto(`${p.length} dias de leitura, ${p.length} estrelas`, 540, 1620, { tam: 46, serifa: true });
+    g.strokeStyle = '#ffffff22'; g.lineWidth = 2; g.beginPath(); g.arc(540, 960, 354, 0, 7); g.stroke();
+    MESES_CURTOS.forEach((mes, i) => { const a = (i + .5) / 12 * Math.PI * 2 - Math.PI / 2; texto(mes.toUpperCase(), 540 + 480 * Math.cos(a), 970 + 480 * Math.sin(a), { tam: 30, cor: '#a9b3cf' }); });
+    p.forEach((b, i) => { if (i && b.n - p[i - 1].n === 1) linha(X(p[i - 1].x), Y(p[i - 1].y), X(b.x), Y(b.y), destaque); });
+    g.save(); g.shadowColor = destaque; g.shadowBlur = 20; g.fillStyle = claro;
+    p.forEach(e => { g.beginPath(); g.arc(X(e.x), Y(e.y), 5 + e.t * 9, 0, 7); g.fill(); }); g.restore();
+    texto(`${p.length} dias de leitura, ${p.length} estrelas`, 540, 1630, { tam: 46, serifa: true });
   }
   const nome = lerPoster().nome ? nomePublico() : '';
-  if (nome) texto(nome, 540, H - 100, { tam: 36, serifa: true });
-  texto('MINHAS LEITURAS', 540, H - 45, { tam: 22, cor: '#8d99b3', espaco: 8 });
+  if (nome) texto(nome, 540, H - 112, { tam: 36, serifa: true });
+  texto('Minhas Leituras', 540, H - 52, { tam: 28, serifa: true, cor: claro });
 }
 
 function htmlDoPoster() {
@@ -330,7 +291,7 @@ function htmlDoPoster() {
     <p class="retro-aviso" id="retro-aviso" role="status"></p>
     <button class="dourado" data-retro="salvar" disabled>Salvar imagem</button>
     <button class="retro-botao" data-retro="compartilhar" disabled>Compartilhar</button>
-    ${escolha('modelo', 'Modelo', Object.entries(MODELOS_POSTER).map(([v, x]) => [v, x.nome]))}
+    ${escolha('modelo', 'Fundo', Object.entries(MODELOS_POSTER).map(([v, x]) => [v, x.nome]))}
     ${escolha('formato', 'Formato', Object.entries(FORMATOS_POSTER).map(([v, x]) => [v, x.nome]))}
     ${r.lidos.length ? lista('livro', 'Livro de destaque', [...r.lidos.slice(0, 40).map(x => [x.livro.id, x.livro.titulo]), ['nenhum', 'Não mostrar']], o.livro || r.destaque.livro.id) : ''}
     ${r.titulos.length ? lista('titulo', 'Título de leitor', [...r.titulos.map(t => [t.id, t.nome]), ['nenhum', 'Não mostrar']], o.titulo || r.titulos[0].id) : ''}

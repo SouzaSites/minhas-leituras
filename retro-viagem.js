@@ -8,14 +8,33 @@ const Viagem = (() => {
     abertura: { fx: .56, vx: .65, vy: .37 }, aneis: { fx: .56, vx: .72, vy: .27 }, nebulosa: { fx: .5, vx: .5, vy: .46 },
     asteroides: { fx: .5, vx: .6, vy: .4 }, sistema: { fx: .5, vx: .5, vy: .49, inteiro: true }, // o sistema cabe inteiro na largura
   };
-  // onde a câmera para em cada cena: arte, deslocamento x, y e quanto avançou (z)
+  /* O roteiro da câmera. Cada cena: arte, onde fica o texto (b embaixo, t em cima, c no meio) e o trajeto:
+     [zoom, u, v] de partida e de chegada (u, v = ponto da arte que a lente acompanha) e o avanço z entre as camadas. */
+  const R = (arte, texto, de, ate, z = 0) => ({ arte, texto, de, ate, z });
   const PARADAS = {
-    vazio: ['abertura', 0, 0, 0], abertura: ['abertura', 0, 0, .15], comeco: ['abertura', 130, -70, 1],
-    dias: ['aneis', 0, 0, 0], suspense: ['aneis', 40, 10, .55], tempo: ['aneis', 100, -30, 1.2], paginas: ['aneis', -340, 50, .8], ofensiva: ['aneis', 140, 110, 1.55],
-    mes: ['nebulosa', 0, 0, 0], capitulos: ['nebulosa', 110, -80, .45], quiz: ['nebulosa', -120, 60, .7], genero: ['nebulosa', 70, 90, .95], horario: ['nebulosa', -60, -50, 1.2],
-    'suspense-livros': ['asteroides', 0, 0, -.3], top5: ['asteroides', 70, 0, .05], destaque: ['asteroides', -90, -40, .3], galeria: ['asteroides', 100, 40, .42],
-    palavras: ['asteroides', -50, 10, .2], memoria: ['asteroides', 40, -30, .34], medalhas: ['asteroides', -70, 30, .52],
-    perfil: ['nebulosa', 40, 0, .25], constelacao: ['nebulosa', -30, 20, .65], fim: ['sistema', 0, 0, 0],
+    vazio: R('abertura', 'b', [1, .5, .5], [1.08, .55, .45]),
+    abertura: R('abertura', 'b', [1, .5, .5], [1.14, .56, .44]),
+    comeco: R('abertura', 'b', [1.75, .64, .37], [2, .66, .34], .5),            // chega perto do planeta anelado
+    dias: R('nebulosa', 't', [1.25, .2, .14], [1.45, .42, .4]),                 // atravessa a nebulosa de cima para baixo
+    paginas: R('nebulosa', 'b', [1.55, .2, .5], [1.85, .3, .32]),
+    suspense: R('aneis', 'b', [1, .5, .42], [1.08, .55, .38]),                  // o planeta inteiro aparece
+    tempo: R('aneis', 'b', [1.3, .68, .26], [1.9, .76, .22], .6),               // aproximação
+    ofensiva: R('aneis', 'b', [2, .1, .36], [2, .56, .28], .4),                 // desliza ao longo dos anéis
+    mes: R('aneis', 'c', [1.6, .7, .6], [1.75, .84, .56]),
+    capitulos: R('aneis', 'c', [1.5, .2, .78], [1.5, .45, .7]),
+    horario: R('aneis', 'c', [1.55, 0, .42], [1.45, .2, .46]),                    // a luz dourada no horizonte
+    medalhas: R('asteroides', 'c', [1.05, .5, .5], [1.3, .55, .45], .3),
+    'suspense-livros': R('asteroides', 'b', [1.3, .7, .3], [1.6, .8, .27], .2),
+    top5: R('asteroides', 'c', [1.35, .15, .12], [1.35, .2, .3]),
+    destaque: R('asteroides', 'c', [1.55, .82, .27], [1.75, .78, .3], .2),
+    galeria: R('asteroides', 'c', [1.4, .2, .84], [1.35, .45, .72]),
+    genero: R('asteroides', 'c', [1.3, .85, .72], [1.3, .7, .6], .1),
+    quiz: R('nebulosa', 'c', [1.2, .8, .16], [1.3, .62, .3]),
+    palavras: R('nebulosa', 'c', [1.6, .18, .8], [1.5, .34, .68]),
+    memoria: R('nebulosa', 'c', [1.1, .5, .5], [1.22, .5, .46]),
+    perfil: R('nebulosa', 'c', [1.7, .85, .5], [1.5, .66, .44]),
+    constelacao: R('nebulosa', 't', [1.15, .3, .5], [1.35, .55, .6]),
+    fim: R('sistema', 'b', [2.5, .5, .49], [1, .5, .5]),                        // afasta e revela o conjunto
   };
   const FUNDO = 14; // distância do céu
 
@@ -115,7 +134,7 @@ const Viagem = (() => {
   const carregarArte = a => { imagem(a); ARTES[a].itens.forEach(x => imagem(x.a)); };
 
   const e = { tela: null, p: null, leve: false, lentos: 0, W: 0, H: 0, dpr: 1, quadro: 0, antes: 0, relogio: 0, percurso: 0, velocidade: 0,
-    arte: '', cena: '', cam: [0, 0, 0], voo: null, parado: 0, leitura: 0, calmo: false, pausado: false, estrelas: [], rochas: [] };
+    arte: '', cena: '', cam: [0, 0, 0, 1, .5, .5], voo: null, parado: 0, leitura: 0, calmo: false, pausado: false, estrelas: [], rochas: [] };
 
   // sorteio fixo: o mesmo céu a cada abertura
   let semente = 7;
@@ -144,6 +163,19 @@ const Viagem = (() => {
     const enquadrar = k => { const x = limite(W / 2 - M.fx * A.w * k, A.w * k, W), y = (H - A.h * k) / 2; return { k, x, y, vx: x + M.vx * A.w * k, vy: y + M.vy * A.h * k }; };
     const ceu = enquadrar(Math.max(W / A.w, H / A.h) * 1.1);
     const astros = M.inteiro ? { k: W / A.w, x: 0, y: -H * .085, vx: W * M.vx, vy: -H * .085 + M.vy * A.h * W / A.w } : ceu;
+    // a lente: aproxima (zoom por igual) e acompanha um ponto da arte, sem nunca descobrir a beirada do céu
+    const zoom = cam[3] || 1, Fx = ceu.x + cam[4] * A.w * ceu.k, Fy = ceu.y + cam[5] * A.h * ceu.k, Tx = W / 2, Ty = H * .46;
+    const solta = Math.min(1, (zoom - 1) * 2.5); // sem aproximação, fica o enquadramento original
+    const Mx = Fx + (Tx - Fx) * solta, My = Fy + (Ty - Fy) * solta;
+    const sx = Mx + (ceu.x - Fx) * zoom, sy = My + (ceu.y - Fy) * zoom;
+    const ox = limite(sx, A.w * ceu.k * zoom, W) - sx, oy = limite(sy, A.h * ceu.k * zoom, H) - sy;
+    const lente = (img, px, py, pw, ph, a, modo, teto) => {
+      let x = Mx + (px - Fx) * zoom + ox, y = My + (py - Fy) * zoom + oy;
+      const w = pw * zoom, h = ph * zoom;
+      if (teto) { x = limite(x, w, W); y = limite(y, h, H); }
+      if (x > W || y > H || x + w < 0 || y + h < 0) return;
+      e.p.quad(img, x, y, w, h, a, modo);
+    };
     const camada = (nome, x, y, w, h, z, extra, teto, modo) => {
       const img = imagem(nome);
       if (!img.pronta) return;
@@ -160,8 +192,7 @@ const Viagem = (() => {
         if (beira.e) px = Math.min(px, x0); if (beira.d) px = Math.max(px, x0 + A.w * escala - pw);
         if (beira.c) py = Math.min(py, y0); if (beira.b) py = Math.max(py, y0 + A.h * escala - ph);
       }
-      if (px > W || py > H || px + pw < 0 || py + ph < 0) return;
-      e.p.quad(img, px, py, pw, ph, alfa * (extra ?? 1), modo);
+      lente(img, px, py, pw, ph, alfa * (extra ?? 1), modo, teto);
     };
     camada(arte, 0, 0, A.w, A.h, FUNDO, 1, 1.5);
     const itens = [...A.itens].sort((a, b) => b.z - a.z);
@@ -174,7 +205,7 @@ const Viagem = (() => {
       if (it.a === 'sistema-sol') {
         const { k: escala, x: x0, y: y0, vx, vy } = astros;
         const s = it.z / Math.max(.22, it.z - cam[2]), cx = vx + (x0 + (it.x + it.w / 2) * escala - vx) * s, cy = vy + (y0 + (it.y + it.h / 2) * escala - vy) * s, raio = it.w * escala * s * (1.7 + Math.sin(e.relogio * 1.3) * .1);
-        e.p.quad(brilho('sol', [[0, '#ffc06a8c'], [.15, '#ffc06a8c'], [.45, '#e8804a45'], [1, '#9a50c000']]), cx - raio, cy - raio, raio * 2, raio * 2, alfa, 2);
+        lente(brilho('sol', [[0, '#ffc06a8c'], [.15, '#ffc06a8c'], [.45, '#e8804a45'], [1, '#9a50c000']]), cx - raio, cy - raio, raio * 2, raio * 2, alfa, 2);
       }
     });
   }
@@ -242,20 +273,22 @@ const Viagem = (() => {
     e.p.quad(brilho('clarao', [[0, '#c9b4ff'], [1, '#3b2b7400']]), W / 2 - raio, H * .45 - raio, raio * 2, raio * 2, Math.pow(forca, 4) * .26, 1);
   }
 
-  /* Escurece só onde e quando há texto para ler. */
+  /* Escurece só do lado em que o texto está, para a arte continuar à mostra no resto. */
   function sombra() {
-    const { W, H } = e, tipo = e.cena === 'abertura' || e.cena === 'fim' ? e.cena : 'centro';
+    const { W, H } = e, tipo = (PARADAS[e.cena] || PARADAS.vazio).texto;
     const w = 96, h = Math.max(2, Math.round(96 * H / W));
     const veu = pintado(`sombra-${tipo}-${h}`, w, h, g => {
       let d;
-      if (tipo !== 'centro') {
-        const ini = tipo === 'fim' ? .5 : .4;
+      const cor = a => `rgba(2,4,14,${a})`;
+      if (tipo === 'b') {
         d = g.createLinearGradient(0, 0, 0, h);
-        d.addColorStop(0, 'rgba(2,4,14,.3)'); d.addColorStop(ini, 'rgba(2,4,14,0)');
-        d.addColorStop(ini + .24, 'rgba(2,4,14,.72)'); d.addColorStop(1, 'rgba(2,4,14,.88)');
+        [[0, .32], [.16, 0], [.4, 0], [.62, .68], [1, .9]].forEach(([p, a]) => d.addColorStop(p, cor(a)));
+      } else if (tipo === 't') {
+        d = g.createLinearGradient(0, 0, 0, h);
+        [[0, .82], [.34, .62], [.55, .1], [1, .25]].forEach(([p, a]) => d.addColorStop(p, cor(a)));
       } else {
         d = g.createRadialGradient(w / 2, h * .48, 0, w / 2, h * .48, h * .6);
-        d.addColorStop(0, 'rgba(3,5,18,.5)'); d.addColorStop(.6, 'rgba(3,5,18,.3)'); d.addColorStop(1, 'rgba(3,5,18,.06)');
+        [[0, .58], [.6, .38], [1, .08]].forEach(([p, a]) => d.addColorStop(p, cor(a)));
       }
       g.fillStyle = d; g.fillRect(0, 0, w, h);
     });
@@ -267,13 +300,14 @@ const Viagem = (() => {
   const entre = (a, b, p) => a.map((v, i) => v + (b[i] - v) * p);
   const corta = p => Math.max(0, Math.min(1, p));
 
-  /* A câmera já parada ainda respira: um avanço lento, que vai freando. Abertura e fim têm o seu movimento. */
+  /* A câmera segue o trajeto da cena devagar e freando; a abertura e o final levam mais tempo. */
   function camParada() {
-    const [, x, y, z] = PARADAS[e.cena] || PARADAS.vazio, t = e.parado;
-    if (e.calmo) return [x, y, z];
-    if (e.cena === 'abertura') return [x, y, -.75 + 1.25 * freia(corta(t / 11))];
-    if (e.cena === 'fim') return [x, y, 2 - 2 * suave(corta(t / 9))];
-    return [x + Math.sin(t * .23) * 16, y + Math.cos(t * .19) * 11 - 11, z + .22 * (1 - Math.exp(-t / 7))];
+    const r = PARADAS[e.cena] || PARADAS.vazio, t = e.parado;
+    const p = e.calmo ? 1 : suave(corta(t / (e.cena === 'fim' ? 8 : 11)));
+    const [k, u, v] = entre(r.de, r.ate, p);
+    const onda = e.calmo ? 0 : 1;
+    const z = r.z * p + (e.cena === 'abertura' && !e.calmo ? -.6 * (1 - freia(corta(t / 10))) : 0);
+    return [Math.sin(t * .23) * 12 * onda, Math.cos(t * .19) * 9 * onda - 9 * onda, z, k, u, v];
   }
 
   function desenhar() {
@@ -317,8 +351,9 @@ const Viagem = (() => {
         else {
           // quem sai acelera para a frente; quem chega vem de longe e freia
           const lado = v.sentido < 0 ? -1 : 1;
-          v.camDe = [v.de3[0] * (1 + p), v.de3[1], v.de3[2] + lado * 2.1 * acelera(corta(p / .55))];
-          e.cam = [destino[0] + lado * 190 * (1 - freia(p)), destino[1], destino[2] - lado * 3.2 * (1 - freia(corta((p - .3) / .7)))];
+          const saida = acelera(corta(p / .55));
+          v.camDe = [v.de3[0] * (1 + p), v.de3[1], v.de3[2] + lado * 2.1 * saida, v.de3[3] * (1 + .25 * lado * saida), v.de3[4], v.de3[5]];
+          e.cam = [destino[0] + lado * 190 * (1 - freia(p)), destino[1], destino[2] - lado * 3.2 * (1 - freia(corta((p - .3) / .7))), destino[3], destino[4], destino[5]];
         }
         empurrao = (v.longe ? 3.4 : .9) * Math.sin(Math.PI * p) * (v.sentido < 0 ? -1 : 1);
         if (!v.avisou && p >= (v.mesma ? .62 : .72)) { v.avisou = true; v.aoChegar?.(); }
@@ -352,13 +387,13 @@ const Viagem = (() => {
       dialogo.prepend(e.tela);
       e.W = e.H = 0; e.arte = ''; e.cena = ''; e.voo = null; e.lentos = 0;
     }
-    const parada = PARADAS[cena] || PARADAS.vazio, arte = parada[0], antes = e.arte, camDe = [...e.cam];
+    const parada = PARADAS[cena] || PARADAS.vazio, arte = parada.arte, antes = e.arte, camDe = [...e.cam];
     Object.assign(e, { calmo, pausado: false, antes: 0 });
     carregarArte(arte);
     carregarArte('nebulosa');
     for (let i = 1; i <= 4; i++) imagem('nuvem' + i);
     // a próxima parada já vai sendo baixada
-    const ordem = Object.keys(PARADAS), prox = ordem.slice(ordem.indexOf(cena) + 1).map(c => PARADAS[c][0]).find(a => a !== arte);
+    const ordem = Object.keys(PARADAS), prox = ordem.slice(ordem.indexOf(cena) + 1).map(c => PARADAS[c].arte).find(a => a !== arte);
     if (prox) setTimeout(() => carregarArte(prox), 600);
     Object.assign(e, { arte, cena, parado: 0 });
     if (calmo) { e.voo = null; e.cam = camParada(); e.leitura = 1; e.velocidade = 0; desenhar(); aoChegar?.(); return; }
@@ -367,25 +402,32 @@ const Viagem = (() => {
     else {
       const longe = !mesma, dur = longe ? 3.1 : 1.9;
       e.voo = { t: 0, dur, mesma, longe, sentido, de: antes, de3: camDe, camDe, aoChegar, avisou: false };
-      if (!mesma) e.cam = [parada[1], parada[2], parada[3] - 3.2 * sentido];
+      if (!mesma) e.cam = [0, 0, -3.2 * sentido, ...parada.de];
     }
     desenhar();
     agendar();
   }
 
-  /* O sistema planetário inteiro, parado, para o card compartilhável. */
-  async function retrato(g, W, H) {
-    const A = ARTES.sistema, nomes = ['sistema', ...A.itens.map(x => x.a)];
+  /* Uma das artes, montada e parada, para as imagens que se salvam. u é o ponto que fica no meio da largura. */
+  async function retrato(g, W, H, arte = 'sistema', u = MIRA[arte].fx) {
+    const A = ARTES[arte], nomes = [arte, ...A.itens.map(x => x.a)];
     nomes.forEach(imagem);
     await Promise.all(nomes.map(n => imagem(n).decode().catch(() => {})));
-    const k = Math.max(W / A.w, H / A.h), x0 = (W - A.w * k) / 2, y0 = (H - A.h * k) / 2;
-    const pinta = (nome, x, y, w, h) => { const i = imagem(nome); if (i.naturalWidth) g.drawImage(i, x0 + x * k, y0 + y * k, w * k, h * k); };
-    pinta('sistema', 0, 0, A.w, A.h);
-    A.itens.forEach(it => pinta(it.a, it.x, it.y, it.w, it.h));
+    const k = Math.max(W / A.w, H / A.h), x0 = Math.min(0, Math.max(W - A.w * k, W / 2 - u * A.w * k)), y0 = (H - A.h * k) / 2;
+    const pinta = (nome, x, y, w, h, veu) => {
+      const i = imagem(nome);
+      if (!i.naturalWidth) return;
+      g.globalCompositeOperation = veu ? 'screen' : 'source-over'; g.globalAlpha = veu ? .5 : 1;
+      g.drawImage(i, x0 + x * k, y0 + y * k, w * k, h * k);
+    };
+    pinta(arte, 0, 0, A.w, A.h);
+    A.itens.forEach(it => pinta(it.a, it.x, it.y, it.w, it.h, it.veu));
+    g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
   }
 
   return {
     ir, retrato,
+    ladoDoTexto: cena => (PARADAS[cena] || PARADAS.vazio).texto,
     /* Termina a viagem na hora: chega ao destino e mostra o texto. */
     pular() { const v = e.voo; if (!v) return; e.voo = null; e.cam = camParada(); e.leitura = 1; e.velocidade = 0; if (!v.avisou) v.aoChegar?.(); desenhar(); },
     pausar(sim) { e.pausado = sim; e.antes = 0; agendar(); },

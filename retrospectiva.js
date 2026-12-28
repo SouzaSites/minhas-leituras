@@ -19,7 +19,7 @@ function cartaoRetro() {
     <p class="rotulo">${previa ? 'Prévia do ano' : 'Seu universo literário'}</p>
     <h2>Retrospectiva ${anoRetro}</h2>
     <p>${previa ? 'O ano ainda está sendo escrito. Espie como ele está ficando.' : 'Relembre seu ano de leitura.'}</p>
-    <button class="dourado" data-retro="abrir">✦ Abrir retrospectiva</button>
+    <button class="dourado" data-retro="abrir">Abrir retrospectiva</button>
     ${anos.length > 1 ? `<div class="chips" aria-label="Escolher o ano">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" aria-pressed="${a === anoRetro}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
   </section>`;
 }
@@ -35,9 +35,9 @@ function janelaRetro() {
   d.id = 'retro';
   d.innerHTML = `<div class="retro-ceu-fundo" aria-hidden="true"></div>
     <div class="retro-topo"><div class="retro-passos" role="img"></div>
-      <button class="retro-pausa" data-retro="pausa" aria-label="Pausar animação" aria-pressed="false">❚❚</button>
+      <button class="retro-pausa" data-retro="pausa" aria-label="Pausar animação" aria-pressed="false">${iconeRetro('pausar')}</button>
       <button class="retro-som" data-retro="som"></button>
-      <button class="retro-x" data-retro="fechar" aria-label="Fechar retrospectiva">×</button></div>
+      <button class="retro-x" data-retro="fechar" aria-label="Fechar retrospectiva">${iconeRetro('fechar')}</button></div>
     <div class="retro-palco"></div>
     <button class="retro-pular" data-retro="pular">Pular viagem ›</button>
     <div class="retro-nav"><button data-retro="voltar" aria-label="Voltar">‹ Voltar</button><button data-retro="avancar">Avançar <i aria-hidden="true">↑</i></button></div>`;
@@ -130,7 +130,7 @@ function pausarRetro(sim) {
   Viagem.pausar(sim);
   b.setAttribute('aria-pressed', sim);
   b.setAttribute('aria-label', sim ? 'Continuar animação' : 'Pausar animação');
-  b.textContent = sim ? '▶' : '❚❚';
+  b.innerHTML = iconeRetro(sim ? 'tocar' : 'pausar');
 }
 
 function mostrarRetro(mover = true, sentido = 1) {
@@ -147,7 +147,7 @@ function mostrarRetro(mover = true, sentido = 1) {
   const palco = d.querySelector('.retro-palco');
   const mudouDeCena = mover && !poster;
   if (mudouDeCena) { retro.corrido = 0; pausarRetro(false); trocarLuz(d, t); d.classList.toggle('voando', !retro.calmo); }
-  palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
+  palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela z-${Viagem.ladoDoTexto(t.id)} ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
   d.querySelector('.retro-nav [data-retro=voltar]').disabled = !retro.passo;
   d.querySelector('.retro-nav [data-retro=avancar]').disabled = retro.passo === retro.telas.length - 1;
   if (mover) { palco.scrollTop = 0; d.focus({ preventScroll: true }); }
@@ -212,7 +212,7 @@ function livroNaRetro(lid) {
   if (!l) return;
   const x = retro.r.lidos.find(y => y.livro.id === lid);
   const info = [['Situação', STATUS[l.status]], ['Gênero', l.genero], ['Páginas', l.paginas], ['Tempo no ano', x && tempo(x.segundos)],
-    ['Sessões no ano', x?.sessoes], ['Sua nota', l.nota && '★'.repeat(l.nota)]].filter(i => i[1]);
+    ['Sessões no ano', x?.sessoes], ['Sua nota', l.nota && `${l.nota} de 5`]].filter(i => i[1]);
   const painel = document.createElement('div');
   painel.className = 'retro-exemplar';
   painel.setAttribute('role', 'group');

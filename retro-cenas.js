@@ -2,12 +2,24 @@
 // Só aparecem as que têm dados de verdade para contar.
 
 const MESES_CURTOS = 'jan fev mar abr mai jun jul ago set out nov dez'.split(' ');
+
+/* Uma só família de ícones: traço de 1,6 numa grade de 24, como no resto do aplicativo. */
+const TRACOS_DA_RETRO = {
+  baixar: '<path d="M12 4v11m-4-4 4 4 4-4M5 20h14"/>',
+  enviar: '<path d="M12 15V4m-4 4 4-4 4 4M7 11H5v9h14v-9h-2"/>',
+  pausar: '<path d="M9 6v12M15 6v12"/>',
+  tocar: '<path d="M8 5.5v13l10-6.5z"/>',
+  fechar: '<path d="M6 6l12 12M18 6 6 18"/>',
+  livro: '<path d="M4 5c3-1.5 6-1 8 1 2-2 5-2.5 8-1v13c-3-1.5-6-1-8 1-2-2-5-2.5-8-1zM12 6v13"/>',
+  estrela: '<path d="m12 4 2.4 5 5.4.7-4 3.8 1 5.4-4.8-2.7-4.8 2.7 1-5.4-4-3.8 5.4-.7z"/>',
+};
+const iconeRetro = nome => `<svg class="ri" viewBox="0 0 24 24" aria-hidden="true">${TRACOS_DA_RETRO[nome]}</svg>`;
 const atraso = ms => `style="--a:${Math.round(ms)}ms"`;
 /* Capa que nunca estica: se a imagem faltar, fica uma lombada com o título. */
 const capaR = (l, extra = '') => `<span class="rc ${extra}" style="--cor:${Estante.corGenero(l.genero)}"><b>${esc(l.titulo)}</b>${l.capa
   ? `<img src="${esc(l.capa)}" alt="" loading="lazy" decoding="async" onload="this.parentNode.classList.add('tem')" onerror="this.remove()">` : ''}</span>`;
 const salvarCena = (tipo, texto = 'Salvar imagem') => `<button class="retro-guardar" data-retro="poster" data-v="${tipo}">
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4-4 4 4 4-4M5 20h14"/></svg>${texto}</button>`;
+  ${iconeRetro('baixar')}${texto}</button>`;
 
 /* ---------- contagem ---------- */
 const FORMATOS_DE_CONTA = {
@@ -50,21 +62,40 @@ function cenaComeco(r) {
   const quando = d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' }) + (s.semHora ? '' : ` às ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`);
   return { id: 'comeco', arte: 'comeco', borrao: l.capa, html: `
     <p class="rotulo sobe">Seu ano começou com…</p>
-    <div class="co-capa">${capaR(l)}</div>
-    <h2 class="sobe" ${atraso(900)}>${esc(l.titulo)}</h2>
-    ${l.autor ? `<p class="retro-legenda sobe" ${atraso(1050)}>${esc(l.autor)}</p>` : ''}
-    <p class="co-data sobe" ${atraso(1300)}>Primeira leitura registrada em <b>${quando}</b></p>` };
+    <div class="co-linha">
+      <div class="co-capa">${capaR(l)}</div>
+      <div class="co-texto">
+        <h2 class="sobe" ${atraso(500)}>${esc(l.titulo)}</h2>
+        ${l.autor ? `<p class="retro-legenda sobe" ${atraso(650)}>${esc(l.autor)}</p>` : ''}
+      </div>
+    </div>
+    <p class="co-data sobe" ${atraso(900)}>Primeira leitura registrada em <b>${quando}</b></p>` };
+}
+
+/* Cada dia lido é uma estrela (linha = mês, coluna = dia); dias seguidos se ligam. */
+function ceuDosDias(r, passo) {
+  const datas = [...r.datas].sort(), ponto = d => {
+    const m = +d.slice(5, 7) - 1, dia = +d.slice(8, 10);
+    return [22 + (dia - 1) * 9.4, 10 + m * 17 + Math.sin(dia * .55 + m * 1.7) * 3.6];
+  };
+  let linhas = '', estrelas = '';
+  datas.forEach((d, i) => {
+    const [x, y] = ponto(d), ant = datas[i - 1];
+    if (ant && ant.slice(0, 7) === d.slice(0, 7) && +d.slice(8) - +ant.slice(8) === 1) {
+      const [a, b] = ponto(ant);
+      linhas += `<line x1="${a}" y1="${b}" x2="${x}" y2="${y}" pathLength="1" ${atraso(200 + i * passo)}/>`;
+    }
+    estrelas += `<circle cx="${x}" cy="${y}" r="2.4" ${atraso(200 + i * passo)}/>`;
+  });
+  return `<svg class="di-ceu" viewBox="0 0 312 212" aria-hidden="true">${MESES_CURTOS.map((m, i) => `<text x="0" y="${13 + i * 17}">${m}</text>`).join('')}${linhas}${estrelas}</svg>`;
 }
 
 function cenaDias(r) {
   if (!r.dias) return null;
-  const lidos = new Set(r.datas), passo = Math.min(30, 1400 / r.dias);
-  let n = 0, desenho;
+  const passo = Math.min(30, 1400 / r.dias);
+  let desenho;
   if (r.dias < 15) desenho = `<div class="di-poucos">${r.datas.map((d, i) => `<span ${atraso(300 + i * 130)}><i></i>${new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' }).replace('.', '')}</span>`).join('')}</div>`;
-  else {
-    const todos = Atividade.diasDoAno(r.ano);
-    desenho = `<div class="retro-pontos">${todos.map((d, i) => `<i class="${lidos.has(d) ? 'on' : i >= r.decorridos ? 'depois' : ''}" ${d.endsWith('-01') ? 'data-mes' : ''} ${lidos.has(d) ? atraso(200 + n++ * passo) : ''}></i>`).join('')}</div>`;
-  }
+  else desenho = ceuDosDias(r, passo);
   return { id: 'dias', arte: 'dias', html: `
     <p class="retro-antes sobe">Você abriu um livro em</p>
     ${conta(r.dias)}
@@ -74,7 +105,6 @@ function cenaDias(r) {
 }
 
 const cenaSuspense = (id, frase, depois) => ({ id, arte: id, html: `
-  <div class="su-orbita" aria-hidden="true"><i></i><i></i><i></i></div>
   <p class="su-frase">${frase.split(' ').map((p, i) => `<span ${atraso(i * 90)}>${p}</span>`).join(' ')}</p>
   <p class="retro-legenda sobe" ${atraso(1100)}>${depois}</p>` });
 
@@ -83,11 +113,7 @@ function cenaTempo(r) {
   const equivale = RetroContas.equivale(r.segundos);
   return { id: 'tempo', arte: 'tempo', html: `
     <p class="retro-antes sobe">Seu tempo entre páginas</p>
-    <div class="te-orbita">
-      <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="trilho" cx="100" cy="100" r="88"/><circle class="luz" cx="100" cy="100" r="88" pathLength="100"/>
-        <g class="planeta"><circle cx="100" cy="12" r="5"/></g></svg>
-      ${conta(r.segundos, 'tempo', 'no-aro')}
-    </div>
+    ${conta(r.segundos, 'tempo', 'no-aro')}
     <p class="retro-unidade sobe" ${atraso(700)}>dedicados à leitura.</p>
     ${equivale ? `<p class="retro-nota sobe" ${atraso(1700)}>É como ler sem parar por ${equivale}.</p>` : ''}` };
 }
@@ -95,9 +121,7 @@ function cenaTempo(r) {
 function cenaPaginas(r) {
   if (!(r.paginas > 0)) return null;
   const sem = dados.sessoes.filter(s => new Date(s.inicio).getFullYear() === r.ano && !Metricas.temPaginas(s)).length;
-  const folhas = Array.from({ length: 14 }, (_, i) => `<i style="--x:${(i * 37) % 100}%;--y:${(i * 61) % 100}%;--a:${i * 170}ms;--g:${(i % 5) * 14 - 28}deg;--e:${.6 + (i % 4) * .2}"></i>`).join('');
   return { id: 'paginas', arte: 'paginas', html: `
-    <div class="pa-folhas" aria-hidden="true">${folhas}</div>
     <p class="retro-antes sobe">Você percorreu</p>
     ${conta(r.paginas)}
     <p class="retro-unidade sobe" ${atraso(500)}>${plural2(r.paginas, 'página.', 'páginas.')}</p>
@@ -107,20 +131,14 @@ function cenaPaginas(r) {
 function cenaOfensiva(r) {
   const s = r.sequencia;
   if (!s || s.dias < 2) return null;
-  // no máximo 45 pontos no arco; sequências maiores aparecem proporcionalmente
-  const n = Math.min(45, s.dias), passo = 1600 / n;
-  const pontos = Array.from({ length: n }, (_, i) => {
-    const ang = Math.PI * (1.15 - (n === 1 ? .5 : i / (n - 1)) * 1.3);
-    return [150 + 128 * Math.cos(ang), 150 - 128 * Math.sin(ang)];
-  });
+  // no máximo 30 marcas; sequências maiores aparecem proporcionalmente
+  const n = Math.min(30, s.dias), passo = 1400 / n;
+  const marcas = Array.from({ length: n }, (_, i) => `<i ${atraso(250 + i * passo)}></i>`).join('');
   const medalha = Jornada.CONQUISTAS.filter(c => c.medida === 'recorde' && c.alvo <= s.dias && dados.conquistas?.[c.id]).at(-1);
   return { id: 'ofensiva', arte: 'ofensiva', html: `
     <p class="retro-antes sobe">Você manteve uma sequência de</p>
-    <div class="of-arco">
-      <svg viewBox="0 0 300 240" aria-hidden="true">${pontos.slice(1).map(([x, y], i) => `<line x1="${pontos[i][0]}" y1="${pontos[i][1]}" x2="${x}" y2="${y}" pathLength="1" ${atraso(250 + (i + 1) * passo)}/>`).join('')}
-        ${pontos.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${n > 30 ? 3 : 4.5}" ${atraso(250 + i * passo)}/>`).join('')}</svg>
-      <div>${conta(s.dias)}<span>dias</span></div>
-    </div>
+    <div class="of-total">${conta(s.dias)}<span>dias seguidos</span></div>
+    <div class="of-fila" aria-hidden="true">${marcas}</div>
     <p class="retro-legenda sobe" ${atraso(900)}>Foi sua maior ofensiva do ano.</p>
     <p class="retro-nota sobe" ${atraso(1200)}>De ${dataCurta(s.de)} a ${dataCurta(s.ate)}${s.de.slice(0, 4) !== s.ate.slice(0, 4) ? `. Começou em ${s.de.slice(0, 4)} e conta inteira em ${r.ano}` : ''}.</p>
     ${medalha ? `<div class="of-medalha">${medalhaArte(medalha, true)}<span>${medalha.nome}</span></div>` : ''}
@@ -145,7 +163,7 @@ function paginaDoCapitulo(r, c) {
   const escrito = i => i.valor === 'tempo' ? tempo(i.numero) : i.valor === 'dias' ? `${i.numero} dias seguidos` : i.valor === 'paginas' ? `${numero(i.numero)} páginas` : `${i.numero} livros terminados`;
   const doMes = r.meses[c.mes];
   return `<p class="ca-mes">${maiuscula(MESES[c.mes])}</p>
-    ${c.itens.map(i => `<div class="ca-item">${i.livro ? capaR(i.livro, 'p') : '<span class="ca-marca" aria-hidden="true">✦</span>'}
+    ${c.itens.map(i => `<div class="ca-item">${i.livro ? capaR(i.livro, 'p') : `<span class="ca-marca">${iconeRetro('livro')}</span>`}
       <div><small>${i.rotulo}</small><b>${escrito(i)}</b>${i.livro ? `<em>${esc(i.livro.titulo)}</em>` : ''}</div></div>`).join('')}
     <p class="ca-rodape">${tempo(doMes.segundos)} lidos neste mês</p>`;
 }
@@ -168,14 +186,14 @@ function miolodoQuiz() {
     <p class="retro-nota">${r.quiz.length} ${plural2(r.quiz.length, 'pergunta rápida', 'perguntas rápidas')}, sem nota.</p>
     <button class="dourado" data-retro="quiz-comecar">Quero tentar</button>
     <button class="retro-ligacao" data-retro="avancar">Pular</button>`;
-  if (q.i >= r.quiz.length) return `<span class="retro-estrela" aria-hidden="true">✦</span>
+  if (q.i >= r.quiz.length) return `<span class="retro-estrela">${iconeRetro('estrela')}</span>
     <h2>${q.acertos === r.quiz.length ? 'Você lembra de tudo.' : q.acertos ? `Você acertou ${q.acertos} de ${r.quiz.length}.` : 'Seu ano ainda guarda surpresas.'}</h2>
     <p class="retro-legenda">${q.acertos === r.quiz.length ? 'Essas histórias ficaram com você.' : 'Por isso vale rever.'}</p>
     <button class="dourado" data-retro="avancar">Continuar</button>`;
   const p = r.quiz[q.i], respondeu = q.escolha !== null;
   return `<p class="rotulo">Pergunta ${q.i + 1} de ${r.quiz.length}</p><h2>${p.pergunta}</h2>
     <div class="qz-cartas">${p.opcoes.map((o, i) => `<button class="qz-carta ${respondeu && (i === q.escolha || i === p.certa) ? 'virada' : ''} ${respondeu && i === p.certa ? 'certa' : ''}" data-retro="quiz-escolher" data-v="${i}" ${respondeu ? 'aria-disabled="true"' : ''} ${atraso(i * 130)}>
-      <span class="qz-giro"><span class="qz-verso" aria-hidden="true">✦</span><span class="qz-frente">${o.livro ? capaR(o.livro) : `<strong>${esc(o.texto)}</strong>`}</span></span>
+      <span class="qz-giro"><span class="qz-verso" aria-hidden="true">${iconeRetro('livro')}</span><span class="qz-frente">${o.livro ? capaR(o.livro) : `<strong>${esc(o.texto)}</strong>`}</span></span>
       <em>${esc(o.texto)}</em></button>`).join('')}</div>
     <p class="qz-explica" role="status">${respondeu ? `${q.escolha === p.certa ? 'Isso mesmo!' : 'Quase!'} ${esc(p.explica)}` : ''}</p>
     ${respondeu ? `<button class="dourado" data-retro="quiz-seguir">${q.i + 1 < r.quiz.length ? 'Próxima' : 'Ver resultado'}</button>` : '<button class="retro-ligacao" data-retro="avancar">Pular o quiz</button>'}`;
@@ -208,8 +226,7 @@ function cenaHorario(r) {
   if (!h.favoritos.length) return null;
   const f = h.favoritos[0], um = h.favoritos.length === 1;
   return { id: 'horario', arte: 'horario', ceu: f.id, html: `
-    <div class="ho-astro ${f.id}" aria-hidden="true"></div>
-    <h2 class="sobe" ${atraso(700)}>${um ? `Você costuma ler ${FRASE_DO_PERIODO[f.id]}.` : `Você se divide: ${listar(h.favoritos.map(p => FRASE_DO_PERIODO[p.id]))}.`}</h2>
+    <h2 class="sobe" ${atraso(100)}>${um ? `Você costuma ler ${FRASE_DO_PERIODO[f.id]}.` : `Você se divide: ${listar(h.favoritos.map(p => FRASE_DO_PERIODO[p.id]))}.`}</h2>
     <p class="retro-legenda" id="ho-detalhe" aria-live="polite">${detalheDoPeriodo(f)}</p>
     <div class="ho-faixas">${h.lista.map((p, i) => `<button class="${p.id} ${h.favoritos.some(x => x.id === p.id) ? 'vence' : ''}" data-retro="periodo" data-v="${p.id}" ${atraso(900 + i * 130)}>
       <span>${p.nome}</span><em><i style="--w:${p.parte * 100}%"></i></em><b>${Math.round(p.parte * 100)}%</b></button>`).join('')}</div>
@@ -234,7 +251,7 @@ function miolodoEnvelope() {
       <div class="en-fundo"></div>
       <div class="en-saindo">${aberto ? (e.pos ? cartaDoRanking(top[e.pos - 1], e.pos) : top.map((_, i) => `<i style="--i:${i - (n - 1) / 2}"></i>`).join('')) : ''}</div>
       <div class="en-frente"><span>Seu ano em livros<br><b>${retro.ano}</b></span></div>
-      <button class="en-aba" data-retro="abrir-envelope" data-sem-gesto aria-label="Abrir o envelope" ${aberto ? 'tabindex="-1" aria-hidden="true"' : ''}><span class="en-lacre">✦</span></button>
+      <button class="en-aba" data-retro="abrir-envelope" data-sem-gesto aria-label="Abrir o envelope" ${aberto ? 'tabindex="-1" aria-hidden="true"' : ''}><span class="en-lacre">${iconeRetro('livro')}</span></button>
     </div>
     ${aberto ? `<button class="dourado" data-retro="proximo-livro">${!e.pos ? `Revelar o ${n}º lugar` : e.pos > 1 ? `Revelar o ${e.pos - 1}º lugar` : `Ver os ${n} juntos`}</button>`
       : '<p class="retro-dica">Toque no lacre ou puxe a aba para cima.</p>'}
@@ -246,30 +263,6 @@ function cenaTop(r) {
 }
 
 /* ---------- o livro do ano ---------- */
-/* O que guarda a surpresa: um planeta dourado, com anel passando por trás e pela frente. */
-const PLANETA_DO_ANO = `<svg viewBox="-110 -90 220 180" aria-hidden="true">
-  <defs>
-    <radialGradient id="pl-halo"><stop offset=".35" stop-color="#f5bd32" stop-opacity=".45"/><stop offset=".65" stop-color="#8a5cf0" stop-opacity=".18"/><stop offset="1" stop-color="#8a5cf0" stop-opacity="0"/></radialGradient>
-    <radialGradient id="pl-corpo" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#fff3c4"/><stop offset=".28" stop-color="#f5bd32"/><stop offset=".62" stop-color="#a85f12"/><stop offset=".86" stop-color="#3d1c4a"/><stop offset="1" stop-color="#160b30"/></radialGradient>
-    <radialGradient id="pl-borda" cx=".42" cy=".4" r=".62"><stop offset=".78" stop-color="#9fb6ff" stop-opacity="0"/><stop offset="1" stop-color="#b79bff" stop-opacity=".85"/></radialGradient>
-    <linearGradient id="pl-anel" x1="0" x2="1"><stop offset="0" stop-color="#7f8dff" stop-opacity=".25"/><stop offset=".3" stop-color="#ffe29a"/><stop offset=".55" stop-color="#fff7da"/><stop offset=".8" stop-color="#d99a2b"/><stop offset="1" stop-color="#8a5cf0" stop-opacity=".3"/></linearGradient>
-    <clipPath id="pl-disco"><circle r="46"/></clipPath>
-  </defs>
-  <circle class="pl-halo" r="88" fill="url(#pl-halo)"/>
-  <g transform="rotate(-16)" fill="none" stroke="url(#pl-anel)">
-    <path d="M-92 0A92 26 0 0 1 92 0" stroke-width="7" opacity=".55"/><path d="M-76 0A76 20 0 0 1 76 0" stroke-width="2.5" opacity=".45"/>
-  </g>
-  <circle r="46" fill="url(#pl-corpo)"/>
-  <g clip-path="url(#pl-disco)" transform="rotate(-16)" fill="none" stroke-linecap="round">
-    <path d="M-52-20Q0-6 52-24" stroke="#fff0b8" stroke-width="5" opacity=".22"/><path d="M-52-2Q0 16 52-4" stroke="#6b2f0c" stroke-width="8" opacity=".3"/>
-    <path d="M-50 20Q0 36 50 16" stroke="#ffd066" stroke-width="3" opacity=".2"/>
-  </g>
-  <circle r="46" fill="url(#pl-borda)"/>
-  <g transform="rotate(-16)" fill="none" stroke="url(#pl-anel)">
-    <path d="M92 0A92 26 0 0 1-92 0" stroke-width="7"/><path d="M76 0A76 20 0 0 1-76 0" stroke-width="2.5" opacity=".75"/>
-  </g>
-  <g fill="#fff6d8"><path class="pl-brilho" d="M62-58q2 10 12 12q-10 2-12 12q-2-10-12-12q10-2 12-12z"/><path class="pl-brilho b" d="M-70 38q1 6 7 7q-6 1-7 7q-1-6-7-7q6-1 7-7z"/><circle class="pl-brilho c" cx="-58" cy="-50" r="2.2"/></g>
-</svg>`;
 const CHAVE_DO_ANO = ano => `leituras-retro-doano-${ano}`;
 function livroDoAno(r) {
   if (r.doAno.length) return { livro: r.doAno.find(l => l.id === localStorage.getItem(CHAVE_DO_ANO(r.ano))) || r.doAno[0], porNota: true };
@@ -283,13 +276,17 @@ function cenaDoAno(r) {
   return { id: 'destaque', arte: 'livro-do-ano', capaCor: l, borrao: l.capa, html: `
     <div class="da ${retro.selo ? 'aberto' : ''}" id="da">
       <div class="da-antes"><p class="su-frase">${e.porNota ? 'E o seu livro do ano é…' : 'Um livro ficou com você.'}</p>
-        <button class="da-selo" data-retro="selo" aria-label="Revelar o livro">${PLANETA_DO_ANO}</button>
-        <p class="retro-dica">Toque no planeta para revelar.</p></div>
+        <button class="lv" data-retro="selo" aria-label="Abrir o livro e revelar">
+          <span class="lv-folhas" aria-hidden="true"></span>
+          <span class="lv-dentro" aria-hidden="true">${capaR(l)}</span>
+          <span class="lv-capa" aria-hidden="true"><span class="lv-moldura"><small>Minhas Leituras</small><b>${e.porNota ? 'O livro do ano' : 'Um livro que ficou'}</b>${iconeRetro('livro')}<em>${r.ano}</em></span></span>
+        </button>
+        <button class="retro-ligacao" data-retro="selo">Abrir o livro</button></div>
       <div class="da-depois" ${retro.selo ? '' : 'inert'}>
         <p class="rotulo">${titulo}</p>
         <div class="da-capa">${capaR(l)}</div>
         <h2>${esc(l.titulo)}</h2>${l.autor ? `<p class="retro-legenda">${esc(l.autor)}</p>` : ''}
-        ${e.porNota ? `<p class="retro-estrelas" aria-label="Nota ${l.nota} de 5">${'★'.repeat(l.nota)}</p>` : ''}
+        ${e.porNota ? `<p class="retro-estrelas" role="img" aria-label="Nota ${l.nota} de 5">${iconeRetro('estrela').repeat(l.nota)}</p>` : ''}
         <p class="retro-nota">${x ? `${tempo(x.segundos)} de leitura · ${x.sessoes} ${plural2(x.sessoes, 'sessão', 'sessões')}` : 'Concluído neste ano'}${!e.porNota && l.status === 'lendo' ? ' · ainda em andamento' : ''}</p>
         ${r.doAno.length > 1 ? `<div class="retro-opcoes" role="group" aria-label="Deram a mesma nota. Escolha o livro do ano">${r.doAno.slice(0, 5).map(o => `<button aria-pressed="${o.id === l.id}" data-retro="do-ano" data-v="${o.id}">${esc(o.titulo)}</button>`).join('')}</div><p class="retro-dica">Empate na nota: você escolhe.</p>` : ''}
         ${salvarCena('livro')}
@@ -318,10 +315,14 @@ function miolodaMemoria() {
   const r = retro.r, m = memoriaEscolhida(), l = m && livro(m.livro);
   if (!m) return `<h2>Uma lembrança das suas leituras</h2><p class="retro-nota">Escolha um registro do seu diário, ou siga em frente. Nada sai daqui sem você mandar.</p>
     <div class="retro-frases" data-sem-gesto>${r.memorias.slice(0, 30).map(x => `<button data-retro="citacao" data-v="${x.id}"><small>${TIPOS_DE_MEMORIA[x.tipo]}</small>${esc(x.texto.length > 140 ? x.texto.slice(0, 140) + '…' : x.texto)}</button>`).join('')}</div>`;
-  return `<p class="rotulo">${TIPOS_DE_MEMORIA[m.tipo]}</p>
-    <article class="mm-pagina"><blockquote>${m.tipo === 'citacao' ? '“' : ''}${esc(m.texto)}${m.tipo === 'citacao' ? '”' : ''}</blockquote>
-      <p>${esc([l?.titulo, l?.autor || m.autor].filter(Boolean).join(' · '))}${m.pagina ? ` · p. ${esc(m.pagina)}` : ''}</p></article>
-    <button class="retro-ligacao" data-retro="citacao" data-v="">Escolher outra</button>${salvarCena('memoria')}`;
+  const tam = m.texto.length < 90 ? 'curta' : m.texto.length < 260 ? 'media' : 'longa';
+  return `<article class="mm-pagina ${tam}">
+      <header>${TIPOS_DE_MEMORIA[m.tipo]}</header>
+      <blockquote>${m.tipo === 'citacao' ? '“' : ''}${esc(m.texto)}${m.tipo === 'citacao' ? '”' : ''}</blockquote>
+      ${m.texto.length > 420 ? '<button class="mm-mais" data-retro="ler-tudo">Ler inteira</button>' : ''}
+      <footer>${l ? `<cite>${esc(l.titulo)}</cite>` : ''}<span>${esc([l?.autor || m.autor, m.pagina ? `página ${m.pagina}` : ''].filter(Boolean).join(', '))}</span></footer>
+    </article>
+    <div class="mm-acoes">${salvarCena('memoria')}<button class="retro-ligacao" data-retro="citacao" data-v="">Escolher outra</button></div>`;
 }
 /* As palavras descobertas no ano. Com menos de três não há o que contar. */
 function cenaPalavras(r) {
@@ -353,17 +354,17 @@ function cenaMedalhas(r) {
 }
 
 const SIMBOLOS_DE_PERFIL = {
-  noite: 'M62 62a24 24 0 1 1-20-34 19 19 0 0 0 20 34zM68 26v8M64 30h8', madrugada: 'M60 60a22 22 0 1 1-16-32 17 17 0 0 0 16 32zM66 24l3 6 6 3-6 3-3 6-3-6-6-3 6-3z',
-  manha: 'M20 62h60M32 62a18 18 0 0 1 36 0M50 26v10M27 39l7 7M73 39l-7 7', tarde: 'M50 34a16 16 0 1 0 0 32 16 16 0 0 0 0-32M50 18v8M50 74v8M18 50h8M74 50h8M28 28l6 6M66 66l6 6M72 28l-6 6M34 66l-6 6',
-  genero: 'M50 24l7 19 19 7-19 7-7 19-7-19-19-7 19-7z', volumes: 'M26 68V30h14v38M40 68V22h16v46M56 68l8-40 13 3-8 40M20 74h62',
-  rotina: 'M50 22a28 28 0 1 1-27 20M22 26l1 17 16-3M50 36v15l11 7', sequencia: 'M20 68 36 52l12 8 14-24 18-12M20 68h.1M36 52h.1M48 60h.1M62 36h.1M80 24h.1',
-  variedade: 'M50 50m-28 0a28 12 0 1 0 56 0a28 12 0 1 0-56 0M50 50m-12 0a12 28 0 1 0 24 0a12 28 0 1 0-24 0M50 50h.1',
+  noite: 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.500 10.500z', madrugada: 'M20 14.500A8 8 0 1 1 9.500 4a6.500 6.500 0 0 0 10.500 10.500zM17 4v4M15 6h4',
+  manha: 'M3 18h18M7 18a5 5 0 0 1 10 0M12 6v4M4.500 11.500 7 14M19.500 11.500 17 14', tarde: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M18.400 5.600 17 7M7 17l-1.400 1.400',
+  genero: 'M7 4h10v16l-5-4-5 4z', volumes: 'M5 19V5h4v14M9 19V8h4v11M13 19l3-12 3.500 1-3 11M3 19h18',
+  rotina: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M12 8v4l3 2', sequencia: 'M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-6 2-9z',
+  variedade: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M4 12h16M12 4c-5 4-5 12 0 16M12 4c5 4 5 12 0 16',
 };
 const tituloDaCena = r => tituloEscolhido(r);
 function miolodoPerfil() {
   const r = retro.r, t = tituloDaCena(r);
   return `<p class="rotulo">Seu perfil de leitura</p>
-    <svg class="pe-simbolo" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" pathLength="1"/><path d="${SIMBOLOS_DE_PERFIL[t.simbolo]}" pathLength="1"/></svg>
+    <svg class="pe-simbolo" viewBox="0 0 24 24" aria-hidden="true"><path d="${SIMBOLOS_DE_PERFIL[t.simbolo]}" pathLength="1"/></svg>
     <h2 class="retro-titulo">${esc(t.nome)}</h2><p class="retro-legenda">${esc(t.porque)}</p>
     ${r.titulos.length > 1 ? `<div class="retro-opcoes" role="group" aria-label="Outros perfis que combinam">${r.titulos.map(x => `<button aria-pressed="${x.id === t.id}" data-retro="titulo" data-v="${x.id}">${esc(x.nome)}</button>`).join('')}</div>` : ''}`;
 }
@@ -409,21 +410,20 @@ function cenaFim(r) {
     <h2 class="sobe" ${atraso(700)}>${r.parcial ? 'Que ano está sendo.' : 'Que ano de leitura.'}</h2>
     <p class="retro-legenda sobe" ${atraso(900)}>${r.parcial ? 'Ainda há capítulos pela frente.' : 'Seu próximo capítulo começa em breve.'}</p>
     <ul class="fi-numeros">${numeros.map(([n, t], i) => `<li ${atraso(1100 + i * 120)}><b>${n}</b>${t}</li>`).join('')}</ul>
-    <div class="fi-botoes"><button class="dourado" data-retro="poster" data-v="resumo">Salvar retrospectiva</button>
-    <button class="retro-botao" data-retro="poster" data-v="resumo">Compartilhar</button></div>
+    <button class="dourado" data-retro="poster" data-v="resumo">Criar minha imagem</button>
     <div class="fi-baixo"><button class="retro-ligacao" data-retro="rever">Rever</button><button class="retro-ligacao" data-retro="fechar">Voltar ao aplicativo</button></div>` };
 }
 
 function montarTelas(r) {
-  if (!r.temDados) return [{ id: 'vazio', html: `<span class="retro-estrela" aria-hidden="true">✦</span><p class="rotulo">Retrospectiva ${r.ano}</p>
+  if (!r.temDados) return [{ id: 'vazio', html: `<span class="retro-estrela">${iconeRetro('livro')}</span><p class="rotulo">Retrospectiva ${r.ano}</p>
     <h2>Sua retrospectiva começa com a primeira leitura.</h2><button class="dourado" data-retro="iniciar">Iniciar leitura</button>` }];
   const rica = r.sessoes >= 5;
   return [
-    cenaAbertura(r), cenaComeco(r), cenaDias(r),
+    cenaAbertura(r), cenaComeco(r), cenaDias(r), cenaPaginas(r),
     rica && r.segundos > 0 && cenaSuspense('suspense', 'Agora, o tempo que você passou dentro das histórias.', 'Respire. Lá vem.'),
-    cenaTempo(r), cenaPaginas(r), cenaOfensiva(r), cenaMes(r), cenaCapitulos(r), cenaQuiz(r), cenaGeneros(r), cenaHorario(r),
+    cenaTempo(r), cenaOfensiva(r), cenaMes(r), cenaCapitulos(r), cenaHorario(r), cenaMedalhas(r),
     r.top.length >= 2 && cenaSuspense('suspense-livros', `${r.lidos.length} livros passaram pelas suas mãos.`, 'Alguns ficaram muito mais tempo.'),
-    cenaTop(r), cenaDoAno(r), cenaGaleria(r), cenaPalavras(r), cenaMemoria(r), cenaMedalhas(r), cenaPerfil(r), cenaConstelacao(r), cenaFim(r),
+    cenaTop(r), cenaDoAno(r), cenaGaleria(r), cenaGeneros(r), cenaQuiz(r), cenaPalavras(r), cenaMemoria(r), cenaPerfil(r), cenaConstelacao(r), cenaFim(r),
   ].filter(Boolean);
 }
 
@@ -484,11 +484,15 @@ const ACOES_DA_CENA = {
     if (e.fase !== 'todos' && e.pos === 1) { Som.revelar(); document.querySelector('#retro .retro-luz')?.classList.add('aceso'); }
   },
   selo(v, b, caixa) {
+    if (retro.selo) return;
     retro.selo = true;
-    caixa.querySelector('#da').classList.add('aberto');
-    caixa.querySelector('.da-depois').removeAttribute('inert');
+    const da = caixa.querySelector('#da');
+    const abrir = () => { da.classList.add('aberto'); da.querySelector('.da-depois').removeAttribute('inert'); };
     Som.revelar();
-    navigator.vibrate?.(40);
+    navigator.vibrate?.(30);
+    if (retro.calmo) return abrir();
+    da.classList.add('abrindo'); // a capa gira; só depois a cena mostra o livro em destaque
+    setTimeout(() => { if (da.isConnected) abrir(); }, 1250);
   },
   'do-ano'(v) { localStorage.setItem(CHAVE_DO_ANO(retro.ano), v); refazerTela(); },
   estrela(v, b, caixa) {
@@ -497,6 +501,7 @@ const ACOES_DA_CENA = {
     const nomes = e.livros.map(id => livro(id)?.titulo).filter(Boolean);
     caixa.querySelector('#cs-detalhe').textContent = `${dataCurta(e.data)} · ${tempo(e.segundos)}${nomes.length ? ' · ' + listar(nomes) : ''}`;
   },
+  'ler-tudo'(v, b, caixa) { caixa.querySelector('.mm-pagina').classList.add('inteira'); b.remove(); },
   citacao(v) { v ? localStorage.setItem(CHAVE_CITACAO_ANO(retro.ano), v) : localStorage.removeItem(CHAVE_CITACAO_ANO(retro.ano)); trocarMiolo('mm', miolodaMemoria()); },
   titulo(v) { guardarPoster({ titulo: v }); trocarMiolo('pe', miolodoPerfil()); },
 };
