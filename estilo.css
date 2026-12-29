@@ -1520,11 +1520,27 @@ dialog#citacao-dia.cit{position:fixed;inset:0;border-radius:0!important;padding:
 .nota-abrir small{display:block;margin-bottom:4px;font-size:12px;color:var(--color-primary-soft)}
 .nota-abrir span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;min-height:48px;white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.6 Georgia,serif;color:var(--color-text)}
 .nota-abrir span.vazia{color:var(--fraco)}
-dialog#pagina-nota{position:fixed;inset:0 0 auto 0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;box-sizing:border-box;padding:env(safe-area-inset-top) 0 0;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0;overflow:hidden;background:linear-gradient(#050816b8,#050816e0),url(arte/nebulosa.webp) center/cover,#050816!important}
+dialog#pagina-nota{position:fixed;inset:0 0 auto 0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;box-sizing:border-box;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);border:0!important;border-radius:0!important;box-shadow:none!important;outline:0;overflow:hidden;background:radial-gradient(circle at 12px 18px,#fff 2px,transparent 2.6px) 0 0/127px 139px,radial-gradient(circle at 70px 52px,#bfe0ff 1.5px,transparent 2.1px) 0 0/127px 139px,radial-gradient(circle at 38px 96px,#ffd966 2.5px,transparent 3.1px) 0 0/127px 139px,radial-gradient(circle at 96px 14px,#fff 1.5px,transparent 2.1px) 0 0/127px 139px,radial-gradient(circle at 58px 120px,#d9b8ff 1.5px,transparent 2.1px) 0 0/127px 139px,radial-gradient(circle at 110px 86px,#9fe3ff 2px,transparent 2.6px) 0 0/127px 139px,radial-gradient(circle at 20px 70px,#fff 1px,transparent 1.6px) 0 0/127px 139px,linear-gradient(160deg,#1d5c9e,#14356f 45%,#171a52)!important}
 #pagina-nota[open]{display:flex;flex-direction:column}
 #pagina-nota header{display:flex;align-items:center;gap:12px;padding:10px 16px}
 #pagina-nota header div{flex:1;min-width:0}
-#pagina-nota header small{display:block;font-size:12px;color:var(--color-primary-soft)}
-#pagina-nota header b{display:block;font:600 18px Fraunces,Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pagina-nota header small{display:block;font-size:12px;color:#ffe08a}
+#pagina-nota header b{display:block;font:600 19px Fraunces,Georgia,serif;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #pagina-nota .pn-feito{min-height:44px;padding:0 20px;border-radius:var(--radius-pill);background:var(--color-primary);color:var(--color-on-primary);font-weight:800}
-#pagina-nota .pn-texto{flex:1;min-height:0;width:auto;margin:0 10px max(10px,env(safe-area-inset-bottom));padding:8px 18px;resize:none;border-radius:var(--radius-card);border:1px solid #ffffff1f;outline:0;font:400 18px/32px Georgia,'Times New Roman',serif;color:#f4eedf;caret-color:var(--color-primary);background:repeating-linear-gradient(transparent 0 31px,#a9b8e826 31px 32px) local,#070b1ecc;background-position:0 8px}
+.pn-folha{flex:1;min-height:0;display:flex;flex-direction:column;margin:12px 16px 14px 10px;background:#fdfaf1;border-radius:22px;border-top-right-radius:96px 84px;border-bottom-right-radius:110px 132px;box-shadow:0 10px 30px #0006}
+.pn-topo{display:flex;align-items:center;gap:6px;height:66px;flex:none;padding:6px 100px 0 14px}
+.pn-estrelas{width:64px;height:50px;flex:none}
+.pn-topo time{font:italic 500 14px Fraunces,Georgia,serif;color:#5a6a92}
+#pagina-nota .pn-texto{flex:1;min-height:0;width:auto;margin:0 14px 0 16px;padding:0 4px;resize:none;border:0;border-radius:0;outline:0;font:300 19px/34px Noteworthy,ui-rounded,'Segoe Print',system-ui,sans-serif;color:#1c2a52;caret-color:#e8453c;background:repeating-linear-gradient(transparent 0 32px,#9dc1e4 32px 33.5px,transparent 33.5px 34px) local}
+#pagina-nota .pn-texto::placeholder{color:#8b97b5}
+.pn-pe{height:84px;flex:none}
+.pn-planeta,.pn-foguete{position:absolute;pointer-events:none;filter:drop-shadow(0 4px 6px #0005)}
+.pn-planeta{width:116px;right:0;top:calc(env(safe-area-inset-top) + 58px)}
+.pn-foguete{width:92px;right:6px;bottom:calc(env(safe-area-inset-bottom) + 8px)}
+#pagina-nota.curta header{padding-block:4px}
+#pagina-nota.curta .pn-folha{margin-block:4px 6px;border-top-right-radius:60px 48px;border-bottom-right-radius:22px}
+#pagina-nota.curta .pn-topo{height:42px;padding-top:2px}
+#pagina-nota.curta .pn-estrelas{width:44px;height:36px}
+#pagina-nota.curta .pn-planeta{width:70px;top:calc(env(safe-area-inset-top) + 52px)}
+#pagina-nota.curta .pn-pe{height:10px}
+#pagina-nota.curta .pn-foguete{display:none}

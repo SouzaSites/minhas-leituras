@@ -393,6 +393,12 @@ function apagarSessao(sid) {
 }
 
 /* ---------- a página de anotação ---------- */
+const DESENHOS_DA_PAGINA = {
+  estrelas: '<svg class="pn-estrelas" viewBox="0 0 84 66" aria-hidden="true"><g fill="#ffcb2f" stroke="#e59a00" stroke-width="2" stroke-linejoin="round"><path d="M21.4 3.5L30.3 15.4L45.1 14.0L36.5 26.1L42.3 39.7L28.2 35.3L17.1 45.1L16.9 30.3L4.1 22.7L18.2 17.9Z"/><path d="M65.1 5.4L66.8 14.0L75.0 17.1L67.3 21.3L66.9 30.1L60.5 24.1L52.0 26.4L55.8 18.4L51.0 11.1L59.7 12.2Z"/><path d="M51.3 39.0L54.5 44.9L61.3 45.3L56.7 50.2L58.4 56.7L52.3 53.8L46.7 57.5L47.5 50.8L42.3 46.6L48.9 45.3Z"/></g></svg>',
+  planeta: '<svg class="pn-planeta" viewBox="0 0 130 100" aria-hidden="true"><defs><radialGradient id="pnp" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#ffd977"/><stop offset=".55" stop-color="#f4962c"/><stop offset="1" stop-color="#a9481b"/></radialGradient><clipPath id="pnc"><circle cx="65" cy="50" r="35"/></clipPath></defs><g transform="rotate(-18 65 50)"><path d="M5 50a60 17 0 0 1 120 0" fill="none" stroke="#c98a2e" stroke-width="7"/></g><circle cx="65" cy="50" r="35" fill="url(#pnp)"/><g clip-path="url(#pnc)" fill="none" stroke-linecap="round" transform="rotate(-10 65 50)"><path d="M24 32q40 9 82 0" stroke="#fbe0a0" stroke-width="6" opacity=".75"/><path d="M24 49q40 11 82 0" stroke="#c8611f" stroke-width="8" opacity=".6"/><path d="M24 68q40 9 82 0" stroke="#fbd58a" stroke-width="4" opacity=".6"/></g><g transform="rotate(-18 65 50)" fill="none"><path d="M5 50a60 17 0 0 0 120 0" stroke="#ffcb4a" stroke-width="7"/><path d="M12 52a53 13 0 0 0 106 0" stroke="#fff0bd" stroke-width="2"/></g></svg>',
+  foguete: '<svg class="pn-foguete" viewBox="0 0 100 120" aria-hidden="true"><g transform="rotate(-28 50 60)"><path d="M38 90q-3 16 12 29 15-13 12-29Z" fill="#ff9a1f"/><path d="M43 90q-1 10 7 18 8-8 7-18Z" fill="#ffe25c"/><path d="M33 58Q14 68 17 95l19-13ZM67 58q19 10 16 37L64 82Z" fill="#e8453c"/><path d="M50 4C73 22 73 62 65 90H35C27 62 27 22 50 4Z" fill="#f4f7ff"/><path d="M50 4C73 22 73 62 65 90H52C62 62 62 24 50 4Z" fill="#c3d2ee"/><path d="M50 4q13 10 18 26H32Q37 14 50 4Z" fill="#e8453c"/><circle cx="50" cy="49" r="13" fill="#ffc83d"/><circle cx="50" cy="49" r="9" fill="#2f86d8"/><path d="M44 47a7 7 0 0 1 7-5" fill="none" stroke="#cfeaff" stroke-width="2.5" stroke-linecap="round"/><path d="M50 68v24" stroke="#e8453c" stroke-width="6" stroke-linecap="round"/><rect x="37" y="87" width="26" height="6" rx="3" fill="#8c9cc0"/></g></svg>',
+};
+
 /* A anotação da sessão é escrita numa página de tela cheia. O campo escondido no formulário guarda o texto. */
 const CHAVE_RASCUNHO = sid => 'nota-rascunho:' + sid;
 const lerRascunho = sid => localStorage.getItem(CHAVE_RASCUNHO(sid));
@@ -416,8 +422,15 @@ function paginaDeNota(cid) {
     d.addEventListener('close', () => { d.replaceChildren(); window.visualViewport?.removeEventListener('resize', ajustarPagina); window.visualViewport?.removeEventListener('scroll', ajustarPagina); });
   }
   const titulo = cid === 'f-nota' ? livro(cron().livro)?.titulo : livro(document.getElementById('r-livro').value)?.titulo;
+  const quando = cid === 'r-nota' && document.getElementById('r-data').value;
+  const data = (quando ? new Date(quando + 'T12:00') : new Date()).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
   d.innerHTML = `<header><div><small>Anotação da leitura</small><b>${esc(titulo || '')}</b></div><button type="button" class="pn-feito">Concluir</button></header>
-    <textarea class="pn-texto" aria-label="Sua anotação" placeholder="Escreva aqui. Pode pular linhas, a página é sua.">${esc(campo.value)}</textarea>`;
+    <div class="pn-folha">
+      <div class="pn-topo">${DESENHOS_DA_PAGINA.estrelas}<time>${data}</time></div>
+      <textarea class="pn-texto" aria-label="Sua anotação" placeholder="Escreva aqui…">${esc(campo.value)}</textarea>
+      <div class="pn-pe"></div>
+    </div>
+    ${DESENHOS_DA_PAGINA.planeta}${DESENHOS_DA_PAGINA.foguete}`;
   const area = d.querySelector('.pn-texto');
   area.addEventListener('input', () => {
     campo.value = area.value;
@@ -439,7 +452,9 @@ function paginaDeNota(cid) {
 /* No iPhone o teclado cobre a tela sem encolhê-la: a página acompanha só o pedaço visível. */
 function ajustarPagina() {
   const d = document.getElementById('pagina-nota'), v = window.visualViewport;
-  if (d && v) Object.assign(d.style, { height: v.height + 'px', top: v.offsetTop + 'px' });
+  if (!d || !v) return;
+  Object.assign(d.style, { height: v.height + 'px', top: v.offsetTop + 'px' });
+  d.classList.toggle('curta', v.height < 600); // teclado aberto: os enfeites encolhem e sobra papel
 }
 
 document.addEventListener('click', e => {
