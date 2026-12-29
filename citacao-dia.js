@@ -1,6 +1,7 @@
 // Citação do Dia em tela cheia: aparece na primeira abertura de cada dia e pode ser revista nos Ajustes.
 const CitacaoDia = (() => {
-  const CHAVE_VISTA = 'leituras-citacao-dia';
+  // chave própria: 'leituras-citacao-dia' é da frase do diário, e dividir as duas fazia esta tela se achar já vista
+  const CHAVE_VISTA = 'leituras-frase-tela';
   const lido = () => { try { return JSON.parse(localStorage.getItem(CHAVE_VISTA)) || {}; } catch { return {}; } };
   const dataLonga = d => d.toLocaleDateString('pt-BR', { weekday: 'long', day: 'numeric', month: 'long' });
 
@@ -51,7 +52,8 @@ const CitacaoDia = (() => {
     document.body.append(d);
     d.showModal();
     d.tabIndex = -1; d.focus({ preventScroll: true });
-    desenharArte(d.querySelector('.cit-arte'), c, innerWidth, innerHeight, Math.min(2, devicePixelRatio || 1));
+    // sem a arte, a frase continua legível sobre o fundo do CSS
+    try { desenharArte(d.querySelector('.cit-arte'), c, innerWidth, innerHeight, Math.min(2, devicePixelRatio || 1)); } catch { /* aparelho sem memória para o desenho */ }
     localStorage.setItem(CHAVE_VISTA, JSON.stringify({ dia: dia(Date.now()), id: c.id }));
   }
 
@@ -85,7 +87,7 @@ const CitacaoDia = (() => {
     g.fillStyle = veu; g.fillRect(0, 0, 1080, 1920);
     g.textAlign = 'center'; g.fillStyle = tinta; g.shadowColor = claro ? '#0000' : '#000b'; g.shadowBlur = 16;
     const corpo = c.texto.length < 60 ? 76 : c.texto.length < 130 ? 62 : 50;
-    g.font = `italic 500 ${corpo}px Fraunces, Georgia, serif`;
+    g.font = `400 ${corpo}px system-ui, -apple-system, sans-serif`;
     const linhas = c.texto.split('\n').flatMap(verso => verso.split(' ').reduce((ls, p) => {
       const junto = ls.length ? `${ls.at(-1)} ${p}` : p;
       ls.length && g.measureText(junto).width <= 900 ? ls[ls.length - 1] = junto : ls.push(p);
@@ -110,24 +112,28 @@ const CitacaoDia = (() => {
     imagem(c).toBlob(blob => enviar(new File([blob], `citacao-${dia(Date.now())}.jpg`, { type: 'image/jpeg' })), 'image/jpeg', .92);
   }
 
-  /* Só na primeira abertura do dia, e nunca por cima de uma atividade. */
+  /* Só na primeira entrada do dia, e nunca por cima de uma atividade. Se agora não dá (conta carregando,
+     leitor ou outra janela aberta), a próxima tela, o fechar da janela ou a volta ao app tentam de novo.
+     Uma leitura pausada ou correndo não impede: a frase não mexe no cronômetro. */
   function tentar() {
-    if (dados.semAbertura || janela || lido().dia === dia(Date.now())) return;
-    if (carregando || precisaEntrar() || dados.cronometro || vista || livroAberto || aba !== 'estante') return;
-    if (!tela.querySelector('.ini') || document.querySelector('dialog[open]')) return;
+    if (document.visibilityState === 'hidden' || dados.semAbertura || janela || lido().dia === dia(Date.now())) return;
+    if (carregando || precisaEntrar() || !dados.perfil || dados.refazendo || vista || livroAberto) return;
+    if (document.querySelector('dialog[open]') || (typeof Leitor !== 'undefined' && Leitor.aberto()) || document.activeElement?.matches('input, textarea, select')) return;
     abrir();
   }
+  let espera = null;
+  const agendar = (ms = 300) => { clearTimeout(espera); espera = setTimeout(tentar, ms); };
 
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') setTimeout(tentar, 300); });
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') agendar(); });
+  addEventListener('pageshow', () => agendar());
+  addEventListener('focus', () => agendar());
+  // uma janela fechou (conquista, aviso, leitor): agora pode caber a frase
+  document.addEventListener('close', e => { if (e.target !== janela) agendar(600); }, true);
   document.addEventListener('click', e => { if (e.target.closest('[data-citacao=ver]')) abrir(); });
   document.addEventListener('change', e => {
     if (e.target.id !== 'd-abertura') return;
     dados.semAbertura = !e.target.checked; salvar(); avisarSalvo();
   });
 
-  let primeira = true;
-  /* Chamada quando a tela inicial é desenhada: só a primeira vez desde que o app abriu conta. */
-  const aoAbrir = () => { if (!primeira) return; primeira = false; setTimeout(tentar, 0); };
-
-  return { doDia, abrir, fechar, tentar, aoAbrir, salvarNoDiario, imagem };
+  return { doDia, abrir, fechar, tentar, agendar, salvarNoDiario, imagem };
 })();

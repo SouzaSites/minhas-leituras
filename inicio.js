@@ -189,7 +189,6 @@ function ligarCarrossel() {
   pintarFundos();
   andarBarras();
   andarAnel();
-  CitacaoDia.aoAbrir();
   const trilho = tela.querySelector('.ini-trilho');
   if (!trilho) return;
   const pontos = () => {

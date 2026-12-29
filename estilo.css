@@ -1003,7 +1003,7 @@ body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 .d-tipo{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-primary-soft)}
 .d-titulo{display:block;margin-top:6px;font:700 16px Fraunces,Georgia,serif;color:var(--color-text)}
 .d-texto{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;margin-top:6px;white-space:pre-line;overflow-wrap:anywhere;font-size:14px;line-height:1.55;color:#e6e9f2}
-.nota-d.citacao .d-texto{font:italic 400 17px/1.6 Georgia,'Times New Roman',serif;color:#f4eedf}
+.nota-d.citacao .d-texto{font:400 16px/1.6 system-ui,-apple-system,sans-serif;color:#f4eedf}
 .d-origem{display:flex;align-items:center;gap:10px;margin-top:10px;min-width:0}
 .d-origem .capa{width:30px;height:44px;flex:none;margin:0;font-size:13px;border-radius:4px}
 .d-origem div{min-width:0}
@@ -1027,7 +1027,7 @@ body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 .d-vazio .contorno{min-height:44px;padding:0 18px;border-radius:var(--radius-pill);border:1px solid color-mix(in srgb,var(--color-primary-soft) 40%,transparent)}
 .d-dia{margin-top:14px;padding:16px;border-radius:var(--radius-card);background:linear-gradient(165deg,#14203af5,#0a1022f7);border:1px solid color-mix(in srgb,var(--color-primary-soft) 33%,transparent)}
 .d-dia h2{margin:0;font:700 14px Fraunces,Georgia,serif;color:var(--color-primary-soft)}
-.d-dia blockquote{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;margin:10px 0 0;padding:0;border:0;background:none;white-space:pre-line;overflow-wrap:anywhere;font:italic 400 17px/1.55 Georgia,serif;color:#f4eedf}
+.d-dia blockquote{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;margin:10px 0 0;padding:0;border:0;background:none;white-space:pre-line;overflow-wrap:anywhere;font:400 16px/1.6 system-ui,-apple-system,sans-serif;color:#f4eedf}
 .d-dia>div:last-child{display:flex;gap:18px;margin-top:6px}
 .d-dia>div:last-child button{min-height:40px;font-size:13px;font-weight:700;color:var(--color-primary)}
 .d-numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;text-align:center;font-size:11px;color:var(--fraco)}
@@ -1405,7 +1405,7 @@ body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
 .ini-diario>button i{font-style:normal;color:var(--color-primary)}
 .ini .ini-diario .d-dia{margin:0 16px;padding:10px 0 4px;border:0;border-top:1px solid #34426c99;border-radius:0;background:none;box-shadow:none}
 .ini-diario .ini-frase{display:block;width:100%;min-height:44px;padding:0;text-align:left;background:none;border:0;color:var(--color-text)}
-.ini-diario .ini-frase q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;font:italic 400 15px/1.45 var(--font-editorial,Georgia),serif}
+.ini-diario .ini-frase q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;padding-left:12px;border-left:2px solid var(--color-primary);font:400 15px/1.55 system-ui,-apple-system,sans-serif;quotes:'“' '”';color:#f4eedf}
 .ini .ini-diario .d-dia>div{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0;min-height:40px}
 .ini-diario cite{font-style:normal;font-size:12px;color:var(--color-text-secondary);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ini .ini-diario .d-dia .ini-outra{min-height:44px;flex:none;background:none;border:0;font-size:12px;font-weight:700;color:var(--color-primary)}
@@ -1492,7 +1492,7 @@ dialog#citacao-dia.cit{position:fixed;inset:0;border-radius:0!important;padding:
 .cit header button{width:44px;height:44px;flex:none;border-radius:50%;border:0;background:#0004;color:inherit;font-size:16px}
 /* o véu fica só atrás do texto */
 .cit-meio{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;justify-content:safe center;background:radial-gradient(closest-side,#030512a6,#03051200);animation:cit-texto .8s .25s ease-out both}
-.cit blockquote{margin:0;padding:0;border:0;background:none;text-align:center;white-space:pre-line;text-wrap:balance;font:italic 500 clamp(1.3rem,5.8vw,1.7rem)/1.5 Fraunces,Georgia,serif}
+.cit blockquote{margin:0;padding:0;border:0;background:none;text-align:center;white-space:pre-line;text-wrap:balance;font:400 clamp(1.3rem,5.8vw,1.7rem)/1.55 system-ui,-apple-system,sans-serif}
 .cit.curta blockquote{font-size:clamp(1.7rem,8vw,2.3rem);line-height:1.35}
 .cit.longa blockquote{font-size:clamp(1.1rem,4.8vw,1.45rem)}
 .cit footer{text-align:center;animation:cit-texto .8s .4s ease-out both}

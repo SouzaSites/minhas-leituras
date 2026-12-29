@@ -40,6 +40,7 @@ function desenhar() {
   window.cenaUniverso?.(vista || l ? 'galaxia'
     : { estante: 'magnetar', buscar: 'buraco', minha: 'terra', retro: 'galaxia', ajustes: 'telescopio' }[aba]);
   queueMicrotask(pulsarRelogio); // a barra de sessão acompanha a tela
+  CitacaoDia.agendar(0); // na primeira entrada do dia, a frase abre por cima
   setTimeout(adiantarImagens, 800);
   if (vista === 'leitura') return telaCronometro();
   if (vista === 'historico') return telaHistorico();
