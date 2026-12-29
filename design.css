@@ -131,3 +131,29 @@ svg.ph-nota .ph-cheio{display:inline}
 .nota-d .d-texto,.d-origem b,#folha .d-form textarea,.d-pagina .d-corpo,.pn-texto{font-family:var(--font-editorial)}
 .retro-estrelas svg.ph .ph-linha{display:none}
 .retro-estrelas svg.ph .ph-cheio{display:inline}
+
+/* companheiro de leitura */
+.comp-atalhos{display:grid;gap:8px;width:100%;margin:12px 0;text-align:left}
+.comp-atalhos .contorno{display:flex;gap:8px;align-items:center;justify-content:center}
+.comp-lembrar{display:flex;gap:12px;align-items:center;width:100%;padding:12px 14px;border-radius:16px;border:1px solid #b79cff55;background:linear-gradient(135deg,#1b2350cc,#2a1a55cc);color:#f2f0ff;text-align:left;font:inherit}
+.comp-lembrar>svg{width:26px;height:26px;color:#ffd76a;flex:none}
+.comp-lembrar span{display:grid;gap:2px}
+.comp-lembrar small{color:#c3c8e6;font-size:13px}
+.comp-lembrar.chama{border-color:#ffd76a88;box-shadow:0 0 22px -8px #ffd76a}
+.comp h3{margin:22px 0 8px;font-size:17px}
+.comp-livro{font-family:var(--font-editorial);font-size:18px;margin:-4px 0 8px}
+.comp-onde{margin:0 0 14px}
+.comp>.dourado{width:100%}
+.comp-lista{list-style:none;margin:8px 0;padding:0;display:grid;gap:8px}
+.comp-item{background:#ffffff0d;border:1px solid #ffffff17;border-radius:14px;padding:10px 12px}
+.comp-item small{color:#b9a7ff;font-size:12px;letter-spacing:.03em}
+.comp-item p{margin:4px 0 0;font-family:var(--font-editorial);white-space:pre-line;overflow-wrap:anywhere}
+.comp-palavra{display:block;background:none;border:0;padding:4px 0 0;color:#ffd76a;font:600 17px var(--font-editorial)}
+.comp summary{cursor:pointer;padding:8px 0;color:#c9b8ff}
+.comp-busca{display:flex;gap:8px}
+.comp-busca input{flex:1;min-width:0;margin:0}
+.comp-busca button{flex:none}
+.comp-botoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
+.comp-botoes button{display:flex;gap:6px;align-items:center;justify-content:center;width:100%;margin:0;min-height:48px}
+.comp-aviso{background:#f3bd3318;border:1px solid #f3bd3355;border-radius:12px;padding:10px 12px}
+.comp-trecho textarea{font:16px/1.6 var(--font-editorial)}

@@ -251,6 +251,7 @@ const Leitor = (() => {
     painel('Marcadores', `<div class="lt-lista">${de('marcador') || '<p class="fraco">Nenhum marcador ainda.</p>'}</div>
       <h3>Destaques</h3><div class="lt-lista">${de('destaque') || '<p class="fraco">Selecione um trecho para destacar.</p>'}</div>
       <button class="botao sec" data-voc="nova">Adicionar palavra</button>
+      <button class="botao sec" data-comp="abrir" data-v="${aberto.id}">Relembrar onde parei</button>
       <button class="botao sec" data-lt="anotar-pagina">Anotar sobre este ponto</button>
       <button class="botao sec" data-mg="menu-leitor">Comentários do clube</button>
       <button class="botao sec" data-lt="livro">Ver o livro e o diário</button>`);

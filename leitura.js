@@ -60,6 +60,7 @@ function telaCronometro() {
       <div><div class="digitos" data-relogio role="timer"></div><small id="meta-hoje"></small></div>
     </div>
     <div class="l-progresso">${barraLivro(l, l.pagina || 0)}<button class="l-link" data-l="ver-livro">Abrir o livro e o diário</button></div>
+    ${atalhosDoCompanheiro(l)}
     <div class="d-acoes"><button class="contorno" data-d="novo" data-v="anotacao">Anotar</button><button class="contorno" data-d="novo" data-v="citacao">Guardar citação</button><button class="contorno d-palavra" data-voc="nova">Adicionar palavra</button></div>
     <div class="l-controles">
       <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
@@ -92,6 +93,7 @@ function telaPreparo(voltar) {
       <input id="p-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pagina}">`}
       <p class="erro" id="p-erro" role="alert" hidden></p>
     </div>
+    ${atalhosDoCompanheiro(l)}
     ${l.digital?.so ? `<button class="dourado grande" data-dig="ler" data-v="${l.id}">Abrir no leitor</button>` : `<button class="dourado grande" data-l="iniciar">${traco('play')}Iniciar leitura</button>`}
   </div>`;
 }
