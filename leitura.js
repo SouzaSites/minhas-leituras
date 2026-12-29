@@ -202,7 +202,7 @@ function finalizar() {
   const semPaginas = !!c.digital && !(c.digital === 'pdf' && l.digital?.so);
   const inicial = c.paginaInicial ?? paginaSugerida(l);
   const final = c.digital && !semPaginas ? Math.max(c.ate || inicial, inicial) : null;
-  fecho = { sid: c.sid, estava, semPaginas, segundos: Math.round(Tempo.segundos(c, agora)), corrigido: false, inicial, final, nota: '', estrelas: l.nota || 0, concluir: c.digital ? false : null };
+  fecho = { sid: c.sid, estava, semPaginas, segundos: Math.round(Tempo.segundos(c, agora)), corrigido: false, inicial, final, nota: lerRascunho(c.sid) ?? '', estrelas: l.nota || 0, concluir: c.digital ? false : null };
   folhaFim();
 }
 
@@ -216,7 +216,7 @@ function folhaFim() {
         <label>Página final<input id="f-final" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${fecho.final ?? ''}" placeholder="${l.paginas ? 'até ' + l.paginas : 'onde parou'}"></label>
       </div>
       <p class="l-conta" id="f-conta" aria-live="polite"></p>`}
-      <label>Anotação (opcional)<textarea id="f-nota" rows="4" maxlength="600">${esc(fecho.nota)}</textarea></label>
+      ${campoNota('f-nota', 'Anotação (opcional)', fecho.nota)}
       <details ${fecho.corrigido ? 'open' : ''}><summary>Corrigir o tempo</summary>
         <label>Minutos lidos<input id="f-min" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="${Math.round(fecho.segundos / 60)}"></label></details>
       <p class="erro" id="f-erro" role="alert" hidden></p>
@@ -289,6 +289,7 @@ function salvarSessao() {
   }
   dados.cronometro = null;
   fecho = null;
+  tirarRascunho(s.id);
   localStorage.removeItem(CHAVE_BATIMENTO);
   salvar(); folha.close();
   if (!Leitor.aberto()) { vista = voltaDoCron; if (!voltaDoCron) livroAberto = l.id; }
@@ -308,6 +309,7 @@ document.addEventListener('close', e => {
 
 function descartar() {
   if (!confirm('Descartar esta leitura sem salvar?')) return;
+  tirarRascunho(dados.cronometro?.sid);
   dados.cronometro = null;
   fecho = null;
   localStorage.removeItem(CHAVE_BATIMENTO);
@@ -338,7 +340,7 @@ function folhaRegistro(livroId, sessaoId, data) {
         <label>Página inicial<input id="r-pi" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pi}"></label>
         <label>Página final<input id="r-pf" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pf}"></label>
       </div>
-      <label>Observação (opcional)<textarea id="r-nota" rows="4" maxlength="600">${esc(s?.nota)}</textarea></label>
+      ${campoNota('r-nota', 'Anotação (opcional)', lerRascunho(s ? s.id : 'nova') ?? s?.nota)}
       <p class="erro" id="r-erro" role="alert" hidden></p>
       <button class="botao">Salvar</button>
       <button type="button" class="botao sec" data-acao="fechar">Cancelar</button>
@@ -376,6 +378,7 @@ function salvarRegistro(f) {
   if (antiga) dados.sessoes[dados.sessoes.indexOf(antiga)] = s; else dados.sessoes.push(s);
   if (!semPaginas && Tempo.maisRecente(dados.sessoes, s)) l.pagina = pf;
   if (l.status === 'quero') mudarStatus(l, 'lendo');
+  tirarRascunho(antiga ? sid : 'nova');
   salvar(); folha.close(); desenhar();
   avisarSalvo(antiga ? '✓ Sessão atualizada' : '✓ Sessão registrada');
 }
@@ -388,6 +391,67 @@ function apagarSessao(sid) {
   dados.sessoes = dados.sessoes.filter(x => x.id !== sid);
   salvar(); desenhar(); avisarSalvo('Sessão excluída');
 }
+
+/* ---------- a página de anotação ---------- */
+/* A anotação da sessão é escrita numa página de tela cheia. O campo escondido no formulário guarda o texto. */
+const CHAVE_RASCUNHO = sid => 'nota-rascunho:' + sid;
+const lerRascunho = sid => localStorage.getItem(CHAVE_RASCUNHO(sid));
+const tirarRascunho = sid => localStorage.removeItem(CHAVE_RASCUNHO(sid));
+const sidDaNota = campo => campo.id === 'f-nota' ? fecho?.sid : campo.form.dataset.editando ? campo.form.dataset.sid : 'nova';
+
+function campoNota(cid, titulo, texto) {
+  return `<div class="nota-campo">
+    <textarea id="${cid}" hidden>${esc(texto)}</textarea>
+    <button type="button" class="nota-abrir" data-nota="${cid}"><small>${titulo}</small><span${texto ? '' : ' class="vazia"'}>${esc(texto) || 'Toque para abrir a página e escrever'}</span></button>
+  </div>`;
+}
+
+function paginaDeNota(cid) {
+  const campo = document.getElementById(cid);
+  let d = document.getElementById('pagina-nota');
+  if (!d) {
+    d = document.createElement('dialog');
+    d.id = 'pagina-nota';
+    document.body.append(d);
+    d.addEventListener('close', () => { d.replaceChildren(); window.visualViewport?.removeEventListener('resize', ajustarPagina); window.visualViewport?.removeEventListener('scroll', ajustarPagina); });
+  }
+  const titulo = cid === 'f-nota' ? livro(cron().livro)?.titulo : livro(document.getElementById('r-livro').value)?.titulo;
+  d.innerHTML = `<header><div><small>Anotação da leitura</small><b>${esc(titulo || '')}</b></div><button type="button" class="pn-feito">Concluir</button></header>
+    <textarea class="pn-texto" aria-label="Sua anotação" placeholder="Escreva aqui. Pode pular linhas, a página é sua.">${esc(campo.value)}</textarea>`;
+  const area = d.querySelector('.pn-texto');
+  area.addEventListener('input', () => {
+    campo.value = area.value;
+    if (cid === 'f-nota' && fecho) fecho.nota = area.value;
+    const sid = sidDaNota(campo);
+    try { localStorage.setItem(CHAVE_RASCUNHO(sid), area.value); } catch { /* sem espaço: o campo continua com o texto */ }
+    const previa = campo.nextElementSibling.querySelector('span');
+    previa.textContent = area.value || 'Toque para abrir a página e escrever';
+    previa.classList.toggle('vazia', !area.value);
+  });
+  d.querySelector('.pn-feito').addEventListener('click', () => d.close());
+  d.showModal();
+  window.visualViewport?.addEventListener('resize', ajustarPagina);
+  window.visualViewport?.addEventListener('scroll', ajustarPagina);
+  ajustarPagina();
+  if (!campo.value) area.focus(); else d.querySelector('.pn-feito').blur();
+}
+
+/* No iPhone o teclado cobre a tela sem encolhê-la: a página acompanha só o pedaço visível. */
+function ajustarPagina() {
+  const d = document.getElementById('pagina-nota'), v = window.visualViewport;
+  if (d && v) Object.assign(d.style, { height: v.height + 'px', top: v.offsetTop + 'px' });
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-nota]');
+  if (b) paginaDeNota(b.dataset.nota);
+});
+/* Desistir da edição também desiste do rascunho dela. */
+document.addEventListener('close', e => {
+  if (e.target !== folha || folha.open) return;
+  const f = folha.querySelector('#registro');
+  if (f) tirarRascunho(f.dataset.editando ? f.dataset.sid : 'nova');
+}, true);
 
 /* ---------- histórico ---------- */
 function itemSessao(s, comLivro) {

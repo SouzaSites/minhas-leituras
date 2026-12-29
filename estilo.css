@@ -1513,3 +1513,18 @@ dialog#citacao-dia.cit{position:fixed;inset:0;border-radius:0!important;padding:
 .som-volume output{color:var(--color-text-secondary);font-size:13px}
 .som-volume input{grid-column:1/-1;width:100%;height:44px;margin:0;accent-color:var(--color-primary)}
 .bloco .botao[data-audio] + .d-opcao{margin-top:22px;border-top:1px solid var(--color-border);padding-top:16px}
+
+/* ---------- página de anotação ---------- */
+.nota-campo{margin:4px 0 12px}
+.nota-abrir{display:block;width:100%;text-align:left;padding:12px 14px;border-radius:var(--radius-m);border:1px solid var(--color-border);background:#070e1c}
+.nota-abrir small{display:block;margin-bottom:4px;font-size:12px;color:var(--color-primary-soft)}
+.nota-abrir span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;min-height:48px;white-space:pre-wrap;overflow-wrap:anywhere;font:400 15px/1.6 Georgia,serif;color:var(--color-text)}
+.nota-abrir span.vazia{color:var(--fraco)}
+dialog#pagina-nota{position:fixed;inset:0 0 auto 0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;box-sizing:border-box;padding:env(safe-area-inset-top) 0 0;border:0!important;border-radius:0!important;box-shadow:none!important;outline:0;overflow:hidden;background:linear-gradient(#050816b8,#050816e0),url(arte/nebulosa.webp) center/cover,#050816!important}
+#pagina-nota[open]{display:flex;flex-direction:column}
+#pagina-nota header{display:flex;align-items:center;gap:12px;padding:10px 16px}
+#pagina-nota header div{flex:1;min-width:0}
+#pagina-nota header small{display:block;font-size:12px;color:var(--color-primary-soft)}
+#pagina-nota header b{display:block;font:600 18px Fraunces,Georgia,serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pagina-nota .pn-feito{min-height:44px;padding:0 20px;border-radius:var(--radius-pill);background:var(--color-primary);color:var(--color-on-primary);font-weight:800}
+#pagina-nota .pn-texto{flex:1;min-height:0;width:auto;margin:0 10px max(10px,env(safe-area-inset-bottom));padding:8px 18px;resize:none;border-radius:var(--radius-card);border:1px solid #ffffff1f;outline:0;font:400 18px/32px Georgia,'Times New Roman',serif;color:#f4eedf;caret-color:var(--color-primary);background:repeating-linear-gradient(transparent 0 31px,#a9b8e826 31px 32px) local,#070b1ecc;background-position:0 8px}
