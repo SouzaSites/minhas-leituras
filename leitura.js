@@ -331,26 +331,35 @@ function folhaRegistro(livroId, sessaoId, data) {
   const hora = s && !s.semHora ? new Date(s.inicio).toTimeString().slice(0, 5) : '';
   const min = s ? Math.max(1, Math.round(s.segundos / 60)) : 0;
   const pi = s ? s.paginaInicial ?? '' : l.pagina || 0, pf = s ? s.paginaFinal ?? '' : '';
-  abrirFolha(`<h2>${s ? 'Editar sessão' : 'Registrar leitura'}</h2>
-    <form id="registro" novalidate data-sid="${s ? s.id : id()}" data-editando="${s ? 1 : ''}">
-      <label>Livro<select id="r-livro" ${s ? 'disabled' : ''}>${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select></label>
-      <div class="l-dupla">
-        <label>Data<input type="date" id="r-data" max="${dia(Date.now())}" value="${s ? dia(s.inicio) : data || dia(Date.now())}"></label>
-        <label>Hora (opcional)<input type="time" id="r-hora" value="${hora}"></label>
-      </div>
-      <div class="l-dupla">
-        <label>Horas<input id="r-h" inputmode="numeric" pattern="[0-9]*" maxlength="2" value="${min ? Math.floor(min / 60) : ''}" placeholder="0"></label>
-        <label>Minutos<input id="r-m" inputmode="numeric" pattern="[0-9]*" maxlength="4" value="${min ? min % 60 : ''}" placeholder="30"></label>
-      </div>
-      <div class="l-dupla">
-        <label>Página inicial<input id="r-pi" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pi}"></label>
-        <label>Página final<input id="r-pf" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pf}"></label>
-      </div>
-      ${campoNota('r-nota', 'Anotação (opcional)', lerRascunho(s ? s.id : 'nova') ?? s?.nota)}
-      <p class="erro" id="r-erro" role="alert" hidden></p>
-      <button class="botao">Salvar</button>
-      <button type="button" class="botao sec" data-acao="fechar">Cancelar</button>
-    </form>`);
+  // a mesma composição do caderno: a folha em destaque e os dados da leitura recolhidos abaixo dela
+  abrirFolha(`<form id="registro" class="d-form cad sessao" novalidate data-sid="${s ? s.id : id()}" data-editando="${s ? 1 : ''}">
+    <header class="cad-topo">
+      <button type="button" class="cad-x" data-acao="fechar" aria-label="Fechar">${Ph('x')}</button>
+      <h2>${s ? 'Editar sessão' : 'Registrar leitura'}</h2><span></span>
+    </header>
+    <div class="cad-rolagem">
+      <div class="ses-folha">${desenhoDaPagina('planeta')}
+        ${campoNota('r-nota', 'Anotação (opcional)', lerRascunho(s ? s.id : 'nova') ?? s?.nota)}
+        ${desenhoDaPagina('foguete')}</div>
+      <section class="ses-dados" aria-labelledby="ses-dados">
+        <h3 id="ses-dados">${Ph('book-open')} Dados da leitura</h3>
+        <label>Livro<select id="r-livro" ${s ? 'disabled' : ''}>${lista.map(x => `<option value="${x.id}" ${x.id === l.id ? 'selected' : ''}>${esc(x.titulo)}</option>`).join('')}</select></label>
+        <div class="l-dupla">
+          <label>Data<input type="date" id="r-data" max="${dia(Date.now())}" value="${s ? dia(s.inicio) : data || dia(Date.now())}"></label>
+          <label>Hora (opcional)<input type="time" id="r-hora" value="${hora}"></label>
+        </div>
+        <div class="ses-quatro">
+          <label>Horas<input id="r-h" inputmode="numeric" pattern="[0-9]*" maxlength="2" value="${min ? Math.floor(min / 60) : ''}" placeholder="0"></label>
+          <label>Minutos<input id="r-m" inputmode="numeric" pattern="[0-9]*" maxlength="4" value="${min ? min % 60 : ''}" placeholder="30"></label>
+          <label>Pág. inicial<input id="r-pi" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pi}"></label>
+          <label>Pág. final<input id="r-pf" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pf}"></label>
+        </div>
+      </section>
+    </div>
+    <div class="d-salvar"><p class="erro" id="r-erro" role="alert" hidden></p>
+      <button type="button" class="ses-cancelar" data-acao="fechar">Cancelar</button><button class="dourado">Salvar</button></div>
+  </form>`);
+  abrirCaderno();
 }
 
 function salvarRegistro(f) {
@@ -463,8 +472,17 @@ function paginaDeNota(cid) {
   const campo = document.getElementById(cid);
   const idLivro = cid === 'f-nota' ? cron().livro : document.getElementById('r-livro').value;
   const quando = cid === 'r-nota' && document.getElementById('r-data').value;
+  const sid = cid === 'r-nota' && campo.form.dataset.editando && campo.form.dataset.sid;
   abrirPaginaDeCaderno({
     rotulo: 'Anotação da leitura', titulo: livro(idLivro)?.titulo, quando: quando && new Date(quando + 'T12:00'), texto: campo.value,
+    aoGuardar: sid && (() => {
+      const atual = dados.sessoes.find(x => x.id === sid);
+      if (!atual || campo.value === (atual.nota || '')) return;
+      atual.nota = campo.value;
+      tirarRascunho(sid);
+      salvar(); avisarSalvo('✓ Anotação salva');
+      atualizarEscritos();
+    }),
     aoEscrever: valor => {
       campo.value = valor;
       if (cid === 'f-nota' && fecho) fecho.nota = valor;

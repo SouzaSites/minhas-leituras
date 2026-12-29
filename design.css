@@ -141,7 +141,7 @@ svg.ph-nota .ph-cheio{display:inline}
 .comp-lembrar small{color:#c3c8e6;font-size:13px}
 .comp-lembrar.chama{border-color:#ffd76a88;box-shadow:0 0 22px -8px #ffd76a}
 /* formulários do diário: a página de caderno, em tela cheia */
-dialog#folha:has(#escrita){position:fixed;inset:0 0 auto 0;margin:0 auto;width:100%;max-width:560px;height:100dvh;max-height:none;box-sizing:border-box;padding:0;overflow:hidden;border:0;border-radius:0;
+dialog#folha:has(.d-form.cad){position:fixed;inset:0 0 auto 0;margin:0 auto;width:100%;max-width:560px;height:100dvh;max-height:none;box-sizing:border-box;padding:0;overflow:hidden;border:0;border-radius:0;
   background:radial-gradient(90% 40% at 0 0,#2b3a8c59,transparent 70%),radial-gradient(80% 40% at 100% 100%,#6a35b059,transparent 70%),#0a0f26}
 #folha .d-form.cad{display:flex;flex-direction:column;height:100%;margin:0}
 .cad-topo{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:8px;flex:none;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 8px}

@@ -67,3 +67,36 @@
 /* título escuro no papel */
 .diario .nota-d.nota-d .d-titulo{color:#1c2a52;font:700 20px/1.3 var(--font-caderno)}
 #folha .d-pagina .d-papel h2{color:#1c2a52;margin:0 0 6px;font:700 21px/1.35 var(--font-caderno)}
+
+/* ---------- o céu do caderno: editar sessão, escrever e reler ---------- */
+:root{--ceu-caderno:radial-gradient(1.6px 1.6px at 14px 22px,#fff,transparent) 0 0/151px 167px,radial-gradient(1px 1px at 92px 71px,#cfe0ff,transparent) 0 0/151px 167px,radial-gradient(1.8px 1.8px at 47px 128px,#ffe6a8,transparent) 0 0/151px 167px,radial-gradient(1px 1px at 128px 19px,#d9c8ff,transparent) 0 0/151px 167px,radial-gradient(1px 1px at 119px 141px,#fff,transparent) 0 0/151px 167px,radial-gradient(75% 36% at 100% 6%,#7a3fc473,transparent 70%),radial-gradient(85% 40% at -12% 46%,#2f66c966,transparent 70%),radial-gradient(90% 34% at 90% 100%,#c2489a33,transparent 70%),linear-gradient(170deg,#101c4f,#0b1238 45%,#140f3c)}
+dialog#folha:has(.d-form.cad),dialog#folha:has(.d-pagina){background:var(--ceu-caderno);outline:0}
+dialog#folha:has(.d-pagina){border:1px solid #8f7ce84d;box-shadow:0 24px 60px -20px #000}
+#folha:has(.d-form.cad):focus,#folha:has(.d-form.cad):focus-visible,#folha:has(.d-pagina):focus,#folha:has(.d-pagina):focus-visible{outline:0}
+#folha .d-form.cad .d-salvar{background:#0b1238e6;border-top-color:#8f7ce833}
+
+#folha .cad.sessao .cad-rolagem{padding-top:14px}
+.ses-folha{position:relative;margin-bottom:18px}
+.ses-folha>.pn-planeta{width:92px;right:-8px;top:-24px;z-index:1}
+.ses-folha>.pn-foguete{width:50px;right:2px;bottom:-14px;z-index:1}
+.ses-folha .nota-campo{margin:0}
+.ses-folha .nota-abrir{padding:18px 18px 22px;border-radius:22px;border-top-right-radius:64px 56px;border-bottom-right-radius:72px 70px;box-shadow:0 16px 34px -14px #000,0 0 40px -18px #7b5cff}
+.ses-folha .nota-abrir .pn-estrelas{left:10px;right:auto;top:-14px}
+.ses-folha .nota-abrir small{margin:4px 0 10px}
+.ses-folha .nota-abrir span{min-height:128px;max-height:160px;-webkit-line-clamp:5;font-size:18px}
+.ses-dados{padding:12px 12px 4px;border-radius:22px 8px 22px 8px;background:#0f174699;border:1px solid #8f7ce840}
+#folha .ses-dados h3{display:flex;gap:8px;align-items:center;margin:0 0 4px;font:700 11px var(--font-ui);letter-spacing:.18em;text-transform:uppercase;color:#ffd76a}
+.ses-dados h3 svg{width:16px;height:16px}
+#folha .d-form.sessao .ses-dados label{display:block;margin-top:8px;font-size:12px;color:#aab1d8;min-width:0}
+#folha .d-form.sessao .ses-dados :is(input,select){min-height:44px;margin-top:3px;padding:8px 10px;background:#090f30cc;border:1px solid #8f7ce840;border-radius:12px;color:#f2f0ff}
+#folha .d-form.sessao .ses-dados select:disabled{opacity:.75}
+.ses-dados .l-dupla{gap:8px}
+.ses-quatro{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:8px}
+#folha .d-form.sessao .ses-quatro input{text-align:center;padding-inline:4px}
+#folha .d-form.sessao .d-salvar{display:grid;grid-template-columns:1fr 2fr;gap:10px;align-items:center;text-align:center}
+#folha .d-form.sessao .d-salvar .erro{grid-column:1/-1}
+#folha .d-form.sessao .d-salvar .dourado{margin:0;width:100%}
+.ses-cancelar{min-height:48px;margin:0;border-radius:var(--radius-pill);border:1px solid #8f7ce866;background:none;color:#d7ccff;font:700 14px var(--font-ui)}
+@media (max-width:340px){.ses-quatro{grid-template-columns:1fr 1fr}}
+
+#folha .d-form textarea[hidden]{display:none}

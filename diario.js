@@ -305,7 +305,7 @@ const ORBITA_DO_CADERNO = '<svg class="cad-deco" viewBox="0 0 120 44" aria-hidde
 /* A janela do caderno ocupa só o que está visível: com o teclado aberto, o botão de salvar continua à vista. */
 function ajustarCaderno() {
   const v = window.visualViewport;
-  if (!v || !folha.querySelector('#escrita')) return;
+  if (!v || !folha.querySelector('.d-form.cad')) return;
   Object.assign(folha.style, { height: v.height + 'px', top: v.offsetTop + 'px' });
   folha.classList.toggle('teclado', v.height < 600);
 }
@@ -315,7 +315,8 @@ function abrirCaderno() {
   v?.addEventListener('resize', ajustarCaderno);
   v?.addEventListener('scroll', ajustarCaderno);
   ajustarCaderno();
-  esticar(document.getElementById('w-texto'));
+  const texto = document.getElementById('w-texto');
+  if (texto) esticar(texto);
   folha.querySelector('.cad-rolagem').scrollTop = 0;
   folha.addEventListener('close', () => {
     v?.removeEventListener('resize', ajustarCaderno);
