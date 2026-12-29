@@ -209,27 +209,60 @@ function folhaEscrever(tipo, rid, livroId, doLeitor) {
   const titulos = { citacao: ['Salvar citação', 'Citação', 'Escreva uma frase que marcou você…', 'Salvar citação'],
     anotacao: ['Nova anotação', 'Sua anotação', 'O que você quer lembrar deste trecho?', 'Salvar anotação'],
     reflexao: ['Nova reflexão', 'Seu pensamento', 'Escreva livremente…', 'Salvar reflexão'] }[tipo];
-  abrirFolha(`<form id="escrita" class="d-form ${tipo}" novalidate>
-    <h2>${r ? 'Editar ' + Caderno.TIPOS_REGISTRO[tipo].toLowerCase() : titulos[0]}</h2>
-    <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}${tipo === 'citacao' ? `<option value="fora" ${v.livro === 'fora' ? 'selected' : ''}>Outro livro (fora da estante)</option>` : ''}<option value="+">+ Adicionar outro livro</option></select></label>
-    ${tipo === 'citacao' ? `<div class="d-fora" ${v.livro === 'fora' ? '' : 'hidden'}>${campo('obra', 'De qual livro é?', 'maxlength="120"')}${campo('autor', 'Autor (opcional)', 'maxlength="80"')}</div>` : ''}
-    ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
-    ${tipo === 'citacao' ? '' : campo('titulo', 'Título (opcional)', 'maxlength="120"')}
-    ${tipo === 'citacao' ? `<label>${titulos[1]}<textarea id="w-texto" name="texto" rows="5" placeholder="${titulos[2]}">${esc(v.texto)}</textarea></label>`
-      // anotação e reflexão são escritas na página de caderno
-      : `<div class="nota-campo"><textarea id="w-texto" name="texto" hidden>${esc(v.texto)}</textarea>
-        <button type="button" class="nota-abrir" data-nota="w-texto"><small>${titulos[1]}</small><span${v.texto ? '' : ' class="vazia"'}>${esc(v.texto) || 'Toque para abrir a página e escrever'}</span></button></div>`}
-    <div class="l-dupla">${campo('pagina', 'Página (opcional)', 'inputmode="numeric" pattern="[0-9]*" maxlength="5"')}${campo('capitulo', 'Capítulo (opcional)', 'maxlength="40"')}</div>
-    ${tipo === 'citacao' ? `<label>Seu comentário (opcional)<textarea name="comentario" rows="2">${esc(v.comentario)}</textarea></label>` : ''}
-    ${campo('tags', 'Tags (opcional, separadas por vírgula)')}
-    <div class="d-chips">${[...new Set([...Caderno.tags(dados.diario || []), ...SUGESTOES_TAGS])].slice(0, 12).map(t => `<button type="button" data-d="addtag" data-v="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>
-    <p class="erro" id="w-erro" role="alert" hidden></p>
-    ${rascunho && v === rascunho ? '<p class="d-aviso">Rascunho recuperado. <button type="button" data-d="descartar">Descartar rascunho</button></p>' : ''}
-    <div class="d-salvar"><button class="dourado">${titulos[3]}</button>
-      <button type="button" class="cancelar" data-acao="fechar">Fechar (o texto fica guardado)</button></div>
+  const hoje = new Date(r?.criado || Date.now()).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+  // a mesma página de caderno da anotação da leitura; cada tipo com um detalhe seu, sempre fora da área de escrita
+  abrirFolha(`<form id="escrita" class="d-form cad ${tipo}" novalidate>
+    <header class="cad-topo">
+      <button type="button" class="cad-x" data-acao="fechar" aria-label="Fechar (o texto fica guardado)">${Ph('x')}</button>
+      <h2>${r ? 'Editar ' + Caderno.TIPOS_REGISTRO[tipo].toLowerCase() : titulos[0]}</h2><span></span>
+    </header>
+    <div class="cad-rolagem">
+      ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
+      <div class="cad-folha">
+        <div class="cad-cabeca">${DESENHOS_DA_PAGINA.estrelas}<time>${hoje}</time>${DESENHOS_DA_PAGINA.planeta}</div>
+        ${tipo === 'citacao' ? '<i class="cad-aspas abre" aria-hidden="true">“</i>' : `<input id="w-titulo" name="titulo" class="cad-titulo" maxlength="120" value="${esc(v.titulo)}" placeholder="Título (opcional)" aria-label="Título (opcional)">`}
+        <textarea id="w-texto" name="texto" class="cad-texto" rows="6" aria-label="${titulos[1]}" placeholder="${titulos[2]}">${esc(v.texto)}</textarea>
+        <div class="cad-pe">${tipo === 'citacao' ? '<i class="cad-aspas fecha" aria-hidden="true">”</i>' : tipo === 'reflexao' ? CONSTELACAO_DO_CADERNO : ORBITA_DO_CADERNO}${DESENHOS_DA_PAGINA.foguete}</div>
+      </div>
+      <div class="cad-campos">
+        <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}${tipo === 'citacao' ? `<option value="fora" ${v.livro === 'fora' ? 'selected' : ''}>Outro livro (fora da estante)</option>` : ''}<option value="+">＋ Adicionar outro livro…</option></select></label>
+        ${tipo === 'citacao' ? `<div class="d-fora" ${v.livro === 'fora' ? '' : 'hidden'}>${campo('obra', 'De qual livro é?', 'maxlength="120"')}${campo('autor', 'Autor (opcional)', 'maxlength="80"')}</div>` : ''}
+        <div class="l-dupla">${campo('pagina', 'Página (opcional)', 'inputmode="numeric" pattern="[0-9]*" maxlength="5"')}${campo('capitulo', 'Capítulo (opcional)', 'maxlength="40"')}</div>
+        ${tipo === 'citacao' ? `<label>Seu comentário (opcional)<textarea name="comentario" rows="2">${esc(v.comentario)}</textarea></label>` : ''}
+        ${campo('tags', 'Tags (opcional, separadas por vírgula)')}
+        <div class="d-chips">${[...new Set([...Caderno.tags(dados.diario || []), ...SUGESTOES_TAGS])].slice(0, 12).map(t => `<button type="button" data-d="addtag" data-v="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>
+        ${rascunho && v === rascunho ? '<p class="d-aviso">Rascunho recuperado. <button type="button" data-d="descartar">Descartar rascunho</button></p>' : ''}
+      </div>
+    </div>
+    <div class="d-salvar"><p class="erro" id="w-erro" role="alert" hidden></p><button class="dourado">${titulos[3]}</button></div>
   </form>`);
-  // a reflexão espera: antes dá para escolher uma pergunta
-  if (tipo === 'anotacao' && !v.texto) paginaDeNota('w-texto');
+  abrirCaderno();
+}
+
+const CONSTELACAO_DO_CADERNO = '<svg class="cad-deco" viewBox="0 0 120 44" aria-hidden="true"><path d="M6 32L28 14L52 24L76 8L96 28L114 18" fill="none" stroke="#7d6bc4" stroke-width="1.2" stroke-dasharray="3 3"/><g fill="#6d57c9"><circle cx="6" cy="32" r="3"/><circle cx="28" cy="14" r="4"/><circle cx="52" cy="24" r="2.5"/><circle cx="76" cy="8" r="4.5"/><circle cx="96" cy="28" r="3"/><circle cx="114" cy="18" r="2.5"/></g></svg>';
+const ORBITA_DO_CADERNO = '<svg class="cad-deco" viewBox="0 0 120 44" aria-hidden="true"><g fill="none" stroke="#5d7fc4" stroke-width="1.2"><ellipse cx="60" cy="22" rx="54" ry="14" transform="rotate(-6 60 22)"/><ellipse cx="60" cy="22" rx="30" ry="8" transform="rotate(-6 60 22)"/></g><circle cx="60" cy="22" r="6" fill="#f4a93a"/><circle cx="108" cy="15" r="4" fill="#5d7fc4"/></svg>';
+
+/* A janela do caderno ocupa só o que está visível: com o teclado aberto, o botão de salvar continua à vista. */
+function ajustarCaderno() {
+  const v = window.visualViewport;
+  if (!v || !folha.querySelector('#escrita')) return;
+  Object.assign(folha.style, { height: v.height + 'px', top: v.offsetTop + 'px' });
+  folha.classList.toggle('teclado', v.height < 600);
+}
+const esticar = t => { t.style.height = 'auto'; t.style.height = t.scrollHeight + 'px'; };
+function abrirCaderno() {
+  const v = window.visualViewport;
+  v?.addEventListener('resize', ajustarCaderno);
+  v?.addEventListener('scroll', ajustarCaderno);
+  ajustarCaderno();
+  esticar(document.getElementById('w-texto'));
+  folha.querySelector('.cad-rolagem').scrollTop = 0;
+  folha.addEventListener('close', () => {
+    v?.removeEventListener('resize', ajustarCaderno);
+    v?.removeEventListener('scroll', ajustarCaderno);
+    folha.style.height = folha.style.top = '';
+    folha.classList.remove('teclado');
+  }, { once: true });
 }
 
 /* Sai para a busca; o que foi escrito fica de rascunho e volta quando a anotação for reaberta. */
@@ -413,7 +446,7 @@ document.addEventListener('input', e => {
   const t = e.target;
   if (t.closest?.('#escrita')) {
     if (t.name === 'pagina') t.value = t.value.replace(/\D/g, '');
-    if (t.name === 'texto') { t.style.height = 'auto'; t.style.height = Math.min(t.scrollHeight + 2, 320) + 'px'; }
+    if (t.name === 'texto') esticar(t);
     document.getElementById('w-erro').hidden = true;
     guardarRascunho();
   } else if (t.id === 'd-busca') {
@@ -514,7 +547,7 @@ document.addEventListener('click', async e => {
   }
   if (acao === 'pergunta') {
     const titulo = document.getElementById('w-titulo');
-    titulo.value = v; guardarRascunho(); return paginaDeNota('w-texto');
+    titulo.value = v; guardarRascunho(); return document.getElementById('w-texto').focus();
   }
   if (acao === 'addtag') {
     const campo = document.getElementById('w-tags');

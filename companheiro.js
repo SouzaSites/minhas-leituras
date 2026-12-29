@@ -19,49 +19,45 @@ function atalhosDoCompanheiro(l) {
 
 function itemDaMemoria(i) {
   const meta = [ROTULO_ITEM[i.tipo], i.capitulo && 'cap. ' + esc(i.capitulo), i.pagina && 'pág. ' + esc(i.pagina)].filter(Boolean).join(' · ');
-  return `<li class="comp-item"><small>${meta}</small>${i.tipo === 'palavra'
-    ? `<button type="button" class="comp-palavra" data-voc="ver" data-v="${esc(i.id)}">${esc(i.texto)}</button>${i.comentario ? `<p>${esc(i.comentario)}</p>` : ''}`
-    : `<p>${esc(i.texto)}</p>`}</li>`;
+  if (i.tipo === 'palavra') return `<li class="comp-item"><small>${meta}</small><button type="button" class="comp-palavra" data-voc="ver" data-v="${esc(i.id)}">${esc(i.texto)}</button></li>`;
+  return `<li><details class="comp-item"><summary><small>${meta}</small><p>${esc(i.texto)}</p></summary></details></li>`;
 }
+const listaDaMemoria = itens => `<ul class="comp-lista">${itens.map(itemDaMemoria).join('')}</ul>`;
 
 function folhaCompanheiro(livroId) {
   const l = livro(livroId);
   if (!l) return;
   const { antes, depois } = Memoria.reunir(dados, l);
   const ultima = Memoria.sessoesDe(dados, l)[0], dias = Memoria.diasSem(dados, l);
-  const resumo = Memoria.resumo(antes);
   const quando = dias === null ? '' : dias === 0 ? 'hoje' : dias === 1 ? 'ontem' : `há ${dias} dias`;
   const andou = ultima && !ultima.semPaginas && ultima.paginas > 0 ? `, da página ${ultima.paginaInicial} à ${ultima.paginaFinal}` : '';
   const voltarALer = l.digital?.so
     ? `<button class="dourado" data-dig="ler" data-v="${l.id}">Continuar no leitor</button>`
     : `<button class="dourado" data-comp="continuar" data-v="${l.id}">${Ph('play-cheio')} Continuar a leitura</button>`;
-  abrirFolha(`<div class="d-form comp">
-    <h2>Relembrar onde parei</h2>
-    <p class="comp-livro">${esc(l.titulo)}</p>
-    <p class="comp-onde">Você está na <b>${lugarEm(l)}</b>${quando ? `.<br><small>Última leitura ${quando}${andou}.</small>` : '.'}</p>
+  abrirFolha(`<div class="d-form comp comp-mem">
+    <header class="comp-cabeca"><h2>Relembrar onde parei</h2><button type="button" class="cad-x" data-acao="fechar" aria-label="Fechar">${Ph('x')}</button></header>
+    <div class="comp-ficha">${capa(l)}<div><b>${esc(l.titulo)}</b>
+      <p>Você está na <strong>${lugarEm(l)}</strong></p>
+      ${quando ? `<small>Última leitura ${quando}${andou}</small>` : ''}</div></div>
     ${Leitor.aberto?.() ? '' : voltarALer}
+    <div class="comp-botoes">
+      <button class="comp-destaque" data-comp="foto" data-v="${l.id}">${Ph('camera')}Fotografar página</button>
+      <button class="comp-destaque" data-comp="trecho" data-v="${l.id}">${Ph('pencil-simple')}Colar ou digitar um trecho</button>
+    </div>
 
-    <h3>${resumo.length ? 'Nas suas palavras' : 'O que você guardou'}</h3>
-    ${resumo.length ? `<ul class="comp-lista">${resumo.map(itemDaMemoria).join('')}</ul>
-      ${antes.length > resumo.length ? `<details><summary>Ver tudo até aqui (${antes.length})</summary><ul class="comp-lista">${antes.map(itemDaMemoria).join('')}</ul></details>` : ''}`
-    : antes.length ? `<p class="fraco">Ainda é pouco para montar um resumo.</p><ul class="comp-lista">${antes.map(itemDaMemoria).join('')}</ul>`
-    : '<p class="fraco">Ainda não há anotações deste livro até aqui. Ao encerrar uma leitura, escreva uma frase sobre o que aconteceu: é com isso que o resumo é montado.</p>'}
-    ${depois.length ? `<details class="comp-adiante"><summary>${Ph('eye-slash')} ${plural(depois.length, 'registro está', 'registros estão')} à frente de onde você parou. Revelar</summary><ul class="comp-lista">${depois.map(itemDaMemoria).join('')}</ul></details>` : ''}
+    <h3>Até onde você leu</h3>
+    ${antes.length ? `${listaDaMemoria(antes.slice(0, 3))}
+      ${antes.length > 3 ? `<details class="comp-mais"><summary>Ver os outros ${antes.length - 3}</summary>${listaDaMemoria(antes.slice(3))}</details>` : ''}`
+    : '<p class="fraco">Ainda não há anotações deste livro até aqui. Ao encerrar uma leitura, escreva uma frase sobre o que aconteceu.</p>'}
+    ${depois.length ? `<details class="comp-adiante"><summary>${Ph('eye-slash')} ${plural(depois.length, 'registro está', 'registros estão')} à frente de onde você parou. Revelar</summary>${listaDaMemoria(depois)}</details>` : ''}
 
-    <h3>Quem era? O que foi?</h3>
+    ${antes.length > 1 ? `<h3>Quem era? O que foi?</h3>
     <form class="comp-busca" data-livro="${l.id}" novalidate>
-      <input id="comp-assunto" maxlength="80" placeholder="Um personagem, lugar ou palavra" aria-label="Personagem, lugar ou palavra" enterkeyhint="search">
+      <input id="comp-assunto" maxlength="80" placeholder="Personagem, lugar ou palavra" aria-label="Personagem, lugar ou palavra" enterkeyhint="search">
       <button class="contorno">Procurar</button>
     </form>
-    <div id="comp-achados" aria-live="polite"></div>
-
-    <h3>Entender um trecho</h3>
-    <div class="comp-botoes">
-      <button class="contorno" data-comp="foto" data-v="${l.id}">${Ph('camera')} Fotografar página</button>
-      <button class="contorno" data-comp="trecho" data-v="${l.id}">${Ph('pencil-simple')} Colar ou digitar</button>
-    </div>
+    <div id="comp-achados" aria-live="polite"></div>` : ''}
     <p class="voc-privado">Sem inteligência artificial: aqui só aparece o que você registrou.</p>
-    <button type="button" class="botao sec" data-acao="fechar">Fechar</button>
   </div>`);
 }
 
