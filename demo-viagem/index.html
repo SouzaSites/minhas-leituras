@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#04050f">
+<meta name="robots" content="noindex">
+<title>Demonstração: viagem entre planetas</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #04050f; color: #f6efe1; font: 16px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-user-select: none; user-select: none; }
+  #palco { position: fixed; inset: 0; touch-action: none; }
+  #palco canvas, #palco video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+  video { object-fit: cover; transition: opacity 1.1s ease; }
+  video.foi { opacity: 0; pointer-events: none; }
+  .camada { position: fixed; left: 0; right: 0; z-index: 2; text-align: center; padding: 0 28px; }
+  #frase { top: calc(env(safe-area-inset-top) + 68px); font: 700 27px/1.25 Georgia, "Times New Roman", serif; text-shadow: 0 2px 18px #000, 0 0 40px #000; opacity: 0; transform: translateY(10px); transition: opacity .9s ease, transform .9s ease; pointer-events: none; }
+  #frase.ve { opacity: 1; transform: none; }
+  #base { bottom: calc(env(safe-area-inset-bottom) + 20px); display: grid; gap: 14px; justify-items: center; opacity: 0; pointer-events: none; transition: opacity .9s ease; }
+  #base.ve { opacity: 1; pointer-events: auto; }
+  #dica { margin: 0; font-size: 14px; color: #cfd3ee; text-shadow: 0 1px 8px #000; }
+  .mundos { display: flex; gap: 8px; }
+  button, a.sair { font: 600 14px/1 -apple-system, "Segoe UI", Roboto, sans-serif; color: #f6efe1; background: rgba(12, 14, 36, .62); border: 1px solid rgba(255, 214, 140, .28); border-radius: 999px; padding: 12px 16px; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); text-decoration: none; }
+  button[aria-pressed="true"] { border-color: #ffd47a; color: #ffe1a1; box-shadow: 0 0 22px rgba(255, 190, 80, .35); }
+  #topo { position: fixed; z-index: 3; top: calc(env(safe-area-inset-top) + 10px); right: 12px; display: flex; gap: 8px; }
+  #topo > * { padding: 10px 14px; }
+  #tocar { position: fixed; z-index: 3; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 16px 24px; }
+</style>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.js" } }</script>
+</head>
+<body>
+<div id="palco"><video id="filme" muted playsinline preload="auto" poster="inicio.jpg" src="viagem.mp4"></video></div>
+<div id="topo"><button id="pular">Pular</button><button id="rever" hidden>Ver de novo</button><a class="sair" href="../">Fechar</a></div>
+<button id="tocar" hidden>Começar a viagem</button>
+<p id="frase" class="camada" aria-live="polite"></p>
+<div id="base" class="camada">
+  <p id="dica">Arraste para girar. Toque num mundo para viajar.</p>
+  <div class="mundos">
+    <button data-mundo="azul" aria-pressed="true">Mundo azul</button>
+    <button data-mundo="gigante" aria-pressed="false">Gigante</button>
+    <button data-mundo="violeta" aria-pressed="false">Violeta</button>
+  </div>
+</div>
+<script type="module" src="cena.js"></script>
+</body>
+</html>

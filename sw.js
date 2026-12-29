@@ -1,5 +1,5 @@
 // Guarda o app no celular para abrir sem internet (a busca continua precisando dela).
-const CACHE = 'leituras-v202';
+const CACHE = 'leituras-v203';
 // bibliotecas do leitor: versão fixa, então uma vez baixadas valem para sempre (inclusive sem internet)
 const LEITORES = 'leituras-leitores-1';
 const DE_LEITOR = /^https:\/\/cdn\.jsdelivr\.net\/npm\/(pdfjs-dist@4\.10\.38|epubjs@0\.3\.93|jszip@3\.10\.1)\//;
@@ -49,6 +49,7 @@ self.addEventListener('fetch', e => {
   }
   if (e.request.destination === 'image' && DE_CAPA.test(e.request.url)) return e.respondWith(capaGuardada(e.request));
   if (new URL(e.request.url).origin !== location.origin) return;
+  if (new URL(e.request.url).pathname.includes('/demo-viagem/')) return; // vídeo e cena de demonstração vão direto à internet
   // as imagens do app só mudam junto com a versão: a guardada responde sem esperar a internet
   if (/\.(jpg|png|webp)$/.test(new URL(e.request.url).pathname)) return e.respondWith(caches.open(CACHE)
     .then(c => c.match(e.request, { ignoreSearch: true })).then(tem => tem || fetch(e.request)));
