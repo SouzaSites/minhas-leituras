@@ -213,7 +213,10 @@ function folhaEscrever(tipo, rid, livroId, doLeitor) {
     <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}<option value="+">+ Adicionar outro livro</option></select></label>
     ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
     ${tipo === 'citacao' ? '' : campo('titulo', 'Título (opcional)', 'maxlength="120"')}
-    <label>${titulos[1]}<textarea id="w-texto" name="texto" rows="5" placeholder="${titulos[2]}">${esc(v.texto)}</textarea></label>
+    ${tipo === 'citacao' ? `<label>${titulos[1]}<textarea id="w-texto" name="texto" rows="5" placeholder="${titulos[2]}">${esc(v.texto)}</textarea></label>`
+      // anotação e reflexão são escritas na página de caderno
+      : `<div class="nota-campo"><textarea id="w-texto" name="texto" hidden>${esc(v.texto)}</textarea>
+        <button type="button" class="nota-abrir" data-nota="w-texto"><small>${titulos[1]}</small><span${v.texto ? '' : ' class="vazia"'}>${esc(v.texto) || 'Toque para abrir a página e escrever'}</span></button></div>`}
     <div class="l-dupla">${campo('pagina', 'Página (opcional)', 'inputmode="numeric" pattern="[0-9]*" maxlength="5"')}${campo('capitulo', 'Capítulo (opcional)', 'maxlength="40"')}</div>
     ${tipo === 'citacao' ? `<label>Seu comentário (opcional)<textarea name="comentario" rows="2">${esc(v.comentario)}</textarea></label>` : ''}
     ${campo('tags', 'Tags (opcional, separadas por vírgula)')}
@@ -223,6 +226,8 @@ function folhaEscrever(tipo, rid, livroId, doLeitor) {
     <div class="d-salvar"><button class="dourado">${titulos[3]}</button>
       <button type="button" class="cancelar" data-acao="fechar">Fechar (o texto fica guardado)</button></div>
   </form>`);
+  // a reflexão espera: antes dá para escolher uma pergunta
+  if (tipo === 'anotacao' && !v.texto) paginaDeNota('w-texto');
 }
 
 /* Sai para a busca; o que foi escrito fica de rascunho e volta quando a anotação for reaberta. */
@@ -496,7 +501,7 @@ document.addEventListener('click', async e => {
   }
   if (acao === 'pergunta') {
     const titulo = document.getElementById('w-titulo');
-    titulo.value = v; guardarRascunho(); return document.getElementById('w-texto').focus();
+    titulo.value = v; guardarRascunho(); return paginaDeNota('w-texto');
   }
   if (acao === 'addtag') {
     const campo = document.getElementById('w-tags');

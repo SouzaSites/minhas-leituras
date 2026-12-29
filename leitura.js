@@ -421,13 +421,17 @@ function paginaDeNota(cid) {
     document.body.append(d);
     d.addEventListener('close', () => { d.replaceChildren(); window.visualViewport?.removeEventListener('resize', ajustarPagina); window.visualViewport?.removeEventListener('scroll', ajustarPagina); });
   }
-  const titulo = cid === 'f-nota' ? livro(cron().livro)?.titulo : livro(document.getElementById('r-livro').value)?.titulo;
+  const doDiario = cid === 'w-texto';
+  const titulo = cid === 'f-nota' ? livro(cron().livro)?.titulo
+    : doDiario ? livro(campo.form.elements.livro.value)?.titulo || 'Reflexão geral'
+    : livro(document.getElementById('r-livro').value)?.titulo;
+  const rotulo = !doDiario ? 'Anotação da leitura' : campo.form.classList.contains('reflexao') ? 'Sua reflexão' : 'Sua anotação';
   const quando = cid === 'r-nota' && document.getElementById('r-data').value;
   const data = (quando ? new Date(quando + 'T12:00') : new Date()).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
-  d.innerHTML = `<header><div><small>Anotação da leitura</small><b>${esc(titulo || '')}</b></div><button type="button" class="pn-feito">Concluir</button></header>
+  d.innerHTML = `<header><div><small>${rotulo}</small><b>${esc(titulo || '')}</b></div><button type="button" class="pn-feito">Concluir</button></header>
     <div class="pn-folha">
       <div class="pn-topo">${DESENHOS_DA_PAGINA.estrelas}<time>${data}</time></div>
-      <textarea class="pn-texto" aria-label="Sua anotação" placeholder="Escreva aqui…">${esc(campo.value)}</textarea>
+      <textarea class="pn-texto" aria-label="${doDiario ? rotulo : 'Sua anotação'}" placeholder="Escreva aqui…">${esc(campo.value)}</textarea>
       <div class="pn-pe"></div>
     </div>
     ${DESENHOS_DA_PAGINA.planeta}${DESENHOS_DA_PAGINA.foguete}`;
@@ -435,8 +439,9 @@ function paginaDeNota(cid) {
   area.addEventListener('input', () => {
     campo.value = area.value;
     if (cid === 'f-nota' && fecho) fecho.nota = area.value;
-    const sid = sidDaNota(campo);
-    try { localStorage.setItem(CHAVE_RASCUNHO(sid), area.value); } catch { /* sem espaço: o campo continua com o texto */ }
+    // o diário tem o próprio rascunho, guardado pelo formulário dele
+    if (doDiario) campo.dispatchEvent(new Event('input', { bubbles: true }));
+    else try { localStorage.setItem(CHAVE_RASCUNHO(sidDaNota(campo)), area.value); } catch { /* sem espaço: o campo continua com o texto */ }
     const previa = campo.nextElementSibling.querySelector('span');
     previa.textContent = area.value || 'Toque para abrir a página e escrever';
     previa.classList.toggle('vazia', !area.value);

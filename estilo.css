@@ -1742,3 +1742,5 @@ dialog#pagina-nota{position:fixed;inset:0 0 auto 0;margin:0;width:100%;max-width
   .diario .d-linha{padding-left:14px}.diario .d-linha .d-mes::before,.diario .d-linha .nota-d::before{left:-14px}.diario .d-linha .nota-d::before{width:6px;height:6px}
   .dl-destaque{padding:16px 16px 8px}.dl-topo .dl-capa{width:60px;height:90px}.diario .dl-frase q{font-size:17px}.diario .nota-d{padding:15px 14px 4px}}
 @media (prefers-reduced-motion:reduce){.diario *,#folha .d-pagina{animation:none!important;transition:none!important}}
+
+#escrita textarea[hidden]{display:none}
