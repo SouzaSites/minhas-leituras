@@ -1,7 +1,7 @@
 // A viagem da retrospectiva: cenários pré-renderizados no Blender atrás das cenas. Cada cena mora numa
 // parada (um vídeo curto que se repete, para a tela nunca congelar); quando a parada muda, toca a travessia.
 const ViagemCine = (() => {
-  const PARADAS = 15, pasta = 'viagem/';
+  const PARADAS = 15, pasta = 'viagem/', DISSOLVE = 700; // o mesmo tempo de .sobe em retro.css
   /* onde cada cena acontece e onde fica o texto (b embaixo, t em cima, c no meio) */
   const ROTA = {
     vazio: [0, 'b'], abertura: [0, 'b'], comeco: [1, 'b'], dias: [2, 't'], paginas: [3, 'b'], suspense: [4, 'b'], tempo: [5, 'b'],
@@ -13,7 +13,7 @@ const ViagemCine = (() => {
   const paradaDe = cena => (ROTA[cena] || ROTA.vazio)[0];
   // um toque de cor na nebulosa, pelo mês em que a pessoa mais leu (sempre entre azul, roxo e dourado)
   const MESES_COR = ['#3f6bff', '#6a4cff', '#9a4dff', '#c254e0', '#e0609a', '#ff9d5c', '#ffc25a', '#e8a34a', '#b06ad0', '#7a58f0', '#4a63e8', '#2f86d8'];
-  const e = { caixa: null, videos: [], vez: 0, parada: null, voo: null, pausado: false, calmo: false, pedido: 0, reserva: 0 };
+  const e = { caixa: null, videos: [], vez: 0, parada: null, voo: null, pausado: false, calmo: false, pedido: 0, reserva: 0, troca: 0, soltar: null };
 
   function montar(dialogo) {
     if (e.caixa?.isConnected) return;
@@ -38,6 +38,7 @@ const ViagemCine = (() => {
 
   /* Toca no vídeo que está escondido e só o mostra quando o primeiro quadro existe: não pisca. */
   function tocar(nome, { repete = false, aoFim, aoMostrar, falhou }) {
+    e.soltar?.(); // uma troca ainda dissolvendo termina agora: o vídeo de baixo vai ser reaproveitado
     const pedido = ++e.pedido, novo = e.videos[1 - e.vez], velho = e.videos[e.vez];
     carregar(novo, nome);
     novo.ontimeupdate = velho.ontimeupdate = null;
@@ -47,12 +48,14 @@ const ViagemCine = (() => {
     const mostrar = () => {
       if (pedido !== e.pedido) return;
       clearTimeout(e.reserva);
-      novo.classList.add('ve');
-      velho.classList.remove('ve');
-      velho.pause();
+      /* O novo dissolve por cima do que estava na tela: o cenário em repetição nunca está no mesmo
+         ponto em que a travessia começa, e a troca de uma vez aparecia como um corte. */
+      novo.classList.add('sobe', 've');
+      velho.classList.remove('sobe');
       e.vez = 1 - e.vez;
       if (e.pausado) novo.pause();
-      aoMostrar?.();
+      e.soltar = () => { clearTimeout(e.troca); e.soltar = null; velho.classList.remove('ve'); velho.pause(); };
+      e.troca = setTimeout(() => { e.soltar?.(); if (pedido === e.pedido) aoMostrar?.(); }, DISSOLVE + 50);
     };
     clearTimeout(e.reserva);
     e.reserva = setTimeout(() => { if (pedido === e.pedido) falhou(); }, 6000);
@@ -64,6 +67,7 @@ const ViagemCine = (() => {
   /* Sem vídeo (movimento reduzido, economia de bateria ou sem internet): a imagem da parada. */
   function parado(k) {
     clearTimeout(e.reserva);
+    e.soltar?.();
     e.pedido++;
     imagem(k);
     e.videos.forEach(v => { v.pause(); v.classList.remove('ve'); });
@@ -95,12 +99,10 @@ const ViagemCine = (() => {
     e.voo = { aoChegar, avisou: false };
     if (!volta && !avanca) {
       imagem(k);
-      if (antes !== k) e.videos.forEach(v => v.classList.remove('ve'));
       return chegarEm(k);
     }
     // uma cena que não existe para esta pessoa: a travessia mostrada é a última do trecho, chegando ao destino
     imagem(volta ? antes : k - 1);
-    if (avanca && k - antes > 1) e.videos.forEach(v => v.classList.remove('ve'));
     const video = tocar(volta ? `v${k}.mp4` : `t${k - 1}.mp4`, {
       aoFim: () => chegarEm(k),
       falhou: () => { parado(k); const v = e.voo; e.voo = null; if (v && !v.avisou) v.aoChegar?.(); },
@@ -120,6 +122,7 @@ const ViagemCine = (() => {
     pausar(sim) { e.pausado = sim; const v = e.videos[e.vez]; if (!v) return; if (sim) v.pause(); else if (v.classList.contains('ve')) v.play().catch(() => {}); },
     parar() {
       clearTimeout(e.reserva);
+      e.soltar?.();
       e.pedido++;
       e.videos.forEach(v => { v.pause(); v.removeAttribute('src'); delete v.dataset.nome; v.load(); });
       e.caixa?.remove();

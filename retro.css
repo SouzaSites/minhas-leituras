@@ -482,7 +482,8 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .cine-fundo :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cine-fundo video{opacity:0}
 .cine-fundo video.ve{opacity:1}
-.cine-fundo i{position:absolute;inset:0}
+.cine-fundo video.sobe{z-index:1;transition:opacity .7s ease-in-out}
+.cine-fundo i{position:absolute;inset:0;z-index:2}
 .cine-tinta{background:radial-gradient(120% 70% at 20% 62%,var(--mes,transparent),transparent 70%);mix-blend-mode:soft-light;opacity:.75}
 /* atrás do relógio o iPhone borra o que estiver ali: o topo termina num escuro liso, que se abre
    devagar para o cenário, sem deixar borda */
