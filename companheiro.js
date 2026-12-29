@@ -137,7 +137,7 @@ function abrirRegistro(i) {
   veu.className = 'mm-veu-folha';
   veu.innerHTML = `<div class="mm-aberta cad ${item.tipo}" role="dialog" aria-label="${ROTULO_ITEM[item.tipo]}" tabindex="-1">
     <div class="cad-folha">
-      <div class="cad-cabeca">${DESENHOS_DA_PAGINA.estrelas}<time>${data || ROTULO_ITEM[item.tipo]}</time>${DESENHOS_DA_PAGINA.planeta}</div>
+      <div class="cad-cabeca">${desenhoDaPagina('estrelas')}<time>${data || ROTULO_ITEM[item.tipo]}</time>${desenhoDaPagina('planeta')}</div>
       <div class="mm-escrito">
         <small>${[ROTULO_ITEM[item.tipo], onde].filter(Boolean).join(' · ')}</small>
         ${item.titulo ? `<h3>${esc(item.titulo)}</h3>` : ''}
@@ -145,10 +145,11 @@ function abrirRegistro(i) {
         <p>${esc(item.texto)}</p>
         ${item.comentario ? `<p class="mm-comentario">${esc(item.comentario)}</p>` : ''}
       </div>
-      <div class="cad-pe">${detalhe}${DESENHOS_DA_PAGINA.foguete}</div>
+      <div class="cad-pe">${detalhe}${desenhoDaPagina('foguete')}</div>
     </div>
     <div class="mm-botoes">
       ${item.tipo === 'palavra' ? `<button type="button" class="dourado" data-voc="ver" data-v="${esc(item.id)}">Ver no vocabulário</button>`
+        : item.sid ? `<button type="button" class="dourado" data-caderno="${esc(item.sid)}">${Ph('pencil-simple')} Editar no caderno</button>`
         : editavel ? `<button type="button" class="dourado" data-d="editar" data-v="${esc(item.id)}">${Ph('pencil-simple')} Editar</button>` : ''}
       <button type="button" class="mm-voltar" data-mm="fechar-folha">Fechar a página</button>
     </div>
@@ -162,7 +163,7 @@ const fecharRegistro = () => telaMemoria.querySelector('.mm-veu-folha')?.remove(
 telaMemoria.addEventListener('click', e => {
   if (e.target.classList.contains('mm-veu-folha')) return fecharRegistro();
   // o que abre outra janela tira a folha da frente
-  if (e.target.closest('.mm-aberta [data-d], .mm-aberta [data-voc]')) return queueMicrotask(fecharRegistro);
+  if (e.target.closest('.mm-aberta [data-d], .mm-aberta [data-voc], .mm-aberta [data-caderno]')) return queueMicrotask(fecharRegistro);
   if (e.target.closest('[data-dig=ler]')) return queueMicrotask(() => telaMemoria.close());
   const b = e.target.closest('[data-mm]');
   if (!b) return;

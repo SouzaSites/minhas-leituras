@@ -405,6 +405,10 @@ const DESENHOS_DA_PAGINA = {
   foguete: '<svg class="pn-foguete" viewBox="0 0 100 120" aria-hidden="true"><g transform="rotate(-28 50 60)"><path d="M38 90q-3 16 12 29 15-13 12-29Z" fill="#ff9a1f"/><path d="M43 90q-1 10 7 18 8-8 7-18Z" fill="#ffe25c"/><path d="M33 58Q14 68 17 95l19-13ZM67 58q19 10 16 37L64 82Z" fill="#e8453c"/><path d="M50 4C73 22 73 62 65 90H35C27 62 27 22 50 4Z" fill="#f4f7ff"/><path d="M50 4C73 22 73 62 65 90H52C62 62 62 24 50 4Z" fill="#c3d2ee"/><path d="M50 4q13 10 18 26H32Q37 14 50 4Z" fill="#e8453c"/><circle cx="50" cy="49" r="13" fill="#ffc83d"/><circle cx="50" cy="49" r="9" fill="#2f86d8"/><path d="M44 47a7 7 0 0 1 7-5" fill="none" stroke="#cfeaff" stroke-width="2.5" stroke-linecap="round"/><path d="M50 68v24" stroke="#e8453c" stroke-width="6" stroke-linecap="round"/><rect x="37" y="87" width="26" height="6" rx="3" fill="#8c9cc0"/></g></svg>',
 };
 
+/* Os desenhos se repetem na tela: cada cópia precisa dos seus próprios ids, senão o planeta perde a cor. */
+let serieDoDesenho = 0;
+const desenhoDaPagina = nome => { const n = ++serieDoDesenho; return DESENHOS_DA_PAGINA[nome].replace(/pn([pc])\b/g, `pn$1${n}`); };
+
 /* A anotação da sessão é escrita numa página de tela cheia. O campo escondido no formulário guarda o texto. */
 const CHAVE_RASCUNHO = sid => 'nota-rascunho:' + sid;
 const lerRascunho = sid => localStorage.getItem(CHAVE_RASCUNHO(sid));
@@ -414,50 +418,86 @@ const sidDaNota = campo => campo.id === 'f-nota' ? fecho?.sid : campo.form.datas
 function campoNota(cid, titulo, texto) {
   return `<div class="nota-campo">
     <textarea id="${cid}" hidden>${esc(texto)}</textarea>
-    <button type="button" class="nota-abrir" data-nota="${cid}"><small>${titulo}</small><span${texto ? '' : ' class="vazia"'}>${esc(texto) || 'Toque para abrir a página e escrever'}</span></button>
+    <button type="button" class="nota-abrir" data-nota="${cid}">${desenhoDaPagina('estrelas')}<small>${titulo}</small><span${texto ? '' : ' class="vazia"'}>${esc(texto) || 'Toque para abrir a página e escrever'}</span></button>
   </div>`;
 }
 
-function paginaDeNota(cid) {
-  const campo = document.getElementById(cid);
+/* A página de caderno: a mesma para escrever numa leitura nova, ao editar a sessão e direto pelo histórico. */
+function abrirPaginaDeCaderno({ rotulo, titulo, quando, texto, aoEscrever, aoGuardar }) {
   let d = document.getElementById('pagina-nota');
   if (!d) {
     d = document.createElement('dialog');
     d.id = 'pagina-nota';
     document.body.append(d);
-    d.addEventListener('close', () => { d.replaceChildren(); window.visualViewport?.removeEventListener('resize', ajustarPagina); window.visualViewport?.removeEventListener('scroll', ajustarPagina); });
   }
-  const doDiario = cid === 'w-texto';
-  const titulo = cid === 'f-nota' ? livro(cron().livro)?.titulo
-    : doDiario ? livro(campo.form.elements.livro.value)?.titulo || 'Reflexão geral'
-    : livro(document.getElementById('r-livro').value)?.titulo;
-  const rotulo = !doDiario ? 'Anotação da leitura' : campo.form.classList.contains('reflexao') ? 'Sua reflexão' : 'Sua anotação';
-  const quando = cid === 'r-nota' && document.getElementById('r-data').value;
-  const data = (quando ? new Date(quando + 'T12:00') : new Date()).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+  const data = new Date(quando || Date.now()).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
   d.innerHTML = `<header><div><small>${rotulo}</small><b>${esc(titulo || '')}</b></div><button type="button" class="pn-feito">Concluir</button></header>
     <div class="pn-folha">
-      <div class="pn-topo">${DESENHOS_DA_PAGINA.estrelas}<time>${data}</time></div>
-      <textarea class="pn-texto" aria-label="${doDiario ? rotulo : 'Sua anotação'}" placeholder="Escreva aqui…">${esc(campo.value)}</textarea>
+      <div class="pn-topo">${desenhoDaPagina('estrelas')}<time>${data}</time></div>
+      <textarea class="pn-texto" aria-label="${rotulo}" placeholder="Escreva aqui…">${esc(texto)}</textarea>
       <div class="pn-pe"></div>
     </div>
-    ${DESENHOS_DA_PAGINA.planeta}${DESENHOS_DA_PAGINA.foguete}`;
+    ${desenhoDaPagina('planeta')}${desenhoDaPagina('foguete')}`;
   const area = d.querySelector('.pn-texto');
-  area.addEventListener('input', () => {
-    campo.value = area.value;
-    if (cid === 'f-nota' && fecho) fecho.nota = area.value;
-    // o diário tem o próprio rascunho, guardado pelo formulário dele
-    if (doDiario) campo.dispatchEvent(new Event('input', { bubbles: true }));
-    else try { localStorage.setItem(CHAVE_RASCUNHO(sidDaNota(campo)), area.value); } catch { /* sem espaço: o campo continua com o texto */ }
-    const previa = campo.nextElementSibling.querySelector('span');
-    previa.textContent = area.value || 'Toque para abrir a página e escrever';
-    previa.classList.toggle('vazia', !area.value);
-  });
+  area.addEventListener('input', () => aoEscrever(area.value));
   d.querySelector('.pn-feito').addEventListener('click', () => d.close());
+  const escondeu = () => { if (document.hidden) aoGuardar?.(); }; // fechou o app no meio: já fica salvo
+  document.addEventListener('visibilitychange', escondeu);
+  d.addEventListener('close', () => {
+    aoGuardar?.();
+    d.replaceChildren();
+    document.removeEventListener('visibilitychange', escondeu);
+    window.visualViewport?.removeEventListener('resize', ajustarPagina);
+    window.visualViewport?.removeEventListener('scroll', ajustarPagina);
+  }, { once: true });
   d.showModal();
   window.visualViewport?.addEventListener('resize', ajustarPagina);
   window.visualViewport?.addEventListener('scroll', ajustarPagina);
   ajustarPagina();
-  if (!campo.value) area.focus(); else d.querySelector('.pn-feito').blur();
+  if (!texto) area.focus(); else d.querySelector('.pn-feito').blur();
+}
+
+/* Dentro de um formulário: o texto vai para o campo escondido e é salvo junto com o resto. */
+function paginaDeNota(cid) {
+  const campo = document.getElementById(cid);
+  const idLivro = cid === 'f-nota' ? cron().livro : document.getElementById('r-livro').value;
+  const quando = cid === 'r-nota' && document.getElementById('r-data').value;
+  abrirPaginaDeCaderno({
+    rotulo: 'Anotação da leitura', titulo: livro(idLivro)?.titulo, quando: quando && new Date(quando + 'T12:00'), texto: campo.value,
+    aoEscrever: valor => {
+      campo.value = valor;
+      if (cid === 'f-nota' && fecho) fecho.nota = valor;
+      try { localStorage.setItem(CHAVE_RASCUNHO(sidDaNota(campo)), valor); } catch { /* sem espaço: o campo continua com o texto */ }
+      const previa = campo.nextElementSibling.querySelector('span');
+      previa.textContent = valor || 'Toque para abrir a página e escrever';
+      previa.classList.toggle('vazia', !valor);
+    },
+  });
+}
+
+/* Direto de uma sessão já salva: muda só a anotação dela, sem criar nada novo. */
+function notaDaSessao(sid) {
+  const s = dados.sessoes.find(x => x.id === sid);
+  if (!s) return;
+  let texto = lerRascunho(sid) ?? s.nota ?? '';
+  abrirPaginaDeCaderno({
+    rotulo: 'Anotação da leitura', titulo: livro(s.livro)?.titulo, quando: s.inicio, texto,
+    aoEscrever: valor => {
+      texto = valor;
+      try { localStorage.setItem(CHAVE_RASCUNHO(sid), valor); } catch { /* segue na memória até concluir */ }
+    },
+    aoGuardar: () => {
+      const atual = dados.sessoes.find(x => x.id === sid);
+      if (!atual) return;
+      tirarRascunho(sid);
+      if (texto === (atual.nota || '')) return;
+      atual.nota = texto;
+      salvar(); avisarSalvo('✓ Anotação salva');
+      // troca só a folha daquela sessão, sem perder o lugar da rolagem
+      document.querySelectorAll(`.h-item [data-caderno="${sid}"]`).forEach(x => x.outerHTML = folhaDaSessao(atual));
+      if (typeof telaMemoria !== 'undefined' && telaMemoria.open) desenharMemoria();
+    },
+  });
 }
 
 /* No iPhone o teclado cobre a tela sem encolhê-la: a página acompanha só o pedaço visível. */
@@ -469,8 +509,9 @@ function ajustarPagina() {
 }
 
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-nota]');
-  if (b) paginaDeNota(b.dataset.nota);
+  const b = e.target.closest('[data-nota], [data-caderno]');
+  if (b?.dataset.nota) paginaDeNota(b.dataset.nota);
+  else if (b) notaDaSessao(b.dataset.caderno);
 });
 /* Desistir da edição também desiste do rascunho dela. */
 document.addEventListener('close', e => {
@@ -487,8 +528,16 @@ function itemSessao(s, comLivro) {
     <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}${horarioDaSessao(s)}<span>${linha}</span></div>
     <button data-l="editar" data-v="${s.id}" aria-label="Editar sessão">${traco('editar')}</button>
     <button data-l="excluir" data-v="${s.id}" aria-label="Excluir sessão">${traco('apagar')}</button>
-    ${s.nota ? `<p>${esc(s.nota)}</p>` : ''}
+    ${folhaDaSessao(s)}
   </article>`;
+}
+
+/* A prévia da anotação: um pedaço da folha do caderno. */
+function folhaDaSessao(s) {
+  const texto = (s.nota || '').trim();
+  if (!texto) return `<button type="button" class="h-escrever" data-caderno="${s.id}">${Ph('pencil-simple')} Escrever no caderno</button>`;
+  return `<button type="button" class="h-folha" data-caderno="${s.id}" aria-label="Abrir a anotação no caderno">${desenhoDaPagina('estrelas')}${desenhoDaPagina('planeta')}
+    <span class="h-texto">${esc(texto)}</span><span class="h-abrir">Abrir no caderno ${Ph('caret-right')}</span>${desenhoDaPagina('foguete')}</button>`;
 }
 
 /* "Começou 20:10 · Terminou 20:27". Registro sem hora informada não inventa horário. */
@@ -497,7 +546,7 @@ function horarioDaSessao(s) {
   const hora = t => new Date(t).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
   const fim = s.fim ?? s.inicio + s.segundos * 1000;
   const outroDia = dia(fim) === dia(s.inicio) ? '' : ` (${diaEMes(fim)})`;
-  return `<p class="h-horas">Começou <b>${hora(s.inicio)}</b><i></i>Terminou <b>${hora(fim)}</b>${outroDia}${s.pausas?.length ? ' <small>com pausa</small>' : ''}</p>`;
+  return `<p class="h-horas"><b>${hora(s.inicio)}</b> às <b>${hora(fim)}</b>${outroDia}${s.pausas?.length ? ' <small>com pausa</small>' : ''}</p>`;
 }
 const diaEMes = t => new Date(t).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
 

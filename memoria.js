@@ -25,7 +25,7 @@ const Memoria = (() => {
     for (const r of dados.diario || []) if (r.livro === l.id)
       itens.push({ tipo: r.tipo, texto: r.texto, titulo: r.titulo || '', comentario: r.comentario || '', pagina: r.pagina || '', capitulo: r.capitulo || r.pos?.capitulo || '', pos: r.pos, quando: r.criado || 0, id: r.id });
     for (const s of dados.sessoes || []) if (s.livro === l.id && (s.nota || '').trim())
-      itens.push({ tipo: 'sessao', texto: s.nota.trim(), pagina: s.paginaFinal ? String(s.paginaFinal) : '', pos: s.posFinal, quando: s.inicio });
+      itens.push({ tipo: 'sessao', texto: s.nota.trim(), pagina: s.paginaFinal ? String(s.paginaFinal) : '', pos: s.posFinal, quando: s.inicio, sid: s.id });
     for (const p of dados.vocabulario || []) if (!p.excluida) for (const o of p.ocorrencias || []) if (o.livro === l.id)
       itens.push({ tipo: 'palavra', texto: p.palavra, comentario: p.definicao || '', contexto: o.contexto || '', pagina: o.pagina || '', pos: o.pos, quando: o.criado || 0, id: p.id });
     // do ponto mais avançado para trás; sem página, pelo dia

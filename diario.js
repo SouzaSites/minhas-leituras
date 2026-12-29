@@ -219,10 +219,10 @@ function folhaEscrever(tipo, rid, livroId, doLeitor) {
     <div class="cad-rolagem">
       ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
       <div class="cad-folha">
-        <div class="cad-cabeca">${DESENHOS_DA_PAGINA.estrelas}<time>${hoje}</time>${DESENHOS_DA_PAGINA.planeta}</div>
+        <div class="cad-cabeca">${desenhoDaPagina('estrelas')}<time>${hoje}</time>${desenhoDaPagina('planeta')}</div>
         ${tipo === 'citacao' ? '<i class="cad-aspas abre" aria-hidden="true">“</i>' : `<input id="w-titulo" name="titulo" class="cad-titulo" maxlength="120" value="${esc(v.titulo)}" placeholder="Título (opcional)" aria-label="Título (opcional)">`}
         <textarea id="w-texto" name="texto" class="cad-texto" rows="6" aria-label="${titulos[1]}" placeholder="${titulos[2]}">${esc(v.texto)}</textarea>
-        <div class="cad-pe">${tipo === 'citacao' ? '<i class="cad-aspas fecha" aria-hidden="true">”</i>' : tipo === 'reflexao' ? CONSTELACAO_DO_CADERNO : ORBITA_DO_CADERNO}${DESENHOS_DA_PAGINA.foguete}</div>
+        <div class="cad-pe">${tipo === 'citacao' ? '<i class="cad-aspas fecha" aria-hidden="true">”</i>' : tipo === 'reflexao' ? CONSTELACAO_DO_CADERNO : ORBITA_DO_CADERNO}${desenhoDaPagina('foguete')}</div>
       </div>
       <div class="cad-campos">
         <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}${tipo === 'citacao' ? `<option value="fora" ${v.livro === 'fora' ? 'selected' : ''}>Outro livro (fora da estante)</option>` : ''}<option value="+">＋ Adicionar outro livro…</option></select></label>
@@ -320,14 +320,21 @@ function folhaLer(rid) {
   const f = Caderno.fonte(r, dados.livros);
   const irmas = Caderno.ordenar(registrosTodos().filter(x => x.tipo === r.tipo && x.livro === r.livro && (x.obra || '') === (r.obra || '')), 'antigas');
   const i = irmas.findIndex(x => x.id === rid);
-  abrirFolha(`<article class="d-pagina ${r.tipo}">
-    <p class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ' + Ph('star', 'ph-nota') + ' Favorita' : ''}</p>
-    ${r.titulo ? `<h2>${esc(r.titulo)}</h2>` : ''}
-    <p class="d-corpo">${esc(r.texto)}</p>
-    <p class="d-fonte">${f ? `<b>${esc(f.titulo)}</b>${f.autor ? '<br>' + esc(f.autor) : ''}` : 'Reflexão geral'}</p>
-    <p class="d-meta">${[r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina), r.criado ? 'Salva em ' + dataLonga(dia(r.criado)) : 'Guardada antes do diário',
-      r.modificado && r.modificado !== r.criado && 'editada em ' + diaCurto(r.modificado)].filter(Boolean).join(' · ')}</p>
-    ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
+  const detalhe = r.tipo === 'citacao' ? '<i class="cad-aspas fecha" aria-hidden="true">”</i>' : r.tipo === 'reflexao' ? CONSTELACAO_DO_CADERNO : ORBITA_DO_CADERNO;
+  abrirFolha(`<article class="d-pagina cad ${r.tipo}">
+    <div class="cad-folha">
+      <div class="cad-cabeca">${desenhoDaPagina('estrelas')}<time>${r.criado ? new Date(r.criado).toLocaleDateString('pt-BR', { day: 'numeric', month: 'short', year: 'numeric' }) : ''}</time>${desenhoDaPagina('planeta')}</div>
+      <div class="d-papel">
+        <p class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ' + Ph('star', 'ph-nota') + ' Favorita' : ''}</p>
+        ${r.titulo ? `<h2>${esc(r.titulo)}</h2>` : ''}
+        <p class="d-corpo">${esc(r.texto)}</p>
+        <p class="d-fonte">${f ? `<b>${esc(f.titulo)}</b>${f.autor ? '<br>' + esc(f.autor) : ''}` : 'Reflexão geral'}</p>
+        <p class="d-meta">${[r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina), r.criado ? 'Salva em ' + dataLonga(dia(r.criado)) : 'Guardada antes do diário',
+          r.modificado && r.modificado !== r.criado && 'editada em ' + diaCurto(r.modificado)].filter(Boolean).join(' · ')}</p>
+        ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
+      </div>
+      <div class="cad-pe">${detalhe}${desenhoDaPagina('foguete')}</div>
+    </div>
     ${irmas.length > 1 ? `<div class="d-passar" role="group" aria-label="Outras deste livro"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>${Ph('caret-left')} Anterior</button><span>${i + 1} de ${irmas.length}</span>
       <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ${Ph('caret-right')}</button></div>` : ''}
     ${r.pos && l?.digital ? `<button class="botao sec" data-dig="ir" data-v="${r.id}">Voltar a este trecho do livro</button>` : ''}

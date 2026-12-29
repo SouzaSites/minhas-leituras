@@ -1,0 +1,58 @@
+/* O caderno como identidade: a mesma folha clara, pautada e escrita à mão em toda anotação. */
+:root{--font-caderno:Noteworthy,ui-rounded,'Segoe Print',var(--font-editorial);--pauta:repeating-linear-gradient(transparent 0 30px,#9dc1e4 30px 31px,transparent 31px 32px)}
+#pagina-nota header{padding-top:18px}
+#folha .d-form.cad textarea.cad-texto,#folha .d-form.cad .cad-titulo{font-family:var(--font-caderno);font-weight:300}
+#folha .d-form.cad .cad-titulo{font-weight:700}
+.mm-escrito p{font-family:var(--font-caderno);font-weight:300;font-size:19px}
+
+/* ---------- histórico ---------- */
+.h-item{gap:0 2px;padding:10px 8px 12px 14px;margin-bottom:14px;border-radius:24px 8px 24px 8px;background:linear-gradient(150deg,#14225ae6,#120d38e6);border:1px solid #8f7ce840;box-shadow:0 16px 30px -22px #7b5cff}
+.h-item p.h-horas{font-size:13px}
+.h-horas b{font-size:17px}
+.h-item>div>span{display:block;color:#aab1d8}
+.h-item button.h-folha{position:relative;display:block;flex:0 0 100%;width:auto;height:auto;margin:18px 2px 2px 0;padding:30px 16px 4px;text-align:left;color:#1c2a52;background:#fdfaf1;border:0;border-radius:14px;border-top-right-radius:44px 38px;border-bottom-right-radius:52px 58px;box-shadow:0 10px 24px -12px #000}
+.h-item .h-folha .pn-estrelas{position:absolute;left:8px;top:-12px;width:46px;height:36px}
+.h-item .h-folha .pn-planeta{width:66px;height:auto;right:-10px;top:-20px}
+.h-item .h-folha .pn-foguete{width:38px;height:auto;right:6px;bottom:0}
+.h-item .h-folha .h-texto{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;max-height:128px;white-space:pre-wrap;overflow-wrap:anywhere;font:300 17px/32px var(--font-caderno);color:#1c2a52;background:var(--pauta)}
+.h-item .h-folha .h-abrir{display:flex;gap:4px;align-items:center;min-height:40px;font:700 13px var(--font-ui);color:#4a4fb0}
+.h-item button.h-escrever{display:flex;gap:8px;align-items:center;justify-content:flex-start;flex:0 0 100%;width:auto;height:44px;margin-top:4px;border:0;border-top:1px dashed #8f7ce855;border-radius:0;background:none;color:#ffe29a;font:700 13px var(--font-ui)}
+
+/* ---------- a anotação dentro dos formulários de sessão ---------- */
+.nota-campo .nota-abrir{position:relative;padding:14px 16px 12px;background:#fdfaf1;border:0;border-radius:16px;border-top-right-radius:52px 44px;box-shadow:0 10px 24px -12px #000}
+.nota-abrir .pn-estrelas{position:absolute;right:14px;top:6px;width:44px;height:34px}
+.nota-abrir small{color:#5a6a92;font:700 11px var(--font-ui);letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.nota-abrir span{max-height:128px;min-height:64px;font:300 17px/32px var(--font-caderno);color:#1c2a52;background:var(--pauta)}
+.nota-abrir span.vazia{color:#8b97b5}
+
+/* ---------- Diário: cada registro é um pedaço da folha ---------- */
+.nota-d.nota-d,.diario .nota-d.nota-d,.diario .nota-d.nota-d.fav{background:#fdfaf1;border:0;border-radius:16px;border-top-right-radius:52px 44px;color:#1c2a52;box-shadow:0 14px 28px -14px #000}
+.diario .nota-d.nota-d.anotacao{border-left:5px double #e8807f}
+.diario .nota-d.nota-d.reflexao{background:radial-gradient(90% 60% at 50% 100%,#c9b4ff66,transparent 70%),#fdfaf1}
+.nota-d.nota-d.fav{box-shadow:0 0 0 2px #e9b43c,0 0 22px -4px #f5c044}
+.nota-d.nota-d .d-tipo{color:#5a6a92}
+.nota-d.nota-d.citacao .d-tipo{color:#a06c05}
+.nota-d.nota-d.reflexao .d-tipo{color:#6d4fc4}
+.nota-d.nota-d .d-titulo{color:#1c2a52;font-family:var(--font-caderno)}
+.nota-d.nota-d .d-abrir .d-texto{margin-top:10px;padding:0;border:0;font:300 18px/32px var(--font-caderno);color:#1c2a52;background:var(--pauta);max-height:192px}
+.diario .nota-d.nota-d.citacao .d-texto{padding-left:14px;border-left:2px solid #e9b43c;font-style:normal}
+.nota-d.nota-d .d-origem small{color:#5a6a92}
+.nota-d.nota-d .d-tags button{color:#3f4f80;border-color:#3f4f8040}
+.nota-d.nota-d footer{color:#5a6a92;border-top-color:#1c2a521f}
+.nota-d.nota-d footer>button,.nota-d.nota-d .d-menu summary{color:#3f4f80}
+.nota-d.nota-d footer [aria-pressed=true] svg{stroke:#a06c05}
+.nota-d .d-menu div{color:#e6e9f2}
+
+/* ---------- reler um registro ---------- */
+.d-pagina .cad-folha{color:#1c2a52;margin-top:6px}
+.d-pagina .d-papel{margin:0 16px 0 38px}
+.d-pagina .d-papel .d-tipo{margin:0 0 6px;color:#5a6a92}
+.d-pagina .d-papel h2{margin:0 0 6px;font:700 21px/1.35 var(--font-caderno);color:#1c2a52;overflow-wrap:anywhere}
+.d-pagina.d-pagina .d-corpo{margin:0 0 14px;font:300 19px/32px var(--font-caderno);color:#1c2a52;background:var(--pauta)}
+.d-pagina.citacao .d-corpo::before{color:#d99a1e}
+.d-pagina .d-papel .d-fonte{color:#1c2a52}
+.d-pagina .d-papel .d-meta,.d-pagina .d-papel .d-comentario small{color:#5a6a92}
+.d-pagina .d-papel .d-comentario{background:#1c2a520d;border-left-color:#8b7bd0;font:300 16px/1.6 var(--font-caderno)}
+/* título escuro no papel */
+.diario .nota-d.nota-d .d-titulo{color:#1c2a52;font:700 20px/1.3 var(--font-caderno)}
+#folha .d-pagina .d-papel h2{color:#1c2a52;margin:0 0 6px;font:700 21px/1.35 var(--font-caderno)}
