@@ -341,6 +341,7 @@ function telaLivro(l) {
     : l.status === 'lido' ? `<button class="dourado" data-b="secao" data-v="historico">Ver histórico</button><button class="d-exportar" data-b="reler" data-v="${l.id}">Reler livro</button>`
     : l.digital?.so ? ''
     : `<button class="dourado" data-l="preparar" data-v="${l.id}">▶ ${l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura'}</button>`;
+  const vistas = Metricas.naJanela(sessoes, dia(Date.now()));
   const secao = (k, corpo) => `<div id="s-${k}" role="tabpanel" ${bib.secao === k ? '' : 'hidden'}>${corpo}</div>`;
   const info = [['Autor', l.autor], ['Editora', l.editora], ['Ano', l.ano], ['ISBN', l.isbn], ['Gênero', l.genero], ['Total de páginas', l.paginas],
     ['Na estante desde', l.adicionado && dataLonga(dia(l.adicionado))], ['Coleções', Estante.colecoesDe(colecoes(), l.id).map(x => x.nome).join(', ')]].filter(x => x[1]);
@@ -366,8 +367,8 @@ function telaLivro(l) {
       ${exemplar(l)}
       ${Conversas.clubesDoLivro(l).map(k => `<button class="botao sec" data-mg="clube" data-v="${k.id}">Clube: ${esc(k.nome)}</button>`).join('') || '<button class="botao sec" data-mg="clubes">Ler com amigos em um clube</button>'}`)}
     ${secao('historico', `<button class="botao sec" data-l="registrar" data-v="${l.id}">+ Registrar leitura manualmente</button>
-      <div class="historico">${listaPorData(sessoes.slice(0, 5), false) || '<p class="fraco centro">Nenhuma leitura registrada ainda.</p>'}</div>
-      ${sessoes.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${sessoes.length} sessões</button>` : ''}`)}
+      <div class="historico">${listaPorData(vistas.slice(0, 5), false) || `<p class="fraco centro">${sessoes.length ? 'Nenhuma leitura nos últimos 3 meses.' : 'Nenhuma leitura registrada ainda.'}</p>`}</div>
+      ${vistas.length > 5 ? `<button class="botao sec" data-l="historico" data-v="${l.id}">Ver as ${vistas.length} sessões</button>` : ''}`)}
     ${secao('diario', diario(l))}
     ${secao('info', `<section class="caderno"><dl class="b-info">${info.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
       <button class="botao sec" data-b="editar" data-v="${l.id}">Editar informações</button>

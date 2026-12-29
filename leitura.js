@@ -5,7 +5,7 @@ const AUSENCIA = 20 * 60000; // sumiu por mais que isto: pergunta antes de conta
 let vista = null; // 'leitura' | 'historico' | null
 let preparo = { livro: null, pagina: null };
 let fecho = null; // rascunho do encerramento
-let filtroHistorico = { livro: '', periodo: 'tudo' };
+let filtroHistorico = { livro: '', periodo: '3m' };
 
 const cron = () => (dados.cronometro = Tempo.migrar(dados.cronometro));
 
@@ -380,7 +380,7 @@ function salvarRegistro(f) {
   if (l.status === 'quero') mudarStatus(l, 'lendo');
   tirarRascunho(antiga ? sid : 'nova');
   salvar(); folha.close(); desenhar();
-  avisarSalvo(antiga ? '✓ Sessão atualizada' : '✓ Sessão registrada');
+  avisarSalvo(data < Metricas.limite(dia(Date.now())) ? '✓ Guardada para a retrospectiva' : antiga ? '✓ Sessão atualizada' : '✓ Sessão registrada');
 }
 
 function apagarSessao(sid) {
@@ -504,11 +504,11 @@ function listaPorData(sessoes, comLivro) {
 
 function telaHistorico() {
   const { livro: qual, periodo } = filtroHistorico, agora = new Date();
+  const janela = Metricas.naJanela(dados.sessoes, dia(Date.now()));
   const desde = periodo === '7' ? new Date(agora.getFullYear(), agora.getMonth(), agora.getDate() - 6)
-    : periodo === 'mes' ? new Date(agora.getFullYear(), agora.getMonth(), 1)
-    : periodo === 'ano' ? new Date(agora.getFullYear(), 0, 1) : 0;
-  const lista = dados.sessoes.filter(s => (!qual || s.livro === qual) && s.inicio >= +desde);
-  const comSessao = dados.livros.filter(l => dados.sessoes.some(s => s.livro === l.id));
+    : periodo === 'mes' ? new Date(agora.getFullYear(), agora.getMonth(), 1) : 0;
+  const lista = janela.filter(s => (!qual || s.livro === qual) && s.inicio >= +desde);
+  const comSessao = dados.livros.filter(l => janela.some(s => s.livro === l.id));
   tela.innerHTML = `<div class="leitura historico">
     <button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>
     <h1>Histórico</h1>
@@ -516,8 +516,9 @@ function telaHistorico() {
         <button class="dourado" data-l="preparar">Iniciar a primeira leitura</button></div>` : `
       <div class="l-dupla">
         <label>Livro<select id="h-livro"><option value="">Todos</option>${comSessao.map(l => `<option value="${l.id}" ${l.id === qual ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
-        <label>Período<select id="h-periodo">${[['7', '7 dias'], ['mes', 'Este mês'], ['ano', 'Este ano'], ['tudo', 'Tudo']].map(([k, n]) => `<option value="${k}" ${k === periodo ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
+        <label>Período<select id="h-periodo">${[['7', '7 dias'], ['mes', 'Este mês'], ['3m', '3 meses']].map(([k, n]) => `<option value="${k}" ${k === periodo ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
       </div>
+      <p class="h-janela">Aqui ficam os últimos 3 meses. O que é mais antigo continua guardado para a retrospectiva.</p>
       <button class="contorno largo" data-l="registrar">+ Registrar leitura manualmente</button>
       <p class="h-total">${lista.length} ${lista.length === 1 ? 'sessão' : 'sessões'} · ${extenso(somaSeg(lista))} · ${lista.reduce((a, s) => a + s.paginas, 0)} páginas</p>
       ${lista.length ? listaPorData(lista, true) : '<p class="fraco centro">Nada neste período.</p>'}`}

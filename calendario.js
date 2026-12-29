@@ -1,6 +1,6 @@
-// Calendário de leitura: o ano em um mapa de estrelas, o mês em grade e os detalhes de cada dia.
+// Calendário de leitura: o mês em grade e os detalhes de cada dia, dentro dos últimos 3 meses.
 // As contas ficam em atividade.js; aqui é só a tela.
-const cal = { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: null, visao: 'mes', metrica: 'tempo', livro: '', sequencias: false, rolagem: null, entrou: false };
+const cal = { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: null, metrica: 'tempo', livro: '', sequencias: false, entrou: false };
 
 const MESES = 'janeiro fevereiro março abril maio junho julho agosto setembro outubro novembro dezembro'.split(' ');
 const SEMANA = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
@@ -22,19 +22,18 @@ const dataLonga = data => new Date(data + 'T12:00').toLocaleDateString('pt-BR', 
 // Agrupar as sessões só de novo quando os dados mudarem.
 const memoria = new Map();
 function mapaDe(livroId) {
-  const chave = `${dados.atualizado}|${dados.sessoes.length}|${livroId}`;
+  const hoje = dia(Date.now());
+  const chave = `${hoje}|${dados.atualizado}|${dados.sessoes.length}|${livroId}`;
   if (!memoria.has(chave)) {
     if (memoria.size > 8) memoria.clear();
-    memoria.set(chave, Atividade.indice(dados.sessoes, livroId));
+    memoria.set(chave, Atividade.indice(Metricas.naJanela(dados.sessoes, hoje), livroId));
   }
   return memoria.get(chave);
 }
 
-const anosComDados = () => [...new Set([new Date().getFullYear(), ...[...mapaDe('').keys()].map(d => +d.slice(0, 4))])].sort((a, b) => a - b);
-
 function abrirCalendario() {
   const hoje = new Date();
-  Object.assign(cal, { ano: hoje.getFullYear(), mes: hoje.getMonth(), dia: dia(hoje), visao: 'mes', rolagem: null, entrou: false, giro: '' });
+  Object.assign(cal, { ano: hoje.getFullYear(), mes: hoje.getMonth(), dia: dia(hoje), entrou: false, giro: '' });
   vista = 'calendario'; livroAberto = null;
   desenhar(); scrollTo(0, 0);
 }
@@ -57,45 +56,24 @@ function classesDia(data, d, emSequencia) {
     data === dia(Date.now()) && 'agora', data === cal.dia && 'escolhido', dados.protecoes?.includes(data) && 'protegido', cal.sequencias && emSequencia.has(data) && 'seq'].filter(Boolean).join(' ');
 }
 
-/* ---------- mapa do ano ---------- */
-function mapaAnual(mapa, emSequencia) {
-  const dias = Atividade.diasDoAno(cal.ano), vazios = new Date(cal.ano, 0, 1).getDay();
-  const semanas = Math.ceil((vazios + dias.length) / 7);
-  const hoje = dia(Date.now());
-  const foco = cal.dia?.startsWith(cal.ano + '-') ? cal.dia : hoje.startsWith(cal.ano + '-') ? hoje : dias[0];
-  const nomes = MESES.map((m, i) => `<span style="grid-column:${Math.floor((vazios + dias.indexOf(Atividade.diasDoMes(cal.ano, i)[0])) / 7) + 1}">${m.slice(0, 3)}</span>`).join('');
-  return `<div class="mapa">
-    <div class="mapa-semana" aria-hidden="true"><span>seg</span><span>qua</span><span>sex</span></div>
-    <div class="mapa-rolo" tabindex="-1">
-      <div class="mapa-meses" style="--semanas:${semanas}" aria-hidden="true">${nomes}</div>
-      <div class="mapa-dias" style="--semanas:${semanas}" role="group" aria-label="Dias de ${cal.ano}. Use as setas para andar entre eles.">
-        ${'<i></i>'.repeat(vazios)}${dias.map(data => {
-          const d = mapa.get(data);
-          return `<button class="${classesDia(data, d, emSequencia)}" data-c="dia" data-v="${data}" tabindex="${data === foco ? 0 : -1}" aria-label="${rotuloDia(data, d)}" aria-pressed="${data === cal.dia}" title="${new Date(data + 'T12:00').toLocaleDateString('pt-BR')}${d ? ' · ' + tempoCurto(d.segundos) : ''}"></button>`;
-        }).join('')}
-      </div>
-    </div>
-  </div>
-  <div class="mapa-rodape"><span>Deslize para ver os outros meses →</span>${cal.ano === new Date().getFullYear() ? '<button data-c="semana">Ir para esta semana</button>' : ''}</div>`;
-}
-
 /* ---------- grade do mês ---------- */
 function mapaMensal(mapa, emSequencia) {
   const dias = Atividade.diasDoMes(cal.ano, cal.mes), vazios = new Date(cal.ano, cal.mes, 1).getDay();
-  const anos = anosComDados(), hoje = new Date();
-  const primeiro = cal.ano === anos[0] && cal.mes === 0, ultimo = cal.ano === anos.at(-1) && (cal.mes === 11 || (cal.ano === hoje.getFullYear() && cal.mes >= hoje.getMonth()));
+  const hoje = new Date(), lim = Metricas.limite(dia(hoje));
+  const primeiro = dias[0] <= lim, ultimo = cal.ano === hoje.getFullYear() && cal.mes >= hoje.getMonth();
   const noMes = cal.ano === hoje.getFullYear() && cal.mes === hoje.getMonth();
   return `${navegador('mes', `${maiuscula(MESES[cal.mes])} ${cal.ano}`, primeiro, ultimo, ['Mês anterior', 'Próximo mês'])}
     ${noMes ? '' : '<div class="volta-hoje"><button data-c="hoje">Hoje</button></div>'}
     <div class="mes-semana" aria-hidden="true">${['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'].map(x => `<span>${x}</span>`).join('')}</div>
     <div class="mes-dias ${cal.giro}">${'<i></i>'.repeat(vazios)}${dias.map(data => {
       const d = mapa.get(data);
-      return `<button class="${classesDia(data, d, emSequencia)}" data-c="dia" data-v="${data}" aria-label="${rotuloDia(data, d)}" aria-pressed="${data === cal.dia}">
+      const fora = data < lim; // mais antigo que a janela: nem vazio nem lido, só não aparece aqui
+      return `<button class="${classesDia(data, d, emSequencia)}${fora ? ' fora' : ''}" data-c="dia" data-v="${data}" ${fora ? 'disabled' : ''} aria-label="${fora ? dataLonga(data) + ', fora dos últimos 3 meses' : rotuloDia(data, d)}" aria-pressed="${data === cal.dia}">
         <span><b>${+data.slice(8)}</b>${!d ? '' : Atividade.metaBatida(d, dados.meta) ? ESTRELINHA : '<i class="ponto"></i>'}</span></button>`;
     }).join('')}</div>`;
 }
 
-/* ‹ título › — o mesmo para o mês e para o ano */
+/* ‹ título › */
 const navegador = (acao, titulo, primeiro, ultimo, nomes) => `<div class="cal-nav">
   <button data-c="${acao}" data-v="-1" aria-label="${nomes[0]}" ${primeiro ? 'disabled' : ''}>${desenho('antes')}</button>
   <h2 aria-live="polite">${titulo}</h2>
@@ -108,7 +86,7 @@ function legenda() {
     <details class="cal-cores" ${cal.cores ? 'open' : ''}><summary>Entender cores</summary>
       <div class="escala" aria-hidden="true">Menos ${[1, 2, 3, 4].map(n => `<i class="f${n}"></i>`).join('')} Mais</div>
       <p>Do mais fraco ao mais forte: ${nomes.join(' · ')}.</p>
-      <p>${ESTRELINHA} no mês (ou o ponto escuro no ano) marca a meta atual de ${dados.meta} min, também nos dias antigos.</p>
+      <p>${ESTRELINHA} marca a meta atual de ${dados.meta} min, também nos dias antigos.</p>
     </details>`;
 }
 
@@ -138,7 +116,7 @@ function detalheDia(mapa) {
     <header><div><h2>${ESTRELINHA}${new Date(data + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' })}</h2>
       <p>${maiuscula(SEMANA[new Date(data + 'T12:00').getDay()])}${data.startsWith(new Date().getFullYear() + '-') ? '' : ' · ' + data.slice(0, 4)}</p></div>
       <button data-c="fechar-dia" aria-label="Fechar os detalhes">${desenho('fechar')}</button></header>
-    ${!d ? `<p class="cal-nada">${futuro ? 'Esse dia ainda não chegou.' : 'Nenhuma leitura registrada neste dia.'}</p>` : `
+    ${!d ? `<p class="cal-nada">${futuro ? 'Esse dia ainda não chegou.' : data < Metricas.limite(dia(Date.now())) ? 'Esse dia tem mais de 3 meses. O que você leu nele está guardado para a retrospectiva.' : 'Nenhuma leitura registrada neste dia.'}</p>` : `
       <dl class="cal-numeros"><div><dt>Tempo de leitura</dt><dd>${tempoCurto(seg)}</dd></div><div><dt>Páginas lidas</dt><dd>${d.paginas}</dd></div></dl>
       ${!cal.livro && seg >= meta ? '<p class="cal-ok">✓ Meta do dia atingida</p>' : ''}
       ${[...grupos].map(([livroId, itens]) => {
@@ -167,11 +145,7 @@ function agoraMesmo(geral) {
 /* ---------- a tela ---------- */
 function telaCalendario() {
   const geral = mapaDe(''), mapa = mapaDe(cal.livro);
-  const anos = anosComDados(), i = anos.indexOf(cal.ano);
   const emSequencia = new Set(Atividade.sequencias(Atividade.ativos(mapa)).filter(s => s.length > 1).flat());
-  const lista = Atividade.ano(mapa, cal.ano).datas;
-  const antes = tela.querySelector('.mapa-rolo');
-  if (antes) cal.rolagem = antes.scrollLeft;
 
   const ativos = filtrosAtivos();
   tela.innerHTML = `<div class="leitura calendario">
@@ -183,34 +157,18 @@ function telaCalendario() {
     <div class="cal-colunas">
       <section class="cartao-ceu cal-mapa ${cal.entrou ? '' : 'entrando'}">
         <div class="cal-barra">
-          <div class="cal-abas" role="group" aria-label="Ver por">${['mes', 'ano'].map(v => `<button data-c="visao" data-v="${v}" aria-pressed="${cal.visao === v}">${v === 'ano' ? 'Ano' : 'Mês'}</button>`).join('')}</div>
+          <p class="cal-janela">Últimos 3 meses</p>
           <button class="cal-filtrar" data-c="filtros" aria-label="Filtros${ativos ? `, ${ativos} ativo${ativos > 1 ? 's' : ''}` : ''}">${desenho('ajustes')}Filtros${ativos ? '<i></i>' : ''}</button>
         </div>
         ${cal.livro ? `<button class="cal-filtrado" data-c="limpar" aria-label="Tirar o filtro de livro">Só ${esc(livro(cal.livro)?.titulo || 'este livro')} ×</button>` : ''}
-        ${cal.visao === 'ano' ? navegador('ano', cal.ano, i <= 0, i >= anos.length - 1, ['Ano anterior', 'Próximo ano']) + mapaAnual(mapa, emSequencia) : mapaMensal(mapa, emSequencia)}
+        ${mapaMensal(mapa, emSequencia)}
         ${legenda()}
-        ${cal.visao === 'ano' && lista.length ? `<details class="cal-texto" ${cal.lista ? 'open' : ''}><summary>Ver os dias de ${cal.ano} em lista</summary>
-          <ul>${[...lista].reverse().map(data => `<li><button data-c="dia" data-v="${data}">${dataLonga(data)}<span>${tempoCurto(mapa.get(data).segundos)} · ${mapa.get(data).paginas} pág.</span></button></li>`).join('')}</ul></details>` : ''}
       </section>
       <div class="cal-lado">${detalheDia(mapa)}</div>
     </div>
   </div>`;
   cal.entrou = true;
   cal.giro = '';
-
-  // no celular o ano não cabe inteiro: abre na semana de hoje, ou volta para onde estava
-  const rolo = tela.querySelector('.mapa-rolo');
-  if (rolo) {
-    if (cal.rolagem === null) irParaSemana(false);
-    else rolo.scrollLeft = cal.rolagem;
-  }
-}
-
-function irParaSemana(suave) {
-  const rolo = tela.querySelector('.mapa-rolo'), alvo = rolo?.querySelector('.agora');
-  if (!alvo) return;
-  const x = rolo.scrollLeft + alvo.getBoundingClientRect().left - rolo.getBoundingClientRect().left - rolo.clientWidth + 90;
-  rolo.scrollTo({ left: x, behavior: suave && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'smooth' : 'auto' });
 }
 
 function escolherDia(data) {
@@ -227,7 +185,7 @@ function fecharDia() {
   const antes = cal.dia;
   cal.dia = null;
   desenhar();
-  tela.querySelector(`.mapa-dias [data-v="${antes}"], .mes-dias [data-v="${antes}"]`)?.focus({ preventScroll: false });
+  tela.querySelector(`.mes-dias [data-v="${antes}"]`)?.focus({ preventScroll: false });
 }
 
 document.addEventListener('click', e => {
@@ -238,21 +196,13 @@ document.addEventListener('click', e => {
   if (acao === 'dia') return escolherDia(v);
   if (acao === 'fechar-dia') return fecharDia();
   if (acao === 'registrar') return folhaRegistro(cal.livro, null, v);
-  if (acao === 'semana') return irParaSemana(true);
   if (acao === 'filtros') return folhaFiltros();
   if (acao === 'limpar') {
     Object.assign(cal, { livro: '', metrica: 'tempo', sequencias: false });
     if (folha.open) folha.close();
     return desenhar();
   }
-  if (acao === 'visao') cal.visao = v;
-  if (acao === 'ano') {
-    const anos = anosComDados();
-    cal.ano = anos[anos.indexOf(cal.ano) + +v] ?? cal.ano;
-    Object.assign(cal, { dia: null, rolagem: null });
-    tela.querySelector('.mapa-rolo')?.remove(); // o outro ano começa do começo
-  }
-  if (acao === 'mes') { Object.assign(cal, Atividade.outroMes(cal.ano, cal.mes, +v), { dia: null, rolagem: null, giro: +v > 0 ? 'vai' : 'volta' }); }
+  if (acao === 'mes') { Object.assign(cal, Atividade.outroMes(cal.ano, cal.mes, +v), { dia: null, giro: +v > 0 ? 'vai' : 'volta' }); }
   if (acao === 'hoje') Object.assign(cal, { ano: new Date().getFullYear(), mes: new Date().getMonth(), dia: null });
   desenhar();
   tela.querySelector(`[data-c="${acao}"][data-v="${v}"]:not(:disabled)`)?.focus({ preventScroll: true });
@@ -271,18 +221,10 @@ document.addEventListener('change', e => {
 document.addEventListener('toggle', e => {
   const d = e.target;
   if (d.matches?.('.cal-livro')) cal.aberto = d.open ? d.dataset.k : null;
-  if (d.matches?.('.cal-texto')) cal.lista = d.open;
   if (d.matches?.('.cal-cores')) cal.cores = d.open;
 }, true);
 
 document.addEventListener('keydown', e => {
   if (vista !== 'calendario' || folha.open) return;
   if (e.key === 'Escape' && cal.dia) return fecharDia();
-  const b = e.target.closest?.('.mapa-dias button');
-  const passo = { ArrowUp: -1, ArrowDown: 1, ArrowLeft: -7, ArrowRight: 7 }[e.key];
-  if (!b || !passo) return;
-  e.preventDefault();
-  const alvo = tela.querySelector(`.mapa-dias [data-v="${Atividade.somarDia(b.dataset.v, passo)}"]`);
-  if (!alvo) return;
-  b.tabIndex = -1; alvo.tabIndex = 0; alvo.focus();
 });

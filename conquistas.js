@@ -315,7 +315,7 @@ document.addEventListener('click', e => {
   }
   if (acao === 'dia') {
     const d = new Date(v + 'T12:00');
-    Object.assign(cal, { ano: d.getFullYear(), mes: d.getMonth(), dia: v, visao: 'mes', rolagem: null, entrou: false, giro: '' });
+    Object.assign(cal, { ano: d.getFullYear(), mes: d.getMonth(), dia: v, entrou: false, giro: '' });
     vista = 'calendario'; livroAberto = null;
     desenhar(); return scrollTo(0, 0);
   }

@@ -28,6 +28,14 @@ const Metricas = (() => {
     return T.dia(new Date(d.getFullYear(), d.getMonth() + passo, 1, 12));
   }
 
+  /* A janela de acompanhamento: o que passou de 3 meses continua guardado, mas só a retrospectiva mostra. */
+  function limite(hoje) {
+    const d = data(hoje), alvo = new Date(d.getFullYear(), d.getMonth() - 3, 1, 12);
+    alvo.setDate(Math.min(d.getDate(), new Date(alvo.getFullYear(), alvo.getMonth() + 1, 0).getDate()));
+    return T.dia(alvo);
+  }
+  const naJanela = (sessoes, hoje) => { const de = limite(hoje); return sessoes.filter(s => T.dia(s.inicio) >= de); };
+
   /* Que trechos comparar. Num período em andamento, o mesmo número de dias dos dois lados. */
   function comparacao(tipo, { de, ate }, hoje) {
     const antes = tipo === 'personalizado'
@@ -109,7 +117,7 @@ const Metricas = (() => {
     return degraus.find(d => d >= maior) || Math.ceil(maior / degraus.at(-1)) * degraus.at(-1);
   }
 
-  return { intervalo, deslocar, comparacao, totais, variacao, concluidos, medias, barras, estimativa, teto, tamanho, diasEntre, temPaginas };
+  return { limite, naJanela, intervalo, deslocar, comparacao, totais, variacao, concluidos, medias, barras, estimativa, teto, tamanho, diasEntre, temPaginas };
 })();
 
 if (typeof module !== 'undefined') module.exports = Metricas;
