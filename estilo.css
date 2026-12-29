@@ -620,11 +620,11 @@ body.com-sessao main{padding-bottom:calc(env(safe-area-inset-bottom) + 160px)}
 body.com-sessao #salvo{bottom:calc(env(safe-area-inset-bottom) + 154px)}
 
 .historico .h-dia{margin:18px 0 8px;font:700 12px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#aeb8cc}
-.h-item{display:flex;align-items:center;gap:2px;margin-bottom:8px;padding:10px 6px 10px 14px;border-radius:var(--radius-m);border:1px solid var(--color-border);background:#0b1326f2}
+.h-item{display:flex;flex-wrap:wrap;align-items:center;gap:2px;margin-bottom:8px;padding:10px 6px 10px 14px;border-radius:var(--radius-m);border:1px solid var(--color-border);background:#0b1326f2}
 .h-item>div{flex:1;min-width:0}
 .h-item b{display:block;font-size:14px;overflow-wrap:anywhere}
 .h-item span{font-size:13px;color:#c6cede}
-.h-item p{margin:4px 0 0;font:italic 13px/1.5 Georgia,serif;color:#aeb8cc;overflow-wrap:anywhere}
+.h-item p{flex:0 0 100%;box-sizing:border-box;margin:6px 0 2px;padding:10px 8px 0 0;border-top:1px solid #ffffff14;white-space:pre-wrap;font:400 15px/1.6 Georgia,serif;color:#e6e9f2;overflow-wrap:anywhere}
 .h-item button{width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;color:#c6cede}
 .h-total{margin:14px 0 0;text-align:center;font-size:13px;color:#f3dc9b}
 @media (prefers-reduced-motion:reduce){.leitura *,.estado::before,#ativa *{animation:none!important;transition:none!important}}

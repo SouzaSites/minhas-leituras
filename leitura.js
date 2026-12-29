@@ -216,7 +216,7 @@ function folhaFim() {
         <label>Página final<input id="f-final" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${fecho.final ?? ''}" placeholder="${l.paginas ? 'até ' + l.paginas : 'onde parou'}"></label>
       </div>
       <p class="l-conta" id="f-conta" aria-live="polite"></p>`}
-      <label>Anotação (opcional)<textarea id="f-nota" rows="2" maxlength="600">${esc(fecho.nota)}</textarea></label>
+      <label>Anotação (opcional)<textarea id="f-nota" rows="4" maxlength="600">${esc(fecho.nota)}</textarea></label>
       <details ${fecho.corrigido ? 'open' : ''}><summary>Corrigir o tempo</summary>
         <label>Minutos lidos<input id="f-min" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="${Math.round(fecho.segundos / 60)}"></label></details>
       <p class="erro" id="f-erro" role="alert" hidden></p>
@@ -338,7 +338,7 @@ function folhaRegistro(livroId, sessaoId, data) {
         <label>Página inicial<input id="r-pi" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pi}"></label>
         <label>Página final<input id="r-pf" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${pf}"></label>
       </div>
-      <label>Observação (opcional)<textarea id="r-nota" rows="2" maxlength="600">${esc(s?.nota)}</textarea></label>
+      <label>Observação (opcional)<textarea id="r-nota" rows="4" maxlength="600">${esc(s?.nota)}</textarea></label>
       <p class="erro" id="r-erro" role="alert" hidden></p>
       <button class="botao">Salvar</button>
       <button type="button" class="botao sec" data-acao="fechar">Cancelar</button>
@@ -395,9 +395,10 @@ function itemSessao(s, comLivro) {
   const hora = s.semHora ? '' : new Date(s.inicio).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
   const linha = [hora, extenso(s.segundos), s.semPaginas ? s.formato === 'epub' ? 'EPUB' : 'PDF' : `${s.paginas} ${s.paginas === 1 ? 'página' : 'páginas'}`].filter(Boolean).join(' · ');
   return `<article class="h-item">
-    <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}<span>${linha}</span>${s.nota ? `<p>${esc(s.nota)}</p>` : ''}</div>
+    <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}<span>${linha}</span></div>
     <button data-l="editar" data-v="${s.id}" aria-label="Editar sessão">${traco('editar')}</button>
     <button data-l="excluir" data-v="${s.id}" aria-label="Excluir sessão">${traco('apagar')}</button>
+    ${s.nota ? `<p>${esc(s.nota)}</p>` : ''}
   </article>`;
 }
 
