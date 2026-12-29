@@ -268,13 +268,11 @@ dialog#retro[open]{display:flex;flex-direction:column}
 @keyframes r-desenha{from{stroke-dashoffset:1}}
 
 /* ---------- constelação ---------- */
-.cs{width:min(100%,400px,52vh)}
-.cs svg{display:block;width:100%;height:auto;overflow:visible}
-.cs .anel{fill:none;stroke:#ffffff14;stroke-width:.3}
-.cs text{fill:#8f9bb8;font-size:3.4px;text-anchor:middle;dominant-baseline:middle;text-transform:uppercase}
-.cs line{stroke:#e7c77b;stroke-width:.35;stroke-dasharray:1;animation:r-traco .3s linear var(--a) backwards}
-.cs .estrela{fill:#ffe29a;stroke:#0000;stroke-width:3.4;pointer-events:all;cursor:pointer;transform-box:fill-box;transform-origin:center;filter:drop-shadow(0 0 1.2px #f5bd32);animation:r-estala .5s ease-out var(--a) backwards}
-.cs .estrela.olhando{fill:#fff;stroke:#ffffff66;stroke-width:1.4}
+.cs{width:min(108%,420px,54vh);margin-block:-6px}
+.cs canvas{display:block;width:100%;aspect-ratio:1;cursor:pointer;touch-action:manipulation}
+.cs-nome{margin:0;text-align:center}
+.cs-nome b{display:block;font:700 24px Fraunces,Georgia,serif;color:#ffe7b0;text-shadow:0 0 18px #f5bd3255}
+.cs-nome span{font-size:14px;color:#c3cbe0}
 
 /* ---------- final ---------- */
 
@@ -469,3 +467,12 @@ dialog#retro[open]{display:flex;flex-direction:column}
 
 /* no editor o céu fica ao fundo, sem brigar com a prévia */
 #retro.no-poster .retro-palco{background:#03050fd9}
+
+/* a coleção de constelações, nas Conquistas */
+.ceus{margin:28px 0}
+.ceus h2{margin:0 0 12px}
+.ceus-lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.ceus-lista button{display:block;min-width:0;padding:0 0 12px;overflow:hidden;text-align:center;border:1px solid #ffffff1a;border-radius:20px;background:radial-gradient(120% 90% at 30% 0%,#1d2660,#070a1c 75%);color:#fff}
+.ceus-lista canvas{display:block;width:100%;aspect-ratio:1}
+.ceus-lista b{display:block;font:700 16px Fraunces,Georgia,serif;color:#ffe7b0}
+.ceus-lista span{font-size:12px;color:#aab4d0}

@@ -9,6 +9,26 @@ const plural2 = (n, um, varios) => n === 1 ? um : varios;
 const listar = nomes => nomes.length < 2 ? nomes[0] || '' : nomes.slice(0, -1).join(', ') + ' e ' + nomes.at(-1);
 const dataCurta = d => new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' });
 
+/* A coleção na aba Conquistas: uma constelação para cada ano lido. */
+function colecaoDoCeu() {
+  const ceus = [...new Set(RetroContas.anos(dados))].sort((a, b) => b - a)
+    .map(ano => Constelacao.montar(dados.sessoes, ano)).filter(c => c.estrelas.length);
+  if (!ceus.length) return '';
+  requestAnimationFrame(() => document.querySelectorAll('canvas[data-ceu]').forEach(tela => {
+    const ceu = ceus.find(c => c.ano === +tela.dataset.ceu), g = tela.getContext('2d');
+    if (!ceu) return; // a tela já foi redesenhada com outros dados
+    tela.width = tela.height = 360;
+    g.setTransform(.9, 0, 0, .9, 0, 0);
+    Constelacao.pintar(g, ceu, 200, 200, 400);
+  }));
+  return `<section class="ceus">
+    <p class="rotulo">Seu céu</p>
+    <h2>Constelações literárias</h2>
+    <div class="ceus-lista">${ceus.map(c => `<button data-retro="ceu" data-v="${c.ano}" aria-label="Ver a constelação de ${c.ano}: ${c.nome}">
+      <canvas data-ceu="${c.ano}" aria-hidden="true"></canvas><b>${c.nome}</b><span>${c.ano} · ${diasNoCeu(c.estrelas.length)}</span></button>`).join('')}</div>
+  </section>`;
+}
+
 /* O acesso, na aba Conquistas. */
 function cartaoRetro() {
   const atual = new Date().getFullYear();
@@ -95,7 +115,7 @@ function chegar(d, t) {
 
 /* Cada cena tem o seu tempo, que a barrinha do alto vai enchendo; no fim dele, a próxima entra sozinha.
    As que pedem um toque (quiz, envelope, selo, frase) esperam mais. */
-const SEGUNDOS = { abertura: 9, mes: 10, capitulos: 10, genero: 10, horario: 10, galeria: 10, constelacao: 10, medalhas: 9, perfil: 9, quiz: 14, top5: 14, destaque: 14, memoria: 14 };
+const SEGUNDOS = { abertura: 9, mes: 10, capitulos: 10, genero: 10, horario: 10, galeria: 10, constelacao: 15, medalhas: 9, perfil: 9, quiz: 14, top5: 14, destaque: 14, memoria: 14 };
 let tempoDaCena = 0;
 
 /* O tempo para enquanto a câmera viaja, na pausa, no pôster, num livro aberto e no meio do quiz. */
@@ -148,6 +168,7 @@ function mostrarRetro(mover = true, sentido = 1) {
   const mudouDeCena = mover && !poster;
   if (mudouDeCena) { retro.corrido = 0; pausarRetro(false); trocarLuz(d, t); d.classList.toggle('voando', !retro.calmo); }
   palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela z-${Viagem.ladoDoTexto(t.id)} ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
+  if (!poster && t.id === 'constelacao') ligarConstelacao(palco, mudouDeCena && !retro.calmo);
   d.querySelector('.retro-nav [data-retro=voltar]').disabled = !retro.passo;
   d.querySelector('.retro-nav [data-retro=avancar]').disabled = retro.passo === retro.telas.length - 1;
   if (mover) { palco.scrollTop = 0; d.focus({ preventScroll: true }); }
@@ -236,6 +257,11 @@ document.addEventListener('click', e => {
   const acao = b.dataset.retro, v = b.dataset.v, d = () => janelaRetro();
   const sairDoLivro = () => d().querySelector('.retro-exemplar')?.remove();
   if (acao === 'abrir') return abrirRetro();
+  if (acao === 'ceu') {
+    abrirRetro(+v);
+    retro.passo = Math.max(0, retro.telas.findIndex(t => t.id === 'constelacao'));
+    return mostrarRetro();
+  }
   if (acao === 'avancar') return andarRetro(1);
   if (acao === 'pausa') return pausarRetro(!retro.parada);
   if (acao === 'pular') return Viagem.pular();

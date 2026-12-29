@@ -103,6 +103,7 @@ function telaRetro() {
     <nav class="j-atalhos" aria-label="Mais sobre suas leituras"><button data-cal>${icone('calendario')}<span>Calendário</span></button>
       <button data-est>${iconeGrafico()}<span>Estatísticas</span></button><button data-l="historico">${icone('relogio')}<span>Histórico</span></button></nav>
     ${colecaoMedalhas()}
+    ${colecaoDoCeu()}
   </div>`;
 
   const { parte } = Jornada.nivel(minutosLidos()), arco = tela.querySelector('.arco');

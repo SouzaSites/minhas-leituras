@@ -179,7 +179,7 @@ async function pintarCena(cv, tipo) {
   const { claro, destaque } = CORES_POSTER;
   const capa = async (l, x, y, w) => desenharCapa(l, await capaPoster(l), x, y, w);
   await fundo(ARTE_DA_CENA[tipo], [[0, .82], [.2, .45], [.5, .42], [.8, .72], [1, .92]]);
-  texto(`RETROSPECTIVA ${r.ano}`, 540, 130, { tam: 28, cor: claro, espaco: 9 });
+  texto(tipo === 'constelacao' ? 'CONSTELAÇÃO LITERÁRIA' : `RETROSPECTIVA ${r.ano}`, 540, 130, { tam: 28, cor: claro, espaco: 9 });
   const titulo = t => texto(t, 540, 250, { tam: 72, serifa: true, max: 2 });
 
   if (tipo === 'ofensiva') {
@@ -256,14 +256,14 @@ async function pintarCena(cv, tipo) {
     }
     if (total > lista.length) texto(`e mais ${total - lista.length}`, 540, 1780, { tam: 34, cor: claro });
   } else if (tipo === 'constelacao') {
-    titulo('Minha constelação');
-    const p = pontosDaConstelacao(r), X = v => 540 + (v - 50) * 10.4, Y = v => 960 + (v - 50) * 10.4;
-    g.strokeStyle = '#ffffff22'; g.lineWidth = 2; g.beginPath(); g.arc(540, 960, 354, 0, 7); g.stroke();
-    MESES_CURTOS.forEach((mes, i) => { const a = (i + .5) / 12 * Math.PI * 2 - Math.PI / 2; texto(mes.toUpperCase(), 540 + 480 * Math.cos(a), 970 + 480 * Math.sin(a), { tam: 30, cor: '#a9b3cf' }); });
-    p.forEach((b, i) => { if (i && b.n - p[i - 1].n === 1) linha(X(p[i - 1].x), Y(p[i - 1].y), X(b.x), Y(b.y), destaque); });
-    g.save(); g.shadowColor = destaque; g.shadowBlur = 20; g.fillStyle = claro;
-    p.forEach(e => { g.beginPath(); g.arc(X(e.x), Y(e.y), 5 + e.t * 9, 0, 7); g.fill(); }); g.restore();
-    texto(`${p.length} dias de leitura, ${p.length} estrelas`, 540, 1630, { tam: 46, serifa: true });
+    const ceu = Constelacao.montar(dados.sessoes, r.ano);
+    titulo(ceu.nome);
+    texto(String(r.ano), 540, 345, { tam: 48, serifa: true, cor: destaque, espaco: 14 });
+    Constelacao.pintar(g, ceu, 540, 950, 990);
+    // moldura fina de pôster
+    g.save(); g.strokeStyle = '#e7c77b55'; g.lineWidth = 2; g.strokeRect(22, 22, W - 44, H - 44); g.strokeRect(34, 34, W - 68, H - 68); g.restore();
+    texto(diasNoCeu(ceu.estrelas.length), 540, 1610, { tam: 58, serifa: true, cor: claro });
+    texto(ceu.porque, 540, 1680, { tam: 30, cor: '#c3cbe0', larg: 860, max: 2 });
   }
   const nome = lerPoster().nome ? nomePublico() : '';
   if (nome) texto(nome, 540, H - 112, { tam: 36, serifa: true });

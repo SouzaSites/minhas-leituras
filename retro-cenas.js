@@ -373,33 +373,32 @@ function cenaPerfil(r) {
   return { id: 'perfil', arte: 'perfil', html: `<div class="pe" id="pe">${miolodoPerfil()}</div>` };
 }
 
-/* ---------- constelação dos dias ---------- */
-/* Cada dia lido é uma estrela num anel de 12 meses; dias seguidos se ligam. */
-function pontosDaConstelacao(r) {
-  const sorte = RetroContas.sorteio(r.ano), inicio = new Date(r.ano, 0, 1, 12);
-  // a distância ondula devagar, para os dias seguidos formarem traços suaves
-  const fase = sorte() * 7, afasta = Array.from({ length: r.totalDias }, (_, n) => .5 + .36 * Math.sin(n * .31 + fase) + .14 * Math.sin(n * .83));
-  return r.estrelas.map(e => {
-    const n = Math.round((new Date(e.data + 'T12:00') - inicio) / 864e5), ang = n / r.totalDias * Math.PI * 2 - Math.PI / 2;
-    const raio = 26 + afasta[n] * 15;
-    return { ...e, n, x: 50 + raio * Math.cos(ang), y: 50 + raio * Math.sin(ang), t: Math.min(1, .35 + e.segundos / 5400) };
-  });
-}
+/* ---------- constelação literária ---------- */
+/* A figura e o desenho ficam em constelacao.js; aqui, só a cena. */
+const diasNoCeu = n => `${n} ${plural2(n, 'dia de leitura', 'dias de leitura')}`;
 function cenaConstelacao(r) {
-  if (r.estrelas.length < 2) return null;
-  const p = pontosDaConstelacao(r), passo = Math.min(60, 2200 / p.length);
-  const linhas = p.slice(1).map((b, i) => b.n - p[i].n === 1 ? `<line x1="${p[i].x}" y1="${p[i].y}" x2="${b.x}" y2="${b.y}" pathLength="1" ${atraso(200 + (i + 1) * passo)}/>` : '').join('');
+  if (!r.estrelas.length) return null;
+  const ceu = Constelacao.montar(dados.sessoes, r.ano);
   return { id: 'constelacao', arte: 'constelacao', html: `
-    <h2 class="sobe">Sua constelação de ${r.ano}</h2>
-    <div class="cs"><svg viewBox="0 0 100 100" role="img" aria-label="${p.length} estrelas, uma para cada dia de leitura">
-      <circle class="anel" cx="50" cy="50" r="34"/>
-      ${MESES_CURTOS.map((m, i) => { const a = (i + .5) / 12 * Math.PI * 2 - Math.PI / 2; return `<text x="${50 + 47 * Math.cos(a)}" y="${50 + 47 * Math.sin(a)}">${m}</text>`; }).join('')}
-      ${linhas}
-      ${p.map((e, i) => `<circle class="estrela" cx="${e.x}" cy="${e.y}" r="${.45 + e.t * .65}" ${atraso(200 + i * passo)} data-retro="estrela" data-v="${e.data}"/>`).join('')}
-    </svg></div>
-    <p class="retro-legenda" id="cs-detalhe" aria-live="polite">${p.length} estrelas, uma por dia lido.</p>
-    <p class="retro-dica">Toque numa estrela. Dias seguidos se ligam.</p>
+    <h2 class="sobe">Constelação Literária de ${r.ano}</h2>
+    <div class="cs" data-sem-gesto><canvas class="ceu" role="img" aria-label="${ceu.nome}: ${diasNoCeu(ceu.estrelas.length)}"></canvas></div>
+    <p class="cs-nome sobe" ${atraso(2600)}><b>${ceu.nome}</b><span>${diasNoCeu(ceu.estrelas.length)}</span></p>
+    <p class="retro-dica sobe" id="cs-detalhe" aria-live="polite" ${atraso(3400)}>${ceu.porque} Toque numa estrela.</p>
     ${salvarCena('constelacao', 'Salvar minha constelação')}` };
+}
+
+function ligarConstelacao(palco, animar) {
+  const tela = palco.querySelector('canvas.ceu');
+  if (!tela) return;
+  const r = retro.r, ceu = Constelacao.montar(dados.sessoes, r.ano);
+  tela.controle = Constelacao.naTela(tela, ceu, { pausada: () => retro.parada });
+  if (!animar) tela.controle.completo();
+  tela.addEventListener('click', e => {
+    const caixa = tela.getBoundingClientRect(), estrela = tela.controle.achar(e.clientX - caixa.left, e.clientY - caixa.top);
+    if (!estrela) return;
+    const lidos = r.estrelas.find(x => x.data === estrela.data)?.livros || [], nomes = lidos.map(id => livro(id)?.titulo).filter(Boolean);
+    palco.querySelector('#cs-detalhe').textContent = `${dataCurta(estrela.data)} · ${tempo(estrela.segundos)}${nomes.length ? ' · ' + listar(nomes) : ''}`;
+  });
 }
 
 function cenaFim(r) {
@@ -429,7 +428,10 @@ function montarTelas(r) {
 
 /* O que começa a se mexer quando a cena aparece. */
 function animarCena(el, cena, calmo) {
-  if (!calmo) el.querySelectorAll('.retro-conta').forEach(c => contar(c));
+  if (!calmo) {
+    el.querySelectorAll('.retro-conta').forEach(c => contar(c));
+    el.querySelector('canvas.ceu')?.controle?.tocar();
+  }
   if (cena.som && !retro.medalhaSoou) { retro.medalhaSoou = true; Som.efeitoNaCena(cena.som); }
 }
 
@@ -495,12 +497,6 @@ const ACOES_DA_CENA = {
     setTimeout(() => { if (da.isConnected) abrir(); }, 1250);
   },
   'do-ano'(v) { localStorage.setItem(CHAVE_DO_ANO(retro.ano), v); refazerTela(); },
-  estrela(v, b, caixa) {
-    const e = retro.r.estrelas.find(x => x.data === v);
-    caixa.querySelectorAll('.cs .estrela').forEach(x => x.classList.toggle('olhando', x === b));
-    const nomes = e.livros.map(id => livro(id)?.titulo).filter(Boolean);
-    caixa.querySelector('#cs-detalhe').textContent = `${dataCurta(e.data)} · ${tempo(e.segundos)}${nomes.length ? ' · ' + listar(nomes) : ''}`;
-  },
   'ler-tudo'(v, b, caixa) { caixa.querySelector('.mm-pagina').classList.add('inteira'); b.remove(); },
   citacao(v) { v ? localStorage.setItem(CHAVE_CITACAO_ANO(retro.ano), v) : localStorage.removeItem(CHAVE_CITACAO_ANO(retro.ano)); trocarMiolo('mm', miolodaMemoria()); },
   titulo(v) { guardarPoster({ titulo: v }); trocarMiolo('pe', miolodoPerfil()); },
