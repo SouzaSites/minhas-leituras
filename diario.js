@@ -240,8 +240,8 @@ function folhaLer(rid) {
     <p class="d-meta">${[r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina), r.criado ? 'Salva em ' + dataLonga(dia(r.criado)) : 'Guardada antes do diário',
       r.modificado && r.modificado !== r.criado && 'editada em ' + diaCurto(r.modificado)].filter(Boolean).join(' · ')}</p>
     ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
-    ${irmas.length > 1 ? `<nav class="d-passar"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>‹ Anterior</button><span>${i + 1} de ${irmas.length}</span>
-      <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ›</button></nav>` : ''}
+    ${irmas.length > 1 ? `<div class="d-passar" role="group" aria-label="Outras deste livro"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>‹ Anterior</button><span>${i + 1} de ${irmas.length}</span>
+      <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ›</button></div>` : ''}
     ${r.pos && l?.digital ? `<button class="botao sec" data-dig="ir" data-v="${r.id}">Voltar a este trecho do livro</button>` : ''}
     <div class="d-botoes">${r.resenha ? '' : `<button data-d="favorita" data-v="${r.id}" aria-pressed="${!!r.favorita}">${r.favorita ? '★ Favorita' : '☆ Favoritar'}</button>`}
       ${r.tipo === 'citacao' ? `<button data-d="card" data-v="${r.id}">Criar card</button>` : ''}
