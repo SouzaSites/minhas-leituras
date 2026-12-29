@@ -184,29 +184,18 @@ function escritosDoLivro(l) {
   return Caderno.ordenar([...registrosTodos().filter(r => r.livro === l.id), ...notas]);
 }
 
-/* Enfeites de borda: cada página ganha um diferente; a reflexão tem sempre a sua constelação. */
-const enfeite = corpo => `<svg class="pg-enfeite" viewBox="0 0 64 36" aria-hidden="true">${corpo}</svg>`;
-const ENFEITES = [
-  '<circle cx="32" cy="18" r="9" fill="#e9b43c"/><ellipse cx="32" cy="18" rx="21" ry="5" fill="none" stroke="#b9851c" stroke-width="1.6" transform="rotate(-16 32 18)"/><circle cx="56" cy="8" r="1.8" fill="#e9b43c"/>',
-  '<g fill="#e9b43c"><path d="M20 4l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/><path d="M44 14l1.8 5.2 5.2 1.8-5.2 1.8L44 28l-1.8-5.2L37 21l5.2-1.8z"/><circle cx="55" cy="9" r="2"/></g>',
-  '<g fill="none" stroke="#b9851c" stroke-width="1.3"><ellipse cx="32" cy="18" rx="27" ry="10" transform="rotate(-10 32 18)"/></g><circle cx="32" cy="18" r="4.5" fill="#e9b43c"/><circle cx="57" cy="13" r="3" fill="#5d7fc4"/>',
-  '<path d="M34 4a15 15 0 1 0 12 24 12 12 0 1 1-12-24z" fill="#e9b43c"/><g fill="#b9851c"><circle cx="52" cy="10" r="2"/><circle cx="57" cy="22" r="1.4"/><circle cx="11" cy="13" r="1.6"/></g>',
-];
-const CONSTELACAO_PEQUENA = '<path d="M5 28L18 12l15 9L46 6l13 17" fill="none" stroke="#8e74d6" stroke-width="1.1" stroke-dasharray="2.5 2.5"/><g fill="#7a5fd0"><circle cx="5" cy="28" r="2.4"/><circle cx="18" cy="12" r="3.2"/><circle cx="33" cy="21" r="2"/><circle cx="46" cy="6" r="3.6"/><circle cx="59" cy="23" r="2.4"/></g>';
-
-/* Um registro do livro como página literária: texto em fonte de livro; a letra de mão fica para o caderno aberto. */
-function paginaDoLivro(r, i) {
+/* Um registro do livro direto sobre o céu: texto de livro, um fio de luz na cor do tipo.
+   O papel pautado e a letra de mão ficam para o caderno, que abre ao tocar. */
+function paginaDoLivro(r) {
   const s = r.s, data = r.criado ? new Date(r.criado).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' }) : '';
-  const onde = s ? !s.semPaginas && s.paginaFinal != null ? `Sessão · págs. ${s.paginaInicial} a ${s.paginaFinal}` : 'Sessão de leitura'
+  const onde = s ? !s.semPaginas && s.paginaFinal != null ? `Páginas ${s.paginaInicial} a ${s.paginaFinal}` : 'Sessão de leitura'
     : [r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina)].filter(Boolean).join(' · ');
-  const nome = s ? 'Anotação da leitura' : Caderno.TIPOS_REGISTRO[r.tipo];
-  return `<article class="nota-d pg ${r.tipo}${r.favorita ? ' fav' : ''}">
-    ${enfeite(r.tipo === 'reflexao' ? CONSTELACAO_PEQUENA : ENFEITES[i % ENFEITES.length])}
+  const nome = s ? 'Nota da leitura' : Caderno.TIPOS_REGISTRO[r.tipo];
+  return `<article class="nota-d pg ${r.tipo}${s ? ' sessao' : ''}${r.favorita ? ' fav' : ''}">
     <button class="d-abrir" ${s ? `data-caderno="${s.id}"` : `data-d="ver" data-v="${r.id}"`}>
       <span class="pg-cima"><span class="d-tipo">${nome}</span>${data ? `<time>${data}</time>` : ''}</span>
       ${r.titulo ? `<b class="d-titulo">${esc(r.titulo)}</b>` : ''}
       <span class="d-texto">${esc(r.texto)}</span>
-      <span class="pg-abrir">${r.tipo === 'citacao' ? 'Abrir a citação' : 'Abrir a página'} ${Ph('caret-right')}</span>
     </button>
     ${r.tags?.length ? `<p class="d-tags">${r.tags.map(t => `<button data-d="tag" data-v="${esc(t)}">#${esc(t)}</button>`).join('')}</p>` : ''}
     <footer><span>${onde}</span>
@@ -220,13 +209,13 @@ function diario(l) {
   const todos = escritosDoLivro(l), { filtro, limite } = doLivroAberto;
   const serve = (r, k) => k === 'tudo' || (k === 'fav' ? !!r.favorita : r.tipo === k);
   const achados = todos.filter(r => serve(r, filtro));
+  const criar = (tipo, icone, rotulo) => `<button type="button" data-d="novo" data-v="${tipo}">${Ph(icone)}${rotulo}</button>`;
   return `<section class="caderno">
-    <h2>${tracos(ASPAS)}Diário deste livro</h2>
-    <div class="d-acoes"><button class="dourado" data-d="novo" data-v="anotacao">Nova anotação</button>
-      <button class="contorno" data-d="novo" data-v="citacao">Salvar citação</button>
-      <button class="contorno" data-d="novo" data-v="reflexao">Escrever reflexão</button></div>
+    <div class="dl-cab"><h2>Diário deste livro</h2>
+      <details class="d-criar"><summary>${Ph('plus')} Criar</summary>
+        <div class="d-acoes">${criar('anotacao', 'pencil-simple', 'Nova anotação')}${criar('citacao', 'quotes', 'Salvar citação')}${criar('reflexao', 'feather', 'Escrever reflexão')}</div></details></div>
     <div class="d-numeros d-filtros" role="group" aria-label="Filtrar os registros">${FILTROS_DO_LIVRO.map(([k, nome]) =>
-      `<button type="button" data-fl="${k}" aria-pressed="${filtro === k}">${k === 'fav' ? Ph('star') : ''}${nome} <b>${todos.filter(r => serve(r, k)).length}</b></button>`).join('')}</div>
+      `<button type="button" data-fl="${k}" aria-pressed="${filtro === k}"${k === 'fav' ? ' aria-label="Favoritas"' : ''}>${k === 'fav' ? Ph('star') : nome} <b>${todos.filter(r => serve(r, k)).length}</b></button>`).join('')}</div>
     ${achados.slice(0, limite).map(paginaDoLivro).join('')
       || `<p class="convite-diario">${todos.length ? 'Nada neste filtro.' : 'Este livro ainda não tem anotações. Quando uma frase fizer você parar por um instante, guarde-a aqui.'}</p>`}
     ${achados.length > limite ? `<button class="d-exportar" data-fl="mais">Mostrar mais (${achados.length - limite})</button>` : ''}
@@ -252,6 +241,11 @@ function abrirRegistroNoCaderno(rid) {
     },
   });
 }
+
+// o menu "+ Criar" fecha ao escolher ou ao tocar fora
+document.addEventListener('click', e => {
+  document.querySelectorAll('.d-criar[open]').forEach(d => { if (!d.contains(e.target) || e.target.closest('[data-d=novo]')) d.open = false; });
+});
 
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-fl], [data-nf], [data-registro]');
