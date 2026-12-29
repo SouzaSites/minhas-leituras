@@ -136,10 +136,11 @@ function metaInicio() {
   const feita = min >= dados.meta;
   return `<section class="ini-meta hoje-faixa ${feita ? 'feita' : ''}">
     <div class="ini-anel" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27"/><circle class="cheio" cx="32" cy="32" r="27" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/></svg>
-      ${feita ? `<em aria-hidden="true">✓</em>` : p ? `<em aria-hidden="true">${p}%</em>` : traco24(RELOGIO)}</div>
-    <div class="ini-meta-texto"><span>Meta de hoje</span><b>${min} de ${dados.meta} min</b>
-      ${feita ? '<small>Meta de hoje concluída</small>' : ''}</div></section>`;
+      <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ini-ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#f5c044"/><stop offset="1" stop-color="#c8862a"/></linearGradient></defs>
+        <circle cx="32" cy="32" r="28"/><circle class="cheio" cx="32" cy="32" r="28" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/></svg>
+      ${feita ? `<em aria-hidden="true">✓</em>` : p ? `<em aria-hidden="true">${p}<small>%</small></em>` : traco24(RELOGIO)}</div>
+    <div class="ini-meta-texto"><span>Meta de hoje</span><b><strong>${min}</strong> de ${dados.meta} min</b>
+      <small>${feita ? 'Meta de hoje concluída' : min ? `Faltam ${dados.meta - min} min` : 'Nada lido ainda hoje'}</small></div></section>`;
 }
 
 /* O anel parte de onde estava quando o progresso muda. */
@@ -167,19 +168,22 @@ function atalhosInicio() {
 function diarioInicio() {
   const n = registrosTodos().length;
   return `<section class="ini-diario">
-    <button data-d="abrir">${tracos(ASPAS)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">›</i></button>
+    <button class="ini-diario-topo" data-d="abrir"><span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">Abrir ›</i></button>
     ${n ? previaDiario() : ''}</section>`;
 }
 
-/* A prévia é a citação do dia, e respeita quem a desligou. Só aparece na conta de quem escreveu. */
+/* A prévia é uma página com a citação do dia, e respeita quem a desligou. Só aparece na conta de quem escreveu. */
+const OUTRA_FRASE = 'M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4';
 function previaDiario() {
   const r = !dados.semCitacaoDia && citacaoDoDia();
   if (!r) return '';
   const l = r.livro && livro(r.livro);
+  const titulo = l ? l.titulo : r.catalogo ? r.obra || r.autor : 'Reflexão geral';
+  const autor = l ? l.autor : r.catalogo && r.obra ? r.autor : '';
   return `<div class="d-dia" aria-label="Citação do dia">
     <button class="ini-frase" data-d="ver" data-v="${r.id}" aria-label="Ver citação"><q>${esc(r.texto)}</q></button>
-    <div><cite>${l ? esc(l.titulo) : r.catalogo ? esc(r.autor) : 'Reflexão geral'}</cite>
-    ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? '<button class="ini-outra" data-d="outra">Outra frase</button>' : ''}</div></div>`;
+    <div><cite><b>${esc(titulo)}</b>${autor ? `<span>${esc(autor)}</span>` : ''}</cite>
+    ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? `<button class="ini-outra" data-d="outra" aria-label="Mostrar outra frase" title="Outra frase">${traco24(OUTRA_FRASE)}</button>` : ''}</div></div>`;
 }
 
 /* ---------- comportamento ---------- */

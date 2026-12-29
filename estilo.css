@@ -1372,48 +1372,49 @@ body.na-estante::after{content:'';position:fixed;inset:0;z-index:-1;pointer-even
 .ini-pontos i{width:5px;height:5px;border-radius:50%;background:#ffffff33}
 .ini-pontos i.on{background:var(--color-primary-soft);width:14px;border-radius:4px}
 /* meta, atalhos e diário: três superfícies do mesmo sistema, com um reflexo leve no alto */
-.ini-meta.hoje-faixa,nav.ini-atalhos,.ini-diario{border-radius:var(--radius-card);border:1px solid transparent;box-shadow:0 10px 24px #0007;background:
-  linear-gradient(165deg,#111d3df0,#080e22f2) padding-box,
-  linear-gradient(165deg,#8fb8ff59,#2a355680 35%,#2a355680 70%,#f5cf7040) border-box}
-.ini-meta.hoje-faixa{display:flex;align-items:center;gap:16px;margin:20px 0 0;padding:14px 16px;border-radius:var(--radius-hero)}
-.ini-anel{position:relative;width:68px;height:68px;flex:none;display:grid;place-items:center}
-.ini-anel>svg:first-child{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke-width:6}
-.ini-anel circle{stroke:#22305a}
-.ini-anel circle.cheio{stroke:#f5c044;stroke-linecap:round;stroke-dasharray:100;transition:stroke-dashoffset .6s ease-out}
-.ini-anel>svg+svg{width:22px;height:22px;fill:none;stroke:var(--color-primary-soft);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.ini-anel em{font-style:normal;font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}
-.ini-meta.feita .ini-anel em{font-size:24px;color:var(--color-primary)}
+/* meta: solta sobre o céu, o anel é o desenho */
+.ini-meta.hoje-faixa{display:flex;align-items:center;gap:20px;padding:6px;background:radial-gradient(closest-side,#040919e6,#040919b0 55%,#04091900);text-shadow:0 1px 8px #000,0 0 14px #000}
+.ini-anel{position:relative;width:96px;height:96px;flex:none;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#0b1330f2 62%,#0b133000 72%)}
+.ini-anel>svg:first-child{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;overflow:visible}
+.ini-anel circle{stroke:#8ea3c933;stroke-width:3}
+.ini-anel circle.cheio{stroke:url(#ini-ouro);stroke-width:5.5;stroke-linecap:round;stroke-dasharray:100;transition:stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 0 3px #f5c04466)}
+.ini-anel>svg+svg{width:28px;height:28px;fill:none;stroke:var(--color-primary-soft);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ini-anel em{font:600 23px/1 Fraunces,Georgia,serif;font-style:normal;font-variant-numeric:tabular-nums;color:#fff3d2}
+.ini-anel em small{font:600 12px system-ui,sans-serif;margin-left:1px;color:var(--color-primary-soft)}
+.ini-meta.feita .ini-anel em{font-size:32px;color:var(--color-primary)}
 .ini-meta-texto{min-width:0}
-.ini-meta-texto span,.ini-meta-texto b,.ini-meta-texto small{display:block}
-.ini-meta-texto span{font-size:13px;color:var(--color-text-secondary)}
-.ini-meta-texto b{font-size:22px;line-height:1.25;font-variant-numeric:tabular-nums}
-.ini-meta-texto small{font-size:12px;color:var(--color-text-secondary)}
-.ini-meta.feita small{color:var(--color-primary)}
-nav.ini-atalhos{position:static;display:grid;grid-template-columns:repeat(4,1fr);margin:16px 0 0;padding:0;overflow:hidden;backdrop-filter:none;z-index:auto}
-nav.ini-atalhos button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-width:0;min-height:64px;padding:8px 2px;opacity:1;background:none;border:0;border-radius:0;color:var(--color-text);transition:background-color .2s}
-nav.ini-atalhos button+button{background:linear-gradient(#34426c,#34426c) left center/1px 56% no-repeat}
+.ini-meta-texto span,.ini-meta-texto b,.ini-meta-texto>small{display:block}
+.ini-meta-texto span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--color-primary-soft)}
+.ini-meta-texto b{margin:2px 0;font-size:15px;font-weight:500;color:var(--color-text-secondary)}
+.ini-meta-texto strong{font:600 40px/1.1 Fraunces,Georgia,serif;color:var(--color-text);font-variant-numeric:tabular-nums;margin-right:3px}
+.ini-meta-texto>small{font-size:13px;color:var(--color-text-secondary)}
+.ini-meta.feita .ini-meta-texto>small{color:var(--color-primary)}
+/* atalhos: quatro botões redondos iguais, sem caixa em volta */
+nav.ini-atalhos{position:static;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:0;background:none;border:0;box-shadow:none;backdrop-filter:none;z-index:auto}
+nav.ini-atalhos button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;min-width:0;min-height:80px;padding:0;opacity:1;background:none;border:0;color:var(--color-text);text-shadow:0 1px 8px #000}
 nav.ini-atalhos button::before{content:none}
-nav.ini-atalhos button span{font-size:11px;font-weight:600;text-align:center}
-nav.ini-atalhos svg{width:19px;height:19px;fill:none;stroke:var(--color-primary);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;filter:none;transform:none;transition:transform .15s}
-nav.ini-atalhos button:active{background-color:#ffffff12}
-nav.ini-atalhos button:active svg{transform:scale(.84)}
-.ini button:focus-visible{outline-offset:-2px}
+nav.ini-atalhos button span{font-size:11.5px;font-weight:600;text-align:center}
+nav.ini-atalhos svg{box-sizing:content-box;width:21px;height:21px;padding:15px;border-radius:50%;border:1px solid color-mix(in srgb,var(--color-primary) 34%,transparent);background:#0d1733e6;fill:none;stroke:var(--color-primary);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;filter:none;transform:none;transition:transform .15s,background-color .2s}
+nav.ini-atalhos button:active svg{transform:scale(.9);background:#1b2a55}
 body.foco nav.ini-atalhos,body.digitando nav.ini-atalhos{display:grid}
-.ini-diario{margin-top:16px;overflow:hidden}
-.ini-diario>button{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:10px 16px;text-align:left;background:none;border:0;border-radius:0;color:var(--color-text)}
-.ini-diario>button:active{background:#ffffff0f}
-.ini-diario>button>svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--color-primary);stroke-width:1.7;transition:transform .15s}
-.ini-diario>button:active>svg{transform:scale(.84)}
-.ini-diario>button span{flex:1;min-width:0}
-.ini-diario>button b,.ini-diario>button small{display:block}
-.ini-diario>button small{font-size:12px;color:var(--color-text-secondary)}
-.ini-diario>button i{font-style:normal;color:var(--color-primary)}
-.ini .ini-diario .d-dia{margin:0 16px;padding:10px 0 4px;border:0;border-top:1px solid #34426c99;border-radius:0;background:none;box-shadow:none}
-.ini-diario .ini-frase{display:block;width:100%;min-height:44px;padding:0;text-align:left;background:none;border:0;color:var(--color-text)}
-.ini-diario .ini-frase q{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;padding-left:12px;border-left:2px solid var(--color-primary);font:400 15px/1.55 system-ui,-apple-system,sans-serif;quotes:'“' '”';color:#f4eedf}
-.ini .ini-diario .d-dia>div{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0;min-height:40px}
-.ini-diario cite{font-style:normal;font-size:12px;color:var(--color-text-secondary);min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.ini .ini-diario .d-dia .ini-outra{min-height:44px;flex:none;background:none;border:0;font-size:12px;font-weight:700;color:var(--color-primary)}
+/* diário: uma página de leitura, com a margem dourada e o marcador de fita */
+.ini-diario-topo{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:52px;padding:0 4px;text-align:left;text-shadow:0 1px 10px #000c}
+.ini-diario-topo span{min-width:0}
+.ini-diario-topo b{display:block;font:600 22px/1.2 Fraunces,Georgia,serif;color:var(--color-text)}
+.ini-diario-topo small{display:block;font-size:12px;color:var(--color-text-secondary)}
+.ini-diario-topo i{flex:none;font-style:normal;font-size:13px;color:var(--color-primary)}
+.ini .ini-diario .d-dia{position:relative;margin:10px 0 0;padding:26px 20px 8px 34px;border:0;border-radius:5px 20px 20px 5px;background:linear-gradient(90deg,#060b1c 0,#1a254a 14px,#152040 34px,#131c39);box-shadow:0 14px 30px #0009,inset 0 1px 0 #ffffff0f,3px 3px 0 -1px #0e1630,6px 6px 0 -2px #0a1126}
+.ini .ini-diario .d-dia::before{content:'';position:absolute;left:19px;top:18px;bottom:18px;width:1px;background:linear-gradient(#f5c04400,#f5c044 12%,#f5c044 88%,#f5c04400)}
+.ini .ini-diario .d-dia::after{content:'';position:absolute;right:24px;top:-4px;width:11px;height:30px;background:linear-gradient(90deg,#f5c044,#c8902c);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
+.ini-diario .ini-frase{display:block;width:100%;min-height:64px;padding:0;text-align:left;background:none;border:0;color:var(--color-text)}
+.ini-diario .ini-frase q{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;white-space:pre-line;text-wrap:pretty;padding-right:14px;font:400 17px/1.7 system-ui,-apple-system,sans-serif;quotes:'“' '”';color:#f4eedf}
+.ini .ini-diario .d-dia>div{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0 0;padding-top:4px;border-top:1px solid #8ea3c926;min-height:52px}
+.ini-diario cite{min-width:0;font-style:normal}
+.ini-diario cite b,.ini-diario cite span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ini-diario cite b{font-size:13px;font-weight:600;color:#e8dcbc}
+.ini-diario cite span{font-size:12px;color:var(--color-text-secondary)}
+.ini .ini-diario .d-dia .ini-outra{display:grid;place-items:center;width:44px;height:44px;margin-right:-8px;flex:none;background:none;border:0;border-radius:50%;color:var(--color-primary)}
+.ini-outra svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .ini .escolha{background:linear-gradient(160deg,#101c3ab3,#070c1ecc)}
 .ini .escolha p{-webkit-line-clamp:2}
 /* a pausa em que a estrela roxa, no canto de baixo, aparece sozinha */
@@ -1559,9 +1560,9 @@ dialog#citacao-dia.cit{position:fixed;inset:0;border-radius:0!important;padding:
   #tela .biblioteca .b-topo h1{font-size:18px}#tela .biblioteca .b-topo{gap:6px}}
 /* respiro da tela inicial: o que é do mesmo assunto fica perto; assuntos diferentes se afastam */
 .ini .ini-passos{margin-top:-6px}
-.ini .ini-meta.hoje-faixa{margin-top:28px}
-.ini nav.ini-atalhos{margin-top:22px}
-.ini .ini-diario{margin-top:22px}
+.ini .ini-meta.hoje-faixa{margin-top:36px}
+.ini nav.ini-atalhos{margin-top:34px}
+.ini .ini-diario{margin-top:30px}
 /* o vão entre seções é só o margin-top: a sobra no fim dos carrosséis não se soma a ele */
 .ini .secao .fila,.ini .secao .legenda{margin-bottom:-4px}
 /* volumes, na seção Áudio dos Ajustes */
