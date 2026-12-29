@@ -1,11 +1,5 @@
-// Companheiro de leitura (sem inteligência artificial) e "Fotografar página".
-// A foto é lida no próprio aparelho: só o leitor de texto é baixado, a imagem não sai daqui.
-const OCR_URL = 'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';
+// Companheiro de leitura, sem inteligência artificial. A foto da página fica em scanner.js.
 const ROTULO_ITEM = { citacao: 'Citação', anotacao: 'Anotação', reflexao: 'Reflexão', sessao: 'Nota da sessão', palavra: 'Palavra' };
-let trechoAberto = null; // { livro, texto, pagina } — fica até o app fechar, para voltar depois de salvar
-let leitorDeTexto = null, pedidoDeFoto = 0;
-
-const paginaDoLivro = l => Memoria.onde(l).pagina || '';
 const lugarEm = l => {
   const a = Memoria.onde(l);
   if ('pct' in a) return `${a.capitulo ? esc(a.capitulo) + ' · ' : ''}${Math.round(a.pct * 100)}% do livro`;
@@ -81,111 +75,6 @@ function procurarNaMemoria(form) {
     : '<p class="fraco">Não há informação sobre isso no que você registrou até aqui. Fotografe ou cole o trecho em que aparece.</p>';
 }
 
-/* ---------- o trecho: vindo da foto ou digitado ---------- */
-function folhaTrecho(livroId, { texto, pagina, aviso = '' } = {}) {
-  const l = livro(livroId);
-  if (!l) return;
-  const guardado = trechoAberto?.livro === livroId ? trechoAberto : null;
-  trechoAberto = { livro: livroId, texto: texto ?? guardado?.texto ?? '', pagina: pagina ?? guardado?.pagina ?? String(paginaDoLivro(l)) };
-  abrirFolha(`<div class="d-form comp comp-trecho" data-livro="${l.id}">
-    <h2>Trecho da página</h2>
-    <p class="comp-livro">${esc(l.titulo)}</p>
-    ${aviso ? `<p class="comp-aviso" role="status">${esc(aviso)}</p>` : ''}
-    <label>Texto (corrija o que precisar)<textarea id="comp-texto" rows="9" placeholder="Cole ou digite o trecho">${esc(trechoAberto.texto)}</textarea></label>
-    <label>Página<input id="comp-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${esc(trechoAberto.pagina)}"></label>
-    <p class="fraco">Para usar só uma parte, selecione-a no texto antes de tocar no botão.</p>
-    <p class="erro" id="comp-erro" role="alert" hidden></p>
-    <div class="comp-botoes">
-      <button class="dourado" data-comp="citar">Guardar como citação</button>
-      <button class="contorno" data-comp="refletir">Criar reflexão</button>
-      <button class="contorno" data-comp="palavra">Consultar palavra</button>
-      <button class="contorno" data-comp="foto" data-v="${l.id}">${Ph('camera')} Outra foto</button>
-    </div>
-    <p class="voc-privado">Nada é salvo sem você confirmar na próxima tela.</p>
-    <button type="button" class="botao sec" data-comp="abrir" data-v="${l.id}">Voltar</button>
-  </div>`);
-}
-
-function usarTrecho(acao) {
-  const campo = document.getElementById('comp-texto'), livroId = trechoAberto.livro;
-  const escolhido = campo.value.slice(campo.selectionStart, campo.selectionEnd).trim();
-  const pagina = trechoAberto.pagina.replace(/\D/g, '');
-  if (acao === 'palavra') {
-    const palavra = Vocab.limpar(escolhido);
-    if (!palavra || /\s\S+\s/.test(escolhido)) return mostrarErro('comp-erro', 'Selecione a palavra no texto (toque duas vezes nela).');
-    return folhaPalavra({ palavra, livroId, pagina, frase: Vocab.fraseEm(campo.value, campo.selectionStart) });
-  }
-  const trecho = (escolhido || campo.value).replace(/\s+/g, ' ').trim();
-  if (!trecho) return mostrarErro('comp-erro', 'Escreva ou fotografe um trecho antes.');
-  folhaEscrever(acao === 'citar' ? 'citacao' : 'reflexao', null, livroId,
-    acao === 'citar' ? { texto: trecho, pagina } : { texto: `“${trecho}”\n\n`, pagina });
-}
-
-/* ---------- a foto ---------- */
-function fotografar(livroId) {
-  const entrada = document.createElement('input');
-  entrada.type = 'file'; entrada.accept = 'image/*'; entrada.setAttribute('capture', 'environment');
-  entrada.id = 'comp-arquivo'; entrada.hidden = true;
-  document.getElementById('comp-arquivo')?.remove();
-  document.body.append(entrada);
-  entrada.onchange = () => { const f = entrada.files[0]; entrada.remove(); if (f) lerFoto(f, livroId); };
-  entrada.click();
-}
-
-/* Reduz e tira a cor: o leitor de texto acerta mais e usa menos memória. */
-async function prepararImagem(arquivo) {
-  const img = await createImageBitmap(arquivo);
-  const escala = Math.min(1, 2000 / Math.max(img.width, img.height));
-  const tela = document.createElement('canvas');
-  tela.width = Math.round(img.width * escala); tela.height = Math.round(img.height * escala);
-  const g = tela.getContext('2d');
-  g.filter = 'grayscale(1) contrast(1.25)';
-  g.drawImage(img, 0, 0, tela.width, tela.height);
-  img.close?.();
-  return tela;
-}
-
-const carregarScript = src => new Promise((ok, no) => {
-  const s = document.createElement('script');
-  s.src = src; s.onload = ok; s.onerror = () => { s.remove(); no(new Error('sem rede')); };
-  document.head.append(s);
-});
-
-/* Junta as linhas do mesmo parágrafo e as palavras partidas no fim da linha. */
-const arrumarTexto = t => t.replace(/(\p{L})-\n(\p{Ll})/gu, '$1$2').split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, ' ').trim()).filter(Boolean).join('\n\n');
-
-async function reconhecer(tela, aoAndar) {
-  if (!window.Tesseract) await carregarScript(OCR_URL);
-  let andar = aoAndar;
-  leitorDeTexto ||= await Tesseract.createWorker('por', 1, { logger: m => m.status === 'recognizing text' && andar?.(m.progress) });
-  const { data } = await leitorDeTexto.recognize(tela);
-  andar = null;
-  return { texto: arrumarTexto(data.text || ''), certeza: data.confidence || 0 };
-}
-
-async function lerFoto(arquivo, livroId) {
-  const vez = ++pedidoDeFoto;
-  abrirFolha(`<div class="d-form comp"><h2>Lendo a página…</h2>
-    <p class="fraco" id="comp-estado" role="status">Preparando. Na primeira vez baixa o leitor de texto (alguns MB); a foto não sai do aparelho.</p>
-    <button type="button" class="botao sec" data-acao="fechar">Cancelar</button></div>`);
-  const aindaQuer = () => vez === pedidoDeFoto && folha.open && document.getElementById('comp-estado');
-  try {
-    const { texto, certeza } = await reconhecer(await prepararImagem(arquivo), p => {
-      const el = aindaQuer();
-      if (el) el.textContent = `Lendo o texto: ${Math.round(p * 100)}%`;
-    });
-    if (!aindaQuer()) return;
-    const ruim = certeza < 55 || texto.replace(/[^\p{L}]/gu, '').length < 12;
-    folhaTrecho(livroId, ruim
-      ? { texto: certeza < 30 ? '' : texto, aviso: 'A foto ficou difícil de ler. Tente de novo com mais luz, a página esticada e o celular paralelo a ela, ou digite o trecho.' }
-      : { texto, aviso: 'Confira o texto: a leitura da foto pode errar letras e acentos.' });
-  } catch (e) {
-    console.warn('foto', e);
-    leitorDeTexto = null;
-    if (aindaQuer()) folhaTrecho(livroId, { aviso: navigator.onLine ? 'Não consegui ler esta foto neste aparelho. Você pode digitar ou colar o trecho.' : 'Sem internet não deu para baixar o leitor de texto. Você pode digitar o trecho.' });
-  }
-}
-
 /* ---------- toques ---------- */
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-comp]');
@@ -193,15 +82,8 @@ document.addEventListener('click', e => {
   const { comp: acao, v } = b.dataset;
   if (acao === 'abrir') return folhaCompanheiro(v);
   if (acao === 'foto') return fotografar(v);
-  if (acao === 'trecho') return folhaTrecho(v);
+  if (acao === 'trecho') { novoScan(v); scan.sel = null; return telaRevisao(scan.texto ? 'ler' : 'editar'); }
   if (acao === 'continuar') { folha.close(); return irParaCronometro(v); }
-  usarTrecho(acao);
-});
-// o que foi corrigido não se perde ao sair para salvar ou consultar
-document.addEventListener('input', e => {
-  if (!trechoAberto) return;
-  if (e.target.id === 'comp-texto') trechoAberto.texto = e.target.value;
-  if (e.target.id === 'comp-pagina') trechoAberto.pagina = e.target.value;
 });
 document.addEventListener('submit', e => {
   if (!e.target.matches('.comp-busca')) return;

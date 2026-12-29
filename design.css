@@ -155,5 +155,3 @@ svg.ph-nota .ph-cheio{display:inline}
 .comp-busca button{flex:none}
 .comp-botoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0}
 .comp-botoes button{display:flex;gap:6px;align-items:center;justify-content:center;width:100%;margin:0;min-height:48px}
-.comp-aviso{background:#f3bd3318;border:1px solid #f3bd3355;border-radius:12px;padding:10px 12px}
-.comp-trecho textarea{font:16px/1.6 var(--font-editorial)}
