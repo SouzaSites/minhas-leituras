@@ -59,7 +59,7 @@
 .voc-cartao.virado .voc-frente{transform:rotateY(-180deg)}
 .voc-cartao.virado .voc-verso{transform:rotateY(0)}
 .voc-placar{display:flex;justify-content:center;gap:32px;margin:16px 0;color:#c6cede}
-.voc-placar b{display:block;font:800 40px var(--font-editorial);color:var(--color-primary)}
+.voc-placar b{display:block;font:800 40px var(--font-ui);color:var(--color-primary)}
 @media (prefers-reduced-motion:reduce){#folha .voc-face{transition:none}}
 
 /* no leitor: as duas ações de palavra na barra do trecho selecionado */
@@ -70,7 +70,7 @@
 #tela .est-palavras{margin-top:18px;padding:16px;border-radius:var(--radius-card);border:1px solid var(--color-border);background:var(--color-surface)}
 #tela .est-palavras h2{margin:0 0 8px;font-size:18px}
 .est-palavras p{display:flex;gap:28px;margin:0;font-size:13px;color:#aeb8cc}
-.est-palavras p b{display:block;font:800 30px var(--font-editorial);color:var(--color-primary)}
+.est-palavras p b{display:block;font:800 30px var(--font-ui);color:var(--color-primary)}
 .est-palavras ul{margin:10px 0 0;padding:0;list-style:none;font-size:14px}
 .est-palavras li{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--color-border)}
 @media (max-width:360px){#tela .voc-filtros{grid-template-columns:1fr 1fr}#tela .voc-filtros select:first-child{grid-column:1/-1}}

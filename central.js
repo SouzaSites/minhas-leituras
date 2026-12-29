@@ -5,7 +5,7 @@ const est = { tipo: 'mes', ref: dia24(), de: null, ate: null, livro: '', metrica
 function dia24() { return Tempo.dia(Date.now()); }
 
 const GRAFICO = 'M5 20V11M12 20V4M19 20v-6';
-const iconeGrafico = () => `<svg class="ic-grafico" viewBox="0 0 24 24" aria-hidden="true"><path d="${GRAFICO}"/></svg>`;
+const iconeGrafico = () => Ph('chart-bar', 'ic-grafico');
 const curta = d => new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'short' }).replace('.', '');
 const media1 = n => n.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 const rotuloPaginas = n => plural(n, 'página', 'páginas');
@@ -38,7 +38,7 @@ const intervaloPorExtenso = ({ de, ate }) => de.slice(0, 7) === ate.slice(0, 7)
 const anteriorEm = () => ({ semana: 'na semana anterior', mes: 'no mês anterior', personalizado: 'no período anterior' })[est.tipo];
 const SEMANA_CURTA = ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'];
 const diaDaSemana = d => SEMANA_CURTA[new Date(d + 'T12:00').getDay()];
-const PONTOS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg>';
+const PONTOS = Ph('dots-three');
 
 /* ---------- blocos ---------- */
 function cabecalho(p) {
@@ -56,7 +56,7 @@ function cabecalho(p) {
         : navegador('periodo', textoPeriodo(p), p.de <= lim, p.ate >= hoje, ['Período anterior', 'Próximo período'])}
       <p class="est-intervalo" aria-live="polite">${intervaloPorExtenso(p)}</p>
       ${p.de === lim ? '<p class="est-intervalo est-janela">Aqui ficam os últimos 3 meses. O que é mais antigo está guardado para a retrospectiva.</p>' : ''}
-      ${filtrado ? `<button class="cal-filtrado" data-e="limpar" aria-label="Limpar o filtro de livro">Só ${esc(filtrado.titulo)} · Limpar filtro ×</button>` : ''}
+      ${filtrado ? `<button class="cal-filtrado" data-e="limpar" aria-label="Limpar o filtro de livro">Só ${esc(filtrado.titulo)} · Limpar filtro ${Ph('x')}</button>` : ''}
     </section>`;
 }
 
@@ -127,7 +127,7 @@ function ofensivaEMetas() {
     const p = Math.min(100, Math.round(tem / alvo * 100));
     return `<div class="est-meta"><p><span>${nome}</span><b>${tem} de ${alvo} ${unidade}</b></p>
       <div class="barra" role="progressbar" aria-label="${nome}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>
-      <small>${p}%${p >= 100 ? ` · <em>✓ ${ok}</em>` : ''}</small></div>`;
+      <small>${p}%${p >= 100 ? ` · <em>${Ph('check')} ${ok}</em>` : ''}</small></div>`;
   };
   const frase = o.estado === 'nova' ? 'Leia hoje para começar sua primeira sequência.'
     : o.estado === 'recomeco' ? 'Uma leitura hoje começa uma nova sequência.'
@@ -193,7 +193,7 @@ function ritmo(t) {
     ['Páginas por hora', m.paginasPorHora === null ? null : media1(m.paginasPorHora), 'só sessões com tempo e páginas'],
   ].filter(x => x[1] !== null);
   return `<section class="cartao-ceu"><div class="est-linha"><h2>Seu ritmo de leitura</h2>
-      <button class="est-info" data-e="formulas" aria-expanded="${est.formulas}" aria-label="Como essas médias são calculadas"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.500h.01"/></svg></button></div>
+      <button class="est-info" data-e="formulas" aria-expanded="${est.formulas}" aria-label="Como essas médias são calculadas">${Ph('info')}</button></div>
     <dl class="est-ritmo">${itens.map(([n, v]) => `<div><dt>${n}</dt><dd>${v}</dd></div>`).join('')}</dl>
     ${est.formulas ? `<ul class="est-formulas">${itens.map(([n, , como]) => `<li><b>${n}:</b> ${como}</li>`).join('')}</ul>` : ''}
     ${m.sessoes < 5 ? '<p class="est-nota">Com poucas sessões, essas médias ainda podem variar bastante.</p>' : ''}</section>`;

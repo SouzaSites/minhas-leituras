@@ -5,15 +5,15 @@ const MESES_CURTOS = 'jan fev mar abr mai jun jul ago set out nov dez'.split(' '
 
 /* Uma só família de ícones: traço de 1,6 numa grade de 24, como no resto do aplicativo. */
 const TRACOS_DA_RETRO = {
-  baixar: '<path d="M12 4v11m-4-4 4 4 4-4M5 20h14"/>',
-  enviar: '<path d="M12 15V4m-4 4 4-4 4 4M7 11H5v9h14v-9h-2"/>',
-  pausar: '<path d="M9 6v12M15 6v12"/>',
-  tocar: '<path d="M8 5.5v13l10-6.5z"/>',
-  fechar: '<path d="M6 6l12 12M18 6 6 18"/>',
-  livro: '<path d="M4 5c3-1.5 6-1 8 1 2-2 5-2.5 8-1v13c-3-1.5-6-1-8 1-2-2-5-2.5-8-1zM12 6v13"/>',
-  estrela: '<path d="m12 4 2.4 5 5.4.7-4 3.8 1 5.4-4.8-2.7-4.8 2.7 1-5.4-4-3.8 5.4-.7z"/>',
+  baixar: 'download-simple',
+  enviar: 'export',
+  pausar: 'pause',
+  tocar: 'play-cheio',
+  fechar: 'x',
+  livro: 'book-open',
+  estrela: 'star',
 };
-const iconeRetro = nome => `<svg class="ri" viewBox="0 0 24 24" aria-hidden="true">${TRACOS_DA_RETRO[nome]}</svg>`;
+const iconeRetro = nome => Ph(TRACOS_DA_RETRO[nome], 'ri');
 const atraso = ms => `style="--a:${Math.round(ms)}ms"`;
 /* Capa que nunca estica: se a imagem faltar, fica uma lombada com o título. */
 const capaR = (l, extra = '') => `<span class="rc ${extra}" style="--cor:${Estante.corGenero(l.genero)}"><b>${esc(l.titulo)}</b>${l.capa
@@ -354,17 +354,21 @@ function cenaMedalhas(r) {
 }
 
 const SIMBOLOS_DE_PERFIL = {
-  noite: 'M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.500 10.500z', madrugada: 'M20 14.500A8 8 0 1 1 9.500 4a6.500 6.500 0 0 0 10.500 10.500zM17 4v4M15 6h4',
-  manha: 'M3 18h18M7 18a5 5 0 0 1 10 0M12 6v4M4.500 11.500 7 14M19.500 11.500 17 14', tarde: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600 7 7M17 17l1.400 1.400M18.400 5.600 17 7M7 17l-1.400 1.400',
-  genero: 'M7 4h10v16l-5-4-5 4z', volumes: 'M5 19V5h4v14M9 19V8h4v11M13 19l3-12 3.500 1-3 11M3 19h18',
-  rotina: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M12 8v4l3 2', sequencia: 'M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-6 2-9z',
-  variedade: 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M4 12h16M12 4c-5 4-5 12 0 16M12 4c5 4 5 12 0 16',
+  noite: 'moon',
+  madrugada: 'moon',
+  manha: 'sun-horizon',
+  tarde: 'sun',
+  genero: 'bookmark-simple',
+  volumes: 'books',
+  rotina: 'clock-counter-clockwise',
+  sequencia: 'flame',
+  variedade: 'compass',
 };
 const tituloDaCena = r => tituloEscolhido(r);
 function miolodoPerfil() {
   const r = retro.r, t = tituloDaCena(r);
   return `<p class="rotulo">Seu perfil de leitura</p>
-    <svg class="pe-simbolo" viewBox="0 0 24 24" aria-hidden="true"><path d="${SIMBOLOS_DE_PERFIL[t.simbolo]}" pathLength="1"/></svg>
+    ${Ph(SIMBOLOS_DE_PERFIL[t.simbolo], 'pe-simbolo')}
     <h2 class="retro-titulo">${esc(t.nome)}</h2><p class="retro-legenda">${esc(t.porque)}</p>
     ${r.titulos.length > 1 ? `<div class="retro-opcoes" role="group" aria-label="Outros perfis que combinam">${r.titulos.map(x => `<button aria-pressed="${x.id === t.id}" data-retro="titulo" data-v="${x.id}">${esc(x.nome)}</button>`).join('')}</div>` : ''}`;
 }

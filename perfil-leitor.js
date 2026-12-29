@@ -85,7 +85,7 @@ const Perfil = (() => {
   const livrosHtml = livros => livros?.length ? secao('Lendo atualmente', livros.map(l => `<div class="pf-livro">${capa(l)}<div><b>${esc(l.titulo)}</b><small>${esc(l.autor || '')}</small>
     ${l.pct != null ? `<small>${l.pagina ? `Página ${l.pagina} · ` : ''}${l.pct}%</small>` : ''}</div></div>`).join('')) : '';
 
-  const clubesHtml = (titulo, lista) => lista.length ? secao(titulo, lista.map(k => `<button class="pf-clube" data-mg="clube" data-v="${k.id}"><b>${esc(k.nome)}</b><small>${esc(k.livro_titulo)}</small><i aria-hidden="true">›</i></button>`).join('')) : '';
+  const clubesHtml = (titulo, lista) => lista.length ? secao(titulo, lista.map(k => `<button class="pf-clube" data-mg="clube" data-v="${k.id}"><b>${esc(k.nome)}</b><small>${esc(k.livro_titulo)}</small><i aria-hidden="true">${Ph('caret-right')}</i></button>`).join('')) : '';
 
   const cabeca = (nome, fotoHtml, v) => `<header class="pf-topo">${fotoHtml}<h1>${esc(nome)}</h1>
     ${v.nivel ? `<p class="pf-nivel">Nível ${v.nivel.numero} · ${esc(v.nivel.nome)}</p>` : ''}
@@ -146,7 +146,7 @@ const Perfil = (() => {
       ${livrosHtml(tudo.livros)}
       ${clubesHtml('Meus clubes', Clubes.lista())}
       ${visibilidade(mostrar)}
-      <button class="l-link pf-como" data-pf-acao="como">Visualizar como outro leitor ›</button></div>`;
+      <button class="l-link pf-como" data-pf-acao="como">Visualizar como outro leitor ${Ph('caret-right')}</button></div>`;
   }
 
   /* ---------- editar ---------- */

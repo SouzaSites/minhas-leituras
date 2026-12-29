@@ -4,7 +4,7 @@
 const saudacao = (hora = new Date().getHours()) => hora >= 5 && hora < 12 ? 'Bom dia' : hora >= 12 && hora < 18 ? 'Boa tarde' : 'Boa noite';
 const inicio = { livro: '' }; // qual cartão do carrossel está à vista
 
-const traco24 = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+const traco24 = n => Ph(n);
 const capaInicio = l => `<div class="ini-capa">${l.capa
   ? `<img src="${esc(l.capa)}" alt="" onerror="this.parentNode.classList.add('vazia');this.remove()">` : ''}<span aria-hidden="true">${esc(l.titulo)}</span></div>`;
 
@@ -19,7 +19,7 @@ function topoInicio() {
     <div class="ini-ola"><h1>${saudacao()}${nome ? `, <span>${esc(nome)}</span>` : ''}</h1>
       <p>${contaNova() ? 'Seu espaço de leitura.' : 'Seu universo de leitura'}</p>
       ${contaNova() ? '' : `<button class="ini-fogo" data-aba="retro" aria-label="${o.atual ? `Ofensiva de ${o.atual} dias. Abrir conquistas` : 'Começar uma sequência. Abrir conquistas'}">
-        ${o.atual ? `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z"/></svg> <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : '✦ Começar sequência'}</button>`}</div>
+        ${o.atual ? `${Ph('flame', 'ico')} <b>${o.atual}</b> ${o.atual === 1 ? 'dia' : 'dias'}` : `${Ph('sparkle')} Começar sequência`}</button>`}</div>
   </header>`;
 }
 
@@ -77,7 +77,7 @@ function cartaoAtivo(c, l) {
       <h2>${esc(l.titulo)}</h2><p class="ini-autor">${esc(l.autor || '')}</p>
       <time class="ini-tempo" data-tempo-inicio>${relogio(Tempo.segundos(c, Date.now()))}</time></div>
     <div class="ini-palco">${fundoCapa(l)}${capaInicio(l)}</div>
-    <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('M8 5v14l11-7z')}${ativa ? 'Voltar ao cronômetro' : 'Retomar leitura'}</button>
+    <button class="ini-play" data-acao="cronometro" data-v="${l.id}">${traco24('play-cheio')}${ativa ? 'Voltar ao cronômetro' : 'Retomar leitura'}</button>
   </article>`;
 }
 
@@ -96,7 +96,7 @@ function cartaoLendo(l) {
       <p class="ini-pag ${comecou ? '' : 'novo'}">${onde}</p>
       ${barra ? `<div class="barra" role="progressbar" aria-label="Progresso de ${esc(l.titulo)}" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}</div>
     <button class="ini-abrir" data-acao="abrir" data-v="${l.id}" aria-label="Ver detalhes de ${esc(l.titulo)}">${fundoCapa(l)}${capaInicio(l)}</button>
-    <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('M8 5v14l11-7z')}${comecou ? 'Continuar leitura' : 'Iniciar leitura'}</button>
+    <button class="ini-play" ${l.digital?.so ? 'data-dig="ler"' : 'data-acao="comecar"'} data-v="${l.id}">${traco24('play-cheio')}${comecou ? 'Continuar leitura' : 'Iniciar leitura'}</button>
   </article>`;
 }
 
@@ -111,9 +111,9 @@ function leituraInicio() {
   if (lendo.length === 1) return cartaoLendo(lendo[0]);
   if (lendo.length) return `<section class="ini-carrossel" aria-label="Livros em leitura">
     <div class="ini-trilho">${lendo.map(cartaoLendo).join('')}</div>
-    <div class="ini-passos"><button data-ini="passo" data-v="-1" aria-label="Livro anterior">‹</button>
+    <div class="ini-passos"><button data-ini="passo" data-v="-1" aria-label="Livro anterior">${Ph('caret-left')}</button>
       <span class="ini-pontos" aria-hidden="true">${lendo.map((_, i) => `<i class="${i ? '' : 'on'}"></i>`).join('')}</span>
-      <button data-ini="passo" data-v="1" aria-label="Próximo livro">›</button></div></section>`;
+      <button data-ini="passo" data-v="1" aria-label="Próximo livro">${Ph('caret-right')}</button></div></section>`;
 
   /* Estante vazia: só o cabeçalho de seção, sem cartão de boas-vindas. */
   if (!dados.livros.length) return secao('Minha estante', 'Nenhum livro adicionado', '',
@@ -130,7 +130,7 @@ function leituraInicio() {
 }
 
 /* ---------- meta, atalhos e diário ---------- */
-const RELOGIO = 'M12 7v5l3 2M12 3a9 9 0 1 0 .01 0z';
+const RELOGIO = 'clock';
 function metaInicio() {
   const min = Math.floor(segundosDoDia(Date.now()) / 60), p = Math.min(100, Math.floor(min / dados.meta * 100));
   const feita = min >= dados.meta;
@@ -139,7 +139,7 @@ function metaInicio() {
       <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ini-ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#f5c044"/><stop offset="1" stop-color="#c8862a"/></linearGradient></defs>
         <circle cx="32" cy="32" r="28"/><circle class="cheio" cx="32" cy="32" r="28" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/>${feita ? '<circle class="volta" cx="32" cy="32" r="28" pathLength="100"/>' : ''}</svg>
       <u class="ini-ponta" aria-hidden="true" style="transform:rotate(${p * 3.6}deg)"${p && !feita ? '' : ' hidden'}></u>
-      ${feita ? `<em aria-hidden="true">✓</em>` : p ? `<em aria-hidden="true">${p}<small>%</small></em>` : traco24(RELOGIO)}</div>
+      ${feita ? `<em aria-hidden="true">${Ph('check')}</em>` : p ? `<em aria-hidden="true">${p}<small>%</small></em>` : traco24(RELOGIO)}</div>
     <div class="ini-meta-texto"><span>Meta de hoje</span><b><strong>${min}</strong> de ${dados.meta} min</b>
       <small>${feita ? 'Meta de hoje concluída' : min ? `Faltam ${dados.meta - min} min` : 'Nada lido ainda hoje'}</small></div></section>`;
 }
@@ -165,22 +165,22 @@ function andarAnel() {
 function atalhosInicio() {
   const quero = dados.livros.filter(l => l.status === 'quero').length;
   return `<nav class="ini-atalhos" aria-label="Atalhos">
-    <button data-cal>${traco24('M5 5h14v15H5zM5 10h14M9 3v4M15 3v4')}<span>Calendário</span></button>
-    <button data-est>${traco24('M5 20V11M12 20V4M19 20v-6')}<span>Estatísticas</span></button>
-    <button data-l="registrar">${traco24('M12 5v14M5 12h14')}<span>Registrar</span></button>
-    <button data-acao="desejos">${traco24('M6 3h12v18l-6-4-6 4z')}<span>Quero ler${quero ? ` · ${quero}` : ''}</span></button></nav>`;
+    <button data-cal>${traco24('calendar-blank')}<span>Calendário</span></button>
+    <button data-est>${traco24('chart-bar')}<span>Estatísticas</span></button>
+    <button data-l="registrar">${traco24('plus')}<span>Registrar</span></button>
+    <button data-acao="desejos">${traco24('bookmark-simple')}<span>Quero ler${quero ? ` · ${quero}` : ''}</span></button></nav>`;
 }
 
-const PENA = 'M20 4c-8 0-13 5-14 12l-2 4 4-2c7-1 12-6 12-14zM6 18l8-8';
+const PENA = 'feather';
 function diarioInicio() {
   const n = registrosTodos().length;
   return `<section class="ini-diario">
-    <button class="ini-diario-topo" data-d="abrir">${traco24(PENA)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">Abrir ›</i></button>
+    <button class="ini-diario-topo" data-d="abrir">${traco24(PENA)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">Abrir ${Ph('caret-right')}</i></button>
     ${n ? previaDiario() : `<div class="ini-pagina vazia"><p>A primeira página está esperando a frase que fizer você parar.</p><button data-d="novo" data-v="citacao">Guardar uma frase</button></div>`}</section>`;
 }
 
 /* A prévia é uma página com a citação do dia, e respeita quem a desligou. Só aparece na conta de quem escreveu. */
-const OUTRA_FRASE = 'M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4';
+const OUTRA_FRASE = 'arrows-clockwise';
 function previaDiario() {
   const r = !dados.semCitacaoDia && citacaoDoDia();
   if (!r) return '';

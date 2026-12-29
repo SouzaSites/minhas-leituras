@@ -59,8 +59,8 @@ function janelaRetro() {
       <button class="retro-som" data-retro="som"></button>
       <button class="retro-x" data-retro="fechar" aria-label="Fechar retrospectiva">${iconeRetro('fechar')}</button></div>
     <div class="retro-palco"></div>
-    <button class="retro-pular" data-retro="pular">Pular viagem ›</button>
-    <div class="retro-nav"><button data-retro="voltar" aria-label="Voltar">‹ Voltar</button><button data-retro="avancar">Avançar <i aria-hidden="true">↑</i></button></div>`;
+    <button class="retro-pular" data-retro="pular">Pular viagem ${Ph('caret-right')}</button>
+    <div class="retro-nav"><button data-retro="voltar" aria-label="Voltar">${Ph('caret-left')} Voltar</button><button data-retro="avancar">Avançar <i aria-hidden="true">${Ph('arrow-up')}</i></button></div>`;
   d.addEventListener('keydown', e => {
     if (e.target.matches('input, select, textarea')) return;
     if (['ArrowRight', 'ArrowDown', 'PageDown'].includes(e.key)) { e.preventDefault(); andarRetro(1); }
@@ -157,7 +157,7 @@ function botaoDoSom(ligado = Som.tocando()) {
   b.classList.toggle('barrado', !!barrado);
   b.setAttribute('aria-label', barrado ? 'Ativar som' : ligado ? 'Desligar música' : 'Ligar música');
   b.setAttribute('aria-pressed', ligado);
-  b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z${ligado ? 'M16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12' : 'M16 9l6 6M22 9l-6 6'}"/></svg>`;
+  b.innerHTML = Ph(ligado ? 'speaker-high' : 'speaker-slash');
   if (barrado) b.insertAdjacentText('beforeend', 'Ativar som');
 }
 

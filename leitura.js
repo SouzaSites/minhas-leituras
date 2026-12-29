@@ -10,10 +10,14 @@ let filtroHistorico = { livro: '', periodo: '3m' };
 const cron = () => (dados.cronometro = Tempo.migrar(dados.cronometro));
 
 const TRACOS = {
-  play: 'M8 5v14l11-7z', pausa: 'M8 5h3v14H8zM15 5h3v14h-3z', fim: 'M5 12l5 5 9-10',
-  voltar: 'M15 5l-7 7 7 7', editar: 'M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4', apagar: 'M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13',
+  play: 'play-cheio',
+  pausa: 'pause-cheio',
+  fim: 'check',
+  voltar: 'caret-left',
+  editar: 'pencil-simple',
+  apagar: 'trash',
 };
-const traco = n => `<svg class="l-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${TRACOS[n]}"/></svg>`;
+const traco = n => Ph(TRACOS[n], 'l-ic');
 
 /* "42 min 18 s" */
 const extenso = seg => {
@@ -129,7 +133,7 @@ function pulsarRelogio() {
     const assinatura = `${c.sid}|${ativa}`;
     if (barra.dataset.de !== assinatura) {
       barra.dataset.de = assinatura;
-      barra.innerHTML = `<button class="abrir" data-l="abrir">${capa(l)}<span><b>${esc(l.titulo)}</b><small>${ativa ? '● Lendo' : '⏸ Pausado'} · <time data-relogio-curto></time></small></span></button>
+      barra.innerHTML = `<button class="abrir" data-l="abrir">${capa(l)}<span><b>${esc(l.titulo)}</b><small>${ativa ? Ph('play-cheio') + ' Lendo' : Ph('pause-cheio') + ' Pausado'} · <time data-relogio-curto></time></small></span></button>
         <button class="redondo" data-l="${ativa ? 'pausar' : 'continuar'}" aria-label="${ativa ? 'Pausar' : 'Continuar'}">${traco(ativa ? 'pausa' : 'play')}</button>`;
     }
     barra.querySelector('time').textContent = relogio(seg);

@@ -6,12 +6,14 @@ const MESES = 'janeiro fevereiro março abril maio junho julho agosto setembro o
 const SEMANA = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
 const METRICAS = { tempo: 'Tempo', paginas: 'Páginas', sessoes: 'Sessões' };
 const ICONES = {
-  calendario: 'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',
-  ajustes: 'M4 7h9M17 7h3M4 17h3M11 17h9M15 5v4M9 15v4',
-  antes: 'M14.500 6l-6 6 6 6', depois: 'M9.500 6l6 6-6 6', fechar: 'M7 7l10 10M17 7L7 17',
+  calendario: 'calendar-blank',
+  ajustes: 'sliders-horizontal',
+  antes: 'caret-left',
+  depois: 'caret-right',
+  fechar: 'x',
 };
-const desenho = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICONES[n]}"/></svg>`;
-const ESTRELINHA = '<svg class="estrela" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 0l1.500 4.500L12 6 7.500 7.500 6 12 4.500 7.500 0 6l4.500-1.500z"/></svg>';
+const desenho = n => Ph(ICONES[n]);
+const ESTRELINHA = Ph('sparkle-cheio', 'estrela');
 
 const maiuscula = t => t.charAt(0).toUpperCase() + t.slice(1);
 const plural = (n, um, muitos) => `${n.toLocaleString('pt-BR')} ${n === 1 ? um : muitos}`;
@@ -118,7 +120,7 @@ function detalheDia(mapa) {
       <button data-c="fechar-dia" aria-label="Fechar os detalhes">${desenho('fechar')}</button></header>
     ${!d ? `<p class="cal-nada">${futuro ? 'Esse dia ainda não chegou.' : data < Metricas.limite(dia(Date.now())) ? 'Esse dia tem mais de 3 meses. O que você leu nele está guardado para a retrospectiva.' : 'Nenhuma leitura registrada neste dia.'}</p>` : `
       <dl class="cal-numeros"><div><dt>Tempo de leitura</dt><dd>${tempoCurto(seg)}</dd></div><div><dt>Páginas lidas</dt><dd>${d.paginas}</dd></div></dl>
-      ${!cal.livro && seg >= meta ? '<p class="cal-ok">✓ Meta do dia atingida</p>' : ''}
+      ${!cal.livro && seg >= meta ? `<p class="cal-ok">${Ph('check')} Meta do dia atingida</p>` : ''}
       ${[...grupos].map(([livroId, itens]) => {
         const l = livro(livroId), t = itens.reduce((a, x) => a + x.segundos, 0), p = itens.reduce((a, x) => a + x.paginas, 0);
         return `<details class="cal-livro" data-k="${data}|${livroId}" ${cal.aberto === `${data}|${livroId}` ? 'open' : ''}>
@@ -160,7 +162,7 @@ function telaCalendario() {
           <p class="cal-janela">Últimos 3 meses</p>
           <button class="cal-filtrar" data-c="filtros" aria-label="Filtros${ativos ? `, ${ativos} ativo${ativos > 1 ? 's' : ''}` : ''}">${desenho('ajustes')}Filtros${ativos ? '<i></i>' : ''}</button>
         </div>
-        ${cal.livro ? `<button class="cal-filtrado" data-c="limpar" aria-label="Tirar o filtro de livro">Só ${esc(livro(cal.livro)?.titulo || 'este livro')} ×</button>` : ''}
+        ${cal.livro ? `<button class="cal-filtrado" data-c="limpar" aria-label="Tirar o filtro de livro">Só ${esc(livro(cal.livro)?.titulo || 'este livro')} ${Ph('x')}</button>` : ''}
         ${mapaMensal(mapa, emSequencia)}
         ${legenda()}
       </section>

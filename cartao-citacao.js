@@ -32,7 +32,7 @@ function folhaCartaoImagem(r) {
 async function desenharCartaoImagem() {
   const q = quadro, vez = ++q.vez;
   // fontes e capa podem falhar: o card sai mesmo assim, com a letra do aparelho e sem a capa
-  await Promise.race([document.fonts?.load('700 60px Fraunces').catch(() => {}), new Promise(ok => setTimeout(ok, 1500))]);
+  await Promise.race([document.fonts?.load('700 60px Lora').catch(() => {}), new Promise(ok => setTimeout(ok, 1500))]);
   if (q.imagemCapa === undefined) q.imagemCapa = await carregar(q.l?.capa);
   const cv = document.getElementById('k-tela');
   if (!cv || vez !== q.vez) return;
@@ -57,7 +57,7 @@ async function desenharCartaoImagem() {
   if (q.modelo !== 'minima') { g.strokeStyle = destaque; g.globalAlpha = .45; g.lineWidth = 2; g.strokeRect(36, 36, W - 72, H - 72); g.globalAlpha = 1; }
 
   const margem = 100, largura = W - margem * 2;
-  const serifa = t => `700 ${t}px Fraunces, Georgia, serif`, simples = (t, peso = 500) => `${peso} ${t}px system-ui, sans-serif`;
+  const serifa = t => `700 ${t}px Lora, Georgia, serif`, simples = (t, peso = 500) => `${peso} ${t}px Manrope, system-ui, sans-serif`;
   g.textBaseline = 'alphabetic';
   g.fillStyle = destaque; g.font = serifa(170); g.textAlign = 'left'; g.fillText('“', margem - 8, 230);
 

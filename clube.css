@@ -153,9 +153,9 @@ dialog:not(#gloria) .mg-folha .mg-excluir:disabled{opacity:.6}
 .mg-palco .ini-capa img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain;border-radius:3px 7px 7px 3px;box-shadow:-2px 0 0 #ffffff40,0 14px 22px -8px #000}
 .mg-palco .ini-capa span{display:none}
 .mg-palco .ini-capa:not(:has(img)){display:grid;place-items:center;aspect-ratio:2/3;padding:8px;border-radius:3px 7px 7px 3px;border:1px solid var(--color-border-accent);background:linear-gradient(160deg,#1a2a55,#0d1530);text-align:center}
-.mg-palco .ini-capa:not(:has(img)) span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;font:700 13px/1.25 var(--font-editorial,Georgia),serif;color:var(--color-text)}
+.mg-palco .ini-capa:not(:has(img)) span{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden;font:700 13px/1.25 var(--font-editorial,var(--font-editorial)),serif;color:var(--color-text)}
 .mg-card-texto{min-width:0;flex:1;text-shadow:0 1px 6px #000b;overflow-wrap:anywhere}
-#tela .mg-card h3{margin:0;font:700 clamp(1.1rem,5vw,1.35rem)/1.2 Fraunces,Georgia,serif;color:var(--color-text)}
+#tela .mg-card h3{margin:0;font:700 clamp(1.1rem,5vw,1.35rem)/1.2 var(--font-editorial);color:var(--color-text)}
 .mg-card-livro{margin:6px 0 0;font-size:14px;line-height:1.35;color:#e3e8fa}
 .mg-card-autor{margin:2px 0 0;font-size:12px;color:#aeb9dc}
 .mg-card-gente{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:12px}

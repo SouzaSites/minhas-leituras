@@ -50,3 +50,9 @@ Nunca colocar camada escura na tela inteira. Com "reduzir movimento", ficam para
 ## Ainda fora do padrão
 Arte (medalhas, céus, capas sem imagem, retrospectiva, cartão de citação) usa cores próprias de propósito.
 `estilo.css` ainda tem cores soltas em detalhes; ao mexer numa tela, trocar pelas variáveis.
+
+## Tipografia e ícones (v208)
+
+- Interface: Manrope. Textos literários (títulos de livros, citações, o que a pessoa escreve): Lora.
+- Cormorant Garamond: só nos títulos especiais da retrospectiva.
+- Ícones: Phosphor Icons (MIT), em icones.js, peso regular; preenchido só no que está ativo.

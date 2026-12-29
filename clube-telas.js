@@ -1,13 +1,13 @@
 // Telas dos clubes: lista, clube, conversa, escrever comentário e os indicadores dentro do leitor.
 // As regras de spoiler estão em spoiler.js; a conversa com o banco, em clubes.js.
 const Conversas = (() => {
-  const BALAO = 'M4 5h16v11H10l-5 4v-4H4z';
-  const REACOES = [['gostei', 'Gostei', '♥'], ['concordo', 'Concordo', '✓'], ['interessante', 'Interessante', '✦']];
+  const BALAO = 'chat-circle';
+  const REACOES = [['gostei', 'Gostei', Ph('heart')], ['concordo', 'Concordo', Ph('check')], ['interessante', 'Interessante', Ph('sparkle')]];
   const ORDENS = [['capitulo', 'Capítulo'], ['pagina', 'Página'], ['recentes', 'Mais recentes'], ['antigos', 'Mais antigos']];
   let aberto = '', ordem = 'capitulo', soMinhas = false, falha = null, carregandoClubes = false;
   let painelAtual = null; // { clube, raiz, para, noTrecho: aberta pelo balão, com a passagem na tela }
 
-  const ico = `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${BALAO}"/></svg>`;
+  const ico = Ph(BALAO, 'ico');
   const prefs = () => ({ modo: 'liberados', ocultar: true, revelar: true, revelados: [], vistos: {}, livros: {}, mudos: [], fisico: {}, ...dados.margens });
   const guardarPrefs = p => { dados.margens = { ...prefs(), ...p }; salvar(); };
   const uid = () => crypto.randomUUID();
@@ -123,7 +123,7 @@ const Conversas = (() => {
             <small>${plural1(k.membros.length, 'participante', 'participantes')}</small></div>
           ${atividade(k)}</div>
       </div>
-      <button class="mg-abrir" aria-label="Abrir o clube ${esc(k.nome)}">Abrir clube <span aria-hidden="true">›</span></button>
+      <button class="mg-abrir" aria-label="Abrir o clube ${esc(k.nome)}">Abrir clube <span aria-hidden="true">${Ph('caret-right')}</span></button>
     </article>`;
   }
 
@@ -286,7 +286,7 @@ const Conversas = (() => {
       ${secaoProgresso(k, l)}
       <button class="mg-gente" data-mg="participantes" data-c="${k.id}" aria-haspopup="dialog">
         <span class="mg-pilha">${k.membros.slice(0, 5).map(m => avatarDe(k, { autor: m.usuario, autor_nome: m.nome })).join('')}</span>
-        <span>${esc(nomesEmLinha(k.membros))}</span><i aria-hidden="true">›</i></button>
+        <span>${esc(nomesEmLinha(k.membros))}</span><i aria-hidden="true">${Ph('caret-right')}</i></button>
 
       <section class="mg-bloco mg-comentarios">
         <div class="mg-linha"><h2>Comentários</h2><button class="mg-pequeno" data-mg="escrever" data-c="${k.id}">+ Comentar</button></div>
@@ -458,7 +458,7 @@ const Conversas = (() => {
       ${mensagem(k, raiz)}
       ${visivel ? respostas(k, raiz).map(c => mensagem(k, c, raiz)).join('') : ''}
       ${visivel ? `<form data-mg-form="responder" novalidate>
-        ${para ? `<p class="mg-para">Respondendo a ${esc(para.autor_nome)}: “${esc(para.texto.slice(0, 80))}” <button type="button" data-mg="sem-para">×</button></p>` : ''}
+        ${para ? `<p class="mg-para">Respondendo a ${esc(para.autor_nome)}: “${esc(para.texto.slice(0, 80))}” <button type="button" data-mg="sem-para">${Ph('x')}</button></p>` : ''}
         <label>Sua resposta<textarea name="texto" rows="2" maxlength="2000" placeholder="Escrever uma resposta...">${esc(antes || pendente?.texto || '')}</textarea></label>
         ${camposSpoiler(pendente || {})}
         <p class="erro" role="alert" hidden>${pendente ? 'Sua resposta ainda não foi publicada. Toque em Enviar para tentar de novo.' : ''}</p>

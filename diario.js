@@ -4,9 +4,9 @@ const CHAVE_RASCUNHOS = 'leituras-rascunhos', CHAVE_DO_DIA = 'leituras-citacao-d
 const POR_VEZ = 20;
 const di = { tipo: 'tudo', livro: '', tag: '', favoritas: false, busca: '', ordem: 'recentes', limite: POR_VEZ, painel: false };
 
-const tracos = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
-const ASPAS = 'M9 7C6 8 4 10.500 4 14v3h6v-6H7c0-1.500 1-2.500 2-3zM19 7c-3 1-5 3.500-5 7v3h6v-6h-3c0-1.500 1-2.500 2-3z';
-const ESTRELA = 'M12 3.500l2.600 5.400 5.900.800-4.300 4.100 1.100 5.800L12 16.800l-5.300 2.800 1.100-5.800-4.300-4.100 5.900-.800z';
+const tracos = n => Ph(n);
+const ASPAS = 'quotes';
+const ESTRELA = 'star';
 const SUGESTOES_TAGS = ['Reflexão', 'Filosofia', 'Amor', 'Coragem', 'Vida', 'Personagem', 'Inspiração'];
 const PERGUNTAS = ['O que mais chamou minha atenção?', 'O que aprendi neste capítulo?', 'Com qual personagem me identifiquei?', 'O que esta leitura me fez pensar?', 'O que achei do final?'];
 
@@ -30,7 +30,7 @@ function cartaoRegistro(r) {
   const meta = [r.capitulo && `Capítulo ${esc(r.capitulo)}`, r.pagina && `Página ${esc(r.pagina)}`, quando(r)].filter(Boolean).join(' · ');
   return `<article class="nota-d ${r.tipo}${r.favorita ? ' fav' : ''}">
     <button class="d-abrir" data-d="ver" data-v="${r.id}">
-      <span class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}${r.doAno ? ' · candidata do ano' : ''}</span>
+      <span class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ' + Ph('star', 'ph-nota') + ' Favorita' : ''}${r.doAno ? ' · candidata do ano' : ''}</span>
       ${r.titulo ? `<b class="d-titulo">${esc(r.titulo)}</b>` : ''}
       <span class="d-texto">${esc(r.texto)}</span>
     </button>
@@ -96,14 +96,14 @@ function aberturaDiario(todos) {
     <p>${n ? `${plural(n, 'memória guardada', 'memórias guardadas')}${ids.length ? ` · ${plural(ids.length, 'livro', 'livros')}` : ''}` : 'Suas citações, pensamentos e memórias de leitura.'}</p></div>`;
 }
 
-const PENA_DL = 'M20 4c-8 0-13 5-14 12l-2 4 4-2c7-1 12-6 12-14zM6 18l8-8';
-const BALAO_DL = 'M12 3a4 4 0 0 1 4 4c3 0 4 2 4 4s-2 4-4 4c0 2-2 3-4 3l-4 3v-4c-2 0-4-2-4-4 0-1 0-2 1-3-1-3 1-5 3-5 1-1 2-2 4-2z';
+const PENA_DL = 'feather';
+const BALAO_DL = 'lightbulb';
 function novoDiario() {
   const palavras = Vocab.lista(dados).length;
   return `<section class="dl-novo" aria-label="Novo registro">
     <div class="d-acoes">${[['citacao', ASPAS, 'Citação', 'Salvar citação'], ['anotacao', PENA_DL, 'Anotação', 'Nova anotação'], ['reflexao', BALAO_DL, 'Reflexão', 'Escrever reflexão']]
       .map(([tipo, d, nome, rotulo]) => `<button data-d="novo" data-v="${tipo}" aria-label="${rotulo}">${tracos(d)}<span>${nome}</span></button>`).join('')}</div>
-    <button class="d-vocabulario" data-voc="abrir">Vocabulário<small>${palavras ? plural(palavras, 'palavra', 'palavras') : 'guarde palavras novas'} ›</small></button></section>`;
+    <button class="d-vocabulario" data-voc="abrir">Vocabulário<small>${palavras ? plural(palavras, 'palavra', 'palavras') : 'guarde palavras novas'} ${Ph('caret-right')}</small></button></section>`;
 }
 
 const filtrosLigados = () => [di.livro, di.tag, di.favoritas, di.ordem !== 'recentes'].filter(Boolean).length;
@@ -146,7 +146,7 @@ function telaDiario() {
       <label>Livro<select id="d-livro"><option value="">Todos</option>${comRegistro.map(l => `<option value="${l.id}" ${l.id === di.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
       ${tags.length ? `<label>Tag<select id="d-tag"><option value="">Todas</option>${tags.map(t => `<option ${t === di.tag ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>` : ''}
       <label>Ordem<select id="d-ordem"><option value="recentes">Recentes</option><option value="antigas" ${di.ordem === 'antigas' ? 'selected' : ''}>Antigas</option></select></label>
-      <button class="d-fav" data-d="favoritas" aria-pressed="${di.favoritas}">${di.favoritas ? '★' : '☆'} Favoritas</button>
+      <button class="d-fav" data-d="favoritas" aria-pressed="${di.favoritas}">${Ph('star')} Favoritas</button>
     </div>
     <div id="d-lista">${listaDiario()}</div>
     <button class="d-exportar" data-d="exportar">Exportar o diário</button>`}
@@ -180,7 +180,7 @@ function diario(l) {
   return `<section class="caderno">
     <h2>${tracos(ASPAS)}Diário deste livro</h2>
     <div class="d-numeros"><div><b>${n('citacao')}</b>citações</div><div><b>${n('anotacao')}</b>anotações</div>
-      <div><b>${meus.filter(r => r.favorita).length}</b>favoritas</div><div><b>${l.nota ? l.nota + '★' : '—'}</b>sua nota</div></div>
+      <div><b>${meus.filter(r => r.favorita).length}</b>favoritas</div><div><b>${l.nota ? l.nota + Ph('star', 'ph-nota') : '—'}</b>sua nota</div></div>
     <div class="d-acoes"><button class="dourado" data-d="novo" data-v="citacao">Salvar citação</button>
       <button class="contorno" data-d="novo" data-v="anotacao">Adicionar anotação</button></div>
     ${Caderno.ordenar(meus.filter(r => !r.resenha)).slice(0, 2).map(cartaoRegistro).join('') || '<p class="convite-diario">Este livro ainda não tem anotações. Quando uma frase fizer você parar por um instante, guarde-a aqui.</p>'}
@@ -288,17 +288,17 @@ function folhaLer(rid) {
   const irmas = Caderno.ordenar(registrosTodos().filter(x => x.tipo === r.tipo && x.livro === r.livro && (x.obra || '') === (r.obra || '')), 'antigas');
   const i = irmas.findIndex(x => x.id === rid);
   abrirFolha(`<article class="d-pagina ${r.tipo}">
-    <p class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}</p>
+    <p class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ' + Ph('star', 'ph-nota') + ' Favorita' : ''}</p>
     ${r.titulo ? `<h2>${esc(r.titulo)}</h2>` : ''}
     <p class="d-corpo">${esc(r.texto)}</p>
     <p class="d-fonte">${f ? `<b>${esc(f.titulo)}</b>${f.autor ? '<br>' + esc(f.autor) : ''}` : 'Reflexão geral'}</p>
     <p class="d-meta">${[r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina), r.criado ? 'Salva em ' + dataLonga(dia(r.criado)) : 'Guardada antes do diário',
       r.modificado && r.modificado !== r.criado && 'editada em ' + diaCurto(r.modificado)].filter(Boolean).join(' · ')}</p>
     ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
-    ${irmas.length > 1 ? `<div class="d-passar" role="group" aria-label="Outras deste livro"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>‹ Anterior</button><span>${i + 1} de ${irmas.length}</span>
-      <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ›</button></div>` : ''}
+    ${irmas.length > 1 ? `<div class="d-passar" role="group" aria-label="Outras deste livro"><button data-d="ver" data-v="${irmas[i - 1]?.id || ''}" ${i ? '' : 'disabled'}>${Ph('caret-left')} Anterior</button><span>${i + 1} de ${irmas.length}</span>
+      <button data-d="ver" data-v="${irmas[i + 1]?.id || ''}" ${i < irmas.length - 1 ? '' : 'disabled'}>Próxima ${Ph('caret-right')}</button></div>` : ''}
     ${r.pos && l?.digital ? `<button class="botao sec" data-dig="ir" data-v="${r.id}">Voltar a este trecho do livro</button>` : ''}
-    <div class="d-botoes">${r.resenha ? '' : `<button data-d="favorita" data-v="${r.id}" aria-pressed="${!!r.favorita}">${r.favorita ? '★ Favorita' : '☆ Favoritar'}</button>`}
+    <div class="d-botoes">${r.resenha ? '' : `<button data-d="favorita" data-v="${r.id}" aria-pressed="${!!r.favorita}">${Ph('star')} ${r.favorita ? 'Favorita' : 'Favoritar'}</button>`}
       ${r.tipo === 'citacao' ? `<button data-d="card" data-v="${r.id}">Criar card</button>` : ''}
       <button data-d="copiar" data-v="${r.id}">Copiar</button><button data-d="editar" data-v="${r.id}">Editar</button>
       <button class="excluir" data-d="excluir" data-v="${r.id}">Excluir</button></div>
@@ -380,7 +380,7 @@ function exportarDiario(formato) {
 /* ---------- o exemplar ---------- */
 function exemplar(l) {
   return `<section class="caderno">
-    <h2>${tracos('M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11')}Meu exemplar</h2>
+    <h2>${tracos('book')}Meu exemplar</h2>
     <p class="campo" id="r-situacao">Situação</p>
     <div class="situacoes" role="radiogroup" aria-labelledby="r-situacao">${Object.entries(STATUS).map(([k, v]) => `<button role="radio" aria-checked="${k === l.status}" data-diario="situacao" data-v="${k}">${v}</button>`).join('')}</div>
 
@@ -405,7 +405,7 @@ function gravarAnotacoes() {
   if (!campo || !l || campo.value === (l.anotacoes || '')) return;
   l.anotacoes = campo.value;
   salvar();
-  document.getElementById('e-salvo').textContent = '✓ Salvo';
+  document.getElementById('e-salvo').innerHTML = `${Ph('check')} Salvo`;
 }
 
 /* ---------- eventos ---------- */

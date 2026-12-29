@@ -7,11 +7,9 @@ const Leitor = (() => {
 
   let aberto = null; // { id, hash, formato, motor, el, pos, ultima, sel, tique, espera }
 
-  const svg = d => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+  const svg = n => Ph(n, 'ico');
   const I = {
-    voltar: 'M15 5l-7 7 7 7', frente: 'M9 5l7 7-7 7', sumario: 'M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01', menu: 'M5 12h.01M12 12h.01M19 12h.01',
-    marca: 'M6 3h12v18l-6-4-6 4z', play: 'M8 5v14l11-7z', pausa: 'M9 5v14M15 5v14', fim: 'M5 12l5 5 9-10', relogio: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 7v5l3 2',
-    cheia: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', sair: 'M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5',
+    voltar: 'caret-left', frente: 'caret-right', sumario: 'list-bullets', menu: 'dots-three', marca: 'bookmark-simple', play: 'play-cheio', pausa: 'pause-cheio', fim: 'check', relogio: 'clock', cheia: 'corners-out', sair: 'corners-in',
   };
   const botao = (acao, rotulo, conteudo, extra = '') => `<button data-lt="${acao}" aria-label="${rotulo}" title="${rotulo}" ${extra}>${conteudo}</button>`;
 
@@ -159,7 +157,7 @@ const Leitor = (() => {
   function avisar(texto, acao, fn) {
     if (!aberto) return;
     const el = aberto.el.querySelector('.lt-aviso');
-    el.innerHTML = `<span>${esc(texto)}</span>${acao ? `<button data-lt="aceitar">${acao}</button>` : ''}<button data-lt="dispensar" aria-label="Fechar aviso">×</button>`;
+    el.innerHTML = `<span>${esc(texto)}</span>${acao ? `<button data-lt="aceitar">${acao}</button>` : ''}<button data-lt="dispensar" aria-label="Fechar aviso">${Ph('x')}</button>`;
     el.hidden = false;
     aberto.aoAceitar = fn;
   }
@@ -249,7 +247,7 @@ const Leitor = (() => {
       <button data-lt="abrir-marca" data-v="${m.id}">${m.tipo === 'destaque' ? `<i style="background:${CORES_DESTAQUE[m.cor]}"></i>` : ''}
         <span><b>${esc(m.nome || m.texto || ondeFica(m))}</b><small>${esc(ondeFica(m))}${m.nota ? ' · com nota' : ''}</small></span></button>
       ${m.tipo === 'destaque' ? `<button data-lt="ver-marca" data-v="${m.id}" aria-label="Editar destaque">${svg(I.menu)}</button>` : ''}
-      <button data-lt="apagar-marca" data-v="${m.id}" aria-label="Remover">×</button></div>`).join('');
+      <button data-lt="apagar-marca" data-v="${m.id}" aria-label="Remover">${Ph('x')}</button></div>`).join('');
     painel('Marcadores', `<div class="lt-lista">${de('marcador') || '<p class="fraco">Nenhum marcador ainda.</p>'}</div>
       <h3>Destaques</h3><div class="lt-lista">${de('destaque') || '<p class="fraco">Selecione um trecho para destacar.</p>'}</div>
       <button class="botao sec" data-voc="nova">Adicionar palavra</button>

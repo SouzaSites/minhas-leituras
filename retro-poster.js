@@ -49,8 +49,8 @@ const capaPoster = l => {
 function riscador(cv, W, H) {
   cv.width = W; cv.height = H;
   const g = cv.getContext('2d');
-  const letra = (tam, serifa, italico) => { g.font = serifa === 'livro' ? `400 ${tam}px Georgia, 'Times New Roman', serif`
-    : `${italico ? 'italic ' : ''}${serifa ? 800 : 700} ${tam}px ${serifa ? 'Fraunces, Georgia, serif' : 'Archivo, system-ui, sans-serif'}`; };
+  const letra = (tam, serifa, italico) => { g.font = serifa === 'livro' ? `400 ${tam}px Lora, Georgia, serif`
+    : `${italico ? 'italic ' : ''}${serifa ? 800 : 700} ${tam}px ${serifa ? "'Cormorant Garamond', Georgia, serif" : 'Manrope, system-ui, sans-serif'}`; };
   const quebrar = (t, larg, max) => {
     const linhas = [];
     for (const paragrafo of String(t).split('\n')) {
@@ -106,7 +106,7 @@ function riscador(cv, W, H) {
   };
   return { g, letra, quebrar, texto, linha, capa, fundo };
 }
-const fontesDoPoster = () => Promise.all(['800 40px Fraunces', '700 40px Archivo', 'italic 700 40px Fraunces'].map(f => document.fonts.load(f).catch(() => {})));
+const fontesDoPoster = () => Promise.all(['700 40px "Cormorant Garamond"', '700 40px Manrope', 'italic 600 40px "Cormorant Garamond"'].map(f => document.fonts.load(f).catch(() => {})));
 
 /* Desenha e devolve o que precisou ficar de fora para o texto não encolher. */
 async function pintarPoster(cv, c, formato, modelo) {

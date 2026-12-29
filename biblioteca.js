@@ -4,10 +4,10 @@ const CHAVE_ESTANTE = 'leituras-estante';
 const POR_PAGINA = 40;
 const SITUACOES = [['todos', 'Todos'], ['lendo', 'Lendo'], ['quero', 'Quero ler'], ['lido', 'Concluídos'], ['abandonado', 'Abandonados']];
 const ORDENS = [['recentes', 'Adicionados recentemente'], ['titulo', 'Título de A a Z'], ['autor', 'Autor de A a Z'], ['leitura', 'Última leitura'], ['progresso', 'Maior progresso'], ['nota', 'Melhor avaliação'], ['conclusao', 'Data de conclusão']];
-const VISOES = [['grade', 'Grade', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'], ['lista', 'Lista', 'M4 6h16M4 12h16M4 18h16'],
-  ['cosmica', 'Estante Cósmica', 'M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6zM3 20h18'],
-  ['prateleira', 'Prateleira', 'M3 20h18M6 20V6h3v14M11 20V4h3v16M16 20l2-13 3 .5-2 12.500'], ['ceu', 'Constelação', 'M5 17l5-7 5 4 4-9M5 17h.01M10 10h.01M15 14h.01M19 5h.01']];
-const LUPA = 'M11 4a7 7 0 1 0 0 14a7 7 0 0 0 0-14M20 20l-4-4';
+const VISOES = [['grade', 'Grade', 'squares-four'], ['lista', 'Lista', 'rows'],
+  ['cosmica', 'Estante Cósmica', 'planet'],
+  ['prateleira', 'Prateleira', 'books'], ['ceu', 'Constelação', 'shooting-star']];
+const LUPA = 'magnifying-glass';
 const CORES_COLECAO = ['#e9c873', '#7fb2ff', '#b48cff', '#4fd1a5', '#ff94bd', '#cfd8e6'];
 
 const bib = { aba: 'livros', tipo: 'todos', status: 'todos', busca: '', genero: '', autor: '', favoritos: false, nota: 0, colecao: '', limite: POR_PAGINA, rolagem: 0, voltar: false, livro: null, secao: 'geral', estrela: null };
@@ -17,7 +17,7 @@ const colecoes = () => dados.colecoes ||= [];
 
 /* A capa desenhada fica por baixo: aparece quando não há imagem ou ela falha. A imagem nunca é cortada. */
 const capaLivro = (l, extra = '') => `<span class="b-capa ${extra}">
-  <span class="b-semcapa"><i aria-hidden="true">✦</i><b>${esc(l.titulo)}</b><small>${esc(l.autor || '')}</small></span>
+  <span class="b-semcapa"><i aria-hidden="true">${Ph('sparkle')}</i><b>${esc(l.titulo)}</b><small>${esc(l.autor || '')}</small></span>
   ${l.capa ? `<img src="${esc(l.capa)}" alt="Capa de ${esc(l.titulo)}" loading="lazy" onerror="this.remove()">` : ''}</span>`;
 
 function situacaoLivro(l) {
@@ -26,13 +26,13 @@ function situacaoLivro(l) {
   const texto = l.status === 'lendo' && Digital.eEpubSo(l) ? esc(Digital.texto(l.digital))
     : l.status === 'lendo' && !l.pagina ? (dados.sessoes.some(s => s.livro === l.id) ? 'Página não informada' : 'Ainda não iniciado')
     : l.status === 'lendo' ? (l.paginas ? `Página ${l.pagina} de ${l.paginas} · ${p}%` : `Página ${l.pagina}`)
-    : l.status === 'lido' ? `✓ Concluído${l.nota ? ' · ' + l.nota + '★' : ''}` : STATUS[l.status];
+    : l.status === 'lido' ? `${Ph('check')} Concluído${l.nota ? ' · ' + l.nota + Ph('star', 'ph-nota') : ''}` : STATUS[l.status];
   return `${barra}<small class="b-status ${l.status}">${texto}</small>`;
 }
 
 const seloFormato = l => l.digital ? `<span class="dg-formato">${Digital.FORMATOS[l.digital.formato]}</span>` : '';
 const textoProgresso = (l, p) => Digital.eEpubSo(l) ? `${esc(Digital.texto(l.digital))} lido` : l.paginas ? `Página ${l.pagina || 0} de ${l.paginas} · ${p}% concluído` : `Página atual: ${l.pagina || 0}`;
-const botaoFavorito = l => `<button class="b-fav" data-b="favorito" data-v="${l.id}" aria-pressed="${!!l.favorito}" aria-label="Favorito: ${esc(l.titulo)}">${l.favorito ? '♥' : '♡'}</button>`;
+const botaoFavorito = l => `<button class="b-fav" data-b="favorito" data-v="${l.id}" aria-pressed="${!!l.favorito}" aria-label="Favorito: ${esc(l.titulo)}">${Ph('heart')}</button>`;
 
 function cartaoEstante(l, visao) {
   const menu = `<button class="b-mais" data-b="acoes" data-v="${l.id}" aria-label="Ações de ${esc(l.titulo)}">•••</button>`;
@@ -53,19 +53,19 @@ function telaColecao() {
   const visao = prefEstante().visao, filtros = filtrosDoPainel();
   tela.innerHTML = `<div class="biblioteca">
     <header class="b-topo"><div><h1>Minha Estante</h1>${vazia ? '' : `<p class="b-resumo">${plural(dados.livros.length, 'livro', 'livros')}${lendo ? ` · ${lendo} lendo` : ''}</p>`}</div>
-      <button class="b-clubes" data-mg="clubes" aria-label="Clubes de leitura"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H10l-5 4v-4H4z"/></svg><span>Clubes</span></button>
+      <button class="b-clubes" data-mg="clubes" aria-label="Clubes de leitura">${Ph('chats-circle')}<span>Clubes</span></button>
       <button class="b-adicionar" data-b="adicionar" aria-haspopup="dialog"><span aria-hidden="true">＋</span> Adicionar</button></header>
-    ${vazia ? `<section class="cartao-ceu b-vazio"><span class="b-pilha" aria-hidden="true">✦<i></i><i></i><i></i></span>
+    ${vazia ? `<section class="cartao-ceu b-vazio"><span class="b-pilha" aria-hidden="true">${Ph('sparkle')}<i></i><i></i><i></i></span>
         <h2>Sua estante começa aqui.</h2><p>Adicione seu primeiro livro e comece a construir sua biblioteca pessoal.</p>
         <button class="dourado" data-b="adicionar">Adicionar primeiro livro</button><button class="d-exportar" data-acao="manual">Cadastrar manualmente</button></section>`
-    : bib.aba === 'colecoes' || bib.aba === 'fila' ? `<button class="l-link" data-b="aba" data-v="livros">‹ Todos os livros</button>${bib.aba === 'fila' ? telaFila() : telaColecoes()}` : `
-    ${c ? `<section class="b-dentro" style="--cor:${c.cor}"><button class="l-link" data-b="aba" data-v="colecoes">‹ Coleções</button><h2>${esc(c.nome)}</h2>${c.descricao ? `<p>${esc(c.descricao)}</p>` : ''}
+    : bib.aba === 'colecoes' || bib.aba === 'fila' ? `<button class="l-link" data-b="aba" data-v="livros">${Ph('caret-left')} Todos os livros</button>${bib.aba === 'fila' ? telaFila() : telaColecoes()}` : `
+    ${c ? `<section class="b-dentro" style="--cor:${c.cor}"><button class="l-link" data-b="aba" data-v="colecoes">${Ph('caret-left')} Coleções</button><h2>${esc(c.nome)}</h2>${c.descricao ? `<p>${esc(c.descricao)}</p>` : ''}
         <div><button data-b="por-na-colecao" data-v="${c.id}">＋ Adicionar livros</button><button data-b="editar-colecao" data-v="${c.id}">Editar</button><button class="excluir" data-b="apagar-colecao" data-v="${c.id}">Excluir</button></div></section>` : ''}
     <div class="b-busca">${tracos(LUPA)}<input type="search" id="b-busca" aria-label="Buscar na minha estante" placeholder="Buscar na minha estante" value="${esc(bib.busca)}" enterkeyhint="search" autocomplete="off">
-      <button data-b="limpar-busca" aria-label="Limpar busca" ${bib.busca ? '' : 'hidden'}>×</button></div>
+      <button data-b="limpar-busca" aria-label="Limpar busca" ${bib.busca ? '' : 'hidden'}>${Ph('x')}</button></div>
     <div class="b-situacoes" role="group" aria-label="Situação">${SITUACOES.map(([k, t]) => `<button data-b="status" data-v="${k}" aria-pressed="${bib.status === k}">${t}</button>`).join('')}</div>
     <div class="b-barra-topo"><div class="b-visoes" role="group" aria-label="Visualização">${VISOES.slice(0, 3).map(([k, t, d]) => `<button data-b="visao" data-v="${k}" aria-pressed="${visao === k}" aria-label="${t}" title="${t}">${tracos(d)}</button>`).join('')}
-        <button class="b-outras" data-b="visoes" aria-haspopup="dialog" aria-pressed="${visao === 'prateleira' || visao === 'ceu'}" aria-label="Mais visualizações" title="Mais visualizações">${tracos('M6 9l6 6 6-6')}</button></div>
+        <button class="b-outras" data-b="visoes" aria-haspopup="dialog" aria-pressed="${visao === 'prateleira' || visao === 'ceu'}" aria-label="Mais visualizações" title="Mais visualizações">${tracos('caret-down')}</button></div>
       <button class="cal-filtrar b-organizar" data-b="organizar" aria-haspopup="dialog">${icone('pilha')}Organizar</button>
       <button class="cal-filtrar" data-b="filtros" aria-haspopup="dialog" aria-label="Filtros${filtros.length ? `, ${filtros.length} em uso` : ''}">${desenho('ajustes')}<span>Filtros</span>${filtros.length ? '<i aria-hidden="true"></i>' : ''}</button></div>
     <div id="b-lista">${listaEstante()}</div>`}
@@ -104,7 +104,7 @@ const refazerLista = () => { const el = document.getElementById('b-lista'); if (
 /* ---------- constelação ---------- */
 function desenhoCeu(estrelas, escolhida) {
   return `<div class="b-ceu"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${estrelas.map(p => `${p.x},${p.y}`).join(' ')}"/></svg>
-    ${estrelas.map(p => `<button style="left:${p.x}%;top:${p.y}%;--cor:${p.cor}" data-b="estrela" data-v="${p.livro.id}" aria-pressed="${p.livro.id === escolhida}" aria-label="${esc(p.livro.titulo)}${p.livro.genero ? ', ' + esc(p.livro.genero) : ''}">✦</button>`).join('')}</div>`;
+    ${estrelas.map(p => `<button style="left:${p.x}%;top:${p.y}%;--cor:${p.cor}" data-b="estrela" data-v="${p.livro.id}" aria-pressed="${p.livro.id === escolhida}" aria-label="${esc(p.livro.titulo)}${p.livro.genero ? ', ' + esc(p.livro.genero) : ''}">${Ph('sparkle-cheio')}</button>`).join('')}</div>`;
 }
 function ceu(livros) {
   const e = Estante.estrelas(livros);
@@ -112,8 +112,8 @@ function ceu(livros) {
   const l = bib.estrela && livro(bib.estrela);
   const generos = [...new Set(e.map(p => p.livro.genero || 'Outro'))];
   return `${desenhoCeu(e, bib.estrela)}
-    <p class="b-chaves">${generos.map(g => `<span><i style="color:${Estante.corGenero(g)}">✦</i> ${g === 'Outro' ? 'Sem gênero ou outro' : esc(g)}</span>`).join('')}</p>
-    ${l ? `<button class="cartao-ceu cal-atalho" data-b="abrir" data-v="${l.id}">${capaLivro(l, 'mini')}<span><b>${esc(l.titulo)}</b><small>${esc(l.autor || '')}</small></span><i aria-hidden="true">›</i></button>` : '<p class="b-dica">Toque em uma estrela para ver o livro.</p>'}`;
+    <p class="b-chaves">${generos.map(g => `<span><i style="color:${Estante.corGenero(g)}">${Ph('sparkle-cheio')}</i> ${g === 'Outro' ? 'Sem gênero ou outro' : esc(g)}</span>`).join('')}</p>
+    ${l ? `<button class="cartao-ceu cal-atalho" data-b="abrir" data-v="${l.id}">${capaLivro(l, 'mini')}<span><b>${esc(l.titulo)}</b><small>${esc(l.autor || '')}</small></span><i aria-hidden="true">${Ph('caret-right')}</i></button>` : '<p class="b-dica">Toque em uma estrela para ver o livro.</p>'}`;
 }
 
 /* ---------- próximas leituras ---------- */
@@ -121,8 +121,8 @@ function telaFila() {
   const lista = Estante.fila(dados.livros, dados.fila);
   return `<section class="b-fila"><h2>Próximas leituras</h2><p class="fraco">Use as setas para definir a ordem.</p>
     ${lista.map((l, i) => `<article><span>${i + 1}</span><button data-b="abrir" data-v="${l.id}">${capaLivro(l, 'mini')}<b>${esc(l.titulo)}</b></button>
-      <button data-b="subir" data-v="${l.id}" aria-label="Subir ${esc(l.titulo)}" ${i ? '' : 'disabled'}>↑</button>
-      <button data-b="descer" data-v="${l.id}" aria-label="Descer ${esc(l.titulo)}" ${i < lista.length - 1 ? '' : 'disabled'}>↓</button></article>`).join('')
+      <button data-b="subir" data-v="${l.id}" aria-label="Subir ${esc(l.titulo)}" ${i ? '' : 'disabled'}>${Ph('arrow-up')}</button>
+      <button data-b="descer" data-v="${l.id}" aria-label="Descer ${esc(l.titulo)}" ${i < lista.length - 1 ? '' : 'disabled'}>${Ph('arrow-down')}</button></article>`).join('')
       || '<div class="cartao-ceu b-vazio"><p>Marque livros como “Quero ler” para montar sua fila.</p><button class="contorno-b" data-aba="buscar">Procurar livros</button></div>'}</section>`;
 }
 
@@ -130,7 +130,7 @@ function telaFila() {
 function telaColecoes() {
   return `<section><h2 class="b-sub">Coleções</h2><div class="b-colecoes">${colecoes().map(c => {
     const seus = c.livros.map(livro).filter(Boolean);
-    return `<button data-b="colecao" data-v="${c.id}" style="--cor:${c.cor}"><span class="b-leque">${seus.length ? seus.slice(0, 4).map(l => capaLivro(l)).join('') : '<i aria-hidden="true">✦</i>'}</span>
+    return `<button data-b="colecao" data-v="${c.id}" style="--cor:${c.cor}"><span class="b-leque">${seus.length ? seus.slice(0, 4).map(l => capaLivro(l)).join('') : `<i aria-hidden="true">${Ph('sparkle')}</i>`}</span>
       <b>${esc(c.nome)}</b><small>${plural(seus.length, 'livro', 'livros')}${c.descricao ? ' · ' + esc(c.descricao) : ''}</small></button>`;
   }).join('')}<button class="nova" data-b="nova-colecao"><span class="b-leque"><i aria-hidden="true">＋</i></span><b>Criar coleção</b><small>Agrupe livros do seu jeito</small></button></div></section>`;
 }
@@ -295,7 +295,7 @@ function folhaAcoes(livroId) {
 function folhaSituacao(livroId) {
   const l = livro(livroId);
   abrirFolha(`<div class="d-form"><h2>Situação de ${esc(l.titulo)}</h2>
-    ${Object.entries(STATUS).map(([k, v]) => `<button class="b-acao" data-b="mudar" data-v="${k}" data-livro="${l.id}" aria-pressed="${l.status === k}">${l.status === k ? '✓ ' : ''}${v}</button>`).join('')}
+    ${Object.entries(STATUS).map(([k, v]) => `<button class="b-acao" data-b="mudar" data-v="${k}" data-livro="${l.id}" aria-pressed="${l.status === k}">${l.status === k ? Ph('check') + ' ' : ''}${v}</button>`).join('')}
     <button class="botao sec" data-acao="fechar">Cancelar</button></div>`);
 }
 
@@ -337,21 +337,21 @@ function telaLivro(l) {
   const falta = ritmo && l.status === 'lendo' && l.paginas > (l.pagina || 0) ? (l.paginas - (l.pagina || 0)) / ritmo * 3600 : 0;
   const p = Estante.progresso(l), vezes = Estante.conclusoes(l);
   const lerDigital = l.digital ? `<button class="${l.digital.so ? 'dourado' : 'botao sec'}" data-dig="ler" data-v="${l.id}">${!Arquivos.tem(l.id) ? 'Adicionar arquivo neste aparelho' : l.digital.pos ? 'Continuar no leitor' : 'Abrir livro'}</button>` : '';
-  const acao = c?.livro === l.id ? `<button class="dourado" data-l="preparar" data-v="${l.id}">▶ Voltar ao cronômetro</button>`
+  const acao = c?.livro === l.id ? `<button class="dourado" data-l="preparar" data-v="${l.id}">${Ph('play-cheio')} Voltar ao cronômetro</button>`
     : l.status === 'lido' ? `<button class="dourado" data-b="secao" data-v="historico">Ver histórico</button><button class="d-exportar" data-b="reler" data-v="${l.id}">Reler livro</button>`
     : l.digital?.so ? ''
-    : `<button class="dourado" data-l="preparar" data-v="${l.id}">▶ ${l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura'}</button>`;
+    : `<button class="dourado" data-l="preparar" data-v="${l.id}">${Ph('play-cheio')} ${l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura'}</button>`;
   const vistas = Metricas.naJanela(sessoes, dia(Date.now()));
   const secao = (k, corpo) => `<div id="s-${k}" role="tabpanel" ${bib.secao === k ? '' : 'hidden'}>${corpo}</div>`;
   const info = [['Autor', l.autor], ['Editora', l.editora], ['Ano', l.ano], ['ISBN', l.isbn], ['Gênero', l.genero], ['Total de páginas', l.paginas],
     ['Na estante desde', l.adicionado && dataLonga(dia(l.adicionado))], ['Coleções', Estante.colecoesDe(colecoes(), l.id).map(x => x.nome).join(', ')]].filter(x => x[1]);
 
   tela.innerHTML = `<div class="b-detalhe" style="--cor:${Estante.corGenero(l.genero)}">
-    <div class="b-nav"><button class="voltar" data-acao="voltar">‹ Voltar</button><button class="b-mais" data-b="acoes" data-v="${l.id}" aria-label="Mais ações">•••</button></div>
+    <div class="b-nav"><button class="voltar" data-acao="voltar">${Ph('caret-left')} Voltar</button><button class="b-mais" data-b="acoes" data-v="${l.id}" aria-label="Mais ações">•••</button></div>
     <header class="b-ficha">${capaLivro(l, 'grande')}
       <h2>${esc(l.titulo)}</h2><p>${esc(l.autor || 'Autor não informado')}</p>
-      <p class="b-selos">${l.genero ? `<span class="genero">✦ ${esc(l.genero)}</span>` : ''}<span>${l.status === 'lido' ? '✓ ' : ''}${STATUS[l.status]}</span>${seloFormato(l)}
-        <button data-b="favorito" data-v="${l.id}" aria-pressed="${!!l.favorito}">${l.favorito ? '♥ Favorito' : '♡ Favoritar'}</button></p>
+      <p class="b-selos">${l.genero ? `<span class="genero">${Ph('sparkle')} ${esc(l.genero)}</span>` : ''}<span>${l.status === 'lido' ? Ph('check') + ' ' : ''}${STATUS[l.status]}</span>${seloFormato(l)}
+        <button data-b="favorito" data-v="${l.id}" aria-pressed="${!!l.favorito}">${Ph('heart')} ${l.favorito ? 'Favorito' : 'Favoritar'}</button></p>
       <p class="b-progresso">${textoProgresso(l, p)}</p>
       ${l.paginas || Digital.eEpubSo(l) ? `<div class="barra" role="progressbar" aria-label="Progresso" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div>` : ''}
       ${lerDigital}

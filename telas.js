@@ -59,7 +59,7 @@ function cartao(l, acao = 'abrir', valor = l.id) {
   return `<button class="livro" data-acao="${acao}" data-v="${esc(valor)}">${capa(l)}<div>
     <b>${esc(l.titulo)}</b><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>
     ${l.status === 'lendo' && l.paginas ? `<div class="barra"><i style="width:${pct(l)}%"></i></div><p class="fraco">${pct(l)}%</p>` : ''}
-    ${l.nota ? `<p class="estrelas">${'★'.repeat(l.nota)}</p>` : ''}
+    ${l.nota ? `<p class="estrelas">${Ph('star', 'ph-nota').repeat(l.nota)}</p>` : ''}
   </div></button>`;
 }
 
@@ -67,24 +67,24 @@ const NIVEIS = Jornada.NIVEIS; // as regras moram em jornada.js
 
 /* Ícones de linha usados nas Conquistas. */
 const DESENHOS = {
-  relogio: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 7v5l3 2',
-  livro: 'M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11',
-  calendario: 'M5 6h14v14H5zM5 10h14M9 3v4M15 3v4',
-  lua: 'M19 14.500A8 8 0 0 1 9.500 5a8 8 0 1 0 9.500 9.500z',
-  chama: 'M12 3c1 4 6 5.500 6 11a6 6 0 0 1-12 0c0-2.500 1.500-4 2.500-5 0 2 1 3 2 3 0-3 0-6 1.500-9z',
-  pagina: 'M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5',
-  trofeu: 'M8 4h8v5a4 4 0 0 1-8 0zM8 6H5c0 3 1.500 4 3 4M16 6h3c0 3-1.500 4-3 4M12 13v4M8 20h8M10 17h4',
-  broto: 'M12 21v-8M12 13c0-4-3-6-7-6 0 4 3 6 7 6M12 11c0-4 3-7 7-7 0 4-3 7-7 7',
-  raio: 'M13 3 5 14h6l-1 7 8-11h-6z',
-  coroa: 'M4 8l4 4 4-7 4 7 4-4-2 11H6z',
-  pilha: 'M5 4h4v16H5zM10 7h4v13h-4zM15.500 5.500l3.800-1 3.200 14.500-3.800 1z',
-  monte: 'M3 19l6-11 4 6 2-3 6 8z',
-  alvo: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8',
-  ampulheta: 'M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9s8 4 8 9',
-  gema: 'M7 4h10l4 5-9 11L3 9zM3 9h18',
-  cadeado: 'M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z',
+  relogio: 'clock',
+  livro: 'book',
+  calendario: 'calendar-blank',
+  lua: 'moon',
+  chama: 'flame',
+  pagina: 'file-text',
+  trofeu: 'trophy',
+  broto: 'plant',
+  raio: 'lightning',
+  coroa: 'crown',
+  pilha: 'books',
+  monte: 'mountains',
+  alvo: 'target',
+  ampulheta: 'hourglass',
+  gema: 'diamond',
+  cadeado: 'lock-simple',
 };
-const icone = nome => `<svg class="traco" viewBox="0 0 24 24" aria-hidden="true"><path d="${DESENHOS[nome]}"/></svg>`;
+const icone = nome => Ph(DESENHOS[nome], 'traco');
 /* Tempo do jeito que se fala: "0 min", "45 min", "2 h", "2 h 10 min". */
 const tempo = seg => {
   const min = Math.floor(seg / 60), h = Math.floor(min / 60);

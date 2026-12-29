@@ -148,7 +148,7 @@ async function abrirCategoria(genero) {
 /* Mesmo cabeçalho em todas as seções: título à esquerda, controles à direita. */
 const secao = (titulo, sub, corpo, extra = '') => `<section class="secao">
   <div class="cabecalho"><div><h2>${titulo}</h2>${sub ? `<p class="fraco">${sub}</p>` : ''}</div>${extra}</div>${corpo}</section>`;
-const setas = (acao, alvo = '') => `<div class="setas"><button data-acao="${acao}" data-v="-1" data-alvo="${alvo}" aria-label="Anterior">‹</button><button data-acao="${acao}" data-v="1" data-alvo="${alvo}" aria-label="Próximo">›</button></div>`;
+const setas = (acao, alvo = '') => `<div class="setas"><button data-acao="${acao}" data-v="-1" data-alvo="${alvo}" aria-label="Anterior">${Ph('caret-left')}</button><button data-acao="${acao}" data-v="1" data-alvo="${alvo}" aria-label="Próximo">${Ph('caret-right')}</button></div>`;
 
 function telaEstante() {
   const lista = dados.livros.filter(l => l.status === filtro);
@@ -164,7 +164,7 @@ function telaEstante() {
     ${!dados.livros.length ? '' : secao('Minha estante', '', `<div class="chips">${Object.entries(STATUS).map(([k, v]) => `<button class="${k === filtro ? 'ativo' : ''}" data-acao="filtro" data-v="${k}">${v} ${dados.livros.filter(l => l.status === k).length}</button>`).join('')}</div>
       <div class="capas">${lista.map(l => `<button data-acao="abrir" data-v="${l.id}">
           ${l.capa ? capa(l, 'cheia') : `<div class="capa cheia semfoto">${esc(l.titulo)}</div>`}<span>${esc(l.titulo)}</span></button>`).join('')}
-        <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ›</button>')}
+        <button data-aba="buscar"><div class="capa cheia nova">＋</div><span>Adicionar</span></button></div>`, '<button class="limpar" data-aba="minha">Ver tudo ' + Ph('caret-right') + '</button>')}
     ${dados.livros.length ? '' : escolhasInicio}
     <div class="ini-baixo">
     ${secao('Livros em alta', 'Os e-books mais vendidos na Apple Books Brasil', '<div class="fila" id="populares"><div class="esqueleto" role="status" aria-label="Carregando"><i></i><i></i><i></i></div></div>', setas('rolar', 'populares'))}
@@ -210,7 +210,7 @@ const atalhos = lista => `<div class="atalhos">${lista.map(q => `<button data-ac
 
 function listaResultados() {
   const titulo = aviso || (resultados.length ? `${resultados.length} resultados para “${esc(termo)}”` : '');
-  return `<div class="cabecalho"><p>${titulo}</p><button class="limpar" data-acao="limparBusca">✕ Limpar</button></div>
+  return `<div class="cabecalho"><p>${titulo}</p><button class="limpar" data-acao="limparBusca">${Ph('x')} Limpar</button></div>
     <div class="resultados">${resultados.map((r, i) => cartao(r, 'resultado', i)).join('')}</div>`;
 }
 
@@ -222,12 +222,12 @@ function telaBuscar() {
       <h1>O que você vai ler hoje?</h1>
       <p>Procure por título, autor ou pelo ISBN, o número abaixo do código de barras.</p>
       <form id="busca">
-        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        ${Ph('magnifying-glass')}
         <input type="search" name="q" placeholder="Título, autor ou ISBN" value="${esc(termo)}" enterkeyhint="search" autocomplete="off">
         <button>Buscar</button>
       </form>
       ${atalhos(SUGESTOES)}
-      <button class="surpresa" data-acao="surpresa">✦ Me surpreenda: o eclipse escolhe um livro</button>
+      <button class="surpresa" data-acao="surpresa">${Ph('sparkle')} Me surpreenda: o eclipse escolhe um livro</button>
     </section>
 
     <div id="lista">${procurando ? listaResultados() : ''}</div>
@@ -239,7 +239,7 @@ function telaBuscar() {
     </div>
 
     <section class="manual">
-      <i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg></i>
+      <i>${Ph('pencil-simple', 'ico')}</i>
       <div><h3>Não encontrou o seu livro?</h3><p>Cadastre você mesmo, com a foto da capa do seu exemplar.</p></div>
       <button data-acao="manual">Cadastrar livro</button>
     </section>

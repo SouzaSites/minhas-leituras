@@ -31,7 +31,7 @@ const livro = i => dados.livros.find(l => l.id === i);
 const dia = Tempo.dia;
 const duracao = s => s < 60 ? `${Math.round(s)} s` : s < 3600 ? `${Math.floor(s / 60)} min` : `${Math.floor(s / 3600)} h ${Math.floor(s % 3600 / 60)} min`;
 const relogio = s => [s / 3600, s % 3600 / 60, s % 60].map(n => String(Math.floor(n)).padStart(2, '0')).join(':');
-const ICONE_LIVRO = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1.500 6-1 8 1 2-2 5-2.500 8-1v13c-3-1.500-6-1-8 1-2-2-5-2.500-8-1zM12 6v13"/></svg>';
+const ICONE_LIVRO = Ph('book-open', 'ico');
 const capa = (l, extra = '') => `<div class="capa ${extra}">${l.capa ? `<img src="${esc(l.capa)}" alt="" onerror="this.outerHTML=ICONE_LIVRO">` : ICONE_LIVRO}</div>`;
 
 const sequencia = () => Jornada.ofensiva(dados.sessoes, dados.protecoes, Date.now()).atual;
@@ -123,7 +123,7 @@ function telaAjustes() {
   const n = NIVEIS.findLastIndex(([m]) => minutos >= m);
   // a entrada em cascata só acontece ao chegar na aba, não a cada ajuste
   const chegando = !tela.querySelector('.ajustes');
-  const icone = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
+  const icone = n => Ph(n);
   const cartaoAjuste = (titulo, d, corpo) => `<section class="bloco"><h2>${icone(d)}${titulo}</h2>${corpo}</section>`;
   const meta = (campo, nome, unidade, valor, salto) => `<div class="meta-linha">
       <label for="m-${campo}">${nome}</label>
@@ -132,13 +132,13 @@ function telaAjustes() {
         <span><input id="m-${campo}" type="number" inputmode="numeric" min="1" data-muda="${campo}" value="${valor}"><small>${unidade}</small></span>
         <button data-passo="${salto}" data-campo="${campo}" aria-label="Aumentar ${nome.toLowerCase()}">+</button>
       </div></div>`;
-  const acao = (nome, texto, d) => `${icone(d)}<span><b>${nome}</b><small>${texto}</small></span><i>›</i>`;
+  const acao = (nome, texto, d) => `${icone(d)}<span><b>${nome}</b><small>${texto}</small></span><i>${Ph('caret-right')}</i>`;
 
   tela.innerHTML = `<div class="ajustes ${chegando ? 'chegando' : ''}">
     <h1 class="titulo-pagina">Ajustes</h1>
 
     <section class="bloco perfil-cartao">
-      <label class="trocar-foto" aria-label="Trocar foto de perfil">${avatar()}<i>${icone('M4 8h3l2-3h6l2 3h3v11H4zM12 16a3.200 3.200 0 1 0 0-6.400 3.200 3.200 0 0 0 0 6.400')}</i>
+      <label class="trocar-foto" aria-label="Trocar foto de perfil">${avatar()}<i>${icone('camera')}</i>
         <input type="file" id="foto-perfil" accept="image/*" hidden></label>
       <div><h3>${esc(p.nome)}</h3>
         <p class="nivel-selo">Nível ${n + 1} · ${NIVEIS[n][1]}</p>
@@ -146,36 +146,36 @@ function telaAjustes() {
         ${p.foto ? '<div class="foto-acoes"><button id="ajustar-foto">Ajustar foto</button><button id="remover-foto">Remover foto</button></div>' : ''}</div>
     </section>
 
-    ${cartaoAjuste('Preferências de leitura', 'M12 20s-8-4.500-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 9c0 6.500-8 11-8 11z', `
+    ${cartaoAjuste('Preferências de leitura', 'heart', `
       <p class="ajuda">Toque num gênero para escolher ou tirar.</p>
       <div class="gostos">${CATEGORIAS.map(([g, nome, cor]) => `<button style="--cor:${cor}" data-gosto="${g}" aria-pressed="${p.generos.includes(g)}">${esc(nome)}</button>`).join('')}</div>
       <button class="secundario" data-q="refazer">Editar preferências</button>`)}
 
-    ${cartaoAjuste('Metas de leitura', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8', `
+    ${cartaoAjuste('Metas de leitura', 'target', `
       ${meta('meta', 'Por dia', 'min', dados.meta, 5)}
       ${meta('metaLivros', 'No ano', 'livros', dados.metaLivros || 12, 1)}
       <p class="ajuda">Metas opcionais</p>
       ${METAS_EXTRAS.map(([campo, nome, unidade, padrao, salto]) => `<label class="d-opcao"><input type="checkbox" data-muda="liga-${campo}" ${dados[campo] ? 'checked' : ''}> ${nome}</label>
         ${dados[campo] ? meta(campo, nome, unidade, dados[campo], salto) : ''}`).join('')}`)}
 
-    ${cartaoAjuste('Ofensiva e celebrações', 'M12 3c1 5 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 1-2-1-5 1-9z', `
+    ${cartaoAjuste('Ofensiva e celebrações', 'flame', `
       ${[['conquistas', 'Celebrar conquistas'], ['niveis', 'Celebrar novos níveis'], ['metas', 'Avisar quando bater uma meta']].map(([k, nome]) => `<label class="d-opcao"><input type="checkbox" data-muda="celebrar-${k}" ${prefCelebrar(k) ? 'checked' : ''}> ${nome}</label>`).join('')}
       <label class="d-opcao"><input type="checkbox" data-muda="usarProtecao" ${dados.usarProtecao ? 'checked' : ''}> Proteção de ofensiva</label>
       <p class="ajuda">Se ficar um dia sem ler, você pode proteger o dia anterior, até ${Jornada.PROTECOES_POR_MES} vezes por mês. Ele não conta como lido.</p>`)}
 
-    ${cartaoAjuste('Áudio', 'M4 9h4l5-4v14l-5-4H4zM16.500 8.500a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12', ajustesDeAudio())}
+    ${cartaoAjuste('Áudio', 'speaker-high', ajustesDeAudio())}
 
     ${cartaoAjuste('Diário Literário', ASPAS, `
       <label class="d-opcao"><input type="checkbox" id="d-citacao-dia" ${dados.semCitacaoDia ? '' : 'checked'}> Mostrar uma frase do meu diário na tela inicial</label>
       <label class="d-opcao"><input type="checkbox" id="d-abertura" ${dados.semAbertura ? '' : 'checked'}> Mostrar citação do dia ao abrir</label>
       <button class="botao sec" data-citacao="ver">Ver citação do dia</button>`)}
 
-    ${cartaoAjuste('Seus dados', 'M5 6c0-4 14-4 14 0s-14 4-14 0v12c0 4 14 4 14 0V6M5 12c0 4 14 4 14 0', `
+    ${cartaoAjuste('Seus dados', 'database', `
       <p class="ajuda">${usuario ? (Sincronia.pendente(dados) ? 'Há mudanças guardadas neste aparelho que ainda vão para a sua conta.' : 'Tudo fica salvo na sua conta. O arquivo é uma garantia a mais.') : 'Por enquanto fica tudo neste aparelho. Vale guardar uma cópia.'}</p>
-      <button class="acao" data-acao="exportar">${acao('Exportar dados', 'Salva um arquivo com livros e leituras', 'M12 4v11m-4-4 4 4 4-4M5 20h14')}</button>
-      <label class="acao" tabindex="0">${acao('Importar dados', 'Traz de volta um arquivo exportado', 'M12 16V5m-4 4 4-4 4 4M5 20h14')}<input type="file" accept=".json,application/json" data-muda="importar" hidden></label>`)}
+      <button class="acao" data-acao="exportar">${acao('Exportar dados', 'Salva um arquivo com livros e leituras', 'download-simple')}</button>
+      <label class="acao" tabindex="0">${acao('Importar dados', 'Traz de volta um arquivo exportado', 'upload-simple')}<input type="file" accept=".json,application/json" data-muda="importar" hidden></label>`)}
 
-    ${usuario ? cartaoAjuste('Conta', 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8M4 21c0-7 16-7 16 0', `
+    ${usuario ? cartaoAjuste('Conta', 'user', `
       <p class="email">${esc(usuario.email)}</p>
       <button class="sair" id="sair">Sair da conta</button>`) : ''}
   </div>`;
@@ -191,7 +191,8 @@ function avisarSalvo(texto = '✓ Salvo') {
     el.setAttribute('role', 'status');
     document.body.append(el);
   }
-  el.textContent = texto;
+  el.innerHTML = Ph(texto.startsWith('★') ? 'star' : texto.startsWith('◈') ? 'shield-check' : 'check');
+  el.append(texto.replace(/^[✓★◈] /, ''));
   el.classList.add('on');
   clearTimeout(avisoSalvo);
   avisoSalvo = setTimeout(() => el.classList.remove('on'), 1600);

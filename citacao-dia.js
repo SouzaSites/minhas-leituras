@@ -31,10 +31,10 @@ const CitacaoDia = (() => {
     d.className = `cit ${ArteCitacao.claro(c.arte) && !c.imagem ? 'clara' : ''} ${tamanho}`;
     d.innerHTML = `<canvas class="cit-arte" aria-hidden="true"></canvas>
       <div class="cit-pagina">
-        <header><p><b>Citação do dia</b><span>${dataLonga(new Date())}</span></p><button data-cit="fechar" aria-label="Fechar">✕</button></header>
+        <header><p><b>Citação do dia</b><span>${dataLonga(new Date())}</span></p><button data-cit="fechar" aria-label="Fechar">${Ph('x')}</button></header>
         <div class="cit-meio"><blockquote>${esc(c.texto)}</blockquote></div>
         <footer><p><b>${esc(c.autor)}</b><span>${esc(c.obra)}</span></p>
-          <div class="cit-acoes"><button data-cit="salvar" aria-pressed="${salva(c)}">${salva(c) ? '★ Salva no diário' : '☆ Salvar'}</button>${c.protegida ? '' : '<button data-cit="previa">Compartilhar</button>'}</div>
+          <div class="cit-acoes"><button data-cit="salvar" aria-pressed="${salva(c)}">${Ph('star')} ${salva(c) ? 'Salva no diário' : 'Salvar'}</button>${c.protegida ? '' : '<button data-cit="previa">Compartilhar</button>'}</div>
           <button class="cit-seguir" data-cit="fechar">Continuar</button>
           <details><summary>Fonte</summary><p>${esc(c.edicao)}. ${esc(c.direitos)}.${c.protegida ? '' : ' Grafia atualizada.'}${c.fonte ? ` <a href="${esc(c.fonte)}" target="_blank" rel="noopener">Ver o texto original</a>` : ''}${c.credito ? `<br>Imagem: ${esc(c.credito)}` : ''}</p></details>
         </footer>
@@ -43,7 +43,7 @@ const CitacaoDia = (() => {
       const b = e.target.closest('[data-cit]');
       if (!b) return;
       if (b.dataset.cit === 'fechar') fechar();
-      if (b.dataset.cit === 'salvar') { salvarNoDiario(c); b.textContent = '★ Salva no diário'; b.setAttribute('aria-pressed', 'true'); }
+      if (b.dataset.cit === 'salvar') { salvarNoDiario(c); b.innerHTML = `${Ph('star')} Salva no diário`; b.setAttribute('aria-pressed', 'true'); }
       if (b.dataset.cit === 'previa') previa(c);
       if (b.dataset.cit === 'voltar') d.querySelector('.cit-previa')?.remove();
       if (b.dataset.cit === 'enviar') enviarImagem(c);
@@ -87,7 +87,7 @@ const CitacaoDia = (() => {
     g.fillStyle = veu; g.fillRect(0, 0, 1080, 1920);
     g.textAlign = 'center'; g.fillStyle = tinta; g.shadowColor = claro ? '#0000' : '#000b'; g.shadowBlur = 16;
     const corpo = c.texto.length < 60 ? 76 : c.texto.length < 130 ? 62 : 50;
-    g.font = `400 ${corpo}px system-ui, -apple-system, sans-serif`;
+    g.font = `400 ${corpo}px Lora, Georgia, serif`;
     const linhas = c.texto.split('\n').flatMap(verso => verso.split(' ').reduce((ls, p) => {
       const junto = ls.length ? `${ls.at(-1)} ${p}` : p;
       ls.length && g.measureText(junto).width <= 900 ? ls[ls.length - 1] = junto : ls.push(p);
@@ -95,9 +95,9 @@ const CitacaoDia = (() => {
     }, []));
     let y = 800 - linhas.length * corpo * .7;
     linhas.forEach(l => g.fillText(l, 540, y += corpo * 1.4));
-    g.font = '700 36px system-ui, sans-serif'; g.fillText(c.autor, 540, y += 120);
-    g.font = '400 30px system-ui, sans-serif'; g.fillText(c.obra, 540, y + 48);
-    g.globalAlpha = .75; g.font = '600 26px system-ui, sans-serif';
+    g.font = '700 36px Manrope, system-ui, sans-serif'; g.fillText(c.autor, 540, y += 120);
+    g.font = '400 30px Manrope, system-ui, sans-serif'; g.fillText(c.obra, 540, y + 48);
+    g.globalAlpha = .75; g.font = '600 26px Manrope, system-ui, sans-serif';
     g.fillText(`Minhas Leituras · ${new Date().toLocaleDateString('pt-BR')}`, 540, 1850);
     return tela;
   }

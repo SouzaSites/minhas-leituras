@@ -23,8 +23,9 @@
   --gradient-primary:linear-gradient(135deg,#ffe29a,#f5bd32 55%,#d99a14);
   --gradient-progress:linear-gradient(90deg,#d99a14,#ffe29a);
   /* tipografia */
-  --font-ui:'Archivo',-apple-system,system-ui,sans-serif;
-  --font-editorial:Fraunces,Georgia,serif;
+  --font-ui:'Manrope',-apple-system,system-ui,sans-serif;
+  --font-editorial:'Lora',Georgia,serif;
+  --font-titulo:'Cormorant Garamond','Lora',Georgia,serif;
   --text-page:800 26px/1.15 var(--font-ui);
   --text-section:800 19px/1.25 var(--font-ui);
   /* espaços */
@@ -115,3 +116,18 @@ body>nav button.ativo{color:var(--color-primary)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+/* ---------- ícones (Phosphor): preenchidos só no que está ativo ---------- */
+svg.ph,svg.ph path{fill:currentColor!important;stroke:none!important}
+:where(svg.ph){width:1em;height:1em;vertical-align:-.125em;flex:none}
+svg.ph .ph-cheio{display:none}
+:is(.ativo,.on,[aria-pressed=true],[aria-current=page],[aria-selected=true])>svg.ph-dupla .ph-linha{display:none}
+:is(.ativo,.on,[aria-pressed=true],[aria-current=page],[aria-selected=true])>svg.ph-dupla .ph-cheio{display:inline}
+#salvo svg.ph{margin-right:6px}
+svg.ph-nota .ph-linha{display:none}
+svg.ph-nota .ph-cheio{display:inline}
+.b-selos svg.ph,.b-fila svg.ph{margin-right:.3em}
+/* o que a pessoa lê e escreve fica em Lora, também no diário */
+.nota-d .d-texto,.d-origem b,#folha .d-form textarea,.d-pagina .d-corpo,.pn-texto{font-family:var(--font-editorial)}
+.retro-estrelas svg.ph .ph-linha{display:none}
+.retro-estrelas svg.ph .ph-cheio{display:inline}
