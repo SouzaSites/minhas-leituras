@@ -180,7 +180,7 @@ const Constelacao = (() => {
   }
 
   /* Liga o desenho a uma <canvas> da página. Devolve quem toca a animação e quem acha a estrela tocada. */
-  function naTela(tela, ceu, { pausada = () => false, escala = Math.min(2, devicePixelRatio || 1) } = {}) {
+  function naTela(tela, ceu, { pausada = () => false, escala = Math.min(2, devicePixelRatio || 1), ritmo = 1 } = {}) {
     const lado = () => tela.clientWidth || 320;
     let t = 0;
     const desenhar = quando => {
@@ -204,7 +204,7 @@ const Constelacao = (() => {
         let antes = performance.now(), passou = 0;
         const passo = agora => {
           if (!tela.isConnected) return;
-          if (!pausada()) passou += Math.min(.05, Math.max(0, (agora - antes) / 1000));
+          if (!pausada()) passou += Math.min(.05, Math.max(0, (agora - antes) / 1000)) * ritmo;
           antes = agora;
           desenhar(Math.min(DURACAO, passou));
           if (passou < DURACAO) requestAnimationFrame(passo);

@@ -44,7 +44,7 @@ function contar(el, duracao = 1600) {
 
 /* ---------- cenas ---------- */
 function cenaAbertura(r) {
-  const nome = nomePublico(), parou = !retro.cine && retro.memoria[r.ano];
+  const nome = nomePublico(), parou = retro.memoria[r.ano];
   return { id: 'abertura', arte: 'abertura', html: `
     ${nome ? `<p class="ab-nome">${esc(nome)}</p>` : ''}
     <p class="ab-frase">Um ano entre páginas</p>
@@ -391,7 +391,7 @@ function ligarConstelacao(palco, animar) {
   const tela = palco.querySelector('canvas.ceu');
   if (!tela) return;
   const r = retro.r, ceu = Constelacao.montar(dados.sessoes, r.ano);
-  tela.controle = Constelacao.naTela(tela, ceu, { pausada: () => retro.parada });
+  tela.controle = Constelacao.naTela(tela, ceu, { pausada: () => retro.parada, ritmo: .6 });
   if (!animar) tela.controle.completo();
   tela.addEventListener('click', e => {
     const caixa = tela.getBoundingClientRect(), estrela = tela.controle.achar(e.clientX - caixa.left, e.clientY - caixa.top);
@@ -494,6 +494,7 @@ const ACOES_DA_CENA = {
     navigator.vibrate?.(30);
     if (retro.calmo) return abrir();
     da.classList.add('abrindo'); // a capa gira; só depois a cena mostra o livro em destaque
+    faiscas(da.querySelector('.lv'));
     setTimeout(() => { if (da.isConnected) abrir(); }, 1250);
   },
   'do-ano'(v) { localStorage.setItem(CHAVE_DO_ANO(retro.ano), v); refazerTela(); },
@@ -507,6 +508,20 @@ function trocarMiolo(id, html) {
   if (el) el.innerHTML = html;
 }
 
+/* Um clarão e um punhado de faíscas saindo do que acabou de ser aberto. */
+function faiscas(alvo) {
+  const caixa = alvo.getBoundingClientRect(), f = document.createElement('div');
+  f.className = 'faiscas';
+  f.setAttribute('aria-hidden', 'true');
+  f.style.cssText = `left:${caixa.left + caixa.width / 2}px;top:${caixa.top + caixa.height / 2}px`;
+  f.innerHTML = '<b></b>' + Array.from({ length: 36 }, (_, i) => {
+    const a = i / 36 * Math.PI * 2 + Math.random() * .3, r = 90 + Math.random() * 170;
+    return `<i style="--x:${Math.cos(a) * r}px;--y:${Math.sin(a) * r - 40}px;--t:${2 + Math.random() * 4}px;--a:${Math.random() * 450}ms"></i>`;
+  }).join('');
+  document.getElementById('retro').append(f);
+  setTimeout(() => f.remove(), 2600);
+}
+
 function abrirEnvelope() {
   if (retro.env.fase !== 'fechado') return;
   const en = document.querySelector('#retro .en');
@@ -514,5 +529,6 @@ function abrirEnvelope() {
   navigator.vibrate?.(30);
   if (!en || retro.calmo) return trocarMiolo('en', miolodoEnvelope());
   en.classList.add('abrindo');
+  faiscas(en);
   setTimeout(() => { if (en.isConnected) trocarMiolo('en', miolodoEnvelope()); }, 850);
 }

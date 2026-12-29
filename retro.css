@@ -477,7 +477,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .ceus-lista b{display:block;font:700 16px Fraunces,Georgia,serif;color:#ffe7b0}
 .ceus-lista span{font-size:12px;color:#aab4d0}
 
-/* prévia da nova viagem: cenários em vídeo atrás das cenas */
+/* a viagem: cenários em vídeo atrás das cenas */
 #retro>.cine-fundo{position:absolute;inset:0;overflow:hidden;background:#04050f;pointer-events:none}
 .cine-fundo :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .cine-fundo video{opacity:0}
@@ -486,6 +486,13 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .cine-tinta{background:radial-gradient(120% 70% at 20% 62%,var(--mes,transparent),transparent 70%);mix-blend-mode:soft-light;opacity:.75}
 .cine-veu{background:linear-gradient(to top,#04050fee 0%,#04050fb8 26%,#04050f33 50%,transparent 62%),linear-gradient(to bottom,#04050f99,transparent 14%)}
 .cine-fundo[data-lado=t] .cine-veu{background:linear-gradient(to bottom,#04050fe6 0%,#04050fa8 40%,transparent 66%)}
-#retro.cine .retro-ceu-fundo{display:none}
-#retro.cine.voando .retro-pular{width:auto;height:auto;min-height:40px;padding:0 16px;overflow:visible;clip-path:none}
-.retro-acesso .previa-nova{display:block;margin:12px auto 0;min-height:44px;padding:0 18px;border-radius:var(--radius-pill);border:1px solid #ffd47a55;background:#0c0e2499;color:#ffe1a1;font-weight:700;font-size:14px}
+.cine-fundo[data-lado=c] .cine-veu{background:linear-gradient(#04050fb3,#04050f8c 45%,#04050fcc)}
+#retro .retro-ceu-fundo{display:none}
+#retro.voando .retro-pular{width:auto;height:auto;min-height:40px;padding:0 16px;overflow:visible;clip-path:none}
+/* clarão e faíscas ao abrir o envelope ou o livro */
+#retro>.faiscas{position:fixed;z-index:4;width:0;height:0;pointer-events:none}
+.faiscas :is(b,i){position:absolute;border-radius:50%;animation-fill-mode:both}
+.faiscas b{width:420px;height:420px;margin:-210px;background:radial-gradient(circle,#fff3cfcc,#ffc25a55 28%,transparent 66%);animation:clarao 1.5s ease-out}
+.faiscas i{width:var(--t);height:var(--t);background:#ffe9b0;box-shadow:0 0 8px 2px #ffc25acc;animation:faisca 1.6s cubic-bezier(.15,.7,.3,1) var(--a)}
+@keyframes clarao{0%{opacity:0;transform:scale(.2)}30%{opacity:1}100%{opacity:0;transform:scale(1.5)}}
+@keyframes faisca{0%{opacity:0;transform:none}12%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(.3)}}

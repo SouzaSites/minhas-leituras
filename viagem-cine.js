@@ -1,8 +1,16 @@
-// Prévia da nova viagem: cenários pré-renderizados no Blender atrás das cenas da retrospectiva.
-// Cada cena é uma parada (um vídeo curto que se repete, para a tela nunca congelar) e, entre duas
-// paradas, toca a travessia. Tem a mesma interface de Viagem, então a retrospectiva não muda.
+// A viagem da retrospectiva: cenários pré-renderizados no Blender atrás das cenas. Cada cena mora numa
+// parada (um vídeo curto que se repete, para a tela nunca congelar); quando a parada muda, toca a travessia.
 const ViagemCine = (() => {
-  const PARADAS = 6, pasta = 'viagem/';
+  const PARADAS = 15, pasta = 'viagem/';
+  /* onde cada cena acontece e onde fica o texto (b embaixo, t em cima, c no meio) */
+  const ROTA = {
+    vazio: [0, 'b'], abertura: [0, 'b'], comeco: [1, 'b'], dias: [2, 't'], paginas: [3, 'b'], suspense: [4, 'b'], tempo: [5, 'b'],
+    ofensiva: [6, 'b'], mes: [7, 'c'], capitulos: [7, 'c'], horario: [8, 'c'],
+    medalhas: [9, 'c'], 'suspense-livros': [9, 'b'], top5: [10, 'c'], destaque: [10, 'c'],
+    galeria: [11, 'c'], genero: [11, 'c'], quiz: [11, 'c'], palavras: [12, 'c'], memoria: [12, 'c'], perfil: [13, 'c'],
+    constelacao: [14, 't'], fim: [14, 'b'],
+  };
+  const paradaDe = cena => (ROTA[cena] || ROTA.vazio)[0];
   // um toque de cor na nebulosa, pelo mês em que a pessoa mais leu (sempre entre azul, roxo e dourado)
   const MESES_COR = ['#3f6bff', '#6a4cff', '#9a4dff', '#c254e0', '#e0609a', '#ff9d5c', '#ffc25a', '#e8a34a', '#b06ad0', '#7a58f0', '#4a63e8', '#2f86d8'];
   const e = { caixa: null, videos: [], vez: 0, parada: null, voo: null, pausado: false, calmo: false, pedido: 0, reserva: 0 };
@@ -66,30 +74,34 @@ const ViagemCine = (() => {
     e.voo = null;
     if (v && !v.avisou) v.aoChegar?.();
     // só com a parada já na tela o vídeo que sobrou fica livre para carregar a próxima travessia
-    const adiantar = () => { if (k + 1 < PARADAS) carregar(e.videos[1 - e.vez], `t${k}.mp4`); };
+    const adiantar = () => { if (e.proxima === k + 1) carregar(e.videos[1 - e.vez], `t${k}.mp4`); };
     tocar(`p${k}.mp4`, { repete: true, aoMostrar: adiantar, falhou: () => parado(k) });
   }
 
-  function ir(dialogo, cena, { passo = 0, calmo = false, mes, aoChegar } = {}) {
+  function ir(dialogo, cena, { proxima, calmo = false, mes, genero, aoChegar } = {}) {
     montar(dialogo);
-    const k = Math.max(0, Math.min(PARADAS - 1, cena === 'fim-previa' ? PARADAS - 1 : passo)), antes = e.parada;
-    e.calmo = calmo;
-    e.parada = k;
+    const k = paradaDe(cena), antes = e.parada;
+    Object.assign(e, { calmo, parada: k, proxima: proxima ? paradaDe(proxima) : null });
     e.caixa.dataset.lado = ladoDoTexto(cena);
-    e.caixa.style.setProperty('--mes', mes == null ? 'transparent' : MESES_COR[mes]);
+    // no mundo azul quem tinge é o gênero mais lido; no resto da viagem, o mês em que mais se leu
+    e.caixa.style.setProperty('--mes', (k >= 9 && k <= 11 && genero) || (mes == null ? 'transparent' : MESES_COR[mes]));
     if (calmo) { e.voo = null; parado(k); return aoChegar?.(); }
-    // a última cena divide a parada com a anterior: o cenário continua como está
-    if (antes === k && !e.voo && e.videos[e.vez].dataset.nome === `p${k}.mp4`) return aoChegar?.();
-    const vizinha = antes != null && Math.abs(k - antes) === 1;
-    if (!vizinha) {
+    // outra cena na mesma parada: o cenário continua como está
+    if (antes === k && !e.voo && e.videos[e.vez].dataset.nome === `p${k}.mp4`) {
+      if (e.proxima === k + 1) carregar(e.videos[1 - e.vez], `t${k}.mp4`);
+      return aoChegar?.();
+    }
+    const volta = antes === k + 1, avanca = antes != null && k > antes;
+    e.voo = { aoChegar, avisou: false };
+    if (!volta && !avanca) {
       imagem(k);
       if (antes !== k) e.videos.forEach(v => v.classList.remove('ve'));
-      e.voo = { aoChegar, avisou: false };
       return chegarEm(k);
     }
-    imagem(antes);
-    e.voo = { aoChegar, avisou: false };
-    const video = tocar(k > antes ? `t${antes}.mp4` : `v${k}.mp4`, {
+    // uma cena que não existe para esta pessoa: a travessia mostrada é a última do trecho, chegando ao destino
+    imagem(volta ? antes : k - 1);
+    if (avanca && k - antes > 1) e.videos.forEach(v => v.classList.remove('ve'));
+    const video = tocar(volta ? `v${k}.mp4` : `t${k - 1}.mp4`, {
       aoFim: () => chegarEm(k),
       falhou: () => { parado(k); const v = e.voo; e.voo = null; if (v && !v.avisou) v.aoChegar?.(); },
     });
@@ -100,7 +112,7 @@ const ViagemCine = (() => {
     };
   }
 
-  const ladoDoTexto = cena => cena === 'dias' ? 't' : 'b';
+  const ladoDoTexto = cena => (ROTA[cena] || ROTA.vazio)[1];
 
   return {
     ir, ladoDoTexto,

@@ -2,8 +2,8 @@
 const FORMATOS_POSTER = { vertical: { nome: 'Vertical', h: 1920 }, retrato: { nome: 'Retrato', h: 1350 } };
 const CORES_POSTER = { nuvens: ['#2a3f8f', '#6b3fc4'], destaque: '#f5bd32', claro: '#ffe29a', caixa: '#0b1230', borda: '#e7c77b55' };
 /* cada modelo é uma das artes; u é o trecho dela que fica no meio */
-const MODELOS_POSTER = Object.fromEntries([['sistema', 'Sistema', .5], ['abertura', 'Abertura', .58], ['aneis', 'Anéis', .66], ['nebulosa', 'Nebulosa', .5], ['asteroides', 'Asteroides', .5]]
-  .map(([v, nome, u]) => [v, { ...CORES_POSTER, nome, u }]));
+const MODELOS_POSTER = Object.fromEntries([['viagem', 'Viagem', .5, 'viagem/poster-0.jpg'], ['mundo', 'Mundo azul', .5, 'viagem/poster-9.jpg'], ['ceu', 'Céu profundo', .5, 'viagem/poster-14.jpg'], ['sistema', 'Sistema', .5], ['abertura', 'Abertura', .58], ['aneis', 'Anéis', .66], ['nebulosa', 'Nebulosa', .5], ['asteroides', 'Asteroides', .5]]
+  .map(([v, nome, u, imagem]) => [v, { ...CORES_POSTER, nome, u, imagem }]));
 const METRICAS_POSTER = [['horas', 'Horas de leitura'], ['paginas', 'Páginas'], ['livros', 'Livros concluídos'], ['dias', 'Dias de leitura'],
   ['ofensiva', 'Maior ofensiva'], ['genero', 'Gênero'], ['capas', 'Capas dos livros']];
 const CHAVE_POSTER = ano => `leituras-retro-poster-${ano}`;
@@ -11,8 +11,8 @@ const CHAVE_POSTER = ano => `leituras-retro-poster-${ano}`;
 const lerPoster = () => {
   let g = {};
   try { g = JSON.parse(localStorage.getItem(CHAVE_POSTER(retro.ano))) || {}; } catch { /* escolha padrão */ }
-  const o = { formato: 'vertical', modelo: 'sistema', nome: true, livro: '', titulo: '', ocultas: [], ...g };
-  if (!MODELOS_POSTER[o.modelo]) o.modelo = 'sistema';
+  const o = { formato: 'vertical', modelo: 'viagem', nome: true, livro: '', titulo: '', ocultas: [], ...g };
+  if (!MODELOS_POSTER[o.modelo]) o.modelo = 'viagem';
   return o;
 };
 const guardarPoster = muda => localStorage.setItem(CHAVE_POSTER(retro.ano), JSON.stringify({ ...lerPoster(), ...muda }));
@@ -93,7 +93,13 @@ function riscador(cv, W, H) {
   };
   /* a arte cobre tudo; as faixas [altura, opacidade] escurecem só onde há texto */
   const fundo = async (modelo, faixas) => {
-    await Viagem.retrato(g, W, H, modelo, MODELOS_POSTER[modelo].u);
+    const { imagem, u } = MODELOS_POSTER[modelo];
+    if (!imagem) await Viagem.retrato(g, W, H, modelo, u);
+    else { // cenário da viagem, cobrindo a folha toda
+      const img = await carregar(imagem);
+      g.fillStyle = '#04060f'; g.fillRect(0, 0, W, H);
+      if (img) { const e = Math.max(W / img.width, H / img.height); g.drawImage(img, (W - img.width * e) / 2, (H - img.height * e) / 2, img.width * e, img.height * e); }
+    }
     const d = g.createLinearGradient(0, 0, 0, H);
     faixas.forEach(([p, a]) => d.addColorStop(p, `rgba(3,5,16,${a})`));
     g.fillStyle = d; g.fillRect(0, 0, W, H);
@@ -170,7 +176,7 @@ riscador.medida = (cv, t) => cv.getContext('2d').measureText(String(t)).width;
 /* ---------- prévia e personalização ---------- */
 /* ---------- imagens de uma cena só (1080 x 1920) ---------- */
 const NOME_DA_CENA = { ofensiva: 'Minha maior ofensiva', generos: 'Meus gêneros', top5: 'Meu top de livros', livro: 'Meu livro do ano', memoria: 'Uma lembrança', galeria: 'Histórias que terminei', constelacao: 'Minha constelação' };
-const ARTE_DA_CENA = { ofensiva: 'aneis', generos: 'asteroides', top5: 'asteroides', livro: 'abertura', memoria: 'nebulosa', galeria: 'nebulosa', constelacao: 'nebulosa' };
+const ARTE_DA_CENA = { ofensiva: 'aneis', generos: 'asteroides', top5: 'asteroides', livro: 'viagem', memoria: 'nebulosa', galeria: 'nebulosa', constelacao: 'ceu' };
 
 async function pintarCena(cv, tipo) {
   const r = retro.r, W = 1080, H = 1920;

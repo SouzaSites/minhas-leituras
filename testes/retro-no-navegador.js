@@ -61,27 +61,26 @@ window.roteiroRetro = async () => {
   r.retomar = !!q('[data-retro=retomar]'); clicar('[data-retro=retomar]'); r.retomou = retro.passo === 1;
 
   // a viagem: texto espera a chegada, dá para pular, pausar e voltar
-  retro.passo = ids().indexOf('dias') - 1; mostrarRetro(); Viagem.pular();
+  const janelaVoa = () => janela().classList.contains('voando');
+  retro.passo = ids().indexOf('dias') - 1; mostrarRetro(); ViagemCine.pular();
   andarRetro(1);
-  r.viajando = janela().classList.contains('voando') && Viagem.estado().voando && getComputedStyle(q('.retro-tela')).opacity === '0';
-  clicar('[data-retro=pular]'); r.pulou = !janela().classList.contains('voando') && !Viagem.estado().voando && Viagem.estado().arte === 'nebulosa';
-  andarRetro(1); r.chegaSozinho = await ate(() => !janela().classList.contains('voando'));
-  clicar('[data-retro=pausa]'); await espera(100); const parada = Viagem.estado().cam.join(); await espera(500);
-  r.pausou = Viagem.estado().pausado && Viagem.estado().cam.join() === parada;
-  clicar('[data-retro=pausa]'); await espera(500); r.continuou = Viagem.estado().cam.join() !== parada;
-  andarRetro(-1); Viagem.pular(); r.voltou = retro.telas[retro.passo].id === 'dias';
+  r.viajando = janelaVoa() && ViagemCine.estado().voando && getComputedStyle(q('.retro-tela')).opacity === '0';
+  clicar('[data-retro=pular]'); r.pulou = !janelaVoa() && !ViagemCine.estado().voando && ViagemCine.estado().parada === 2;
+  andarRetro(1); r.chegaSozinho = await ate(() => !janelaVoa());
+  await ate(() => ViagemCine.estado().tocando);
+  clicar('[data-retro=pausa]'); await espera(200); r.pausou = !ViagemCine.estado().tocando;
+  clicar('[data-retro=pausa]'); r.continuou = await ate(() => ViagemCine.estado().tocando);
+  andarRetro(-1); ViagemCine.pular(); r.voltou = retro.telas[retro.passo].id === 'dias';
 
-  // toque nos lados e avanço sozinho
+  // toque nos lados; a viagem só avança quando a pessoa quer
   const tocarEm = x => q('.retro-palco').dispatchEvent(new MouseEvent('click', { bubbles: true, clientX: x, clientY: 300 }));
-  retro.passo = ids().indexOf('dias'); mostrarRetro(); Viagem.pular();
+  retro.passo = ids().indexOf('dias'); mostrarRetro(); ViagemCine.pular();
   tocarEm(innerWidth - 20); r.toqueDireita = retro.telas[retro.passo].id === ids()[ids().indexOf('dias') + 1];
-  tocarEm(20); r.toqueEsquerda = retro.telas[retro.passo].id === 'dias'; Viagem.pular();
+  tocarEm(20); r.toqueEsquerda = retro.telas[retro.passo].id === 'dias'; ViagemCine.pular();
   r.semBotoesVisiveis = q('.retro-nav').getBoundingClientRect().width <= 1;
-  await ate(() => !document.getElementById('retro').classList.contains('voando')); await espera(600); const enchendo = +q('.retro-passos i.agora').style.getPropertyValue('--p'); r.barraEnche = enchendo > 0 && enchendo < .5;
-  clicar('[data-retro=pausa]'); await espera(100); const parou = retro.corrido; await espera(500); r.pausaSegura = retro.corrido === parou; clicar('[data-retro=pausa]');
-  retro.corrido = 6.9; r.avancaSozinho = await ate(() => retro.telas[retro.passo].id !== 'dias');
-  retro.passo = ids().indexOf('quiz'); mostrarRetro(); Viagem.pular(); clicar('[data-retro=quiz-comecar]'); retro.corrido = 13.95; await espera(400); r.quizEspera = retro.telas[retro.passo].id === 'quiz';
-  retro.passo = retro.telas.length - 1; mostrarRetro(); Viagem.pular(); retro.corrido = 99; await espera(300); r.fimNaoPassa = retro.passo === retro.telas.length - 1;
+  await espera(11000); r.naoAvancaSozinho = retro.telas[retro.passo].id === 'dias';
+  retro.passo = ids().indexOf('quiz'); mostrarRetro(); ViagemCine.pular(); clicar('[data-retro=quiz-comecar]'); r.quizEspera = retro.telas[retro.passo].id === 'quiz';
+  r.cadaCenaTemParada = retro.telas.every((t, i) => { retro.passo = i; mostrarRetro(); const e = ViagemCine.estado(); ViagemCine.pular(); return e.parada >= 0 && e.parada <= 14; });
   Object.assign(retro, { quiz: { i: -1, acertos: 0, escolha: null } });
 
   // todas as telas sem estourar para os lados
@@ -160,8 +159,8 @@ window.roteiroRetro = async () => {
     const el = q(seletor); if (el.type === 'radio' || el.type === 'checkbox') el.click(); else { el.value = feito; el.dispatchEvent(new Event('change', { bubbles: true })); }
     await espera(60); return ate(() => !q('[data-retro=salvar]').disabled);
   };
-  await guardarFoto('vertical-sistema');
-  r.modeloPadrao = lerPoster().modelo === 'sistema';
+  await guardarFoto('vertical-viagem');
+  r.modeloPadrao = lerPoster().modelo === 'viagem';
   await mudar('[data-poster=modelo][value=aneis]');
   r.arquivo = arquivoPoster?.type === 'image/png' && arquivoPoster.size > 30000;
   await mudar('[data-poster=formato][value=retrato]'); r.retrato = q('#retro-canvas').height === 1350; await guardarFoto('retrato-aneis');
