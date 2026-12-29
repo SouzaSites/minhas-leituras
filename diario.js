@@ -438,7 +438,14 @@ document.addEventListener('click', async e => {
     catch { alert('Não consegui copiar neste aparelho.'); }
     return;
   }
-  if (acao === 'outra') { citacaoDoDia(true); return desenhar(); }
+  if (acao === 'outra') {
+    const pagina = b.closest('.ini-pagina');
+    const trocar = () => { citacaoDoDia(true); desenhar(); if (pagina) tela.querySelector('.ini-pagina')?.classList.add('chegou'); };
+    if (!pagina || matchMedia('(prefers-reduced-motion: reduce)').matches) return trocar();
+    if (pagina.classList.contains('virando')) return;
+    pagina.classList.add('virando'); // a frase se dissolve, depois a próxima aparece
+    return setTimeout(trocar, 230);
+  }
   if (acao === 'estrela') {
     notaEscolhida = +v === notaEscolhida ? 0 : +v;
     b.parentElement.querySelectorAll('button').forEach((x, i) => { x.classList.toggle('on', i < notaEscolhida); x.setAttribute('aria-pressed', i + 1 === notaEscolhida); });

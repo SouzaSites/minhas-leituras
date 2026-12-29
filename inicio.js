@@ -137,23 +137,29 @@ function metaInicio() {
   return `<section class="ini-meta hoje-faixa ${feita ? 'feita' : ''}">
     <div class="ini-anel" role="progressbar" aria-label="Meta de hoje" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100">
       <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="ini-ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".55" stop-color="#f5c044"/><stop offset="1" stop-color="#c8862a"/></linearGradient></defs>
-        <circle cx="32" cy="32" r="28"/><circle class="cheio" cx="32" cy="32" r="28" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/></svg>
+        <circle cx="32" cy="32" r="28"/><circle class="cheio" cx="32" cy="32" r="28" pathLength="100" style="stroke-dashoffset:${100 - p}"${p ? '' : ' visibility="hidden"'}/>${feita ? '<circle class="volta" cx="32" cy="32" r="28" pathLength="100"/>' : ''}</svg>
+      <u class="ini-ponta" aria-hidden="true" style="transform:rotate(${p * 3.6}deg)"${p && !feita ? '' : ' hidden'}></u>
       ${feita ? `<em aria-hidden="true">✓</em>` : p ? `<em aria-hidden="true">${p}<small>%</small></em>` : traco24(RELOGIO)}</div>
     <div class="ini-meta-texto"><span>Meta de hoje</span><b><strong>${min}</strong> de ${dados.meta} min</b>
       <small>${feita ? 'Meta de hoje concluída' : min ? `Faltam ${dados.meta - min} min` : 'Nada lido ainda hoje'}</small></div></section>`;
 }
 
 /* O anel parte de onde estava quando o progresso muda. */
-let anelAntes = null;
+let anelAntes = null, festejado = '';
 function andarAnel() {
   const c = tela.querySelector('.ini-anel .cheio');
   if (!c) return;
+  const volta = tela.querySelector('.ini-anel .volta'), hoje = dia(Date.now());
+  if (volta && festejado !== hoje) { festejado = hoje; volta.closest('.ini-meta').classList.add('festejar'); }
   const agora = c.style.strokeDashoffset, antes = anelAntes;
   anelAntes = agora;
   if (antes === null || antes === agora) return;
+  const ponta = tela.querySelector('.ini-ponta'), giro = ponta.style.transform;
   c.style.strokeDashoffset = antes;
+  ponta.style.transform = `rotate(${(100 - antes) * 3.6}deg)`;
   c.getBoundingClientRect(); // fixa o ponto de partida antes de mudar
   c.style.strokeDashoffset = agora;
+  ponta.style.transform = giro;
 }
 
 function atalhosInicio() {
@@ -165,11 +171,12 @@ function atalhosInicio() {
     <button data-acao="desejos">${traco24('M6 3h12v18l-6-4-6 4z')}<span>Quero ler${quero ? ` · ${quero}` : ''}</span></button></nav>`;
 }
 
+const PENA = 'M20 4c-8 0-13 5-14 12l-2 4 4-2c7-1 12-6 12-14zM6 18l8-8';
 function diarioInicio() {
   const n = registrosTodos().length;
   return `<section class="ini-diario">
-    <button class="ini-diario-topo" data-d="abrir"><span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">Abrir ›</i></button>
-    ${n ? previaDiario() : ''}</section>`;
+    <button class="ini-diario-topo" data-d="abrir">${traco24(PENA)}<span><b>Meu diário</b><small>${n ? plural(n, 'registro guardado', 'registros guardados') : 'Guarde uma frase marcante da sua leitura.'}</small></span><i aria-hidden="true">Abrir ›</i></button>
+    ${n ? previaDiario() : `<div class="ini-pagina vazia"><p>A primeira página está esperando a frase que fizer você parar.</p><button data-d="novo" data-v="citacao">Guardar uma frase</button></div>`}</section>`;
 }
 
 /* A prévia é uma página com a citação do dia, e respeita quem a desligou. Só aparece na conta de quem escreveu. */
@@ -180,10 +187,10 @@ function previaDiario() {
   const l = r.livro && livro(r.livro);
   const titulo = l ? l.titulo : r.catalogo ? r.obra || r.autor : 'Reflexão geral';
   const autor = l ? l.autor : r.catalogo && r.obra ? r.autor : '';
-  return `<div class="d-dia" aria-label="Citação do dia">
+  return `<div class="d-dia ini-pagina" aria-label="Citação do dia">
     <button class="ini-frase" data-d="ver" data-v="${r.id}" aria-label="Ver citação"><q>${esc(r.texto)}</q></button>
     <div><cite><b>${esc(titulo)}</b>${autor ? `<span>${esc(autor)}</span>` : ''}</cite>
-    ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? `<button class="ini-outra" data-d="outra" aria-label="Mostrar outra frase" title="Outra frase">${traco24(OUTRA_FRASE)}</button>` : ''}</div></div>`;
+    ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? `<button class="ini-outra" data-d="outra" >${traco24(OUTRA_FRASE)}<span>Outra frase</span></button>` : ''}</div></div>`;
 }
 
 /* ---------- comportamento ---------- */
