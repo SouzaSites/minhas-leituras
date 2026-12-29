@@ -96,3 +96,25 @@
 #folha .voc-rodape{position:sticky;bottom:0;z-index:2;display:grid;grid-template-columns:1fr auto;gap:8px;margin:8px -20px 0;padding:10px 20px calc(14px + env(safe-area-inset-bottom));background:#121c31;border-top:1px solid var(--color-border)}
 #folha .voc-rodape button{min-height:48px;margin:0;width:auto;padding:0 14px;font-size:14px}
 @media (max-width:360px){#folha .voc-rodape button{font-size:13px;padding:0 10px}}
+
+/* a palavra em tela cheia, com uma coisa depois da outra */
+#folha .d-form.voc-form .voc-linha{margin-top:4px}
+#folha .d-form.voc-form .voc-linha input{min-height:50px;font:600 19px var(--font-editorial);border-radius:14px}
+#folha .d-form.voc-form .voc-linha button{min-height:50px;margin-bottom:0}
+#folha .d-form.voc-form .voc-achado{gap:12px;margin:22px 0 10px}
+#folha .d-form.voc-form h3{font-size:38px;text-shadow:0 0 26px #ffd76a55}
+#folha .d-form.voc-form h3::after{content:'';display:block;width:120px;height:1px;margin-top:10px;background:linear-gradient(90deg,#ffd76a,transparent)}
+.voc-form #voc-escolhido .voc-classe,.voc-form .voc-sentido .voc-classe{display:inline-block;margin-bottom:8px;padding:3px 12px;border-radius:20px;border:1px solid #b79cff55;color:#d7ccff;font-style:normal;font-size:12px;letter-spacing:.06em}
+.voc-form .voc-def{font:400 19px/1.65 var(--font-editorial)}
+.voc-form .voc-extra{margin-top:18px;font-size:15.5px;line-height:1.6}
+.voc-form .voc-extra b{margin-bottom:4px;color:#ffd76a}
+.voc-form .voc-entender{margin-top:16px}
+.voc-form .voc-fonte{margin-top:6px;font-size:12px;color:#aab1d8}
+#folha .d-form.voc-form details{border-top:1px solid #8f7ce833;margin-top:4px}
+#folha .d-form.voc-form .voc-sentidos button{background:#10163299;border-color:#8f7ce840;font:400 15.5px/1.55 var(--font-editorial);padding:12px 14px}
+#folha .d-form.voc-form .voc-sentidos button[aria-pressed=true]{border-color:#ffd76a;box-shadow:inset 3px 0 0 #ffd76a}
+.voc-form .voc-onde{margin-top:8px;padding-top:6px;border-top:1px solid #8f7ce833}
+#folha .d-form.voc-form :is(input,select,textarea){background:#090f30cc;border-color:#8f7ce840}
+#folha .d-form.voc-form .voc-rodape{display:block;position:static;margin:0;padding:8px 14px calc(env(safe-area-inset-bottom,0px) + 10px);background:#0b1238e6;border-top:1px solid #8f7ce833}
+#folha .d-form.voc-form .voc-rodape .dourado{width:100%;min-height:52px;margin:0;font-size:16px}
+#folha .d-form.voc-form .voc-privado{margin:18px 0 4px}

@@ -38,45 +38,74 @@
 .sc-nota{margin:0;color:#9aa1c9;font-size:13px}
 .sc-ligacao{background:none;border:0;color:#c9b8ff;font:600 15px var(--font-ui);min-height:44px;padding:0 12px;width:auto}
 
-/* o texto */
-.sc-barra{display:flex;gap:10px;align-items:center;padding:0 18px 10px}
-.sc-pagina{display:flex;gap:6px;align-items:center;margin:0;color:#aab1d8;font-size:14px}
-.sc-pagina input{width:64px;min-height:40px;margin:0;padding:6px 8px;text-align:center;border-radius:12px;border:1px solid #ffffff24;background:#10163299;color:#f2f0ff;font:700 16px var(--font-ui)}
-.sc-miniatura,.sc-corrigir{display:flex;gap:6px;align-items:center;min-height:40px;width:auto;margin:0;border-radius:12px;border:1px solid #ffffff24;background:#10163299;color:#f2f0ff;font:600 14px var(--font-ui);padding:0 12px}
-.sc-miniatura{padding:4px 12px 4px 4px}
-.sc-miniatura img{width:30px;height:30px;object-fit:cover;border-radius:8px}
-.sc-corrigir{margin-left:auto}
-.sc-papel{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0 12px;padding:20px 16px;border-radius:22px;
-  background:linear-gradient(170deg,#141b3df2,#171238f2);border:1px solid #b79cff33;box-shadow:inset 0 1px #ffffff14,0 18px 50px -24px #7b5cff;animation:sc-sobe .4s cubic-bezier(.2,.8,.2,1) both}
-.sc-texto{font:400 19px/1.95 var(--font-editorial);white-space:pre-wrap;overflow-wrap:anywhere}
-.sc-p,.sc-e{display:inline;padding:4px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-color .15s}
+/* ---------- a página lida ---------- */
+.sc-topo.revisao{padding-bottom:8px}
+.sc-obra{display:flex;gap:10px;align-items:center;justify-content:center;min-width:0}
+.sc-obra .capa{width:30px;height:44px;flex:none;margin:0;border-radius:4px;box-shadow:0 0 14px -4px #7b5cff}
+.sc-obra .sc-titulo{text-align:left}
+.sc-barra{display:flex;gap:2px;align-items:center;margin:0 14px 10px;padding:3px 4px 3px 12px;border-radius:30px;background:#10163299;border:1px solid #8f7ce833}
+.sc-pagina{display:flex;gap:6px;align-items:center;margin:0 auto 0 0;color:#aab1d8;font-size:13px}
+.sc-pagina input{width:56px;min-height:36px;margin:0;padding:4px 6px;text-align:center;border-radius:10px;border:0;background:#ffffff12;color:#f2f0ff;font:700 16px var(--font-ui)}
+.sc-miniatura,.sc-corrigir{display:flex;gap:6px;align-items:center;justify-content:center;min-height:44px;width:auto;margin:0;padding:0 10px;border:0;border-radius:22px;background:none;color:#d7ccff;font:700 13px var(--font-ui)}
+.sc-miniatura img{width:24px;height:30px;object-fit:cover;border-radius:4px}
+.sc-papel{flex:1;min-height:0;display:flex;margin:0 12px;border-radius:4px 10px 10px 4px;color:#2a2740;
+  background:linear-gradient(90deg,#d9cfb6 0,#f4eddb 10px,#fbf7ea 28px,#fcf9ee 75%,#f3ecda);
+  box-shadow:3px 4px 0 -1px #cfc6ae,0 24px 50px -24px #000,0 0 60px -22px #8f7cff;animation:sc-sobe .4s cubic-bezier(.2,.8,.2,1) both}
+.sc-rolo{flex:1;min-width:0;display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;padding:18px 22px 40px 28px}
+.sc-cabeco{margin:0 0 18px;text-align:center;font:italic 500 12px var(--font-editorial);letter-spacing:.08em;color:#8a7a52;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none}
+.sc-texto{font:400 18.5px/1.9 var(--font-editorial);white-space:pre-wrap;overflow-wrap:anywhere}
+.sc-p,.sc-e{display:inline;padding:3px 0;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-color .2s}
 .sc-p{cursor:pointer;-webkit-tap-highlight-color:transparent}
-.sc-p.on,.sc-e.on{background:#ffd76a38;color:#fff3cd}
-.sc-p.on.ini{border-radius:8px 0 0 8px;padding-left:3px;margin-left:-3px}
-.sc-p.on.fim{border-radius:0 8px 8px 0;padding-right:3px;margin-right:-3px}
-.sc-p.on.ini.fim{border-radius:8px}
-.sc-papel .sc-nota{margin-top:18px}
-.sc-papel textarea{display:block;width:100%;height:100%;margin:0;padding:0;border:0;outline:0;resize:none;background:none;color:inherit;font:400 18px/1.75 var(--font-editorial)}
+.sc-p.on,.sc-e.on{background:#f4c34a5c}
+.sc-p.on.ini{border-radius:6px 0 0 6px;padding-left:3px;margin-left:-3px}
+.sc-p.on.fim{border-radius:0 6px 6px 0;padding-right:3px;margin-right:-3px}
+.sc-p.on.ini.fim{border-radius:6px}
+.sc-papel .sc-nota{margin-top:22px;padding-top:12px;border-top:1px solid #8a7a5240;color:#7a6d4c;font-size:12.5px;text-align:center}
+.sc-papel textarea{display:block;flex:1;width:100%;min-height:120px;margin:0;padding:0;border:0;outline:0;resize:none;background:none;color:inherit;box-shadow:none;caret-color:#e8453c;font:400 18px/1.8 var(--font-editorial)}
 
-.sc-dica{margin:0;text-align:center;color:#aab1d8;font-size:14px;line-height:1.5}
+.sc-dica{margin:0;text-align:center;color:#aab1d8;font-size:13px;line-height:1.5}
 .sc-dica b{color:#f2f0ff}
-.sc-base>.sc-ligacao{justify-self:center}
+.sc-base>.sc-ligacao{justify-self:center;min-height:40px}
 .sc-escolha{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.sc-escolha p{margin:0;font:600 17px var(--font-editorial);color:#ffe29a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sc-acoes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.sc-acoes.tres{grid-template-columns:repeat(3,1fr)}
-.sc-acao{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;width:100%;min-height:76px;margin:0;padding:10px 6px;border-radius:18px;border:1px solid #b79cff3d;background:#1a2148;color:#f2f0ff;font:600 13px/1.25 var(--font-ui);text-align:center;animation:sc-sobe .3s ease both}
-.sc-acao svg{width:24px;height:24px;color:#ffd76a}
-.sc-acao.forte{background:linear-gradient(180deg,#ffd76a,#f0b52c);border-color:#ffe29a;color:#1d1505;box-shadow:0 10px 28px -12px #ffd76a}
-.sc-acao.forte svg{color:#1d1505}
-.sc-feito{position:absolute!important;left:50%;top:calc(env(safe-area-inset-top,0px) + 70px);transform:translateX(-50%);margin:0;white-space:nowrap;padding:10px 16px;border-radius:30px;background:#1d2a55;border:1px solid #ffd76a66;font-weight:700;font-size:14px;z-index:3}
+.sc-escolha p{margin:0;font:italic 500 15px var(--font-editorial);color:#ffe29a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc-base{gap:2px}
+
+/* a barra que acompanha o trecho */
+.sc-flutua{position:absolute!important;z-index:3;display:flex;padding:4px;border-radius:18px;background:#171c46f7;border:1px solid #b79cff55;box-shadow:0 14px 34px -10px #000,0 0 30px -10px #8f7cff;animation:sc-surge .22s ease both}
+.sc-flutua button{display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center;width:auto;min-width:84px;min-height:52px;margin:0;padding:6px 8px;border:0;border-radius:14px;background:none;color:#f2f0ff;font:700 11.5px var(--font-ui);white-space:nowrap}
+.sc-flutua button+button{box-shadow:-1px 0 0 #ffffff14}
+.sc-flutua button:active{background:#ffd76a26}
+.sc-flutua svg{width:21px;height:21px;color:#ffd76a}
+
+/* guardado */
+.sc-feito{position:absolute!important;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom,0px) + 92px);z-index:4;display:flex;gap:10px;align-items:center;padding:10px 6px 10px 12px;border-radius:20px 6px 20px 6px;background:linear-gradient(135deg,#1c2760fa,#2c1b5cfa);border:1px solid #ffd76a55;box-shadow:0 18px 40px -16px #000,0 0 30px -12px #ffd76a;animation:sc-sobe .35s ease both}
+.sc-feito[hidden]{display:none}
+.sc-feito>i{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,#ffe9a8,#f0b52c);color:#1d1505;font-size:18px}
+.sc-feito>div{flex:1;min-width:0;display:grid}
+.sc-feito b{font-size:14px;line-height:1.35}
+.sc-feito small{color:#c3c8e6;font:italic 13px var(--font-editorial);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc-ver,.sc-fechar-aviso{min-width:44px;min-height:44px;width:auto;margin:0;padding:0 6px;border:0;background:none;color:#ffd76a;font:800 14px var(--font-ui);display:grid;place-items:center}
+.sc-fechar-aviso{color:#8d94bd}
+.sc-voa{position:absolute!important;z-index:5;width:220px;margin:0;padding:8px 12px;pointer-events:none;border-radius:4px;background:#fdfaf1;color:#2a2740;font:italic 14px/1.4 var(--font-editorial);box-shadow:0 12px 26px -8px #000,0 0 24px -6px #ffd76a;max-height:62px;overflow:hidden}
+#scanner.teclado .sc-topo .sc-obra .capa,#scanner.teclado .sc-cabeco{display:none}
+#scanner.teclado .sc-topo{padding-block:6px 4px}
+#scanner.teclado .sc-barra{margin-bottom:6px}
+#scanner.teclado .sc-base{padding-block:8px}
 .sc-lupa{position:absolute!important;inset:0;width:100%;height:100%;margin:0;padding:16px;border:0;border-radius:0;background:#04050ff2;display:grid;place-items:center;z-index:4}
 .sc-lupa img{max-width:100%;max-height:calc(100dvh - 60px);border-radius:12px}
 
 @keyframes sc-entra{from{opacity:0}}
+@keyframes sc-surge{from{opacity:0;transform:translateY(6px) scale(.94)}}
 @keyframes sc-sobe{from{opacity:0;transform:translateY(14px)}}
 @keyframes sc-varre{from{top:0}to{top:calc(100% - 2px)}}
 @keyframes sc-brilha{50%{filter:drop-shadow(0 0 14px #ffd76a);transform:scale(1.08)}}
-@media (max-width:360px){.sc-barra{gap:6px;padding:0 12px 10px}.sc-miniatura span{display:none}.sc-miniatura{padding:4px}.sc-pagina input{width:54px}}
-@media (max-height:700px){.sc-texto{font-size:17px;line-height:1.85}.sc-acao{min-height:62px}}
+@media (max-width:360px){.sc-miniatura span{display:none}.sc-flutua button{min-width:76px}.sc-rolo{padding-inline:20px 16px}}
+@media (max-height:700px){.sc-texto{font-size:17px;line-height:1.85}}
 @media (prefers-reduced-motion:reduce){#scanner,#scanner *{animation:none!important}#scanner[data-estado=lendo] .sc-luz{opacity:1;top:50%}}
+
+/* o céu em volta da página: nebulosa nas bordas e estrelas visíveis, sem a moldura de foco */
+dialog#scanner{border-radius:0;outline:0;background:radial-gradient(75% 38% at 0 0,#3f55d099,transparent 70%),radial-gradient(70% 36% at 100% 14%,#7a3fc873,transparent 70%),radial-gradient(90% 34% at 100% 100%,#8b45d099,transparent 70%),radial-gradient(70% 30% at 0 90%,#2f6fd073,transparent 70%),#080b22}
+dialog#scanner:focus,dialog#scanner:focus-visible{outline:0}
+#scanner::before{opacity:.9;background-size:190px 230px;
+  background-image:radial-gradient(1.3px 1.3px at 12% 22%,#fff,transparent),radial-gradient(1px 1px at 78% 12%,#cfe0ff,transparent),radial-gradient(1.8px 1.8px at 44% 68%,#ffe6a8,transparent),radial-gradient(1px 1px at 92% 56%,#fff,transparent),radial-gradient(1.2px 1.2px at 6% 84%,#d9c8ff,transparent),radial-gradient(.9px .9px at 61% 37%,#fff,transparent),radial-gradient(.9px .9px at 30% 92%,#fff,transparent)}
+#scanner .sc-papel textarea:focus,#scanner .sc-papel textarea:focus-visible{outline:0;box-shadow:none}

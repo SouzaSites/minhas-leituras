@@ -15,6 +15,7 @@ function abrirScanner(html, estado) {
   scanner.dataset.estado = estado;
   scanner.innerHTML = html;
   if (!scanner.open) scanner.showModal();
+  ajustarScanner();
   scanner.tabIndex = -1;
   scanner.focus({ preventScroll: true });
 }
@@ -176,57 +177,103 @@ function marcarSelecao() {
 function acoesDoScanner() {
   const base = scanner.querySelector('.sc-base');
   if (!base) return;
+  scanner.querySelector('.sc-flutua')?.remove();
   if (scan.modo === 'editar') {
     base.innerHTML = `<button class="dourado" data-scan="pronto">${Ph('check')} Pronto</button>`;
     return;
   }
   const s = scan.sel;
   if (!s) {
-    base.innerHTML = `<p class="sc-dica"><b>Toque numa palavra.</b> Toque em outra para pegar o trecho entre as duas.</p>
+    base.innerHTML = `<p class="sc-dica"><b>Toque numa palavra</b> e depois em outra para marcar um trecho.</p>
       <button class="sc-ligacao" data-scan="tudo">Usar a página toda</button>`;
     return;
   }
   const uma = s[0] === s[1], quantas = s[1] - s[0] + 1;
-  const acao = (nome, icone, rotulo, forte) => `<button class="sc-acao${forte ? ' forte' : ''}" data-scan="${nome}">${Ph(icone)}<span>${rotulo}</span></button>`;
-  base.innerHTML = `<div class="sc-escolha"><p>${uma ? `“${esc(Vocab.limpar(escolhido()) || escolhido())}”` : `${quantas} palavras escolhidas`}</p>
-      <button class="sc-ligacao" data-scan="limpar">Limpar</button></div>
-    <div class="sc-acoes${uma ? ' tres' : ''}">
-      ${uma ? acao('consultar', 'magnifying-glass', 'Consultar palavra', true) : ''}
-      ${acao('citar', 'quotes', 'Salvar citação', !uma)}
-      ${acao('refletir', 'feather', 'Escrever reflexão')}
-    </div>`;
+  base.innerHTML = `<div class="sc-escolha"><p>${uma ? `“${esc(Vocab.limpar(escolhido()) || escolhido())}”` : `${quantas} palavras selecionadas`}</p>
+      <button class="sc-ligacao" data-scan="limpar">Limpar</button></div>`;
+  const acao = (nome, icone, rotulo) => `<button type="button" data-scan="${nome}">${Ph(icone)}<span>${rotulo}</span></button>`;
+  const barra = document.createElement('div');
+  barra.className = 'sc-flutua'; barra.setAttribute('role', 'toolbar'); barra.setAttribute('aria-label', 'O que fazer com o trecho');
+  barra.innerHTML = acao('citar', 'quotes', 'Salvar citação') + acao('refletir', 'feather', 'Reflexão') + (uma ? acao('consultar', 'book-open-text', 'Vocabulário') : '');
+  scanner.append(barra);
+  posicionarBarra();
+}
+
+/* Perto do trecho quando há espaço: em cima, senão embaixo, senão no pé da página. */
+function posicionarBarra() {
+  const barra = scanner.querySelector('.sc-flutua'), rolo = scanner.querySelector('.sc-rolo');
+  if (!barra || !rolo) return;
+  const area = rolo.getBoundingClientRect(), tela = scanner.getBoundingClientRect(), h = barra.offsetHeight, w = barra.offsetWidth;
+  const linhas = [...scanner.querySelectorAll('.sc-p.on')].flatMap(e => [...e.getClientRects()]).filter(r => r.bottom > area.top && r.top < area.bottom);
+  let y = area.bottom - h - 8, x = area.left + (area.width - w) / 2;
+  if (linhas.length) {
+    const alto = Math.min(...linhas.map(r => r.top)), baixo = Math.max(...linhas.map(r => r.bottom));
+    if (alto - h - 10 >= area.top - 8) { y = alto - h - 10; x = linhas[0].left + linhas[0].width / 2 - w / 2; }
+    else if (baixo + h + 10 <= area.bottom) { y = baixo + 10; x = linhas.at(-1).left + linhas.at(-1).width / 2 - w / 2; }
+  }
+  barra.style.top = `${y - tela.top}px`;
+  barra.style.left = `${Math.max(10, Math.min(x - tela.left, tela.width - w - 10))}px`;
 }
 
 function telaRevisao(modo = 'ler') {
   const l = livro(scan.livro);
   scan.modo = scan.texto.trim() ? modo : 'editar';
-  abrirScanner(`${topoDoScanner(l, `<button class="sc-redondo" data-scan="outra" aria-label="Fotografar novamente">${Ph('camera')}</button>`)}
+  abrirScanner(`<header class="sc-topo revisao">
+      <button class="sc-redondo" data-scan="fechar" aria-label="Fechar o scanner">${Ph('x')}</button>
+      <div class="sc-obra">${capa(l)}<div class="sc-titulo"><b>${esc(l.titulo)}</b><small>${esc(l.autor || '')}</small></div></div>
+      <button class="sc-redondo" data-scan="outra" aria-label="Fotografar novamente">${Ph('camera')}</button>
+    </header>
     <div class="sc-barra">
       <label class="sc-pagina">Página <input id="sc-pagina" inputmode="numeric" pattern="[0-9]*" maxlength="5" value="${esc(scan.pagina)}" placeholder="—"></label>
       ${scan.foto ? `<button class="sc-miniatura" data-scan="ver-foto" aria-label="Ver a foto"><img src="${scan.foto}" alt=""><span>Ver foto</span></button>` : ''}
       ${scan.modo === 'ler' ? `<button class="sc-corrigir" data-scan="editar">${Ph('pencil-simple')} Corrigir</button>` : ''}
     </div>
     <div class="sc-papel">
-      ${scan.modo === 'editar'
-        ? `<textarea id="sc-texto" aria-label="Texto da página" placeholder="Digite ou cole o trecho do livro">${esc(scan.texto)}</textarea>`
-        : `<div class="sc-texto">${textoTocavel()}</div>${scan.aviso ? `<p class="sc-nota">${esc(scan.aviso)}</p>` : ''}`}
+      <div class="sc-rolo">
+        <p class="sc-cabeco" aria-hidden="true">✦ ${esc(l.titulo)} ✦</p>
+        ${scan.modo === 'editar'
+          ? `<textarea id="sc-texto" aria-label="Texto da página" placeholder="Digite ou cole o trecho do livro">${esc(scan.texto)}</textarea>`
+          : `<div class="sc-texto">${textoTocavel()}</div>${scan.aviso ? `<p class="sc-nota">${esc(scan.aviso)}</p>` : ''}`}
+      </div>
     </div>
-    <p class="sc-feito" role="status" hidden></p>
+    <div class="sc-feito" role="status" hidden></div>
     <div class="sc-base"></div>`, 'revisao');
+  scanner.querySelector('.sc-rolo').addEventListener('scroll', posicionarBarra, { passive: true });
   marcarSelecao();
+}
+
+/* Depois de guardar: um cartão discreto, com o caminho para o registro. */
+let sumirAviso = 0;
+function confirmarNoScanner(titulo, trecho, ver, origem) {
+  const aviso = scanner.querySelector('.sc-feito');
+  if (!aviso) return;
+  aviso.innerHTML = `<i>${Ph('check')}</i><div><b>${titulo}</b><small>${esc(trecho)}</small></div>${ver}
+    <button type="button" class="sc-fechar-aviso" data-scan="fechar-aviso" aria-label="Fechar o aviso">${Ph('x')}</button>`;
+  aviso.hidden = false;
+  clearTimeout(sumirAviso);
+  sumirAviso = setTimeout(() => { aviso.hidden = true; }, 8000);
+  // o trecho "voa" para dentro do Diário
+  if (!origem || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const tela = scanner.getBoundingClientRect(), fim = aviso.getBoundingClientRect();
+  const voa = document.createElement('p');
+  voa.className = 'sc-voa'; voa.textContent = trecho.slice(0, 70); voa.setAttribute('aria-hidden', 'true');
+  Object.assign(voa.style, { left: `${Math.max(16, Math.min(origem.left - tela.left, tela.width - 236))}px`, top: `${origem.top - tela.top}px` });
+  scanner.append(voa);
+  voa.animate([{ transform: 'none', opacity: 1 }, { transform: 'translate(0,-18px) rotate(-3deg) scale(1.04)', opacity: 1, offset: .3 },
+    { transform: `translate(${fim.left - tela.left + 8 - parseFloat(voa.style.left)}px, ${fim.top - tela.top - parseFloat(voa.style.top)}px) rotate(2deg) scale(.25)`, opacity: 0 }],
+    { duration: 850, easing: 'cubic-bezier(.4,0,.2,1)' }).finished.finally(() => voa.remove());
 }
 
 function guardarDoScanner(tipo) {
   const trecho = escolhido().replace(/\s+/g, ' ').trim(), pagina = scan.pagina.replace(/\D/g, '');
-  const antes = (dados.diario || []).length;
+  const origem = scanner.querySelector('.sc-p.on')?.getBoundingClientRect();
+  const antes = new Set((dados.diario || []).map(r => r.id));
   folha.addEventListener('close', () => {
-    if ((dados.diario || []).length <= antes) return;
+    const novo = (dados.diario || []).find(r => !antes.has(r.id));
+    if (!novo) return marcarSelecao();
     scan.sel = null; marcarSelecao();
-    const aviso = scanner.querySelector('.sc-feito');
-    if (!aviso) return;
-    aviso.innerHTML = `${Ph('check')} ${tipo === 'citacao' ? 'Citação guardada' : 'Reflexão guardada'} no Diário`;
-    aviso.hidden = false;
-    setTimeout(() => { aviso.hidden = true; }, 2600);
+    confirmarNoScanner(`${tipo === 'citacao' ? 'Citação guardada' : 'Reflexão guardada'} no Diário`, trecho,
+      `<button type="button" class="sc-ver" data-scan="ver-registro" data-v="${novo.id}">Ver</button>`, origem);
   }, { once: true });
   folhaEscrever(tipo, null, scan.livro, tipo === 'citacao' ? { texto: trecho, pagina } : { texto: `“${trecho}”\n\n`, pagina });
 }
@@ -236,6 +283,12 @@ function consultarDoScanner() {
   if (!palavra) return;
   const antes = palavrasDe(scan.texto).slice(0, scan.sel[0]).join(' ');
   const corrido = palavrasDe(scan.texto).join(' ');
+  const quantas = () => Vocab.lista(dados).reduce((a, p) => a + 1 + p.ocorrencias.length, 0), tinha = quantas();
+  folha.addEventListener('close', () => {
+    if (quantas() === tinha) return marcarSelecao();
+    const p = Vocab.achar(dados, palavra);
+    confirmarNoScanner('Palavra no vocabulário', p?.palavra || palavra, p ? `<button type="button" class="sc-ver" data-voc="ver" data-v="${p.id}">Ver</button>` : '');
+  }, { once: true });
   folhaPalavra({ palavra, livroId: scan.livro, pagina: scan.pagina.replace(/\D/g, ''), frase: Vocab.fraseEm(corrido, antes.length + (antes ? 1 : 0)) });
 }
 
@@ -258,6 +311,8 @@ scanner.addEventListener('click', e => {
   if (acao === 'citar') return guardarDoScanner('citacao');
   if (acao === 'refletir') return guardarDoScanner('reflexao');
   if (acao === 'consultar') return consultarDoScanner();
+  if (acao === 'ver-registro') return folhaLer(b.dataset.v);
+  if (acao === 'fechar-aviso') { scanner.querySelector('.sc-feito').hidden = true; return; }
   if (acao === 'ver-foto') {
     const grande = document.createElement('button');
     grande.className = 'sc-lupa'; grande.setAttribute('aria-label', 'Fechar a foto');
@@ -274,3 +329,13 @@ scanner.addEventListener('keydown', e => {
   if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.sc-p')) { e.preventDefault(); tocarPalavra(+e.target.dataset.i); }
 });
 scanner.addEventListener('cancel', () => { pedidoDeFoto++; });
+/* Com o teclado aberto, o scanner ocupa só o que está visível: o texto e o botão continuam à vista. */
+function ajustarScanner() {
+  const v = window.visualViewport;
+  if (!v || !scanner.open) return;
+  Object.assign(scanner.style, { height: v.height + 'px', top: v.offsetTop + 'px' });
+  scanner.classList.toggle('teclado', v.height < 560);
+  posicionarBarra();
+}
+window.visualViewport?.addEventListener('resize', ajustarScanner);
+window.visualViewport?.addEventListener('scroll', ajustarScanner);

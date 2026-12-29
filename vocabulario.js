@@ -29,8 +29,10 @@ function folhaPalavra({ palavra = '', livroId, pagina, pos, frase = '', rid, edi
   form = { rid: p?.id || null, editar, pos: pos || aqui.pos, frase, livro: editar ? '' : atual, resultado: null, pedido: 0, base: '' };
   const v = p ? { definicao: p.definicao, classe: p.classe, sinonimos: p.sinonimos, exemplo: p.exemplo, fonte: p.fonte } : {};
   form.escolhido = v;
-  abrirFolha(`<form id="voc-form" class="d-form voc-form" novalidate>
-    <h2>${editar ? 'Editar palavra' : 'Palavra nova'}</h2>
+  abrirFolha(`<form id="voc-form" class="d-form cad voc-form" novalidate>
+    <header class="cad-topo"><button type="button" class="cad-x" data-acao="fechar" aria-label="Fechar">${Ph('x')}</button>
+      <h2>${editar ? 'Editar palavra' : 'Palavra nova'}</h2><span></span></header>
+    <div class="cad-rolagem">
     <div class="voc-linha"><label>Palavra<input id="voc-palavra" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${esc(p?.palavra || Vocab.limpar(palavra))}" ${editar ? 'readonly' : ''}></label>
       ${editar ? '' : '<button type="button" class="contorno" data-voc="consultar">Consultar</button>'}</div>
     <div id="voc-resultado" aria-live="polite"></div>
@@ -47,11 +49,12 @@ function folhaPalavra({ palavra = '', livroId, pagina, pos, frase = '', rid, edi
       <details class="voc-contexto"><summary>Frase em que encontrei (opcional)</summary>
         <textarea id="voc-contexto" rows="2" maxlength="400" aria-label="Frase em que encontrei"></textarea>
         ${frase ? `<button type="button" class="voc-ligacao" data-voc="usar-frase">Usar a frase do livro</button>` : ''}</details>`}
-    <p class="erro" id="voc-erro" role="alert" hidden></p>
     <p class="voc-privado">Só a palavra é enviada ao dicionário. A frase e o livro ficam com você.</p>
-    <div class="voc-rodape"><button class="dourado">${editar ? 'Salvar alterações' : 'Salvar no vocabulário'}</button>
-      <button type="button" class="botao sec" data-acao="fechar">Fechar</button></div>
+    </div>
+    <div class="d-salvar voc-rodape"><p class="erro" id="voc-erro" role="alert" hidden></p>
+      <button class="dourado">${editar ? 'Salvar alterações' : 'Salvar no vocabulário'}</button></div>
   </form>`);
+  abrirCaderno();
   if (editar) return;
   if (p) mostrarResultado(`<p class="voc-aviso">Você já salvou “${esc(p.palavra)}”${p.ocorrencias[0] ? ` (${esc(ocorrenciaTexto(p.ocorrencias[0]))})` : ''}. Salvar de novo registra mais uma ocorrência, sem duplicar.</p>${p.definicao ? cartaoDoSentido(p) : ''}`);
   if (palavra && (!p || Vocab.pendente(p))) consultarPalavra();
