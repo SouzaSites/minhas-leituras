@@ -44,7 +44,7 @@ function contar(el, duracao = 1600) {
 
 /* ---------- cenas ---------- */
 function cenaAbertura(r) {
-  const nome = nomePublico(), parou = retro.memoria[r.ano];
+  const nome = nomePublico(), parou = !retro.cine && retro.memoria[r.ano];
   return { id: 'abertura', arte: 'abertura', html: `
     ${nome ? `<p class="ab-nome">${esc(nome)}</p>` : ''}
     <p class="ab-frase">Um ano entre páginas</p>

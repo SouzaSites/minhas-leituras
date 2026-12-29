@@ -9,6 +9,17 @@ const plural2 = (n, um, varios) => n === 1 ? um : varios;
 const listar = nomes => nomes.length < 2 ? nomes[0] || '' : nomes.slice(0, -1).join(', ') + ' e ' + nomes.at(-1);
 const dataCurta = d => new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' });
 
+/* A prévia da nova viagem mostra só o começo: da abertura até o gigante dourado. */
+const CENAS_DA_PREVIA = ['abertura', 'comeco', 'dias', 'paginas', 'suspense', 'tempo'];
+const motorDaRetro = () => retro.cine ? ViagemCine : Viagem;
+function telasDaVez(r) {
+  const telas = montarTelas(r);
+  if (!retro.cine || !r.temDados) return telas;
+  return [...telas.filter(t => CENAS_DA_PREVIA.includes(t.id)), { id: 'fim-previa', html: `<p class="rotulo">Prévia da nova viagem</p>
+    <h2>A prévia termina aqui.</h2><p class="retro-legenda">As próximas paradas entram depois que você aprovar este começo.</p>
+    <button class="dourado" data-retro="rever">Ver de novo</button><button class="retro-ligacao" data-retro="fechar">Voltar ao aplicativo</button>` }];
+}
+
 /* A coleção na aba Conquistas: uma constelação para cada ano lido. */
 function colecaoDoCeu() {
   const ceus = [...new Set(RetroContas.anos(dados))].sort((a, b) => b - a)
@@ -40,6 +51,7 @@ function cartaoRetro() {
     <h2>Retrospectiva ${anoRetro}</h2>
     <p>${previa ? 'O ano ainda está sendo escrito. Espie como ele está ficando.' : 'Relembre seu ano de leitura.'}</p>
     <button class="dourado" data-retro="abrir">Abrir retrospectiva</button>
+    <button class="previa-nova" data-retro="cine">Ver a prévia da nova viagem</button>
     ${anos.length > 1 ? `<div class="chips" aria-label="Escolher o ano">${anos.map(a => `<button class="${a === anoRetro ? 'ativo' : ''}" aria-pressed="${a === anoRetro}" data-acao="ano" data-v="${a}">${a}</button>`).join('')}</div>` : ''}
   </section>`;
 }
@@ -87,7 +99,7 @@ function janelaRetro() {
   d.addEventListener('pointerdown', e => { puxando = e.target.closest('.en-aba') ? e.clientY : null; });
   d.addEventListener('pointermove', e => { if (puxando !== null && puxando - e.clientY > 28) { puxando = null; abrirEnvelope(); } });
   d.addEventListener('pointerup', () => { puxando = null; });
-  d.addEventListener('close', () => { if (d.open) return; Som.parar(); Viagem.parar(); d.querySelector('.retro-palco').replaceChildren(); d.querySelectorAll('.retro-luz, .retro-exemplar').forEach(x => x.remove()); });
+  d.addEventListener('close', () => { if (d.open) return; Som.parar(); Viagem.parar(); ViagemCine.parar(); d.querySelector('.retro-palco').replaceChildren(); d.querySelectorAll('.retro-luz, .retro-exemplar').forEach(x => x.remove()); });
   document.body.append(d);
   return d;
 }
@@ -120,7 +132,7 @@ let tempoDaCena = 0;
 
 /* O tempo para enquanto a câmera viaja, na pausa, no pôster, num livro aberto e no meio do quiz. */
 function tempoCorre(d, t) {
-  return !retro.calmo && !retro.parada && !retro.semAuto && !retro.poster && retro.passo < retro.telas.length - 1
+  return !retro.cine && !retro.calmo && !retro.parada && !retro.semAuto && !retro.poster && retro.passo < retro.telas.length - 1
     && !d.classList.contains('voando') && !d.querySelector('.retro-exemplar')
     && !(t.id === 'quiz' && retro.quiz.i >= 0 && retro.quiz.i < retro.r.quiz.length);
 }
@@ -147,7 +159,7 @@ function pausarRetro(sim) {
   const d = janelaRetro(), b = d.querySelector('.retro-pausa');
   retro.parada = sim;
   d.classList.toggle('pausado', sim);
-  Viagem.pausar(sim);
+  motorDaRetro().pausar(sim);
   b.setAttribute('aria-pressed', sim);
   b.setAttribute('aria-label', sim ? 'Continuar animação' : 'Pausar animação');
   b.innerHTML = iconeRetro(sim ? 'tocar' : 'pausar');
@@ -155,11 +167,12 @@ function pausarRetro(sim) {
 
 function mostrarRetro(mover = true, sentido = 1) {
   // cada cena é redesenhada com o que já foi escolhido nela (quiz, envelope, selo, frase)
-  retro.telas = montarTelas(retro.r);
+  retro.telas = telasDaVez(retro.r);
   const d = janelaRetro(), t = retro.telas[retro.passo], poster = retro.poster;
   d.setAttribute('aria-label', `Retrospectiva ${retro.ano}`);
   d.classList.toggle('no-poster', !!poster);
   d.classList.toggle('calmo', retro.calmo);
+  d.classList.toggle('cine', !!retro.cine);
   d.dataset.cena = poster ? 'editor' : t.id;
   const passos = d.querySelector('.retro-passos');
   passos.innerHTML = retro.telas.map((_, i) => `<i class="${i < retro.passo ? 'on' : i === retro.passo ? 'on agora' : ''}"></i>`).join('');
@@ -167,15 +180,15 @@ function mostrarRetro(mover = true, sentido = 1) {
   const palco = d.querySelector('.retro-palco');
   const mudouDeCena = mover && !poster;
   if (mudouDeCena) { retro.corrido = 0; pausarRetro(false); trocarLuz(d, t); d.classList.toggle('voando', !retro.calmo); }
-  palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela z-${Viagem.ladoDoTexto(t.id)} ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
+  palco.innerHTML = poster ? htmlDoPoster() : `<section class="retro-tela z-${motorDaRetro().ladoDoTexto(t.id)} ${mover ? '' : 'parada'}" data-tela="${t.id}">${t.html}</section>`;
   if (!poster && t.id === 'constelacao') ligarConstelacao(palco, mudouDeCena && !retro.calmo);
   d.querySelector('.retro-nav [data-retro=voltar]').disabled = !retro.passo;
   d.querySelector('.retro-nav [data-retro=avancar]').disabled = retro.passo === retro.telas.length - 1;
   if (mover) { palco.scrollTop = 0; d.focus({ preventScroll: true }); }
-  if (retro.passo > 0 && retro.passo < retro.telas.length - 1) retro.memoria[retro.ano] = retro.passo;
+  if (!retro.cine && retro.passo > 0 && retro.passo < retro.telas.length - 1) retro.memoria[retro.ano] = retro.passo;
   if (poster) { if (poster === 'resumo') Som.encerrar(); desenharPoster(); }
   else {
-    if (mudouDeCena) Viagem.ir(d, t.id, { sentido, calmo: retro.calmo, aoChegar: () => chegar(d, t) });
+    if (mudouDeCena) motorDaRetro().ir(d, t.id, { sentido, calmo: retro.calmo, passo: retro.passo, mes: retro.r.mesesDestaque?.[0]?.mes, aoChegar: () => chegar(d, t) });
     if (Som.tocando()) Som.tocarMusica(Som.nivelDaTela(t.id));
   }
   botaoDoSom();
@@ -212,10 +225,11 @@ function andarRetro(passo) {
 const estadoDasCenas = () => ({ quiz: { i: -1, acertos: 0, escolha: null }, env: { fase: 'fechado', pos: 0 }, selo: false, medalhaSoou: false });
 
 /* As contas são refeitas a cada abertura: sessões editadas ou apagadas já entram. */
-function abrirRetro(ano = anoRetro) {
+function abrirRetro(ano = anoRetro, cine = false) {
+  Viagem.parar(); ViagemCine.parar();
   const r = RetroContas.ano(dados, ano, Date.now());
-  Object.assign(retro, { ano, r, passo: 0, poster: '', pausada: false, calmo: poucoFolego() }, estadoDasCenas());
-  retro.telas = montarTelas(r);
+  Object.assign(retro, { ano, r, cine, passo: 0, poster: '', pausada: false, calmo: poucoFolego() }, estadoDasCenas());
+  retro.telas = telasDaVez(r);
   const d = janelaRetro();
   d.tabIndex = -1;
   if (!d.open) d.showModal();
@@ -257,6 +271,7 @@ document.addEventListener('click', e => {
   const acao = b.dataset.retro, v = b.dataset.v, d = () => janelaRetro();
   const sairDoLivro = () => d().querySelector('.retro-exemplar')?.remove();
   if (acao === 'abrir') return abrirRetro();
+  if (acao === 'cine') return abrirRetro(anoRetro, true);
   if (acao === 'ceu') {
     abrirRetro(+v);
     retro.passo = Math.max(0, retro.telas.findIndex(t => t.id === 'constelacao'));
@@ -264,10 +279,10 @@ document.addEventListener('click', e => {
   }
   if (acao === 'avancar') return andarRetro(1);
   if (acao === 'pausa') return pausarRetro(!retro.parada);
-  if (acao === 'pular') return Viagem.pular();
+  if (acao === 'pular') return motorDaRetro().pular();
   if (acao === 'voltar') return andarRetro(-1);
   if (acao === 'retomar') { retro.passo = Math.min(retro.memoria[retro.ano], retro.telas.length - 1); return mostrarRetro(); }
-  if (acao === 'rever') { Object.assign(retro, { passo: 0 }, estadoDasCenas()); delete retro.memoria[retro.ano]; retro.telas = montarTelas(retro.r); mostrarRetro(); return musicaDaRetro(); }
+  if (acao === 'rever') { Object.assign(retro, { passo: 0 }, estadoDasCenas()); delete retro.memoria[retro.ano]; retro.telas = telasDaVez(retro.r); mostrarRetro(); return musicaDaRetro(); }
   if (acao === 'som') {
     if (Som.tocando()) { Som.mudar({ musica: false }); Som.parar(.5); return botaoDoSom(false); }
     Som.mudar({ musica: true }); retro.pausada = false;
