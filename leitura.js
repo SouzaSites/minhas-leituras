@@ -471,15 +471,24 @@ document.addEventListener('close', e => {
 /* ---------- histórico ---------- */
 function itemSessao(s, comLivro) {
   const l = livro(s.livro);
-  const hora = s.semHora ? '' : new Date(s.inicio).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
-  const linha = [hora, extenso(s.segundos), s.semPaginas ? s.formato === 'epub' ? 'EPUB' : 'PDF' : `${s.paginas} ${s.paginas === 1 ? 'página' : 'páginas'}`].filter(Boolean).join(' · ');
+  const linha = [extenso(s.segundos), s.semPaginas ? s.formato === 'epub' ? 'EPUB' : 'PDF' : `${s.paginas} ${s.paginas === 1 ? 'página' : 'páginas'}`].filter(Boolean).join(' · ');
   return `<article class="h-item">
-    <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}<span>${linha}</span></div>
+    <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}${horarioDaSessao(s)}<span>${linha}</span></div>
     <button data-l="editar" data-v="${s.id}" aria-label="Editar sessão">${traco('editar')}</button>
     <button data-l="excluir" data-v="${s.id}" aria-label="Excluir sessão">${traco('apagar')}</button>
     ${s.nota ? `<p>${esc(s.nota)}</p>` : ''}
   </article>`;
 }
+
+/* "Começou 20:10 · Terminou 20:27". Registro sem hora informada não inventa horário. */
+function horarioDaSessao(s) {
+  if (s.semHora) return '';
+  const hora = t => new Date(t).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+  const fim = s.fim ?? s.inicio + s.segundos * 1000;
+  const outroDia = dia(fim) === dia(s.inicio) ? '' : ` (${diaEMes(fim)})`;
+  return `<p class="h-horas">Começou <b>${hora(s.inicio)}</b><i></i>Terminou <b>${hora(fim)}</b>${outroDia}${s.pausas?.length ? ' <small>com pausa</small>' : ''}</p>`;
+}
+const diaEMes = t => new Date(t).toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' });
 
 function listaPorData(sessoes, comLivro) {
   const hoje = dia(Date.now()), ontem = dia(new Date().setDate(new Date().getDate() - 1));
@@ -489,7 +498,7 @@ function listaPorData(sessoes, comLivro) {
     if (!grupos.has(d)) grupos.set(d, []);
     grupos.get(d).push(s);
   }
-  return [...grupos].map(([d, ss]) => `<h3 class="h-dia">${d === hoje ? 'Hoje' : d === ontem ? 'Ontem'
+  return [...grupos].map(([d, ss]) => `<h3 class="h-dia">${d === hoje ? 'Hoje · ' + diaEMes(d + 'T12:00') : d === ontem ? 'Ontem · ' + diaEMes(d + 'T12:00')
     : new Date(d + 'T12:00').toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</h3>${ss.map(s => itemSessao(s, comLivro)).join('')}`).join('');
 }
 
