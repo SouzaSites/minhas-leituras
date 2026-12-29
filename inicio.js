@@ -185,8 +185,7 @@ function previaDiario() {
   const r = !dados.semCitacaoDia && citacaoDoDia();
   if (!r) return '';
   const l = r.livro && livro(r.livro);
-  const titulo = l ? l.titulo : r.catalogo ? r.obra || r.autor : 'Reflexão geral';
-  const autor = l ? l.autor : r.catalogo && r.obra ? r.autor : '';
+  const { titulo, autor } = Caderno.fonte(r, dados.livros) || { titulo: 'Reflexão geral' };
   return `<div class="d-dia ini-pagina" aria-label="Citação do dia">
     <button class="ini-frase" data-d="ver" data-v="${r.id}" aria-label="Ver citação"><q>${esc(r.texto)}</q></button>
     <div><cite><b>${esc(titulo)}</b>${autor ? `<span>${esc(autor)}</span>` : ''}</cite>

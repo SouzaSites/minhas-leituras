@@ -27,6 +27,35 @@ const Caderno = (() => {
     return mudou;
   }
 
+  /* De onde é o registro: o livro da estante ou, se for de fora, a obra guardada nele. */
+  function fonte(r, livros) {
+    const l = r.livro && livros.find(x => x.id === r.livro);
+    if (l) return { titulo: l.titulo, autor: l.autor || '' };
+    return r.obra || r.autor ? { titulo: r.obra || r.autor, autor: r.obra ? r.autor || '' : '' } : null;
+  }
+
+  /* Frase do catálogo do app leva a obra certa, mesmo que o livro não esteja na estante.
+     Só muda o registro quando o texto é o mesmo; livro da mesma obra ou do mesmo autor fica como está. */
+  const soLetras = t => limpo(t).replace(/[^a-z0-9]/g, '');
+  function atribuir(dados, catalogo) {
+    const porTexto = new Map(catalogo.map(c => [soLetras(c.texto), c]));
+    const temTitulo = (l, c) => soLetras(l.titulo) === soLetras(c.obra);
+    let mudou = false;
+    for (const r of dados.diario || []) {
+      const c = r.tipo === 'citacao' && porTexto.get(soLetras(r.texto));
+      if (!c) continue;
+      const atual = r.livro && (dados.livros || []).find(l => l.id === r.livro);
+      const sobrenome = soLetras(String(c.autor).split(' ').pop());
+      if (atual && (temTitulo(atual, c) || soLetras(atual.autor).includes(sobrenome))) continue;
+      const certo = (dados.livros || []).find(l => temTitulo(l, c));
+      const novo = certo ? certo.id : '';
+      if (r.livro === novo && r.obra === c.obra && r.catalogo === c.id) continue;
+      Object.assign(r, { livro: novo, catalogo: c.id, autor: c.autor, obra: c.obra });
+      mudou = true;
+    }
+    return mudou;
+  }
+
   /* A resenha escrita no exemplar aparece no diário como reflexão final, sem cópia. */
   const resenhas = livros => livros.filter(l => (l.anotacoes || '').trim()).map(l => ({
     id: 'res-' + l.id, tipo: 'reflexao', livro: l.id, titulo: 'Impressão final', texto: l.anotacoes, criado: l.terminado || null, resenha: true,
@@ -42,7 +71,7 @@ const Caderno = (() => {
       && (!f.tag || (r.tags || []).some(t => limpo(t) === limpo(f.tag)))
       && (!palavras.length || (() => {
         const l = porId.get(r.livro);
-        const tudo = limpo([r.texto, r.titulo, r.comentario, r.capitulo, l?.titulo, l?.autor, ...(r.tags || []), r.pagina ? `p. ${r.pagina} pagina ${r.pagina}` : ''].join(' '));
+        const tudo = limpo([r.texto, r.titulo, r.comentario, r.capitulo, l?.titulo, l?.autor, r.obra, r.autor, ...(r.tags || []), r.pagina ? `p. ${r.pagina} pagina ${r.pagina}` : ''].join(' '));
         return palavras.every(p => tudo.includes(p));
       })()));
   }
@@ -65,11 +94,11 @@ const Caderno = (() => {
   }
 
   function exportar(registros, livros, formato) {
-    const md = formato === 'md', porId = new Map(livros.map(l => [l.id, l]));
+    const md = formato === 'md';
     const grupos = new Map();
     for (const r of ordenar(registros, 'antigas')) {
-      const l = porId.get(r.livro);
-      const chave = l ? l.titulo + (l.autor ? ' — ' + l.autor : '') : 'Reflexões gerais';
+      const f = fonte(r, livros);
+      const chave = f ? f.titulo + (f.autor ? ' — ' + f.autor : '') : 'Reflexões gerais';
       if (!grupos.has(chave)) grupos.set(chave, []);
       grupos.get(chave).push(r);
     }
@@ -105,7 +134,7 @@ const Caderno = (() => {
     return linhas;
   }
 
-  return { TIPOS_REGISTRO, migrar, resenhas, todos, filtrar, ordenar, tags, lerTags, doDia, exportar, quebrar, limpo };
+  return { TIPOS_REGISTRO, migrar, fonte, atribuir, resenhas, todos, filtrar, ordenar, tags, lerTags, doDia, exportar, quebrar, limpo };
 })();
 
 if (typeof module !== 'undefined') module.exports = Caderno;

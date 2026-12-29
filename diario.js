@@ -20,7 +20,8 @@ const lerGuardado = (chave, padrao) => { try { return JSON.parse(localStorage.ge
 /* ---------- cartões ---------- */
 function origemRegistro(r) {
   const l = r.livro && livro(r.livro);
-  if (!l && r.catalogo) return `<div class="d-origem"><div><b>${esc(r.autor)}</b><small>${r.obra ? esc(r.obra) + ' · ' : ''}catálogo do app</small></div></div>`;
+  const f = !l && Caderno.fonte(r, dados.livros);
+  if (f) return `<div class="d-origem"><div><b>${esc(f.titulo)}</b><small>${f.autor ? esc(f.autor) + ' · ' : ''}fora da estante</small></div></div>`;
   if (!l) return '<div class="d-origem"><div><b>Reflexão geral</b></div></div>';
   return `<div class="d-origem">${capa(l)}<div><b>${esc(l.titulo)}</b><small>${esc(l.autor || 'Autor não informado')}</small></div></div>`;
 }
@@ -68,8 +69,7 @@ function cartaoDoDia() {
   const r = citacaoDoDia();
   if (!r) return '';
   const l = r.livro && livro(r.livro);
-  const titulo = l ? l.titulo : r.catalogo ? r.obra || r.autor : 'Reflexão geral';
-  const autor = l ? l.autor : r.catalogo && r.obra ? r.autor : '';
+  const { titulo, autor } = Caderno.fonte(r, dados.livros) || { titulo: 'Reflexão geral' };
   return `<section class="dl-destaque" aria-label="Citação do dia">
     ${l?.capa ? `<img class="dl-ambiente" src="${esc(l.capa)}" alt="" aria-hidden="true" onerror="this.remove()">` : ''}
     <div class="dl-topo">${l ? capaDiario(l) : ''}<div><span>Citação do dia</span><b>${esc(titulo)}</b>${autor ? `<small>${esc(autor)}</small>` : ''}</div></div>
@@ -202,7 +202,8 @@ function folhaEscrever(tipo, rid, livroId, doLeitor) {
   const rascunho = doLeitor ? null : lerGuardado(CHAVE_RASCUNHOS, {})[chave];
   // um rascunho novo só volta para o mesmo livro em que foi escrito
   const v = rascunho && (rid || !livroId || !rascunho.livro || rascunho.livro === livroId) ? rascunho : r || { livro: livroId, ...doLeitor };
-  if (tipo !== 'reflexao' && !livro(v.livro)) v.livro = (porPrioridade()[0] || dados.livros[0]).id;
+  if (tipo === 'citacao' && !livro(v.livro) && (v.obra || v.autor)) v.livro = 'fora';
+  else if (tipo !== 'reflexao' && !livro(v.livro)) v.livro = (porPrioridade()[0] || dados.livros[0]).id;
   escrevendo = { id: rid || null, tipo, chave, pos: doLeitor?.pos, livro: v.livro };
   const campo = (nome, rotulo, extra = '') => `<label>${rotulo}<input id="w-${nome}" name="${nome}" value="${esc(Array.isArray(v[nome]) ? v[nome].join(', ') : v[nome])}" ${extra}></label>`;
   const titulos = { citacao: ['Salvar citação', 'Citação', 'Escreva uma frase que marcou você…', 'Salvar citação'],
@@ -210,7 +211,8 @@ function folhaEscrever(tipo, rid, livroId, doLeitor) {
     reflexao: ['Nova reflexão', 'Seu pensamento', 'Escreva livremente…', 'Salvar reflexão'] }[tipo];
   abrirFolha(`<form id="escrita" class="d-form ${tipo}" novalidate>
     <h2>${r ? 'Editar ' + Caderno.TIPOS_REGISTRO[tipo].toLowerCase() : titulos[0]}</h2>
-    <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}<option value="+">+ Adicionar outro livro</option></select></label>
+    <label>Livro<select name="livro">${tipo === 'reflexao' ? '<option value="">Reflexão geral</option>' : ''}${dados.livros.map(l => `<option value="${l.id}" ${l.id === v.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}${tipo === 'citacao' ? `<option value="fora" ${v.livro === 'fora' ? 'selected' : ''}>Outro livro (fora da estante)</option>` : ''}<option value="+">+ Adicionar outro livro</option></select></label>
+    ${tipo === 'citacao' ? `<div class="d-fora" ${v.livro === 'fora' ? '' : 'hidden'}>${campo('obra', 'De qual livro é?', 'maxlength="120"')}${campo('autor', 'Autor (opcional)', 'maxlength="80"')}</div>` : ''}
     ${tipo === 'reflexao' ? `<div class="d-chips" role="group" aria-label="Sugestões para começar">${PERGUNTAS.map(p => `<button type="button" data-d="pergunta" data-v="${p}">${p}</button>`).join('')}</div>` : ''}
     ${tipo === 'citacao' ? '' : campo('titulo', 'Título (opcional)', 'maxlength="120"')}
     ${tipo === 'citacao' ? `<label>${titulos[1]}<textarea id="w-texto" name="texto" rows="5" placeholder="${titulos[2]}">${esc(v.texto)}</textarea></label>`
@@ -258,12 +260,17 @@ function largarRascunho() {
 function salvarEscrita() {
   const v = camposDaEscrita(), { id: rid, tipo } = escrevendo, l = livro(v.livro);
   const texto = v.texto.trim(), pagina = (v.pagina || '').replace(/\D/g, '');
+  const fora = tipo === 'citacao' && v.livro === 'fora', obra = (v.obra || '').trim();
   const erro = !texto ? (tipo === 'citacao' ? 'Escreva a frase antes de salvar.' : 'Escreva algo antes de salvar.')
-    : tipo !== 'reflexao' && !l ? 'Escolha o livro.'
+    : fora && !obra ? 'Escreva o nome do livro.'
+    : tipo !== 'reflexao' && !fora && !l ? 'Escolha o livro.'
     : l?.paginas && +pagina > l.paginas ? `O livro tem ${l.paginas} páginas.` : '';
   if (erro) return mostrarErro('w-erro', erro);
   const campos = { livro: l?.id || null, texto, pagina, titulo: (v.titulo || '').trim(), capitulo: v.capitulo.trim(), comentario: (v.comentario || '').trim(), tags: Caderno.lerTags(v.tags) };
   const antigo = rid && dados.diario.find(x => x.id === rid);
+  if (fora) Object.assign(campos, { obra, autor: (v.autor || '').trim() });
+  // voltou para um livro da estante: a obra de fora não vale mais
+  else if (antigo) { delete antigo.obra; delete antigo.autor; delete antigo.catalogo; }
   if (antigo) Object.assign(antigo, campos, { modificado: Date.now() });
   else dados.diario.push({ id: id(), tipo, ...campos, ...(escrevendo.pos && campos.livro === escrevendo.livro ? { pos: escrevendo.pos } : {}), favorita: false, criado: Date.now(), modificado: Date.now() });
   largarRascunho();
@@ -277,13 +284,14 @@ function folhaLer(rid) {
   const r = registro(rid);
   if (!r) return folha.close();
   const l = r.livro && livro(r.livro);
-  const irmas = Caderno.ordenar(registrosTodos().filter(x => x.tipo === r.tipo && x.livro === r.livro), 'antigas');
+  const f = Caderno.fonte(r, dados.livros);
+  const irmas = Caderno.ordenar(registrosTodos().filter(x => x.tipo === r.tipo && x.livro === r.livro && (x.obra || '') === (r.obra || '')), 'antigas');
   const i = irmas.findIndex(x => x.id === rid);
   abrirFolha(`<article class="d-pagina ${r.tipo}">
     <p class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}</p>
     ${r.titulo ? `<h2>${esc(r.titulo)}</h2>` : ''}
     <p class="d-corpo">${esc(r.texto)}</p>
-    ${l ? `<p class="d-fonte"><b>${esc(l.titulo)}</b>${l.autor ? '<br>' + esc(l.autor) : ''}</p>` : '<p class="d-fonte">Reflexão geral</p>'}
+    <p class="d-fonte">${f ? `<b>${esc(f.titulo)}</b>${f.autor ? '<br>' + esc(f.autor) : ''}` : 'Reflexão geral'}</p>
     <p class="d-meta">${[r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina), r.criado ? 'Salva em ' + dataLonga(dia(r.criado)) : 'Guardada antes do diário',
       r.modificado && r.modificado !== r.criado && 'editada em ' + diaCurto(r.modificado)].filter(Boolean).join(' · ')}</p>
     ${r.comentario ? `<p class="d-comentario"><small>Seu comentário</small>${esc(r.comentario)}</p>` : ''}
@@ -421,7 +429,11 @@ document.addEventListener('input', e => {
 
 document.addEventListener('change', e => {
   const t = e.target, campo = { 'd-livro': 'livro', 'd-tag': 'tag', 'd-ordem': 'ordem' }[t.id];
-  if (t.closest?.('#escrita')) return t.name === 'livro' && t.value === '+' ? procurarOutroLivro(t) : guardarRascunho();
+  if (t.closest?.('#escrita')) {
+    const fora = document.querySelector('#escrita .d-fora');
+    if (fora && t.name === 'livro') fora.hidden = t.value !== 'fora';
+    return t.name === 'livro' && t.value === '+' ? procurarOutroLivro(t) : guardarRascunho();
+  }
   if (t.id === 'd-citacao-dia') { dados.semCitacaoDia = !t.checked; salvar(); return avisarSalvo(); }
   if (!campo) return;
   di[campo] = t.value; di.limite = POR_VEZ;
@@ -480,8 +492,9 @@ document.addEventListener('click', async e => {
     return avisarSalvo(r[campo] ? (campo === 'doAno' ? '✓ Guardada para a retrospectiva' : '★ Favorita') : 'Desmarcada');
   }
   if (acao === 'copiar') {
-    const r = registro(v), l = r.livro && livro(r.livro);
-    const texto = r.tipo === 'citacao' ? `“${r.texto}” — ${l.titulo}${l.autor ? ', ' + l.autor : ''}${r.pagina ? ', p. ' + r.pagina : ''}` : [r.titulo, r.texto].filter(Boolean).join('\n\n');
+    const r = registro(v);
+    const f = Caderno.fonte(r, dados.livros);
+    const texto = r.tipo === 'citacao' ? `“${r.texto}”${f ? ' — ' + f.titulo + (f.autor ? ', ' + f.autor : '') : ''}${r.pagina ? ', p. ' + r.pagina : ''}` : [r.titulo, r.texto].filter(Boolean).join('\n\n');
     try { await navigator.clipboard.writeText(texto); avisarSalvo('✓ Copiada'); }
     catch { alert('Não consegui copiar neste aparelho.'); }
     return;

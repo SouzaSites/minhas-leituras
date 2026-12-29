@@ -12,7 +12,8 @@ function desenhar() {
   clearInterval(tique);
   vigiarJornada();
   // citações antigas e cópias vindas de outro aparelho passam para o diário (sem marcar como alteração)
-  if (Caderno.migrar(dados)) {
+  const migrou = Caderno.migrar(dados), atribuiu = Caderno.atribuir(dados, CITACOES);
+  if (migrou || atribuiu) {
     const antes = localStorage.getItem(CHAVE);
     if (antes && !localStorage.getItem('leituras-antes-do-diario')) try { localStorage.setItem('leituras-antes-do-diario', antes); } catch { /* sem espaço */ }
     try { localStorage.setItem(CHAVE, JSON.stringify(dados)); } catch { /* grava na próxima mudança */ }

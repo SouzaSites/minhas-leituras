@@ -83,8 +83,8 @@ async function desenharCartaoImagem() {
   if (comCapa) g.drawImage(q.imagemCapa, margem, topoRodape + 34, 118, 176);
   const linhaUnica = (t, px, py, fonte, cor, max) => { g.fillStyle = cor; g.font = fonte; g.fillText(t, px, py, max); };
   const max = W - margem - xFonte;
-  linhaUnica(q.l?.titulo || '', xFonte, topoRodape + 72, serifa(40), m.texto, max);
-  linhaUnica(q.l?.autor || '', xFonte, topoRodape + 120, simples(30), m.fraco, max);
+  linhaUnica(q.l?.titulo || q.r.obra || q.r.autor || '', xFonte, topoRodape + 72, serifa(40), m.texto, max);
+  linhaUnica(q.l?.autor || (q.r.obra && q.r.autor) || '', xFonte, topoRodape + 120, simples(30), m.fraco, max);
   if (q.pagina && q.r.pagina) linhaUnica('Página ' + q.r.pagina, xFonte, topoRodape + 164, simples(28), m.fraco, max);
   g.textAlign = 'right';
   linhaUnica('✦ Minhas Leituras', W - margem, H - 68, simples(24, 600), m.fraco);

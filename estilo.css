@@ -1744,3 +1744,5 @@ dialog#pagina-nota{position:fixed;inset:0 0 auto 0;margin:0;width:100%;max-width
 @media (prefers-reduced-motion:reduce){.diario *,#folha .d-pagina{animation:none!important;transition:none!important}}
 
 #escrita textarea[hidden]{display:none}
+
+#escrita .d-fora[hidden]{display:none}
