@@ -1632,3 +1632,113 @@ dialog#pagina-nota{position:fixed;inset:0 0 auto 0;margin:0;width:100%;max-width
 #pagina-nota.curta .pn-planeta{width:70px;top:calc(env(safe-area-inset-top) + 52px)}
 #pagina-nota.curta .pn-pe{height:10px}
 #pagina-nota.curta .pn-foguete{display:none}
+
+/* ---------- Diário Literário: a coleção iluminada ---------- */
+.leitura.calendario.diario::before{background:radial-gradient(100% 75% at 50% 55%,#050a18c7 40%,#050a1855 100%)}
+.diario{--luz-borda:linear-gradient(150deg,#f5c04499,#5b8ee055 30%,#33508a33 62%,#9a6cf077)}
+.dl-abertura{margin:0 0 22px;text-align:center}
+.dl-palco{position:relative;height:172px;perspective:700px}
+.dl-palco::before{content:'';position:absolute;inset:-20px 4% -6px;background:radial-gradient(closest-side,#4f7fe070,#7a4ad83d 55%,#0000);pointer-events:none}
+.dl-palco>.dl-ambiente{position:absolute;left:50%;top:18px;width:150px;height:150px;margin-left:-75px;object-fit:cover;filter:blur(38px) saturate(1.7);opacity:.55}
+.dl-palco::after{content:'';position:absolute;left:14%;right:14%;bottom:4px;height:1px;background:linear-gradient(90deg,#0000,#f5c044aa,#0000);box-shadow:0 0 14px 2px #f5c04455}
+.dl-capa{position:relative;width:100%;height:100%;overflow:hidden;border-radius:4px 8px 8px 4px;background:linear-gradient(105deg,#2a3f7c,#1a1c52 60%,#32196a);box-shadow:0 14px 26px #000c}
+.dl-capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dl-capa i{position:absolute;inset:8px 6px;display:grid;place-items:center;overflow:hidden;text-align:center;font:700 12px/1.25 Fraunces,Georgia,serif;font-style:normal;color:#ffe2a0;border:1px solid #f5c04455;padding:3px}
+.dl-capa i span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;overflow-wrap:anywhere}
+.dl-capa img~i{visibility:hidden}
+.dl-capa::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0008 0,#ffffff2e 4%,#0000 11%,#0000 70%,#ffffff14)}
+.dl-livro{position:absolute;left:50%;bottom:8px;animation:dl-surge .7s cubic-bezier(.2,.8,.2,1) both}
+.dl-livro.meio{z-index:2;width:100px;height:150px;margin-left:-50px}
+.dl-livro.esq,.dl-livro.dir{width:80px;height:120px;margin-left:-40px;filter:brightness(.72);animation-delay:.12s}
+.dl-livro.esq{transform:translateX(-72px) rotateY(24deg) rotate(-5deg)}
+.dl-livro.dir{transform:translateX(72px) rotateY(-24deg) rotate(5deg)}
+@keyframes dl-surge{from{opacity:0;translate:0 14px}}
+.dl-fechado{position:absolute;left:50%;bottom:8px;width:104px;height:146px;margin-left:-52px;display:grid;place-items:center;border-radius:6px 12px 12px 6px;background:linear-gradient(90deg,#070d24 0 12px,#f5c04488 12px 13px,#1d2f6b 14px,#2b1a63);box-shadow:5px 5px 0 -2px #e9dcc0,6px 8px 0 -1px #141c46,0 16px 30px #000c}
+.dl-fechado svg{width:30px;height:30px;fill:#f5c044;stroke:none}
+#tela .dl-abertura h1{margin:12px 0 0;font:700 28px/1.15 Fraunces,Georgia,serif!important;letter-spacing:.01em!important;color:#fff0c8;text-shadow:0 0 20px #f5c04450,0 2px 10px #000}
+.dl-abertura p{margin:3px 0 0;font-size:13px;color:#c5d0ee;text-shadow:0 1px 8px #000}
+
+/* superfícies com a mesma direção de luz */
+.dl-destaque,.dl-novo,.dl-vazio,.diario .nota-d{border:1px solid transparent;background:linear-gradient(155deg,#12224fdb,#0b1433d6 55%,#171042db) padding-box,var(--luz-borda) border-box;box-shadow:0 14px 28px #0008,inset 0 1px 0 #cfe0ff1a}
+
+.dl-destaque{position:relative;isolation:isolate;overflow:hidden;padding:20px 20px 10px;border-radius:24px;box-shadow:0 20px 40px #000b,0 0 30px #3d6fd92e,inset 0 1px 0 #dbe8ff26}
+.dl-destaque>.dl-ambiente{position:absolute;z-index:-1;top:-60px;left:-40px;width:230px;height:250px;object-fit:cover;filter:blur(46px) saturate(1.8);opacity:.5}
+.dl-topo{display:flex;align-items:flex-end;gap:16px}
+.dl-topo .dl-capa{width:72px;height:108px;flex:none}
+.dl-topo>div:last-child{min-width:0;padding-bottom:2px}
+.dl-topo>div:last-child>span{display:block;margin-bottom:8px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#ffd97a}
+.dl-topo b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font:700 18px/1.25 Fraunces,Georgia,serif;color:#fff}
+.dl-topo small{display:block;margin-top:2px;font-size:13px;color:#c5d0ee}
+.diario .dl-frase{display:block;width:100%;margin:22px 0 4px;padding:0 4px 0 16px;text-align:left;border:0;border-radius:0;background:linear-gradient(#ffe39a,#f5c044 60%,#f5c04422) left/2px 100% no-repeat;color:#f9f5ea}
+.diario .dl-frase q{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:9;overflow:hidden;overflow-wrap:anywhere;white-space:pre-line;text-wrap:pretty;font:400 19px/1.7 system-ui,-apple-system,sans-serif;quotes:'“' '”'}
+.diario .dl-frase.longa q{font-size:16.5px}
+.dl-destaque footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;border-top:1px solid #a9c2ff26;min-height:56px}
+.dl-destaque footer button{min-height:44px;font-size:13px;font-weight:700;color:#ffd76a}
+.dl-destaque footer .dl-outra{margin-left:auto;padding:0 15px;border-radius:var(--radius-pill);border:1px solid #b08cff55;background:#2a1f6699}
+.dl-topo,.dl-destaque .dl-frase{transition:opacity .22s,filter .22s,transform .22s}
+.dl-destaque.virando .dl-topo,.dl-destaque.virando .dl-frase{opacity:0;filter:blur(5px);transform:translateX(-14px)}
+.dl-destaque.chegou .dl-topo,.dl-destaque.chegou .dl-frase{animation:ini-chega .45s ease-out}
+
+.dl-novo{margin-top:18px;padding:6px 8px 2px;border-radius:22px}
+.diario .dl-novo .d-acoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0}
+.diario .dl-novo .d-acoes button{display:flex;flex-direction:column;align-items:center;gap:7px;min-height:78px;padding:10px 0 6px;border:0;border-radius:16px;background:none;font-size:12px;font-weight:600;color:#eef2ff}
+.diario .dl-novo .d-acoes svg{box-sizing:content-box;width:19px;height:19px;padding:9px;border-radius:13px;border:1px solid #7fa8f040;background:radial-gradient(circle at 30% 18%,#2f55a8,#132355 62%,#0c1640);stroke:#ffd76a}
+.diario .dl-novo .d-acoes button:active svg{box-shadow:0 0 16px #f5c044aa;border-color:#ffd76a}
+.diario .dl-novo .d-vocabulario{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:46px;margin:4px 0 0;padding:0 10px;border:0!important;border-top:1px solid #a9c2ff22!important;border-radius:0!important;background:none!important;box-shadow:none!important}
+
+.dl-busca{display:flex;align-items:center;gap:8px;margin-top:28px}
+.diario .dl-busca input{flex:1;min-width:0;height:46px;min-height:46px;margin:0!important;font-size:16px}
+.dl-busca button{flex:none;height:46px;min-height:46px;margin:0;padding:0 16px;border-radius:var(--radius-pill);border:1px solid var(--color-border);background:#0d1733d9;font-size:13px;font-weight:700}
+.dl-busca button b{display:inline-block;min-width:18px;margin-left:4px;border-radius:9px;background:var(--color-primary);color:#171000;font-size:11px;line-height:18px}
+.dl-busca button[aria-expanded=true]{border-color:#ffd76a88;color:#ffd76a}
+.diario .d-abas{margin-top:10px}
+.diario .dl-filtros{margin-top:10px;padding:12px;border-radius:18px;background:#0c1530e6;border:1px solid #7fa8f02e}
+.diario .dl-filtros[hidden]{display:none}
+#d-lista.muda{animation:dl-muda .3s ease-out}
+@keyframes dl-muda{from{opacity:0;translate:0 8px}}
+
+/* linha do tempo */
+.diario .d-linha{padding-left:20px;border:0;background:linear-gradient(#0000,#f5c04488 30px,#6ea2ff66 45%,#9a6cf066 calc(100% - 40px),#0000) 4px 0/1px 100% no-repeat}
+.diario .d-mes{position:relative;display:flex;align-items:center;gap:12px;margin:26px 0 12px;font:700 17px Fraunces,Georgia,serif;color:#fff0c8;text-shadow:0 1px 8px #000}
+.diario .d-mes::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,#f5c04455,#0000)}
+.diario .d-linha .d-mes::before{left:-20px;top:50%;width:9px;height:9px;margin-top:-4.5px;background:#ffe39a;box-shadow:0 0 0 3px #f5c04433,0 0 12px 3px #f5c04488}
+.diario .d-linha .nota-d::before{left:-20px;top:24px;width:7px;height:7px;margin:0 0 0 .5px;background:#8fb4ff;box-shadow:0 0 9px 2px #6ea2ff99}
+.diario .d-linha .nota-d.citacao::before{background:#ffd76a;box-shadow:0 0 9px 2px #f5c04499}
+.diario .d-linha .nota-d.reflexao::before{background:#c3a2ff;box-shadow:0 0 9px 2px #9a6cf099}
+
+/* cada tipo com a sua composição */
+.diario .nota-d{margin-top:14px;padding:18px 18px 4px;border-radius:20px}
+.diario .nota-d .d-tipo{font-size:10.5px;font-weight:700;letter-spacing:.16em}
+.diario .nota-d.citacao{background:radial-gradient(120% 70% at 0 0,#4d86e64a,#0000 60%) padding-box,linear-gradient(155deg,#12224fdb,#0b1433d6 55%,#171042db) padding-box,var(--luz-borda) border-box}
+.diario .nota-d.citacao .d-texto{-webkit-line-clamp:7;margin-top:14px;padding-left:14px;border-left:2px solid #f5c044;font:400 17px/1.7 system-ui,-apple-system,sans-serif;color:#f8f4ea}
+/* anotação: folha pautada com o canto dobrado */
+.diario .nota-d.anotacao{border-radius:8px 28px 8px 8px;background:linear-gradient(225deg,#0000 0 15px,#31498a 15px 27px,#0000 27px) padding-box,linear-gradient(225deg,#0000 0 15px,#111d44f0 15px) padding-box,linear-gradient(#111d44,#111d44) content-box,var(--luz-borda) border-box}
+.diario .nota-d.anotacao .d-titulo{margin-top:8px;font:700 20px/1.3 Fraunces,Georgia,serif;color:#fff}
+.diario .nota-d.anotacao .d-texto{margin-top:8px;font-size:15px;line-height:28px;background:repeating-linear-gradient(#0000 0 27px,#a9c2ff24 27px 28px);color:#dfe5f7}
+/* reflexão: mais íntima, no meio da página, com luz violeta vinda de baixo */
+.diario .nota-d.reflexao{border-radius:32px;text-align:center;background:radial-gradient(90% 75% at 50% 110%,#8b55e066,#0000 70%) padding-box,linear-gradient(170deg,#0d1434e0,#1c1248e0) padding-box,linear-gradient(170deg,#6ea2ff33,#9a6cf0aa) border-box}
+.diario .nota-d.reflexao .d-abrir{text-align:center}
+.diario .nota-d.reflexao .d-titulo{font:700 17px Fraunces,Georgia,serif}
+.diario .nota-d.reflexao .d-texto{margin:14px 8px 4px;font-size:16px;line-height:1.85;color:#e9e2ff}
+.diario .nota-d.reflexao .d-origem{justify-content:center;text-align:left}
+.diario .nota-d .d-origem{margin-top:16px}
+.diario .nota-d .d-origem .capa{width:34px;height:50px}
+/* só o que foi favoritado ganha o marcador */
+.diario .nota-d.fav{background-image:none;box-shadow:0 0 0 1px #f5c04466,0 0 22px #f5c04433,0 14px 28px #0008}
+.diario .nota-d.citacao.fav{background:radial-gradient(70% 45% at 100% 0,#f5c04433,#0000) padding-box,linear-gradient(155deg,#16265ae6,#0c1535e0) padding-box,linear-gradient(150deg,#ffe39a,#f5c04466 40%,#f5c04422 70%,#f5c04488) border-box}
+.diario .nota-d.anotacao.fav,.diario .nota-d.reflexao.fav{background:linear-gradient(155deg,#16265ae6,#141042e0) padding-box,linear-gradient(150deg,#ffe39a,#f5c04455) border-box}
+.diario .nota-d.fav::after{content:'';position:absolute;top:-1px;right:40px;width:12px;height:26px;background:linear-gradient(90deg,#ffdc7a,#d99a2b);clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%)}
+.diario .nota-d.brilhou{animation:dl-brilho .9s ease-out}
+.diario .nota-d.brilhou footer [aria-pressed=true] svg{animation:dl-estrela .6s cubic-bezier(.2,1.6,.4,1)}
+@keyframes dl-brilho{30%{box-shadow:0 0 0 2px #ffe39a,0 0 34px #f5c044aa}}
+@keyframes dl-estrela{0%{scale:.4;rotate:-60deg}}
+
+.dl-vazio{padding:22px 20px;border-radius:24px;text-align:center}
+.diario .dl-vazio h2{margin:0;font:700 19px Fraunces,Georgia,serif;color:#fff0c8}
+.dl-vazio p{margin:8px 0 16px;font-size:14px;line-height:1.6;color:#c5d0ee}
+.dl-vazio .dourado{margin:0}
+#folha .d-pagina{animation:dl-muda .35s ease-out}
+@media (max-width:359px){.dl-livro.esq{transform:translateX(-62px) rotateY(24deg) rotate(-5deg)}.dl-livro.dir{transform:translateX(62px) rotateY(-24deg) rotate(5deg)}
+  .diario .d-linha{padding-left:14px}.diario .d-linha .d-mes::before,.diario .d-linha .nota-d::before{left:-14px}.diario .d-linha .nota-d::before{width:6px;height:6px}
+  .dl-destaque{padding:16px 16px 8px}.dl-topo .dl-capa{width:60px;height:90px}.diario .dl-frase q{font-size:17px}.diario .nota-d{padding:15px 14px 4px}}
+@media (prefers-reduced-motion:reduce){.diario *,#folha .d-pagina{animation:none!important;transition:none!important}}

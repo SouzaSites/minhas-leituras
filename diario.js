@@ -2,7 +2,7 @@
 // Os registros ficam em dados.diario; as regras sem tela estão em caderno.js.
 const CHAVE_RASCUNHOS = 'leituras-rascunhos', CHAVE_DO_DIA = 'leituras-citacao-dia';
 const POR_VEZ = 20;
-const di = { tipo: 'tudo', livro: '', tag: '', favoritas: false, busca: '', ordem: 'recentes', limite: POR_VEZ };
+const di = { tipo: 'tudo', livro: '', tag: '', favoritas: false, busca: '', ordem: 'recentes', limite: POR_VEZ, painel: false };
 
 const tracos = d => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;
 const ASPAS = 'M9 7C6 8 4 10.500 4 14v3h6v-6H7c0-1.500 1-2.500 2-3zM19 7c-3 1-5 3.500-5 7v3h6v-6h-3c0-1.500 1-2.500 2-3z';
@@ -27,9 +27,9 @@ function origemRegistro(r) {
 
 function cartaoRegistro(r) {
   const meta = [r.capitulo && `Capítulo ${esc(r.capitulo)}`, r.pagina && `Página ${esc(r.pagina)}`, quando(r)].filter(Boolean).join(' · ');
-  return `<article class="nota-d ${r.tipo}">
+  return `<article class="nota-d ${r.tipo}${r.favorita ? ' fav' : ''}">
     <button class="d-abrir" data-d="ver" data-v="${r.id}">
-      <span class="d-tipo">${r.tipo === 'citacao' ? '<span aria-hidden="true">❝</span> ' : ''}${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}${r.doAno ? ' · candidata do ano' : ''}</span>
+      <span class="d-tipo">${Caderno.TIPOS_REGISTRO[r.tipo]}${r.favorita ? ' · ★ Favorita' : ''}${r.doAno ? ' · candidata do ano' : ''}</span>
       ${r.titulo ? `<b class="d-titulo">${esc(r.titulo)}</b>` : ''}
       <span class="d-texto">${esc(r.texto)}</span>
     </button>
@@ -62,14 +62,58 @@ function citacaoDoDia(outra = false) {
   return citacoes.find(r => r.id === escolha.id);
 }
 
+/* A citação em destaque: uma página iluminada pelas cores da própria capa (a capa desfocada atrás). */
 function cartaoDoDia() {
   if (dados.semCitacaoDia) return '';
   const r = citacaoDoDia();
   if (!r) return '';
-  return `<section class="d-dia" aria-label="Citação do dia"><h2><span aria-hidden="true">✦</span> Citação do dia</h2>
-    <blockquote>${esc(r.texto)}</blockquote>${origemRegistro(r)}
-    <div><button data-d="ver" data-v="${r.id}">Ver citação</button>
-      ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? '<button data-d="outra">Mostrar outra</button>' : ''}</div></section>`;
+  const l = r.livro && livro(r.livro);
+  const titulo = l ? l.titulo : r.catalogo ? r.obra || r.autor : 'Reflexão geral';
+  const autor = l ? l.autor : r.catalogo && r.obra ? r.autor : '';
+  return `<section class="dl-destaque" aria-label="Citação do dia">
+    ${l?.capa ? `<img class="dl-ambiente" src="${esc(l.capa)}" alt="" aria-hidden="true" onerror="this.remove()">` : ''}
+    <div class="dl-topo">${l ? capaDiario(l) : ''}<div><span>Citação do dia</span><b>${esc(titulo)}</b>${autor ? `<small>${esc(autor)}</small>` : ''}</div></div>
+    <button class="dl-frase ${r.texto.length > 180 ? 'longa' : ''}" data-d="ver" data-v="${r.id}" aria-label="Ver citação"><q>${esc(r.texto)}</q></button>
+    <footer><button data-d="ver" data-v="${r.id}">Ver citação</button>
+      ${dados.diario.filter(x => x.tipo === 'citacao').length > 1 ? '<button class="dl-outra" data-d="outra">Mostrar outra</button>' : ''}</footer></section>`;
+}
+
+/* A capa do livro ou, sem imagem, uma lombada com o título. */
+const capaDiario = l => `<div class="dl-capa">${l.capa ? `<img src="${esc(l.capa)}" alt="" onerror="this.remove()">` : ''}<i aria-hidden="true"><span>${esc(l.titulo)}</span></i></div>`;
+
+/* A abertura mostra até três livros que têm registros, o mais recente na frente. */
+function aberturaDiario(todos) {
+  const ids = [...new Set(Caderno.ordenar(todos).map(r => r.livro).filter(Boolean))];
+  const livros = ids.map(livro).filter(Boolean).sort((a, b) => !!b.capa - !!a.capa).slice(0, 3);
+  const lugares = [['meio'], ['meio', 'esq'], ['meio', 'esq', 'dir']][livros.length - 1] || [];
+  const palco = livros.length
+    ? livros.map((l, i) => `<div class="dl-livro ${lugares[i]}">${capaDiario(l)}</div>`).join('')
+    : `<div class="dl-fechado" aria-hidden="true">${ESTRELINHA}</div>`;
+  const n = todos.length;
+  return `<div class="dl-abertura">
+    <div class="dl-palco">${livros[0]?.capa ? `<img class="dl-ambiente" src="${esc(livros[0].capa)}" alt="" aria-hidden="true" onerror="this.remove()">` : ''}${palco}</div>
+    <h1>Diário Literário</h1>
+    <p>${n ? `${plural(n, 'memória guardada', 'memórias guardadas')}${ids.length ? ` · ${plural(ids.length, 'livro', 'livros')}` : ''}` : 'Suas citações, pensamentos e memórias de leitura.'}</p></div>`;
+}
+
+const PENA_DL = 'M20 4c-8 0-13 5-14 12l-2 4 4-2c7-1 12-6 12-14zM6 18l8-8';
+const BALAO_DL = 'M12 3a4 4 0 0 1 4 4c3 0 4 2 4 4s-2 4-4 4c0 2-2 3-4 3l-4 3v-4c-2 0-4-2-4-4 0-1 0-2 1-3-1-3 1-5 3-5 1-1 2-2 4-2z';
+function novoDiario() {
+  const palavras = Vocab.lista(dados).length;
+  return `<section class="dl-novo" aria-label="Novo registro">
+    <div class="d-acoes">${[['citacao', ASPAS, 'Citação', 'Salvar citação'], ['anotacao', PENA_DL, 'Anotação', 'Nova anotação'], ['reflexao', BALAO_DL, 'Reflexão', 'Escrever reflexão']]
+      .map(([tipo, d, nome, rotulo]) => `<button data-d="novo" data-v="${tipo}" aria-label="${rotulo}">${tracos(d)}<span>${nome}</span></button>`).join('')}</div>
+    <button class="d-vocabulario" data-voc="abrir">Vocabulário<small>${palavras ? plural(palavras, 'palavra', 'palavras') : 'guarde palavras novas'} ›</small></button></section>`;
+}
+
+const filtrosLigados = () => [di.livro, di.tag, di.favoritas, di.ordem !== 'recentes'].filter(Boolean).length;
+const textoDoBotaoFiltros = () => `Filtros${filtrosLigados() ? ` <b>${filtrosLigados()}</b>` : ''}`;
+function trocarLista() {
+  const lista = document.getElementById('d-lista');
+  lista.innerHTML = listaDiario();
+  lista.classList.remove('muda'); void lista.offsetWidth; lista.classList.add('muda');
+  const botao = tela.querySelector('[data-d=filtros]');
+  if (botao) botao.innerHTML = textoDoBotaoFiltros();
 }
 
 /* Na tela inicial: a citação do dia e, havendo registros, o caminho para o diário. */
@@ -88,19 +132,17 @@ function telaDiario() {
   const tags = Caderno.tags(todos);
   tela.innerHTML = `<div class="leitura calendario diario">
     <button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>
-    <header class="cal-topo"><div class="selo-cal">${tracos(ASPAS)}${ESTRELINHA}</div>
-      <div><h1>Diário Literário</h1><p>Suas citações, pensamentos e memórias de leitura.</p></div></header>
-    <div class="d-acoes"><button class="dourado" data-d="novo" data-v="anotacao">+ Nova anotação</button>
-      <button class="contorno" data-d="novo" data-v="citacao">Salvar citação</button>
-      <button class="contorno" data-d="novo" data-v="reflexao">Escrever reflexão</button></div>
-    <button class="d-vocabulario" data-voc="abrir">Vocabulário<small>${Vocab.lista(dados).length ? plural(Vocab.lista(dados).length, 'palavra', 'palavras') : 'guarde palavras novas'} ›</small></button>
-    ${!todos.length ? `<section class="cartao-ceu d-vazio">${tracos(ASPAS)}<h2>Seu diário literário começa aqui.</h2>
-        <p>Guarde frases e pensamentos que merecem ser lembrados.</p><button class="dourado" data-d="novo" data-v="citacao">Salvar primeira citação</button></section>`
+    ${aberturaDiario(todos)}
+    ${!todos.length ? `<section class="d-vazio dl-vazio"><h2>Seu diário literário começa aqui.</h2>
+        <p>A primeira página espera a frase que fizer você parar.</p><button class="dourado" data-d="novo" data-v="citacao">Salvar primeira citação</button></section>${novoDiario()}`
     : `${cartaoDoDia()}
+    ${novoDiario()}
+    <div class="dl-busca">
+      <input type="search" id="d-busca" aria-label="Buscar no diário" placeholder="Buscar no diário" value="${esc(di.busca)}">
+      <button data-d="filtros" aria-expanded="${di.painel}">${textoDoBotaoFiltros()}</button></div>
     <div class="cal-abas d-abas" role="group" aria-label="Tipo de registro">${[['tudo', 'Tudo'], ['citacao', 'Citações'], ['anotacao', 'Anotações'], ['reflexao', 'Reflexões']]
       .map(([k, n]) => `<button data-d="tipo" data-v="${k}" aria-pressed="${di.tipo === k}">${n}</button>`).join('')}</div>
-    <input type="search" id="d-busca" aria-label="Buscar no diário" placeholder="Buscar texto, livro, autor ou tag" value="${esc(di.busca)}">
-    <div class="d-filtros">
+    <div class="d-filtros dl-filtros" ${di.painel ? '' : 'hidden'}>
       <label>Livro<select id="d-livro"><option value="">Todos</option>${comRegistro.map(l => `<option value="${l.id}" ${l.id === di.livro ? 'selected' : ''}>${esc(l.titulo)}</option>`).join('')}</select></label>
       ${tags.length ? `<label>Tag<select id="d-tag"><option value="">Todas</option>${tags.map(t => `<option ${t === di.tag ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>` : ''}
       <label>Ordem<select id="d-ordem"><option value="recentes">Recentes</option><option value="antigas" ${di.ordem === 'antigas' ? 'selected' : ''}>Antigas</option></select></label>
@@ -378,7 +420,7 @@ document.addEventListener('change', e => {
   if (t.id === 'd-citacao-dia') { dados.semCitacaoDia = !t.checked; salvar(); return avisarSalvo(); }
   if (!campo) return;
   di[campo] = t.value; di.limite = POR_VEZ;
-  document.getElementById('d-lista').innerHTML = listaDiario();
+  trocarLista();
 });
 
 document.addEventListener('submit', e => {
@@ -428,6 +470,7 @@ document.addEventListener('click', async e => {
     const r = dados.diario.find(x => x.id === v), campo = acao === 'doAno' ? 'doAno' : 'favorita';
     r[campo] = !r[campo];
     salvar(); desenhar();
+    if (r[campo] && campo === 'favorita') tela.querySelector(`.nota-d [data-d=favorita][data-v="${v}"]`)?.closest('.nota-d').classList.add('brilhou');
     if (folha.open) folhaLer(v);
     return avisarSalvo(r[campo] ? (campo === 'doAno' ? '✓ Guardada para a retrospectiva' : '★ Favorita') : 'Desmarcada');
   }
@@ -439,8 +482,8 @@ document.addEventListener('click', async e => {
     return;
   }
   if (acao === 'outra') {
-    const pagina = b.closest('.ini-pagina');
-    const trocar = () => { citacaoDoDia(true); desenhar(); if (pagina) tela.querySelector('.ini-pagina')?.classList.add('chegou'); };
+    const pagina = b.closest('.ini-pagina, .dl-destaque');
+    const trocar = () => { citacaoDoDia(true); desenhar(); if (pagina) tela.querySelector('.ini-pagina, .dl-destaque')?.classList.add('chegou'); };
     if (!pagina || matchMedia('(prefers-reduced-motion: reduce)').matches) return trocar();
     if (pagina.classList.contains('virando')) return;
     pagina.classList.add('virando'); // a frase se dissolve, depois a próxima aparece
@@ -465,6 +508,12 @@ document.addEventListener('click', async e => {
     largarRascunho();
     return folhaEscrever(tipo, rid);
   }
+  if (acao === 'filtros') {
+    di.painel = !di.painel;
+    b.setAttribute('aria-expanded', di.painel);
+    tela.querySelector('.dl-filtros').hidden = !di.painel;
+    return;
+  }
   if (acao === 'tipo') di.tipo = v;
   else if (acao === 'favoritas') di.favoritas = !di.favoritas;
   else if (acao === 'tag') { if (vista !== 'diario') { abrirDiario(''); } di.tag = v; }
@@ -473,6 +522,7 @@ document.addEventListener('click', async e => {
   else return;
   di.limite = POR_VEZ;
   desenhar();
+  if (acao === 'tipo' || acao === 'favoritas' || acao === 'limpar') document.getElementById('d-lista')?.classList.add('muda');
   tela.querySelector(`[data-d="${acao}"]${v ? `[data-v="${CSS.escape(v)}"]` : ''}`)?.focus({ preventScroll: true });
 });
 
