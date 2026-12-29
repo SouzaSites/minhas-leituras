@@ -174,19 +174,79 @@ function listaDiario() {
 }
 
 /* ---------- o diário dentro do livro ---------- */
+const doLivroAberto = { livro: null, filtro: 'tudo', limite: 10 };
+const FILTROS_DO_LIVRO = [['tudo', 'Tudo'], ['anotacao', 'Anotações'], ['citacao', 'Citações'], ['reflexao', 'Reflexões'], ['fav', 'Favoritas']];
+
+/* Tudo o que foi escrito sobre o livro. As notas das sessões aparecem aqui sem cópia: são as mesmas do Histórico. */
+function escritosDoLivro(l) {
+  const notas = dados.sessoes.filter(s => s.livro === l.id && (s.nota || '').trim()).map(s => (
+    { id: 'ses-' + s.id, sessao: s.id, tipo: 'anotacao', livro: l.id, texto: s.nota, criado: s.inicio, favorita: !!s.notaFavorita, s }));
+  return Caderno.ordenar([...registrosTodos().filter(r => r.livro === l.id), ...notas]);
+}
+
+function cartaoDaNotaDaSessao(r) {
+  const s = r.s, paginas = !s.semPaginas && s.paginaFinal != null ? `págs. ${s.paginaInicial} a ${s.paginaFinal}` : '';
+  return `<article class="nota-d anotacao${r.favorita ? ' fav' : ''}">
+    <button class="d-abrir" data-caderno="${s.id}">
+      <span class="d-tipo">Anotação da leitura${r.favorita ? ' · ' + Ph('star', 'ph-nota') + ' Favorita' : ''}</span>
+      <span class="d-texto">${esc(r.texto)}</span>
+    </button>
+    <footer><span>${['Sessão de ' + diaEMes(s.inicio), paginas].filter(Boolean).join(' · ')}</span>
+      <button data-nf="${s.id}" aria-pressed="${r.favorita}" aria-label="Favorita">${tracos(ESTRELA)}</button></footer>
+  </article>`;
+}
+
 function diario(l) {
-  const meus = registrosTodos().filter(r => r.livro === l.id);
-  const n = tipo => meus.filter(r => r.tipo === tipo).length;
+  if (doLivroAberto.livro !== l.id) Object.assign(doLivroAberto, { livro: l.id, filtro: 'tudo', limite: 10 });
+  const todos = escritosDoLivro(l), { filtro, limite } = doLivroAberto;
+  const serve = (r, k) => k === 'tudo' || (k === 'fav' ? !!r.favorita : r.tipo === k);
+  const achados = todos.filter(r => serve(r, filtro));
   return `<section class="caderno">
     <h2>${tracos(ASPAS)}Diário deste livro</h2>
-    <div class="d-numeros"><div><b>${n('citacao')}</b>citações</div><div><b>${n('anotacao')}</b>anotações</div>
-      <div><b>${meus.filter(r => r.favorita).length}</b>favoritas</div><div><b>${l.nota ? l.nota + Ph('star', 'ph-nota') : '—'}</b>sua nota</div></div>
-    <div class="d-acoes"><button class="dourado" data-d="novo" data-v="citacao">Salvar citação</button>
-      <button class="contorno" data-d="novo" data-v="anotacao">Adicionar anotação</button></div>
-    ${Caderno.ordenar(meus.filter(r => !r.resenha)).slice(0, 2).map(cartaoRegistro).join('') || '<p class="convite-diario">Este livro ainda não tem anotações. Quando uma frase fizer você parar por um instante, guarde-a aqui.</p>'}
-    ${meus.length ? `<button class="d-exportar" data-d="abrir" data-v="${l.id}">Ver o diário deste livro (${meus.length})</button>` : ''}
+    <div class="d-acoes"><button class="dourado" data-d="novo" data-v="anotacao">Nova anotação</button>
+      <button class="contorno" data-d="novo" data-v="citacao">Salvar citação</button>
+      <button class="contorno" data-d="novo" data-v="reflexao">Escrever reflexão</button></div>
+    <div class="d-numeros d-filtros" role="group" aria-label="Filtrar os registros">${FILTROS_DO_LIVRO.map(([k, nome]) =>
+      `<button type="button" data-fl="${k}" aria-pressed="${filtro === k}">${k === 'fav' ? Ph('star') : ''}${nome} <b>${todos.filter(r => serve(r, k)).length}</b></button>`).join('')}</div>
+    ${achados.slice(0, limite).map(r => r.sessao ? cartaoDaNotaDaSessao(r) : cartaoRegistro(r)).join('')
+      || `<p class="convite-diario">${todos.length ? 'Nada neste filtro.' : 'Este livro ainda não tem anotações. Quando uma frase fizer você parar por um instante, guarde-a aqui.'}</p>`}
+    ${achados.length > limite ? `<button class="d-exportar" data-fl="mais">Mostrar mais (${achados.length - limite})</button>` : ''}
+    ${registrosTodos().some(r => r.livro === l.id) ? `<button class="d-exportar" data-d="abrir" data-v="${l.id}">Buscar e exportar no Diário Literário</button>` : ''}
   </section>`;
 }
+
+/* Anotação ou reflexão: abre na própria página do caderno, para ler e mudar. Citação abre para reler. */
+function abrirRegistroNoCaderno(rid) {
+  const r = (dados.diario || []).find(x => x.id === rid);
+  if (!r || r.tipo === 'citacao') return folhaLer(rid);
+  let texto = r.texto;
+  abrirPaginaDeCaderno({
+    rotulo: r.tipo === 'reflexao' ? 'Sua reflexão' : 'Sua anotação', titulo: r.titulo || livro(r.livro)?.titulo, quando: r.criado, texto,
+    aoEscrever: valor => { texto = valor; },
+    aoGuardar: () => {
+      const atual = (dados.diario || []).find(x => x.id === rid);
+      if (!atual || texto === atual.texto) return;
+      if (!texto.trim()) return avisarSalvo('O texto ficou vazio: mantive o anterior');
+      Object.assign(atual, { texto, modificado: Date.now() });
+      salvar(); avisarSalvo('✓ Alterações salvas');
+      atualizarEscritos();
+    },
+  });
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-fl], [data-nf], [data-registro]');
+  if (!b) return;
+  if (b.dataset.registro) return abrirRegistroNoCaderno(b.dataset.registro);
+  if (b.dataset.nf) {
+    const s = dados.sessoes.find(x => x.id === b.dataset.nf);
+    if (!s) return;
+    s.notaFavorita = !s.notaFavorita; salvar();
+  }
+  else if (b.dataset.fl === 'mais') doLivroAberto.limite += 10;
+  else Object.assign(doLivroAberto, { filtro: b.dataset.fl, limite: 10 });
+  atualizarEscritos();
+});
 
 /* ---------- escrever ---------- */
 let escrevendo = null; // { id, tipo, chave }
@@ -508,7 +568,7 @@ document.addEventListener('click', async e => {
   const { d: acao, v } = b.dataset;
   if (acao === 'abrir') { if (folha.open) folha.close(); return abrirDiario(v || ''); }
   if (acao === 'novo') return folhaEscrever(v);
-  if (acao === 'ver') return v && folhaLer(v);
+  if (acao === 'ver') return v && (b.closest('#s-diario') ? abrirRegistroNoCaderno(v) : folhaLer(v));
   if (acao === 'editar') return v.startsWith('res-') ? folhaAvaliar(v.slice(4)) : folhaEscrever(null, v);
   if (acao === 'excluir') return excluirRegistro(v);
   if (acao === 'card') return folhaCartaoImagem(registro(v));

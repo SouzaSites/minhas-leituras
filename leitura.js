@@ -376,6 +376,7 @@ function salvarRegistro(f) {
     && (!hora || new Date(antiga.inicio).toTimeString().slice(0, 5) === hora) && Math.max(1, Math.round(antiga.segundos / 60)) === minutos;
   const s = mesmoHorario ? { ...antiga } : { id: sid, livro: l.id, inicio, fim: hora ? inicio + segundos * 1000 : inicio, pausas: [], segundos, semHora: !hora, manual: true };
   s.nota = v('r-nota');
+  if (antiga?.notaFavorita) s.notaFavorita = true;
   if (!semPaginas) Object.assign(s, { paginaInicial: pi, paginaFinal: pf, paginas: pf - pi });
   // quem apagou as páginas quer zero; sessões antigas, só com o total, continuam com ele
   else if (antiga && antiga.paginaFinal == null) s.paginas = antiga.paginas || 0;
@@ -391,7 +392,7 @@ function salvarRegistro(f) {
 
 function apagarSessao(sid) {
   const s = dados.sessoes.find(x => x.id === sid);
-  if (!s || !confirm('Excluir esta sessão? O tempo e as páginas dela saem das estatísticas.')) return;
+  if (!s || !confirm('Excluir esta sessão? O tempo e as páginas dela saem das estatísticas.' + ((s.nota || '').trim() ? ' A anotação da sessão também será apagada.' : ''))) return;
   const l = livro(s.livro);
   if (l) l.pagina = Tempo.paginaSemA(dados.sessoes, s, l.pagina);
   dados.sessoes = dados.sessoes.filter(x => x.id !== sid);
@@ -493,9 +494,7 @@ function notaDaSessao(sid) {
       if (texto === (atual.nota || '')) return;
       atual.nota = texto;
       salvar(); avisarSalvo('✓ Anotação salva');
-      // troca só a folha daquela sessão, sem perder o lugar da rolagem
-      document.querySelectorAll(`.h-item [data-caderno="${sid}"]`).forEach(x => x.outerHTML = folhaDaSessao(atual));
-      if (typeof telaMemoria !== 'undefined' && telaMemoria.open) desenharMemoria();
+      atualizarEscritos();
     },
   });
 }
@@ -528,16 +527,41 @@ function itemSessao(s, comLivro) {
     <div>${comLivro ? `<b>${esc(l?.titulo || 'Livro removido')}</b>` : ''}${horarioDaSessao(s)}<span>${linha}</span></div>
     <button data-l="editar" data-v="${s.id}" aria-label="Editar sessão">${traco('editar')}</button>
     <button data-l="excluir" data-v="${s.id}" aria-label="Excluir sessão">${traco('apagar')}</button>
-    ${folhaDaSessao(s)}
+    ${vinculosDaSessao(s)}
   </article>`;
 }
 
-/* A prévia da anotação: um pedaço da folha do caderno. */
-function folhaDaSessao(s) {
-  const texto = (s.nota || '').trim();
-  if (!texto) return `<button type="button" class="h-escrever" data-caderno="${s.id}">${Ph('pencil-simple')} Escrever no caderno</button>`;
-  return `<button type="button" class="h-folha" data-caderno="${s.id}" aria-label="Abrir a anotação no caderno">${desenhoDaPagina('estrelas')}${desenhoDaPagina('planeta')}
-    <span class="h-texto">${esc(texto)}</span><span class="h-abrir">Abrir no caderno ${Ph('caret-right')}</span>${desenhoDaPagina('foguete')}</button>`;
+/* Os registros do Diário feitos durante uma sessão (mesmo livro, entre o começo e dez minutos depois do fim).
+   O vínculo é calculado na hora: nada é copiado nem alterado. */
+function registrosDaSessao(s) {
+  if (s.semHora) return [];
+  const fim = (s.fim ?? s.inicio + s.segundos * 1000) + 600000;
+  return (dados.diario || []).filter(r => r.livro === s.livro && r.criado >= s.inicio && r.criado <= fim
+    && !dados.sessoes.some(o => o.livro === s.livro && !o.semHora && o.inicio > s.inicio && o.inicio <= r.criado));
+}
+
+function vinculosDaSessao(s) {
+  const temNota = !!(s.nota || '').trim();
+  const elo = (atributo, tipo, icone, texto) => `<button type="button" class="h-elo ${tipo}" ${atributo}>${Ph(icone)}<span>${texto}</span></button>`;
+  const elos = [
+    temNota ? elo(`data-caderno="${s.id}"`, 'anotacao', 'book-open-text', 'Anotação da sessão') : '',
+    ...registrosDaSessao(s).map(r => elo(`data-registro="${r.id}"`, r.tipo, r.tipo === 'citacao' ? 'book-open' : 'pencil-simple',
+      Caderno.TIPOS_REGISTRO[r.tipo] + (r.pagina ? ' · pág. ' + esc(r.pagina) : ''))),
+    temNota ? '' : elo(`data-caderno="${s.id}"`, 'escrever', 'pencil-simple', 'Escrever no caderno'),
+  ].join('');
+  return `<div class="h-vinculos" data-sessao="${s.id}">${elos}</div>`;
+}
+
+/* Algo foi escrito ou mudou: Histórico e Diário mostram o mesmo registro, sem perder a rolagem. */
+function atualizarEscritos() {
+  document.querySelectorAll('.h-vinculos').forEach(x => {
+    const s = dados.sessoes.find(y => y.id === x.dataset.sessao);
+    if (s) x.outerHTML = vinculosDaSessao(s);
+  });
+  const aba = document.getElementById('s-diario');
+  if (aba && livro(livroAberto)) aba.innerHTML = diario(livro(livroAberto));
+  else if (vista === 'diario') desenhar();
+  if (typeof telaMemoria !== 'undefined' && telaMemoria.open) desenharMemoria();
 }
 
 /* "Começou 20:10 · Terminou 20:27". Registro sem hora informada não inventa horário. */
