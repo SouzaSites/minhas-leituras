@@ -81,6 +81,8 @@ window.roteiroRetro = async () => {
   await espera(11000); r.naoAvancaSozinho = retro.telas[retro.passo].id === 'dias';
   retro.passo = ids().indexOf('quiz'); mostrarRetro(); ViagemCine.pular(); clicar('[data-retro=quiz-comecar]'); r.quizEspera = retro.telas[retro.passo].id === 'quiz';
   r.cadaCenaTemParada = retro.telas.every((t, i) => { retro.passo = i; mostrarRetro(); const e = ViagemCine.estado(); ViagemCine.pular(); return e.parada >= 0 && e.parada <= 14; });
+  // o desenho ocupa quase a tela: tocar nele, fora das estrelas, também passa a cena
+  retro.passo = ids().indexOf('constelacao'); mostrarRetro(); ViagemCine.pular(); q('canvas.ceu').dispatchEvent(new (janela().ownerDocument.defaultView.MouseEvent)('click', { bubbles: true, clientX: innerWidth - 20, clientY: 300 })); r.constelacaoPassa = retro.telas[retro.passo].id === 'fim';
   Object.assign(retro, { quiz: { i: -1, acertos: 0, escolha: null } });
 
   // todas as telas sem estourar para os lados

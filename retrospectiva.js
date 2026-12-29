@@ -218,8 +218,9 @@ function livroNaRetro(lid) {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-retro]');
   if (!b) {
-    // tocar no lado direito avança, no esquerdo volta; o que se toca dentro da cena não troca de página
-    if (e.target.closest('#retro') && !retro.poster && !e.target.closest('button, a, input, select, textarea, label, [data-sem-gesto], .retro-exemplar, .ca-livro, .retro-topo'))
+    // tocar no lado direito avança, no esquerdo volta; só o que responde ao toque segura a página
+    // ([data-sem-gesto] vale para o arrasto: a constelação ocupa quase a tela e prendia a viagem)
+    if (e.target.closest('#retro') && !retro.poster && !e.target.closest('button, a, input, select, textarea, label, .retro-exemplar, .ca-livro, .retro-topo'))
       andarRetro(e.clientX < innerWidth / 2 ? -1 : 1);
     return;
   }

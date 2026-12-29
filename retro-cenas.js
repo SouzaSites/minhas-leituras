@@ -396,6 +396,7 @@ function ligarConstelacao(palco, animar) {
   tela.addEventListener('click', e => {
     const caixa = tela.getBoundingClientRect(), estrela = tela.controle.achar(e.clientX - caixa.left, e.clientY - caixa.top);
     if (!estrela) return;
+    e.stopPropagation(); // o toque numa estrela mostra o dia; fora delas, passa a cena
     const lidos = r.estrelas.find(x => x.data === estrela.data)?.livros || [], nomes = lidos.map(id => livro(id)?.titulo).filter(Boolean);
     palco.querySelector('#cs-detalhe').textContent = `${dataCurta(estrela.data)} · ${tempo(estrela.segundos)}${nomes.length ? ' · ' + listar(nomes) : ''}`;
   });
