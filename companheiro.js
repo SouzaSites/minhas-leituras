@@ -1,6 +1,13 @@
 // "Relembrar onde parei": a linha do tempo literária de um livro. Sem inteligência artificial:
 // só aparece o que a própria pessoa registrou. A foto da página fica em scanner.js.
-const ROTULO_ITEM = { citacao: 'Citação', anotacao: 'Anotação', reflexao: 'Reflexão', sessao: 'Nota da sessão', palavra: 'Palavra' };
+const ROTULO_ITEM = { citacao: 'Citação', anotacao: 'Anotação', reflexao: 'Reflexão', sessao: 'Nota da sessão', palavra: 'Vocabulário' };
+/* O que o seletor da "Sua memória" mostra. Anotações e reflexões ficam num atalho discreto no fim. */
+const VISTAS_DA_MEMORIA = {
+  sessao: { rotulo: 'Notas da sessão', tipos: ['sessao'], vazio: ['Nenhuma nota de sessão ainda', 'Quando registrar uma leitura, escreva uma frase sobre o que aconteceu. Ela aparece aqui, na página em que você parou.'] },
+  citacao: { rotulo: 'Citações', tipos: ['citacao'], vazio: ['Nenhuma citação ainda', 'As frases que você guardar deste livro aparecem aqui.'], novo: ['citacao', 'Salvar citação'] },
+  palavra: { rotulo: 'Vocabulário', tipos: ['palavra'], vazio: ['Nenhuma palavra ainda', 'As palavras que você guardar durante este livro aparecem aqui.'] },
+  escritos: { rotulo: 'Anotações e reflexões', tipos: ['anotacao', 'reflexao'], vazio: ['Nenhuma anotação ainda', 'Suas anotações e reflexões deste livro aparecem aqui.'], novo: ['anotacao', 'Escrever agora'] },
+};
 const lugarEm = l => {
   const a = Memoria.onde(l);
   if ('pct' in a) return `${a.capitulo ? esc(a.capitulo) + ' · ' : ''}${Math.round(a.pct * 100)}% do livro`;
@@ -19,7 +26,7 @@ function atalhosDoCompanheiro(l) {
 }
 
 /* ---------- a tela ---------- */
-const mm = { livro: null, aba: 'memoria', revelado: false, busca: '', itens: [] };
+const mm = { livro: null, aba: 'memoria', tipo: 'sessao', revelado: false, busca: '', itens: [] };
 const telaMemoria = document.createElement('dialog');
 telaMemoria.id = 'memoria';
 telaMemoria.setAttribute('aria-label', 'Relembrar onde parei');
@@ -44,15 +51,21 @@ function noDaLinha(item, i, ordem) {
 }
 
 function abaMemoria(l, antes, depois) {
-  const nos = (lista, base) => lista.map((x, k) => noDaLinha(x, base + k, k)).join('');
-  if (!antes.length && !depois.length) return `<div class="mm-vazio">${ORBITAS_DA_MEMORIA}<h3>Ainda não há estrelas aqui</h3>
-    <p>Cada anotação, citação ou reflexão deste livro acende uma. Comece escrevendo uma frase sobre o que aconteceu até agora.</p>
-    <button type="button" class="dourado" data-d="novo" data-v="anotacao">Escrever agora</button></div>`;
-  return `${depois.length ? (mm.revelado
-      ? `<p class="mm-legenda">Adiante de onde você parou</p><ol class="mm-linha adiante">${nos(depois, antes.length)}</ol>`
-      : `<button type="button" class="mm-veu" data-mm="revelar">${Ph('eye-slash')}<span><b>${plural(depois.length, 'registro adiante', 'registros adiante')}</b>Fica escondido até você pedir</span><em>Revelar</em></button>`) : ''}
+  const vista = VISTAS_DA_MEMORIA[mm.tipo], doTipo = lista => lista.filter(x => vista.tipos.includes(x.tipo));
+  const meus = doTipo(antes), adiante = doTipo(depois);
+  const nos = lista => lista.map((x, k) => noDaLinha(x, mm.itens.indexOf(x), k)).join('');
+  const seletor = `<div class="mm-tipos" role="group" aria-label="Que registros mostrar">${['sessao', 'citacao', 'palavra'].map(k =>
+    `<button type="button" data-mm="tipo" data-v="${k}" aria-pressed="${mm.tipo === k}">${VISTAS_DA_MEMORIA[k].rotulo}</button>`).join('')}</div>`;
+  const outros = antes.concat(depois).filter(x => VISTAS_DA_MEMORIA.escritos.tipos.includes(x.tipo)).length;
+  const atalho = mm.tipo === 'escritos' ? `<button type="button" class="mm-outros" data-mm="tipo" data-v="sessao">${Ph('caret-left')} Voltar às notas da sessão</button>`
+    : outros ? `<button type="button" class="mm-outros" data-mm="tipo" data-v="escritos">Ver anotações e reflexões (${outros}) ${Ph('caret-right')}</button>` : '';
+  if (!meus.length && !adiante.length) return `${seletor}<div class="mm-vazio">${ORBITAS_DA_MEMORIA}<h3>${vista.vazio[0]}</h3>
+    <p>${vista.vazio[1]}</p>${vista.novo ? `<button type="button" class="dourado" data-d="novo" data-v="${vista.novo[0]}">${vista.novo[1]}</button>` : ''}</div>${atalho}`;
+  return `${seletor}${mm.tipo === 'escritos' ? '<p class="mm-legenda">Anotações e reflexões</p>' : ''}${adiante.length ? (mm.revelado
+      ? `<p class="mm-legenda">Adiante de onde você parou</p><ol class="mm-linha adiante">${nos(adiante)}</ol>`
+      : `<button type="button" class="mm-veu" data-mm="revelar">${Ph('eye-slash')}<span><b>${plural(adiante.length, 'registro adiante', 'registros adiante')}</b>Fica escondido até você pedir</span><em>Revelar</em></button>`) : ''}
     <div class="mm-aqui"><i>${Ph('book-open')}</i><span><b>Você está aqui</b>${lugarEm(l)}</span></div>
-    ${antes.length ? `<ol class="mm-linha">${nos(antes, 0)}</ol><p class="mm-comeco">começo do livro</p>` : '<p class="mm-nada">Nenhum registro antes deste ponto.</p>'}`;
+    ${meus.length ? `<ol class="mm-linha">${nos(meus)}</ol><p class="mm-comeco">começo do livro</p>` : '<p class="mm-nada">Nada deste tipo antes deste ponto.</p>'}${atalho}`;
 }
 
 function abaBusca(l) {
@@ -106,6 +119,7 @@ function desenharMemoria() {
 function folhaCompanheiro(livroId) {
   if (!livro(livroId)) return;
   if (mm.livro !== livroId) Object.assign(mm, { livro: livroId, aba: 'memoria', revelado: false, busca: '' });
+  if (mm.tipo !== 'sessao') Object.assign(mm, { tipo: 'sessao', revelado: false });
   if (folha.open) folha.close();
   telaMemoria.innerHTML = '';
   desenharMemoria();
@@ -171,6 +185,7 @@ telaMemoria.addEventListener('click', e => {
   if (acao === 'fechar') return telaMemoria.close();
   if (acao === 'continuar') { telaMemoria.close(); return irParaCronometro(mm.livro); }
   if (acao === 'aba') { mm.aba = v; return desenharMemoria(); }
+  if (acao === 'tipo') { Object.assign(mm, { tipo: v, revelado: false }); return desenharMemoria(); }
   if (acao === 'revelar') { mm.revelado = true; return desenharMemoria(); }
   if (acao === 'abrir') return abrirRegistro(+v);
   if (acao === 'fechar-folha') return fecharRegistro();

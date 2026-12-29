@@ -26,8 +26,13 @@ const Memoria = (() => {
       itens.push({ tipo: r.tipo, texto: r.texto, titulo: r.titulo || '', comentario: r.comentario || '', pagina: r.pagina || '', capitulo: r.capitulo || r.pos?.capitulo || '', pos: r.pos, quando: r.criado || 0, id: r.id });
     for (const s of dados.sessoes || []) if (s.livro === l.id && (s.nota || '').trim())
       itens.push({ tipo: 'sessao', texto: s.nota.trim(), pagina: s.paginaFinal ? String(s.paginaFinal) : '', pos: s.posFinal, quando: s.inicio, sid: s.id });
-    for (const p of dados.vocabulario || []) if (!p.excluida) for (const o of p.ocorrencias || []) if (o.livro === l.id)
-      itens.push({ tipo: 'palavra', texto: p.palavra, comentario: p.definicao || '', contexto: o.contexto || '', pagina: o.pagina || '', pos: o.pos, quando: o.criado || 0, id: p.id });
+    // cada palavra uma vez: vale o ponto mais avançado já lido; só se todos estiverem adiante ela fica lá
+    for (const p of dados.vocabulario || []) if (!p.excluida) {
+      const vezes = (p.ocorrencias || []).filter(o => o.livro === l.id)
+        .map(o => ({ tipo: 'palavra', texto: p.palavra, comentario: p.definicao || '', contexto: o.contexto || '', pagina: o.pagina || '', pos: o.pos, quando: o.criado || 0, id: p.id }))
+        .sort((a, b) => adiante(a, l) - adiante(b, l) || (+b.pagina || 0) - (+a.pagina || 0) || b.quando - a.quando);
+      if (vezes.length) itens.push({ ...vezes[0], contexto: vezes.filter(v => adiante(v, l) === adiante(vezes[0], l)).map(v => v.contexto).filter(Boolean).join(' ') });
+    }
     // do ponto mais avançado para trás; sem página, pelo dia
     itens.sort((a, b) => (+b.pagina || 0) - (+a.pagina || 0) || (b.pos?.pct || 0) - (a.pos?.pct || 0) || b.quando - a.quando);
     return { antes: itens.filter(i => !adiante(i, l)), depois: itens.filter(i => adiante(i, l)) };
@@ -57,7 +62,7 @@ const Memoria = (() => {
       const boas = frases.filter(f => { const c = limpo(f); return termos.some(t => new RegExp(`(^|[^a-z0-9])${t}`).test(c)); });
       if (boas.length) achados.push({ ...i, trecho: [...new Set(boas.map(f => f.trim()))].slice(0, 2).join(' '), pontos: termos.filter(t => limpo(texto).includes(t)).length });
     }
-    return achados.sort((a, b) => b.pontos - a.pontos).slice(0, 6);
+    return achados.sort((a, b) => b.pontos - a.pontos).slice(0, 20);
   }
 
   return { onde, adiante, reunir, sessoesDe, diasSem, temResumo, resumo, procurar };
