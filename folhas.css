@@ -100,3 +100,46 @@ dialog#folha:has(.d-pagina){border:1px solid #8f7ce84d;box-shadow:0 24px 60px -2
 @media (max-width:340px){.ses-quatro{grid-template-columns:1fr 1fr}}
 
 #folha .d-form textarea[hidden]{display:none}
+
+/* ---------- Diário deste livro: uma coleção de páginas literárias sobre o céu ---------- */
+#s-diario .caderno{margin:18px 0 0;padding:0;background:none;border:0;box-shadow:none;border-radius:0}
+#s-diario .caderno>h2{display:flex;gap:10px;align-items:center}
+#s-diario .caderno>h2::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,#f5c04488,transparent)}
+#s-diario .caderno .d-acoes>.contorno{background:#0b133066;border:1px solid #8f7ce855}
+#s-diario .caderno .d-filtros{display:flex;flex-wrap:wrap;overflow:visible;gap:8px;margin:18px 0 6px}
+#s-diario .d-filtros button{flex:1 1 auto;justify-content:center;min-height:44px;padding:0 12px;background:#0b133099}
+#s-diario .d-filtros button[aria-pressed=true]{background:linear-gradient(135deg,#ffe6a3,#f0b52c)}
+
+#s-diario .nota-d.pg{position:relative;margin:30px 0 0;padding:20px 20px 6px 26px;border:0;border-radius:3px 7px 6px 4px;text-align:left;color:#232a4d;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .18 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(100deg,#e9e0cb 0,#fbf7ec 16px,#fdfaf2 60%,#f6f0e0);
+  box-shadow:0 1px 0 #fff8 inset,4px 5px 0 -1px #d8cfb8,7px 9px 0 -3px #b9b09c,0 20px 34px -12px #000c,0 0 44px -18px #7b5cff}
+/* a costura da página */
+#s-diario .nota-d.pg::before{content:'';position:absolute;display:block;left:11px;top:16px;bottom:16px;width:1px;height:auto;margin:0;border-radius:0;box-shadow:none;background:repeating-linear-gradient(#a98a4f99 0 5px,transparent 5px 11px)}
+.pg-enfeite{position:absolute;right:14px;top:-18px;width:64px;height:36px;pointer-events:none;filter:drop-shadow(0 2px 3px #0006)}
+#s-diario .nota-d.pg .d-abrir{display:block;width:100%;text-align:left;color:inherit}
+.pg-cima{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+#s-diario .nota-d.pg .d-tipo{font:800 10.5px var(--font-ui);letter-spacing:.18em;text-transform:uppercase;color:#4a5796}
+.pg-cima time{font:300 15px var(--font-caderno);color:#7a6a45}
+#s-diario .nota-d.pg .d-titulo{display:block;margin:0 0 8px;font:700 19px/1.35 var(--font-editorial);color:#1c2450;overflow-wrap:anywhere}
+#s-diario .nota-d.pg .d-abrir .d-texto{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;overflow:hidden;max-height:none;margin:0;padding:0;border:0;background:none;white-space:pre-line;overflow-wrap:anywhere;font:400 16.5px/1.75 var(--font-editorial);letter-spacing:.004em;color:#232a4d}
+.pg-abrir{display:flex;gap:4px;align-items:center;justify-content:flex-end;min-height:44px;font:700 12.5px var(--font-ui);color:#4a4fb0}
+#s-diario .nota-d.pg footer{margin:0;border-top:1px solid #a98a4f40;color:#6d6650;font-size:12px}
+#s-diario .nota-d.pg .d-tags{margin:0 0 10px}
+
+/* citação: composição editorial, centrada, com moldura fina e aspas discretas */
+#s-diario .nota-d.pg.citacao{padding:30px 24px 6px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .18 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(120% 90% at 50% 0,#fffdf6,#f5ecd8)}
+#s-diario .nota-d.pg.citacao::before{left:8px;right:8px;top:8px;bottom:8px;width:auto;background:none;border:1px solid #b9901f66;pointer-events:none}
+#s-diario .nota-d.pg.citacao .d-abrir{text-align:center}
+#s-diario .nota-d.pg.citacao .pg-cima{justify-content:center}
+#s-diario .nota-d.pg.citacao .d-abrir .d-texto{-webkit-line-clamp:8;font:italic 400 18px/1.7 var(--font-editorial);color:#2b2440}
+#s-diario .nota-d.pg.citacao .d-texto::before{content:'“';content:'“' / '';display:block;height:26px;font:700 52px/1 var(--font-editorial);font-style:normal;color:#c8951d}
+#s-diario .nota-d.pg.citacao .pg-abrir{justify-content:center;color:#8a5c04}
+
+/* reflexão: a página com um véu lilás */
+#s-diario .nota-d.pg.reflexao{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .18 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(90% 70% at 100% 100%,#bfa6f27a,transparent 70%),radial-gradient(60% 50% at 0 0,#d8c8ff66,transparent 70%),#fbf8f4}
+#s-diario .nota-d.pg.reflexao::before{background:repeating-linear-gradient(#8e74d6aa 0 3px,transparent 3px 10px)}
+#s-diario .nota-d.pg.reflexao .d-tipo{color:#6a49c0}
+#s-diario .nota-d.pg.reflexao .pg-abrir{color:#6a49c0}
+
+/* favorita: um marcador dourado preso na borda */
+#s-diario .nota-d.pg.fav::after{content:'';position:absolute;left:24px;right:auto;top:-5px;width:11px;height:22px;background:linear-gradient(90deg,#ffdc7a,#c98f1d);clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%)}

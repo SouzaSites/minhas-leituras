@@ -184,15 +184,34 @@ function escritosDoLivro(l) {
   return Caderno.ordenar([...registrosTodos().filter(r => r.livro === l.id), ...notas]);
 }
 
-function cartaoDaNotaDaSessao(r) {
-  const s = r.s, paginas = !s.semPaginas && s.paginaFinal != null ? `págs. ${s.paginaInicial} a ${s.paginaFinal}` : '';
-  return `<article class="nota-d anotacao${r.favorita ? ' fav' : ''}">
-    <button class="d-abrir" data-caderno="${s.id}">
-      <span class="d-tipo">Anotação da leitura${r.favorita ? ' · ' + Ph('star', 'ph-nota') + ' Favorita' : ''}</span>
+/* Enfeites de borda: cada página ganha um diferente; a reflexão tem sempre a sua constelação. */
+const enfeite = corpo => `<svg class="pg-enfeite" viewBox="0 0 64 36" aria-hidden="true">${corpo}</svg>`;
+const ENFEITES = [
+  '<circle cx="32" cy="18" r="9" fill="#e9b43c"/><ellipse cx="32" cy="18" rx="21" ry="5" fill="none" stroke="#b9851c" stroke-width="1.6" transform="rotate(-16 32 18)"/><circle cx="56" cy="8" r="1.8" fill="#e9b43c"/>',
+  '<g fill="#e9b43c"><path d="M20 4l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/><path d="M44 14l1.8 5.2 5.2 1.8-5.2 1.8L44 28l-1.8-5.2L37 21l5.2-1.8z"/><circle cx="55" cy="9" r="2"/></g>',
+  '<g fill="none" stroke="#b9851c" stroke-width="1.3"><ellipse cx="32" cy="18" rx="27" ry="10" transform="rotate(-10 32 18)"/></g><circle cx="32" cy="18" r="4.5" fill="#e9b43c"/><circle cx="57" cy="13" r="3" fill="#5d7fc4"/>',
+  '<path d="M34 4a15 15 0 1 0 12 24 12 12 0 1 1-12-24z" fill="#e9b43c"/><g fill="#b9851c"><circle cx="52" cy="10" r="2"/><circle cx="57" cy="22" r="1.4"/><circle cx="11" cy="13" r="1.6"/></g>',
+];
+const CONSTELACAO_PEQUENA = '<path d="M5 28L18 12l15 9L46 6l13 17" fill="none" stroke="#8e74d6" stroke-width="1.1" stroke-dasharray="2.5 2.5"/><g fill="#7a5fd0"><circle cx="5" cy="28" r="2.4"/><circle cx="18" cy="12" r="3.2"/><circle cx="33" cy="21" r="2"/><circle cx="46" cy="6" r="3.6"/><circle cx="59" cy="23" r="2.4"/></g>';
+
+/* Um registro do livro como página literária: texto em fonte de livro; a letra de mão fica para o caderno aberto. */
+function paginaDoLivro(r, i) {
+  const s = r.s, data = r.criado ? new Date(r.criado).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' }) : '';
+  const onde = s ? !s.semPaginas && s.paginaFinal != null ? `Sessão · págs. ${s.paginaInicial} a ${s.paginaFinal}` : 'Sessão de leitura'
+    : [r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina)].filter(Boolean).join(' · ');
+  const nome = s ? 'Anotação da leitura' : Caderno.TIPOS_REGISTRO[r.tipo];
+  return `<article class="nota-d pg ${r.tipo}${r.favorita ? ' fav' : ''}">
+    ${enfeite(r.tipo === 'reflexao' ? CONSTELACAO_PEQUENA : ENFEITES[i % ENFEITES.length])}
+    <button class="d-abrir" ${s ? `data-caderno="${s.id}"` : `data-d="ver" data-v="${r.id}"`}>
+      <span class="pg-cima"><span class="d-tipo">${nome}</span>${data ? `<time>${data}</time>` : ''}</span>
+      ${r.titulo ? `<b class="d-titulo">${esc(r.titulo)}</b>` : ''}
       <span class="d-texto">${esc(r.texto)}</span>
+      <span class="pg-abrir">${r.tipo === 'citacao' ? 'Abrir a citação' : 'Abrir a página'} ${Ph('caret-right')}</span>
     </button>
-    <footer><span>${['Sessão de ' + diaEMes(s.inicio), paginas].filter(Boolean).join(' · ')}</span>
-      <button data-nf="${s.id}" aria-pressed="${r.favorita}" aria-label="Favorita">${tracos(ESTRELA)}</button></footer>
+    ${r.tags?.length ? `<p class="d-tags">${r.tags.map(t => `<button data-d="tag" data-v="${esc(t)}">#${esc(t)}</button>`).join('')}</p>` : ''}
+    <footer><span>${onde}</span>
+      ${r.resenha ? '' : `<button ${s ? `data-nf="${s.id}"` : `data-d="favorita" data-v="${r.id}"`} aria-pressed="${!!r.favorita}" aria-label="Favorita">${tracos(ESTRELA)}</button>`}
+      ${s ? '' : menuRegistro(r)}</footer>
   </article>`;
 }
 
@@ -208,7 +227,7 @@ function diario(l) {
       <button class="contorno" data-d="novo" data-v="reflexao">Escrever reflexão</button></div>
     <div class="d-numeros d-filtros" role="group" aria-label="Filtrar os registros">${FILTROS_DO_LIVRO.map(([k, nome]) =>
       `<button type="button" data-fl="${k}" aria-pressed="${filtro === k}">${k === 'fav' ? Ph('star') : ''}${nome} <b>${todos.filter(r => serve(r, k)).length}</b></button>`).join('')}</div>
-    ${achados.slice(0, limite).map(r => r.sessao ? cartaoDaNotaDaSessao(r) : cartaoRegistro(r)).join('')
+    ${achados.slice(0, limite).map(paginaDoLivro).join('')
       || `<p class="convite-diario">${todos.length ? 'Nada neste filtro.' : 'Este livro ainda não tem anotações. Quando uma frase fizer você parar por um instante, guarde-a aqui.'}</p>`}
     ${achados.length > limite ? `<button class="d-exportar" data-fl="mais">Mostrar mais (${achados.length - limite})</button>` : ''}
     ${registrosTodos().some(r => r.livro === l.id) ? `<button class="d-exportar" data-d="abrir" data-v="${l.id}">Buscar e exportar no Diário Literário</button>` : ''}
