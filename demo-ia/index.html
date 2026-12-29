@@ -99,6 +99,45 @@ async function olharAparelho() {
   }
 }
 
+// o celular pode recarregar a página quando falta memória: tudo fica guardado a cada resposta
+const guardar = () => { try { localStorage.setItem('demo-ia-registro', JSON.stringify(registro)); } catch { /* sem espaço */ } };
+const tempoDe = r => `${r.totalS} s · ${r.porSegundo} palavras-pedaço por segundo`;
+
+function cartao(titulo, pergunta) {
+  const caixa = document.createElement('div');
+  caixa.className = 'cartao';
+  caixa.innerHTML = `<b></b><p class="fraco"></p><p class="resposta"></p><small></small>`;
+  const [t, p, resposta, tempo] = caixa.children;
+  t.textContent = titulo; p.textContent = pergunta;
+  $('respostas').append(caixa);
+  return { resposta, tempo };
+}
+
+function medidas(rodada) {
+  const feitos = rodada.testes || [];
+  if (!feitos.length) return;
+  const media = k => +(feitos.reduce((s, x) => s + x[k], 0) / feitos.length).toFixed(1);
+  linha($('medidas'), [['Modelo', rodada.modelo], ['Baixado', rodada.baixadoMB + ' MB'], ['Tempo de download', rodada.downloadS + ' s'], ['Preparo depois de baixar', rodada.preparoS + ' s'],
+    ['Começa a responder em', (media('primeiroMs') / 1000).toFixed(1) + ' s'], ['Velocidade', media('porSegundo') + ' por segundo'], ['Resposta inteira (média)', media('totalS') + ' s'],
+    ['Memória da página', rodada.memoriaJsMB ? rodada.memoriaJsMB + ' MB (sem a da placa)' : 'o navegador não informa']]);
+}
+
+function recuperar() {
+  let antes = null;
+  try { antes = JSON.parse(localStorage.getItem('demo-ia-registro')); } catch { /* nada guardado */ }
+  if (!antes?.rodadas?.length) return;
+  registro.rodadas.push(...antes.rodadas);
+  const ultima = [...registro.rodadas].reverse().find(r => r.testes?.length);
+  if (!ultima) return;
+  $('respostas').innerHTML = '';
+  for (const r of ultima.testes) {
+    const c = cartao(r.titulo, TESTES.find(x => x.titulo === r.titulo)?.pergunta || '');
+    c.resposta.textContent = r.resposta; c.tempo.textContent = tempoDe(r);
+  }
+  medidas(ultima);
+  $('estado').textContent = `Estas são as respostas guardadas do último teste (${ultima.modelo}, ${ultima.testes.length} de ${TESTES.length}). Para perguntar de novo, toque em "Baixar e testar": o que já foi baixado não baixa outra vez.`;
+}
+
 async function responder(texto, pergunta, aoEscrever) {
   const { tokenizer, model, TextStreamer } = motor;
   const mensagens = [{ role: 'user', content: `${REGRA}\n\nTexto lido até agora:\n"""${texto}"""\n\nPergunta: ${pergunta}` }];
@@ -148,22 +187,16 @@ async function baixar(indice) {
     rodada.testes = [];
     for (const [i, t] of TESTES.entries()) {
       $('estado').textContent = `Respondendo ${i + 1} de ${TESTES.length}…`;
-      const caixa = document.createElement('div');
-      caixa.className = 'cartao';
-      caixa.innerHTML = `<b></b><p class="fraco"></p><p class="resposta"></p><small></small>`;
-      const [titulo, pergunta, resposta, tempo] = caixa.children;
-      titulo.textContent = t.titulo; pergunta.textContent = t.pergunta;
-      $('respostas').append(caixa);
-      const r = await responder(t.texto, t.pergunta, s => { resposta.textContent = s; });
-      tempo.textContent = `${r.totalS} s · ${r.porSegundo} palavras-pedaço por segundo`;
+      const c = cartao(t.titulo, t.pergunta);
+      const r = await responder(t.texto, t.pergunta, s => { c.resposta.textContent = s; });
+      c.tempo.textContent = tempoDe(r);
       rodada.testes.push({ titulo: t.titulo, ...r });
+      medidas(rodada);
+      guardar();
       localStorage.removeItem('demo-ia-tentando'); // já respondeu: carregou sem cair
     }
-    const media = k => +(rodada.testes.reduce((s, x) => s + x[k], 0) / rodada.testes.length).toFixed(1);
     rodada.memoriaJsMB = performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1048576) : null;
-    linha($('medidas'), [['Modelo', m.nome], ['Baixado', rodada.baixadoMB + ' MB'], ['Tempo de download', rodada.downloadS + ' s'], ['Preparo depois de baixar', rodada.preparoS + ' s'],
-      ['Começa a responder em', (media('primeiroMs') / 1000).toFixed(1) + ' s'], ['Velocidade', media('porSegundo') + ' por segundo'], ['Resposta inteira (média)', media('totalS') + ' s'],
-      ['Memória da página', rodada.memoriaJsMB ? rodada.memoriaJsMB + ' MB (sem a da placa)' : 'o navegador não informa']]);
+    medidas(rodada);
     $('estado').textContent = 'Pronto. Confira as respostas abaixo.';
     $('perguntar').disabled = false;
   } catch (e) {
@@ -171,6 +204,7 @@ async function baixar(indice) {
     $('estado').textContent = 'Não deu certo neste aparelho: ' + rodada.erro;
   } finally {
     localStorage.removeItem('demo-ia-tentando');
+    guardar();
     $('baixar').disabled = false;
     $('barra').hidden = true;
   }
@@ -187,7 +221,9 @@ $('perguntar').onclick = async () => {
 $('apagar').onclick = async () => { await caches.delete('transformers-cache'); $('estado').textContent = 'Modelos apagados deste aparelho.'; };
 $('copiar').onclick = async () => { await navigator.clipboard.writeText(JSON.stringify(registro, null, 1)); $('copiar').textContent = 'Copiado. Agora é só colar na conversa.'; };
 
+recuperar();
 await olharAparelho();
+guardar();
 window.demoIA = { registro, baixar, MODELOS };
 </script>
 </body>
