@@ -324,6 +324,7 @@ const Conversas = (() => {
       ${falha ? `<p class="erro" role="alert">${explicar(falha)}</p>` : ''}
       ${cartaoLivro(k, l)}
       ${secaoProgresso(k, l)}
+      ${l ? Comunidade.atalho(l) : ''}
       <button class="mg-gente" data-mg="participantes" data-c="${k.id}" aria-haspopup="dialog">
         <span class="mg-pilha">${k.membros.slice(0, 5).map(m => avatarDe(k, { autor: m.usuario, autor_nome: m.nome })).join('')}</span>
         <span>${esc(nomesEmLinha(k.membros))}</span><i aria-hidden="true">${Ph('caret-right')}</i></button>
@@ -808,5 +809,5 @@ const Conversas = (() => {
     }
   });
 
-  return { abrirClubes, telaClubes, ligarLeitor, desligarLeitor, pintar, comentarSelecao, clubesDoLivro, atualizar, prefs, meuCartao };
+  return { meuCartao, abrirClubes, telaClubes, ligarLeitor, desligarLeitor, pintar, comentarSelecao, clubesDoLivro, atualizar, prefs, meuCartao };
 })();

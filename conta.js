@@ -108,6 +108,7 @@ async function entrou(sessao) {
     if (!(semResposta && dados.dono === usuario.id)) { carregando = true; desenhar(); }
     try { await sincronizar(); } finally { carregando = false; }
     Conversas.atualizar();
+    Comunidade.avisos(true);
     delete vitrine.escolhas;
   }
   carregando = false;

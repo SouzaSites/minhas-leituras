@@ -359,6 +359,7 @@ function telaLivro(l) {
       ${lerDigital}
       ${acao}
       ${sessoes.length || l.status === 'lendo' || dados.diario?.some(r => r.livro === l.id) ? atalhosDoCompanheiro(l) : ''}
+      ${Comunidade.atalho(l)}
       ${c && c.livro !== l.id ? '<p class="fraco">Há uma leitura em andamento em outro livro. Encerre-a para começar esta.</p>' : ''}
     </header>
     <div class="cal-abas b-abas" role="tablist">${[['geral', 'Visão geral'], ['historico', 'Histórico'], ['diario', 'Diário'], ['info', 'Informações']]

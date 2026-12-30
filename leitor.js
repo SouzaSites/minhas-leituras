@@ -254,6 +254,7 @@ const Leitor = (() => {
       <button class="botao sec" data-comp="abrir" data-v="${aberto.id}">Relembrar onde parei</button>
       <button class="botao sec" data-lt="anotar-pagina">Anotar sobre este ponto</button>
       <button class="botao sec" data-mg="menu-leitor">Comentários do clube</button>
+      <button class="botao sec" data-cx="abrir" data-v="${aberto.id}">Contexto da comunidade</button>
       <button class="botao sec" data-lt="livro">Ver o livro e o diário</button>`);
   }
 
