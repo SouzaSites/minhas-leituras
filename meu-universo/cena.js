@@ -504,7 +504,8 @@ function ligarSeries() {
 /* ---------- câmera ---------- */
 const orbita = { alvo: V(0, -.15, 0), giro: 0, alto: .04, longe: 20 };
 const meta = { alvo: V(0, -.15, 0), giro: 0, alto: .04, longe: 20 };
-let longeGeral = 20, foco = null;
+let longeGeral = 20, foco = null, telaMedida = '';
+let limites = [2, 3]; // até onde o dedo pode levar o céu para cada lado
 const meioGeral = V(0, -.15, 0);
 const daRegiao = () => mundos.filter(m => m.l.regiao === regiao);
 function enquadrar() {
@@ -527,7 +528,11 @@ function enquadrar() {
   meioGeral.set((x0 + x1) / 2, (y0 + y1) / 2 - .2, 0);
   longeGeral = Math.max(12, Math.max((y1 - y0) / 2 / (t * .8), (x1 - x0) / 2 / (t * asp)) * 1.05);
   escalaEstrela.value = nitidezAgora();
-  if (!foco) { meta.longe = longeGeral; meta.alvo.copy(meioGeral); }
+  limites = [Math.max(1.5, (x1 - x0) / 2), Math.max(2, (y1 - y0) / 2)];
+  // só volta à visão geral se a tela ou a região mudaram: o zoom e o lugar escolhidos pela pessoa ficam
+  const medida = `${L}x${A}:${regiao}`;
+  if (!foco && medida !== telaMedida) { meta.longe = longeGeral; meta.alvo.copy(meioGeral); }
+  telaMedida = medida;
 }
 addEventListener('resize', () => { enquadrar(); if (window.universoPronto) desenhista.render(cena, camera); });
 function posCamera(o) {
@@ -667,40 +672,67 @@ function terminarRevelacao() {
   if (!DEMO) { revelados.add(m.l.id); guardado('universo-revelados', [...revelados]); }
 }
 
-/* ---------- toque ---------- */
+/* ---------- toque ----------
+   Na visão geral o céu anda junto com o dedo; com um mundo aberto, o dedo gira em volta dele. */
 const dedos = new Map();
-let andou = 0, afastamento = 0;
+let andou = 0, afastamento = 0, meioDosDedos = null, mexeu = false;
 const tela = $('#cena');
+const esquecerDedos = () => { dedos.clear(); afastamento = 0; meioDosDedos = null; };
 tela.addEventListener('pointerdown', e => {
-  tela.setPointerCapture(e.pointerId);
+  // o primeiro dedo que encosta prova que não há outro na tela: um que o aparelho não avisou que saiu não fica preso
+  if (e.isPrimary) esquecerDedos();
+  try { tela.setPointerCapture(e.pointerId); } catch { /* o dedo já saiu */ }
   dedos.set(e.pointerId, { x: e.clientX, y: e.clientY });
-  if (dedos.size === 1) andou = 0; else andou = 99;
-  afastamento = 0;
+  andou = dedos.size === 1 ? 0 : 99;
+  afastamento = 0; meioDosDedos = null;
 });
+/* quanto do céu cabe em um ponto da tela, na distância atual */
+const passoDaTela = () => 2 * meta.longe * Math.tan(THREE.MathUtils.degToRad(20)) / innerHeight;
+function arrastarCeu(dx, dy) {
+  const u = passoDaTela(), [lx, ly] = limites;
+  meta.alvo.x = THREE.MathUtils.clamp(meta.alvo.x - dx * u, meioGeral.x - lx, meioGeral.x + lx);
+  meta.alvo.y = THREE.MathUtils.clamp(meta.alvo.y + dy * u, meioGeral.y - ly, meioGeral.y + ly);
+  orbita.alvo.copy(meta.alvo); // sem atraso: o que está sob o dedo vai junto
+}
 tela.addEventListener('pointermove', e => {
   const d = dedos.get(e.pointerId);
-  if (!d || abertura) return;
+  if (!d || abertura || revelando) { if (d) andou += 1; return; }
   const dx = e.clientX - d.x, dy = e.clientY - d.y;
   d.x = e.clientX; d.y = e.clientY;
-  if (dedos.size === 2) {
-    const [a, b] = [...dedos.values()], novo = Math.hypot(a.x - b.x, a.y - b.y);
-    if (afastamento) aproximar(afastamento / novo);
-    afastamento = novo;
+  if (dx || dy) mexeu = true;
+  if (dedos.size >= 2) {
+    const [a, b] = [...dedos.values()], novo = Math.hypot(a.x - b.x, a.y - b.y), meio = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+    if (afastamento && novo) {
+      const antes = passoDaTela();
+      aproximar(afastamento / novo);
+      orbita.longe = meta.longe;
+      if (!foco) { // o zoom acontece onde os dedos estão, não no meio da tela
+        const muda = (antes - passoDaTela()) / passoDaTela();
+        arrastarCeu(meio.x - meioDosDedos.x - (meio.x - innerWidth / 2) * muda, meio.y - meioDosDedos.y - (meio.y - innerHeight / 2) * muda);
+      }
+    }
+    afastamento = novo; meioDosDedos = meio;
     return;
   }
   andou += Math.abs(dx) + Math.abs(dy);
+  if (!foco) return arrastarCeu(dx, dy);
   meta.giro -= dx * .006;
   meta.alto = THREE.MathUtils.clamp(meta.alto + dy * .004, -.9, 1.1);
 });
 function soltar(e) {
   if (!dedos.delete(e.pointerId)) return;
-  afastamento = 0;
+  afastamento = 0; meioDosDedos = null;
   if (abertura || andou >= 9 || e.type !== 'pointerup') return;
   if (revelando) return terminarRevelacao();
   tocar(e.clientX, e.clientY);
 }
 tela.addEventListener('pointerup', soltar);
 tela.addEventListener('pointercancel', soltar);
+tela.addEventListener('lostpointercapture', e => dedos.delete(e.pointerId));
+addEventListener('blur', esquecerDedos);
+document.addEventListener('visibilitychange', esquecerDedos);
+// no iPhone, pinçar fora do céu ampliaria a página inteira
+document.addEventListener('gesturestart', e => e.preventDefault());
 const aproximar = k => {
   const m = foco ? foco.l.r * 3 : 6;
   meta.longe = THREE.MathUtils.clamp(meta.longe * k, m, longeGeral * 1.6);
@@ -863,7 +895,8 @@ function passo(agora) {
     const k = 1 - Math.exp(-dt * 4.2);
     for (const c of ['giro', 'alto', 'longe']) orbita[c] += (meta[c] - orbita[c]) * k;
     orbita.alvo.lerp(meta.alvo, k);
-    const o = foco ? orbita : { ...orbita, giro: orbita.giro + Math.sin(tempo.value * .09) * .05 * vivo };
+    // o balanço leve da visão geral para assim que a pessoa pega no céu
+    const o = foco || mexeu ? orbita : { ...orbita, giro: orbita.giro + Math.sin(tempo.value * .09) * .05 * vivo };
     camera.position.copy(posCamera(o));
     camera.lookAt(orbita.alvo);
   }
@@ -947,6 +980,7 @@ function comecar() {
 /* para os testes */
 window.universo = { mundos: () => daRegiao().map(naTela), focar: i => focar(i == null ? null : daRegiao()[i]), pular: () => { terminar(); terminarRevelacao(); }, rever: abrir, progresso: (i, p) => { daRegiao()[i].u.vivo.value = p; daRegiao()[i].u.fim.value = p >= 1 ? 1 : 0; },
   abertura: () => abertura && abertura.t, ir: t => { if (abertura) abertura.t = t; }, nitidez: () => nitidez, regiao: irParaRegiao,
+  camera: () => ({ longe: +meta.longe.toFixed(2), x: +meta.alvo.x.toFixed(2), y: +meta.alvo.y.toFixed(2), giro: +meta.giro.toFixed(3), dedos: dedos.size }),
   info: () => ({ regioes: REGIOES, regiao, criados: mundos.length, estreias: estreias.length, lugares: Object.fromEntries(LIVROS.map(l => [l.id, [l.regiao, l.vaga]])) }),
   estado: () => daRegiao().map(m => ({ id: m.l.id, tipo: m.l.tipo, vivo: +m.u.vivo.value.toFixed(3), fim: +m.u.fim.value.toFixed(2) })), revelando: () => !!revelando };
 addEventListener('pageshow', e => { if (e.persisted) location.reload(); }); // voltando de outra tela, o progresso é relido

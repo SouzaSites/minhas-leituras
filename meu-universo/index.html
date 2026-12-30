@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400..700&family=Manrope:wght@400..800&display=swap">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden;background:#03040f;color:#eef0ff;font:400 15px/1.5 Manrope,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;touch-action:manipulation;overscroll-behavior:none;background:#03040f;color:#eef0ff;font:400 15px/1.5 Manrope,system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 canvas#cena{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
 button,a.botao{font:700 14px Manrope,system-ui,sans-serif;cursor:pointer;color:#eef0ff;background:#10153ab8;border:1px solid #8f9ce855;border-radius:40px;min-height:44px;padding:0 18px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
@@ -18,12 +18,14 @@ header>*{pointer-events:auto}
 h1{font:600 25px/1.15 Lora,Georgia,serif}
 header p{font-size:12.5px;color:#aeb4dc}
 #rodape{position:fixed;left:0;right:0;bottom:0;padding:30px 16px calc(env(safe-area-inset-bottom) + 14px);display:flex;justify-content:center;gap:10px;flex-wrap:wrap;background:linear-gradient(transparent,#03040fcc);transition:opacity .6s}
+#rodape,#regioes{pointer-events:none}
+#rodape button{pointer-events:auto}
 #nomes{position:fixed;inset:0;pointer-events:none;overflow:hidden;transition:opacity .5s}
 #nomes span{position:absolute;left:0;top:0;text-align:center;width:150px;margin-left:-75px;font:500 13.5px/1.3 Lora,Georgia,serif;text-shadow:0 1px 8px #000,0 0 3px #000}
 #nomes small{display:block;font:700 10.5px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffdc8a}
 #nomes span.serie small{color:#b9c6ff}
 .abrindo header,.abrindo #rodape,.abrindo #nomes,.focado #nomes,.focado #rodape{opacity:0;pointer-events:none}
-.abrindo header *,.abrindo #rodape *,.focado #rodape *{pointer-events:none}
+.abrindo header *,.abrindo #rodape *,.focado #rodape *{pointer-events:none!important}
 #pular{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom) + 20px)}
 #veu{position:fixed;inset:0;background:#03040f;display:grid;place-content:center;justify-items:center;gap:14px;transition:opacity .9s;z-index:3}
 #veu.some{opacity:0;pointer-events:none}
