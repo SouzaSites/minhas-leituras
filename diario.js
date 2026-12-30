@@ -186,12 +186,15 @@ function escritosDoLivro(l) {
 
 /* Um registro do livro direto sobre o céu: texto de livro, um fio de luz na cor do tipo.
    O papel pautado e a letra de mão ficam para o caderno, que abre ao tocar. */
-function paginaDoLivro(r) {
+function paginaDoLivro(r, i, lista) {
   const s = r.s, data = r.criado ? new Date(r.criado).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long' }) : '';
   const onde = s ? !s.semPaginas && s.paginaFinal != null ? `Páginas ${s.paginaInicial} a ${s.paginaFinal}` : 'Sessão de leitura'
     : [r.capitulo && 'Capítulo ' + esc(r.capitulo), r.pagina && 'Página ' + esc(r.pagina)].filter(Boolean).join(' · ');
   const nome = s ? 'Nota da leitura' : Caderno.TIPOS_REGISTRO[r.tipo];
-  return `<article class="nota-d pg ${r.tipo}${s ? ' sessao' : ''}${r.favorita ? ' fav' : ''}">
+  // a trilha sai desta estrela e chega na do próximo registro, na cor dele
+  const prox = lista[i + 1];
+  return `<article class="nota-d pg ${r.tipo}${s ? ' sessao' : ''}${r.favorita ? ' fav' : ''}" data-prox="${prox ? (prox.s ? 'sessao' : prox.tipo) : 'fim'}">
+    <i class="pg-trilha" aria-hidden="true"></i>
     <button class="d-abrir" ${s ? `data-caderno="${s.id}"` : `data-d="ver" data-v="${r.id}"`}>
       <span class="pg-cima"><span class="d-tipo">${nome}</span>${data ? `<time>${data}</time>` : ''}</span>
       ${r.titulo ? `<b class="d-titulo">${esc(r.titulo)}</b>` : ''}
