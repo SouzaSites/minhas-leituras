@@ -26,6 +26,7 @@ $('#cena').addEventListener('webglcontextlost', e => { e.preventDefault(); semTr
 desenhista.debug.onShaderError = () => setTimeout(semTresDimensoes);
 desenhista.outputColorSpace = THREE.LinearSRGBColorSpace; // as cores já vêm prontas para a tela
 let nitidez = Math.min(devicePixelRatio, 2);
+const nitidezAgora = () => abertura ? Math.min(nitidez, 1.5) : nitidez;
 
 const cena = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(40, 1, .1, 600);
@@ -328,7 +329,7 @@ const meta = { alvo: V(0, -.15, 0), giro: 0, alto: .04, longe: 20 };
 let longeGeral = 20, foco = null;
 function enquadrar() {
   const L = innerWidth, A = innerHeight, asp = L / A;
-  desenhista.setPixelRatio(nitidez); desenhista.setSize(L, A, false);
+  desenhista.setPixelRatio(nitidezAgora()); desenhista.setSize(L, A, false);
   camera.aspect = asp;
   camera.fov = 40; camera.updateProjectionMatrix();
   const t = Math.tan(THREE.MathUtils.degToRad(20));
@@ -337,7 +338,7 @@ function enquadrar() {
   for (const m of mundos) m.grupo.position.copy(m.l.pos);
   if (orbitaSerie) { cena.remove(orbitaSerie); orbitaSerie.geometry.dispose(); ligarSerie(mundos[1], mundos[2]); }
   longeGeral = (deitado ? Math.max(4.6 / t, 8.6 / (t * asp)) : Math.max(8.1 / t, 3.5 / (t * asp))) * 1.04;
-  escalaEstrela.value = nitidez;
+  escalaEstrela.value = nitidezAgora();
   if (!foco) meta.longe = longeGeral;
 }
 addEventListener('resize', () => { enquadrar(); if (window.universoPronto) desenhista.render(cena, camera); });
@@ -360,14 +361,17 @@ function abrir() {
   if (!DURA) return terminar();
   abertura = { ...prepararAbertura(), t: 0 };
   nevoa = 1;
+  enquadrar();
   document.body.classList.add('abrindo'); $('#pular').hidden = false;
 }
 function terminar() {
+  const vinha = !!abertura;
   abertura = null;
+  if (vinha) { enquadrar(); desenhista.render(cena, camera); }
   document.body.classList.remove('abrindo'); $('#pular').hidden = true;
   Object.assign(orbita, { giro: 0, alto: .04, longe: longeGeral }); orbita.alvo.set(0, -.15, 0);
   Object.assign(meta, { giro: 0, alto: .04, longe: longeGeral }); meta.alvo.copy(orbita.alvo);
-  try { localStorage.setItem('universo-demo-visto', '1'); } catch {}
+  try { localStorage.setItem('universo-demo-visto-2', '1'); } catch {}
 }
 $('#pular').onclick = terminar;
 $('#rever').onclick = () => abrir();
@@ -539,7 +543,7 @@ function passo(agora) {
 
   /* aparelho mais fraco: desenha com menos pontos em vez de engasgar */
   lentos = dt > .034 ? lentos + 1 : Math.max(0, lentos - 1);
-  if (lentos > 45 && nitidez > 1) { nitidez = Math.max(1, nitidez - .5); lentos = 0; enquadrar(); }
+  if (lentos > 45 && !abertura && nitidez > 1) { nitidez = Math.max(1, nitidez - .5); lentos = 0; enquadrar(); }
   desenhista.render(cena, camera);
 
   mundos.forEach((m, i) => {
@@ -553,34 +557,54 @@ document.addEventListener('visibilitychange', () => {
   if (!document.hidden) quadro = requestAnimationFrame(passo);
 });
 
-/* ---------- começar: primeiro o leve, depois os detalhes ---------- */
+/* ---------- começar: tudo pronto antes da abertura, para ela não engasgar ---------- */
 (async () => {
   try {
-    const baixas = await Promise.all(LIVROS.map(l => textura(l.tex + '-p')));
+    let feitos = 0;
+    const total = LIVROS.length * 2 + LIVROS.filter(l => l.brilho).length + LIVROS.filter(l => l.luz).length + LIVROS.filter(l => l.nuvens).length + 3;
+    const contar = v => { $('#veu p').textContent = `Acendendo os mundos… ${Math.round(++feitos / total * 90)}%`; return v; };
+    /* baixar, abrir a imagem e mandar para a placa: as três coisas travam se acontecerem no meio do movimento */
+    const pronta = async nome => {
+      const t = await textura(nome);
+      await t.image.decode?.().catch(() => {});
+      desenhista.initTexture(t);
+      return contar(t);
+    };
     enquadrar();
-    LIVROS.forEach((l, i) => criarMundo(l, i, baixas[i]));
+    LIVROS.forEach((l, i) => criarMundo(l, i, PRETO));
     ligarSerie(mundos[1], mundos[2]);
     estrelas(2600, 150, 240, 1.2, 3.4, 11);
     estrelas(700, 60, 130, 1.4, 5.5, 27);
     estrelas(260, 14, 55, 1, 4.5, 39);
     gas(); solDistante();
-    ceuDistante(await textura('nebulosa'));
-    for (const [i, m] of mundos.entries()) { // o primeiro a aparecer é o gigante
+    const [ceu, lua] = await Promise.all([pronta('nebulosa'), pronta('lua'), ...mundos.map(async m => {
       const l = m.l;
-      const [mapa, relevo] = await Promise.all([textura(l.tex), textura(l.tex + '-n')]);
+      const [mapa, relevo, brilho, luz, nuvens] = await Promise.all([l.tex, l.tex + '-n', l.brilho, l.luz, l.nuvens].map(n => n && pronta(n)));
       m.u.mapa.value = mapa; m.u.relevo.value = relevo;
-      if (l.brilho) m.u.brilho.value = await textura(l.brilho);
-      if (l.luz) m.u.luz.value = await textura(l.luz);
-      if (l.nuvens) { m.u.nuvens.value = await textura(l.nuvens); m.u.temNuvem.value = 1; m.ceuNuvem.visible = true; }
-      if (i === 0) comecar();
-    }
-    await criarLuas(await textura('lua'));
+      if (brilho) m.u.brilho.value = brilho;
+      if (luz) m.u.luz.value = luz;
+      if (nuvens) { m.u.nuvens.value = nuvens; m.u.temNuvem.value = 1; m.ceuNuvem.visible = true; }
+    })]);
+    ceuDistante(ceu);
+    await criarLuas(lua); contar();
+    await aquecer();
     window.universoPronto = true;
+    comecar();
   } catch (e) { console.error(e); semTresDimensoes(); }
 })();
+/* desenha tudo uma vez, escondido atrás do véu: compila os sombreadores e sobe as formas */
+async function aquecer() {
+  await document.fonts?.ready;
+  const todos = [];
+  cena.traverse(o => { todos.push([o, o.frustumCulled]); o.frustumCulled = false; });
+  await desenhista.compileAsync?.(cena, camera);
+  camera.position.copy(posCamera(orbita)); camera.lookAt(orbita.alvo);
+  for (let i = 0; i < 3; i++) { desenhista.render(cena, camera); await new Promise(f => requestAnimationFrame(f)); }
+  for (const [o, v] of todos) o.frustumCulled = v;
+}
 function comecar() {
   let visto = false;
-  try { visto = !!localStorage.getItem('universo-demo-visto'); } catch {}
+  try { visto = !!localStorage.getItem('universo-demo-visto-2'); } catch {}
   if (visto) terminar(); else abrir();
   quadro = requestAnimationFrame(passo);
   $('#veu').classList.add('some');
