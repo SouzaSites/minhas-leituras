@@ -31,7 +31,7 @@ async function abrir({ perfil, semRede = false, largura = 393, altura = 852 }) {
   const marca = path.join(perfil, 'DevToolsActivePort');
   fs.rmSync(marca, { force: true });
   const proc = spawn(EDGE, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${perfil}`, '--no-first-run', '--enable-precise-memory-info',
-    ...(semRede ? ['--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1'] : []), 'about:blank'], { stdio: 'ignore' });
+    ...(semRede ? ['--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1'] : []), ...(process.env.EDGE_EXTRA || '').split(' ').filter(Boolean), 'about:blank'], { stdio: 'ignore' });
   for (let i = 0; i < 100 && !fs.existsSync(marca); i++) await espera(100);
   await espera(200);
   const [porta, caminho] = fs.readFileSync(marca, 'utf8').trim().split('\n');

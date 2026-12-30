@@ -61,6 +61,7 @@ function telaColecao() {
     : bib.aba === 'colecoes' || bib.aba === 'fila' ? `<button class="l-link" data-b="aba" data-v="livros">${Ph('caret-left')} Todos os livros</button>${bib.aba === 'fila' ? telaFila() : telaColecoes()}` : `
     ${c ? `<section class="b-dentro" style="--cor:${c.cor}"><button class="l-link" data-b="aba" data-v="colecoes">${Ph('caret-left')} Coleções</button><h2>${esc(c.nome)}</h2>${c.descricao ? `<p>${esc(c.descricao)}</p>` : ''}
         <div><button data-b="por-na-colecao" data-v="${c.id}">＋ Adicionar livros</button><button data-b="editar-colecao" data-v="${c.id}">Editar</button><button class="excluir" data-b="apagar-colecao" data-v="${c.id}">Excluir</button></div></section>` : ''}
+    ${c ? '' : `<a class="b-universo" href="meu-universo/index.html">${Ph('sparkle')}<span><b>Meu Universo</b>Ver a demonstração em 3D</span>${Ph('caret-right')}</a>`}
     <div class="b-busca">${tracos(LUPA)}<input type="search" id="b-busca" aria-label="Buscar na minha estante" placeholder="Buscar na minha estante" value="${esc(bib.busca)}" enterkeyhint="search" autocomplete="off">
       <button data-b="limpar-busca" aria-label="Limpar busca" ${bib.busca ? '' : 'hidden'}>${Ph('x')}</button></div>
     <div class="b-situacoes" role="group" aria-label="Situação">${SITUACOES.map(([k, t]) => `<button data-b="status" data-v="${k}" aria-pressed="${bib.status === k}">${t}</button>`).join('')}</div>
