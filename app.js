@@ -318,6 +318,18 @@ document.addEventListener('change', async e => {
   if (['meta', 'metaLivros', 'importar', 'paginas'].includes(campo)) avisarSalvo();
 });
 
+/* Quem vem do Meu Universo cai direto na leitura do livro escolhido. */
+function abrirPeloEndereco() {
+  const pedido_ = /^#ler=(.+)$/.exec(location.hash);
+  if (!pedido_) return;
+  history.replaceState(null, '', location.pathname + location.search);
+  const l = livro(decodeURIComponent(pedido_[1]));
+  if (!l) return;
+  if (l.status === 'lido') { aba = 'minha'; livroAberto = l.id; return desenhar(); }
+  if (l.digital) return Leitor.abrir(l.id);
+  irParaCronometro(l.id);
+}
+addEventListener('load', abrirPeloEndereco);
 navigator.storage?.persist?.();
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
 desenhar();

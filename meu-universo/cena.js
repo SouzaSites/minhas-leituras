@@ -1,20 +1,52 @@
-/* Meu Universo, demonstração: cinco livros inventados, cada um um mundo.
+/* Meu Universo: cada livro é um mundo que muda conforme a leitura avança. Com ?demo, cinco livros inventados.
    As superfícies foram feitas no Blender (arte-fonte/universo_texturas.py); aqui o Three.js ilumina e move. */
 import * as THREE from './lib/three.module.js';
+import { TIPOS, POR_REGIAO, mundosDe, novidades, estadoDe } from './dados.js';
 
 const $ = s => document.querySelector(s);
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const DEMO = new URLSearchParams(location.search).has('demo');
+const guardado = (chave, v) => {
+  try { if (v === undefined) return JSON.parse(localStorage.getItem(chave) || 'null'); localStorage.setItem(chave, JSON.stringify(v)); } catch { return null; }
+};
 
-const LIVROS = [
-  { id: 'gigante', titulo: 'Cartas de Saturnino', autor: 'Helena Prado', p: 1, paginas: 612, r: 2.15, pos: V(.5, 4.3, -3), tex: 'gigante', deitado: V(-3, .5, -2.4), ar: '#ffcf96', capa: ['#4a2f4f', '#e2b47a'], incl: [.34, 0, .16], aneis: true },
-  { id: 'oceano', titulo: 'O Farol Submerso', autor: 'Tiago Amaral', p: .62, paginas: 348, r: 1.12, pos: V(-1.75, .55, .6), tex: 'oceano', deitado: V(2.6, 1.5, .5), ar: '#58b8ff', capa: ['#06284f', '#49c6d8'], serie: 'Marés · livro 1', nuvens: 'nuvens-oceano', brilho: 'oceano-brilho', incl: [.3, 0, -.22] },
-  { id: 'violeta', titulo: 'A Maré Violeta', autor: 'Tiago Amaral', p: .18, paginas: 402, r: .86, pos: V(1.3, -.75, -.9), tex: 'violeta', deitado: V(5, .2, -.8), ar: '#b07cff', capa: ['#1b0a45', '#a873ef'], serie: 'Marés · livro 2', nuvens: 'nuvens-finas', luz: 'violeta-luz', incl: [.18, 0, .3] },
-  { id: 'deserto', titulo: 'Sal e Silêncio', autor: 'Nádia Ferraz', p: .41, paginas: 521, r: 1.14, pos: V(1.55, -3.75, .9), tex: 'deserto', deitado: V(2.9, -1.35, .9), ar: '#ffaa5c', capa: ['#43180f', '#e9a552'], incl: [.22, 0, .12] },
-  { id: 'rochoso', titulo: 'Atlas das Pequenas Ruínas', autor: 'Caio Bentes', p: 1, paginas: 274, r: .82, pos: V(-1.45, -4.55, -.4), tex: 'rochoso', deitado: V(6.3, -1.2, -.2), ar: '#9fb2d8', capa: ['#22212a', '#b9ab98'], incl: [.1, 0, -.1], luas: 2 },
+/* o que cada tipo de mundo é, e onde fica cada lugar de uma região */
+const MODELOS = {
+  gigante: { ar: '#ffcf96', capa: ['#4a2f4f', '#e2b47a'], incl: [.34, 0, .16] },
+  oceano: { ar: '#58b8ff', capa: ['#06284f', '#49c6d8'], incl: [.3, 0, -.22], nuvens: 'nuvens-oceano', brilho: 'oceano-brilho' },
+  violeta: { ar: '#b07cff', capa: ['#1b0a45', '#a873ef'], incl: [.18, 0, .3], nuvens: 'nuvens-finas', luz: 'violeta-luz' },
+  deserto: { ar: '#ffaa5c', capa: ['#43180f', '#e9a552'], incl: [.22, 0, .12], nuvens: 'nuvens-finas' },
+  rochoso: { ar: '#9fb2d8', capa: ['#22212a', '#b9ab98'], incl: [.1, 0, -.1] },
+};
+const LUGARES = [
+  { r: 2.05, empe: V(.5, 4.3, -3), deitado: V(-3, .5, -2.4) }, { r: 1.12, empe: V(-1.75, .55, .6), deitado: V(2.6, 1.5, .5) },
+  { r: .9, empe: V(1.3, -.75, -.9), deitado: V(5, .2, -.8) }, { r: 1.14, empe: V(1.55, -3.75, .9), deitado: V(2.9, -1.35, .9) },
+  { r: .9, empe: V(-1.45, -4.55, -.4), deitado: V(6.3, -1.2, -.2) },
 ];
-for (const l of LIVROS) l.empe = l.pos.clone();
+const INVENTADOS = [
+  { id: 'd1', titulo: 'Cartas de Saturnino', autor: 'Helena Prado', p: 1, paginas: 612, tipo: 'gigante' },
+  { id: 'd2', titulo: 'O Farol Submerso', autor: 'Tiago Amaral', p: .62, paginas: 348, tipo: 'oceano', serie: 'Marés · livro 1' },
+  { id: 'd3', titulo: 'A Maré Violeta', autor: 'Tiago Amaral', p: .18, paginas: 402, tipo: 'violeta', serie: 'Marés · livro 2' },
+  { id: 'd4', titulo: 'Sal e Silêncio', autor: 'Nádia Ferraz', p: .41, paginas: 521, tipo: 'deserto' },
+  { id: 'd5', titulo: 'Atlas das Pequenas Ruínas', autor: 'Caio Bentes', p: 1, paginas: 274, tipo: 'rochoso' },
+].map((l, i) => ({ ...l, status: l.p >= 1 ? 'lido' : 'lendo', pagina: Math.round(l.p * l.paginas), matiz: 0, giro: i * 1.9 }));
+const LIVROS = (DEMO ? INVENTADOS : mundosDe(guardado('minhas-leituras'))).map((l, i) => {
+  const lugar = LUGARES[i % POR_REGIAO];
+  return { ...MODELOS[l.tipo], ...l, tex: l.tipo, regiao: Math.floor(i / POR_REGIAO), r: l.tipo === 'gigante' ? (i % POR_REGIAO ? lugar.r * .9 : lugar.r) : Math.min(lugar.r, 1.6), anel: i % POR_REGIAO ? .78 : 1, empe: lugar.empe, deitado: lugar.deitado, pos: lugar.empe.clone() };
+});
+const REGIOES = Math.max(1, Math.ceil(LIVROS.length / POR_REGIAO));
+let regiao = 0;
+
+/* o que já foi visto: só para perceber o que mudou. Os dados de leitura nunca são tocados. */
+const visto = DEMO ? null : guardado('universo-visto');
+const revelados = new Set(DEMO ? ['d1', 'd5'] : guardado('universo-revelados') || []);
+const mudou = new Map(novidades(LIVROS, visto).map(n => [n.id, n]));
 const SOL = V(-.75, .42, .52).normalize();
+
+$('#sub').innerHTML = DEMO ? 'Livros inventados · <a href="index.html">ver os meus</a>'
+  : !LIVROS.length ? 'Nenhum livro ainda' : `${LIVROS.length === 1 ? '1 livro, 1 mundo' : `${LIVROS.length} livros, ${LIVROS.length} mundos`} · <a href="index.html?demo">demonstração</a>`;
 
 /* ---------- o desenhista ---------- */
 let desenhista;
@@ -35,8 +67,8 @@ function semTresDimensoes() {
   document.body.classList.remove('abrindo', 'focado');
   for (const s of ['#cena', '#nomes', '#rodape', '#pular', '#cartao', '#veu']) $(s).hidden = true;
   $('#plano').hidden = false;
-  $('#plano').innerHTML = `<img src="plano.webp" alt="Os cinco mundos vistos de longe"><ul>${LIVROS.map(l =>
-    `<li><b>${l.titulo}</b><small>${l.autor} · ${Math.round(l.p * 100)}% lido${l.serie ? ' · ' + l.serie : ''}</small></li>`).join('')}</ul>`;
+  $('#plano').innerHTML = `<img src="plano.webp" alt="Mundos vistos de longe"><ul>${LIVROS.map(l =>
+    `<li><b>${esc(l.titulo)}</b><small>${esc(l.autor)} · ${Math.round(l.p * 100)}% lido · ${estadoDe(l.tipo, l.p)}</small></li>`).join('')}</ul>`;
 }
 
 /* ---------- imagens ---------- */
@@ -57,9 +89,19 @@ void main(){ vUv = uv; vP = normalize(position); vN = normalize(mat3(modelMatrix
   vT = mat3(modelMatrix) * vec3(vP.z, 0., -vP.x + 1e-5);
   vec4 w = modelMatrix * vec4(position, 1.); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }`;
 
-const SUPERFICIE = `
+const RUIDO = `
+float sorteio(vec3 p){ return fract(sin(dot(p, vec3(127.1, 311.7, 74.7))) * 43758.5453); }
+float nz(vec3 p){ vec3 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
+  return mix(mix(mix(sorteio(i), sorteio(i + vec3(1,0,0)), f.x), mix(sorteio(i + vec3(0,1,0)), sorteio(i + vec3(1,1,0)), f.x), f.y),
+             mix(mix(sorteio(i + vec3(0,0,1)), sorteio(i + vec3(1,0,1)), f.x), mix(sorteio(i + vec3(0,1,1)), sorteio(i + vec3(1,1,1)), f.x), f.y), f.z); }
+float regioes(vec3 p){ return nz(p) * .57 + nz(p * 2.1) * .29 + nz(p * 4.3) * .14; }
+vec3 matizar(vec3 c, float a){ const vec3 k = vec3(.57735); return max(c * cos(a) + cross(k, c) * sin(a) + k * dot(k, c) * (1. - cos(a)), 0.); }
+`;
+
+/* tipo: 0 gigante, 1 oceano, 2 violeta, 3 deserto, 4 rochoso. vivo = quanto foi lido; fim = revelação final. */
+const SUPERFICIE = RUIDO + `
 uniform sampler2D mapa, relevo, brilho, luz, nuvens;
-uniform vec3 sol, ar, centro, eixo; uniform float vivo, giroNuvem, temNuvem, raio, temAnel;
+uniform vec3 sol, ar, centro, eixo; uniform float vivo, fim, tipo, matiz, semente, tempo, giroNuvem, forcaNuvem, raio, temAnel, escAnel;
 varying vec2 vUv; varying vec3 vN, vW, vP, vT;
 void main(){
   vec3 N = normalize(vN);
@@ -69,50 +111,94 @@ void main(){
   vec3 n = normalize(T * m.x + B * m.y + N * m.z);
   vec3 ver = normalize(cameraPosition - vW);
   float dia = smoothstep(-.12, .22, dot(N, sol));
+  float noite = 1. - dia;
   float dif = max(dot(n, sol), 0.) * dia;
-  vec3 cor = texture2D(mapa, vUv).rgb;
-  float cinza = dot(cor, vec3(.3, .58, .12));
-  cor = mix(vec3(cinza) * vec3(.82, .86, 1.), cor, .1 + .9 * vivo);
-  /* a sombra das nuvens no chão */
-  float sombra = temNuvem * texture2D(nuvens, vUv + vec2(giroNuvem - .006, .004)).r;
+  vec3 base = texture2D(mapa, vUv).rgb;
+  float tom = dot(base, vec3(.3, .58, .12));
+  float p = vivo;
+  float reg = clamp((regioes(vP * 2.4 + semente) - .25) * 2., 0., 1.);
+  float acordou = smoothstep(-.06, .06, p * 1.12 - .06 - reg);            // a leitura chega a um pedaço de cada vez
+  /* a revelação final varre o planeta de um lado ao outro */
+  float onde = dot(vP, vec3(.55, .62, .56));
+  float frente = 1.15 - fim * 2.45;
+  float aqui = smoothstep(frente, frente + .18, onde);
+  vec3 cor = mix(vec3(tom) * vec3(.82, .86, 1.), matizar(base, matiz), .14 + .86 * p);
+  vec3 acende = vec3(0.);
+  float agua = 0.;
+  float lon = atan(vP.z, vP.x);
+  float polo = smoothstep(.55, .76, abs(vP.y)) * (1. - smoothstep(.86, .97, abs(vP.y)));
+  vec3 aurora = mix(vec3(.2, 1., .7), vec3(.75, .4, 1.), nz(vP * 3. + tempo * .12)) * polo * (.45 + .55 * sin(lon * 11. + tempo * 1.3 + nz(vP * 5.) * 7.));
+  aurora = max(aurora, 0.) * (.25 + .9 * noite);
+
+  if (tipo < .5) {                       // gigante: as cores se espalham do equador para os polos
+    float chegou = 1. - smoothstep(p * 1.25 - .16, p * 1.25, abs(vP.y) + (reg - .5) * .22);
+    cor = mix(vec3(mix(.42, tom, .35)) * vec3(.9, .88, 1.), matizar(base, matiz), max(chegou, aqui * .4));
+    acende += aurora * aqui * .65;
+  } else if (tipo < 1.5) {               // oceano: o gelo recua, depois as cidades acendem na costa
+    float gelo = smoothstep(-.07, .07, abs(vP.y) + (reg - .5) * .6 - (p * 1.16 - .06));
+    cor = mix(cor, vec3(.7, .79, .9) * (.78 + .42 * nz(vP * 13.)), gelo);
+    agua = texture2D(brilho, vUv).r * (1. - gelo);
+    float cidade = (1. - step(.3, texture2D(brilho, vUv).r)) * (1. - gelo) * step(.66, nz(vP * 34.)) * step(reg, (p - .45) * 1.9);
+    acende += vec3(1., .76, .36) * cidade * noite * (1.1 + aqui);
+    acende += aurora * aqui * .9;
+  } else if (tipo < 2.5) {               // violeta: os veios acendem região por região
+    float veio = texture2D(luz, vUv).r;
+    acende += vec3(.45, .95, 1.) * veio * acordou * (.3 + .95 * noite) * 1.25;
+    float cristal = smoothstep(.3, .62, tom);
+    float pulso = .75 + .25 * sin(tempo * 1.7 + reg * 9.);
+    acende += vec3(.82, .4, 1.) * cristal * aqui * (.22 + .5 * noite) * pulso + vec3(.6, 1., 1.) * veio * aqui * pulso;
+  } else if (tipo < 3.5) {               // deserto: a água volta aos vales e as margens ficam verdes
+    cor = mix(vec3(tom) * vec3(1.02, .8, .6), matizar(base, matiz), .35 + .65 * p);
+    float vale = 1. - smoothstep(.2, .4, tom);
+    float margem = (1. - smoothstep(.3, .52, tom)) * (1. - vale);
+    float molhado = acordou * step(.001, p);
+    cor = mix(cor, vec3(.02, .26, .36), vale * molhado);
+    cor = mix(cor, vec3(.13, .34, .15) * (.6 + .8 * nz(vP * 22.)), margem * molhado * smoothstep(.3, .75, p) * .85);
+    agua = vale * molhado;
+    acende += vec3(1., .72, .3) * pow(max(dot(N, sol), 0.), 2.) * aqui * .07;
+  } else {                               // rochoso: brasas nas crateras; no fim, rios de fogo
+    float brasa = smoothstep(.6, .8, nz(vP * 8. + semente)) * (1. - smoothstep(.2, .5, tom));
+    acende += vec3(1., .46, .1) * brasa * acordou * step(.001, p) * (.2 + noite) * .9;
+    float rio = 1. - smoothstep(.006, .03, abs(regioes(vP * 3.1 + semente + 4.) - .5));
+    acende += vec3(1., .5, .12) * rio * aqui * (.45 + .8 * noite) * (.8 + .2 * sin(tempo * 2. + reg * 12.));
+  }
+
+  float sombra = forcaNuvem * texture2D(nuvens, vUv + vec2(giroNuvem - .006, .004)).r;
   vec3 c = cor * (dif * 1.3 * (1. - sombra * .5) + vec3(.035, .045, .09));
-  /* o sol refletido no mar */
-  float agua = texture2D(brilho, vUv).r;
   c += vec3(1., .9, .7) * agua * pow(max(dot(N, normalize(sol + ver)), 0.), 70.) * .9 * dia * (1. - sombra);
-  /* veios que acendem no lado escuro conforme a leitura avança */
-  c += texture2D(luz, vUv).r * vec3(.45, .95, 1.) * (.25 + .95 * (1. - dia)) * vivo * 1.2;
-  /* a sombra dos anéis no planeta */
+  c += acende;
   if (temAnel > 0.) {
     float t = dot(centro - vW, eixo) / dot(sol, eixo);
-    if (t > 0.) { float d = length(vW + sol * t - centro) / raio;
+    if (t > 0.) { float d = length(vW + sol * t - centro) / raio / escAnel;
       c *= 1. - temAnel * .6 * smoothstep(1.32, 1.45, d) * (1. - smoothstep(2.15, 2.32, d)) * (1. - .7 * smoothstep(.03, .0, abs(d - 1.86))); }
   }
-  /* o ar na borda */
+  /* o ar na borda, e a linha de luz da revelação */
   float borda = pow(1. - max(dot(N, ver), 0.), 2.6);
-  c += ar * borda * smoothstep(-.35, .5, dot(N, sol)) * (.3 + .85 * vivo);
-  c += vec3(1., .45, .2) * borda * smoothstep(.3, 0., abs(dot(N, sol))) * .18;
+  c += mix(vec3(.4, .46, .62), ar, p) * borda * smoothstep(-.35, .5, dot(N, sol)) * (.25 + .9 * p);
+  c += vec3(1., .45, .2) * borda * smoothstep(.3, 0., abs(dot(N, sol))) * .18 * p;
+  c += vec3(1., .92, .72) * exp(-abs(onde - frente - .07) * 15.) * step(.002, fim) * step(fim, .998) * 1.4;
   gl_FragColor = vec4(c, 1.);
 }`;
 
 const NUVENS = `
-uniform sampler2D nuvens; uniform vec3 sol; uniform float giroNuvem, vivo;
+uniform sampler2D nuvens; uniform vec3 sol; uniform float giroNuvem, forcaNuvem;
 varying vec2 vUv; varying vec3 vN, vW, vP;
 void main(){
   float a = texture2D(nuvens, vUv + vec2(giroNuvem, 0.)).r;
   float d = dot(normalize(vN), sol);
   vec3 c = mix(vec3(1., .55, .35), vec3(1.), smoothstep(0., .35, d)) * (smoothstep(-.15, .6, d) * 1.05 + .04);
-  gl_FragColor = vec4(c, a * (.45 + .5 * vivo));
+  gl_FragColor = vec4(c, a * forcaNuvem);
 }`;
 
 const HALO = `
-uniform vec3 sol, ar; uniform float vivo;
+uniform vec3 sol, ar; uniform float vivo, fim;
 varying vec2 vUv; varying vec3 vN, vW, vP;
 void main(){
   vec3 N = normalize(vN), ver = normalize(cameraPosition - vW);
   float q = max(dot(-N, ver), 0.);          // 0 na beirada de fora, cresce em direção ao planeta
   float f = pow(smoothstep(0., .42, q), 2.2);
   float lado = smoothstep(-.45, .75, dot(N, sol));
-  gl_FragColor = vec4(ar * f * (.08 + lado) * (.3 + .9 * vivo), 1.);
+  gl_FragColor = vec4(mix(vec3(.4, .46, .62), ar, vivo) * f * (.08 + lado) * (.22 + .85 * vivo + .35 * fim), 1.);
 }`;
 
 /* anéis: a faixa é desenhada aqui mesmo, um fio de cada vez */
@@ -136,7 +222,7 @@ const ANEL_VERT = `
 varying float vR; varying vec3 vW; uniform float raio;
 void main(){ vR = length(position.xy); vec4 w = modelMatrix * vec4(position, 1.); vW = w.xyz; gl_Position = projectionMatrix * viewMatrix * w; }`;
 const ANEL = `
-uniform sampler2D mapa; uniform vec3 sol, centro; uniform float raio, forca;
+uniform sampler2D mapa; uniform vec3 sol, centro; uniform float raio, forca, cresce;
 varying float vR; varying vec3 vW;
 float sorte(vec2 p){ return fract(sin(dot(p, vec2(12.9898, 78.233))) * 43758.5453); }
 float grao(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f);
@@ -147,61 +233,61 @@ void main(){
   float sombra = (h > 0. && -b > 0.) ? smoothstep(0., raio * raio * .12, h) : 0.;
   float perto = 1. - smoothstep(2., 9., distance(cameraPosition, vW));
   float pedrinhas = mix(1., .45 + 1.1 * smoothstep(.3, .75, grao(vW.xz * 26.)), perto);
-  gl_FragColor = vec4(f.rgb * (1.15 - .95 * sombra), f.a * forca * pedrinhas);
+  float ate = 1. - smoothstep(cresce - .08, cresce, vR);
+  gl_FragColor = vec4(f.rgb * (1.15 - .95 * sombra), f.a * forca * pedrinhas * ate);
 }`;
 
 const aleatorio = semente => () => (semente = (semente * 16807) % 2147483647) / 2147483647;
 const mundos = [];
 const esfera = new THREE.SphereGeometry(1, 96, 64);
 
-function criarMundo(l, i, baixa) {
+let aneisFeitos;
+function criarMundo(l, i) {
   const grupo = new THREE.Group(); grupo.position.copy(l.pos);
   const inclinado = new THREE.Group(); inclinado.rotation.set(...l.incl); grupo.add(inclinado);
+  const corDoAr = new THREE.Color().setStyle(l.ar, THREE.LinearSRGBColorSpace).offsetHSL(-l.matiz / 6.283, 0, 0);
   const u = {
-    mapa: { value: baixa }, relevo: { value: PLANO }, brilho: { value: PRETO }, luz: { value: PRETO }, nuvens: { value: PRETO },
-    sol: { value: SOL }, ar: { value: new THREE.Color().setStyle(l.ar, THREE.LinearSRGBColorSpace) }, vivo: { value: l.p },
-    giroNuvem: { value: 0 }, temNuvem: { value: 0 }, raio: { value: l.r }, centro: { value: l.pos }, eixo: { value: V(0, 1, 0).applyEuler(inclinado.rotation) }, temAnel: { value: 0 },
+    mapa: { value: PRETO }, relevo: { value: PLANO }, brilho: { value: PRETO }, luz: { value: PRETO }, nuvens: { value: PRETO },
+    sol: { value: SOL }, ar: { value: corDoAr }, vivo: { value: l.p }, fim: { value: l.p >= 1 && revelados.has(l.id) ? 1 : 0 },
+    tipo: { value: TIPOS.indexOf(l.tipo) }, matiz: { value: l.matiz }, semente: { value: l.giro }, tempo,
+    giroNuvem: { value: 0 }, forcaNuvem: { value: 0 }, raio: { value: l.r }, centro: { value: l.pos }, eixo: { value: V(0, 1, 0).applyEuler(inclinado.rotation) }, temAnel: { value: 0 }, escAnel: { value: l.anel },
   };
   const material = (frag, extra) => new THREE.ShaderMaterial({ uniforms: u, vertexShader: VERT, fragmentShader: frag, ...extra });
   const corpo = new THREE.Mesh(esfera, material(SUPERFICIE));
-  corpo.scale.setScalar(l.r); corpo.rotation.y = i * 1.9;
+  corpo.scale.setScalar(l.r); corpo.rotation.y = l.giro;
   inclinado.add(corpo);
   const halo = new THREE.Mesh(esfera, material(HALO, { side: THREE.BackSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
   halo.scale.setScalar(l.r * 1.095); inclinado.add(halo);
   let ceuNuvem = null;
   if (l.nuvens) {
     ceuNuvem = new THREE.Mesh(esfera, material(NUVENS, { transparent: true, depthWrite: false }));
-    ceuNuvem.scale.setScalar(l.r * 1.014); ceuNuvem.rotation.y = corpo.rotation.y; ceuNuvem.visible = false; inclinado.add(ceuNuvem);
+    ceuNuvem.scale.setScalar(l.r * 1.014); ceuNuvem.rotation.y = corpo.rotation.y; inclinado.add(ceuNuvem);
   }
-  const m = { l, grupo, inclinado, corpo, ceuNuvem, u, luas: [], aneis: null, premio: null };
+  const m = { l, grupo, inclinado, corpo, ceuNuvem, u, luas: [], aneis: null };
 
-  if (l.aneis) {
-    const g = new THREE.RingGeometry(1.32, 2.32, 180, 1);
+  if (l.tipo === 'gigante') { // só o gigante ganha anéis: eles se formam com a leitura
     const mat = new THREE.ShaderMaterial({
-      uniforms: { mapa: { value: faixaDosAneis() }, sol: { value: SOL }, centro: { value: l.pos }, raio: { value: l.r }, forca: { value: 1 } },
+      uniforms: { mapa: { value: aneisFeitos ||= faixaDosAneis() }, sol: { value: SOL }, centro: { value: l.pos }, raio: { value: l.r }, forca: { value: 0 }, cresce: { value: 1.32 } },
       vertexShader: ANEL_VERT, fragmentShader: ANEL, transparent: true, side: THREE.DoubleSide, depthWrite: false,
     });
-    m.aneis = new THREE.Mesh(g, mat); m.aneis.scale.setScalar(l.r); m.aneis.rotation.x = -Math.PI / 2; inclinado.add(m.aneis);
-    const po = aleatorio(515), n = 2600, onde = new Float32Array(n * 3);
-    for (let k = 0; k < n; k++) { const a = po() * Math.PI * 2, r = l.r * (1.4 + po() * .88); onde.set([Math.cos(a) * r, (po() - .5) * .07, Math.sin(a) * r], k * 3); }
-    m.po = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(onde, 3)),
-      new THREE.PointsMaterial({ color: '#f3ddb8', size: .03, map: brilhinho(), transparent: true, opacity: .7, depthWrite: false }));
+    m.aneis = new THREE.Mesh(new THREE.RingGeometry(1.32, 2.32, 180, 1), mat);
+    m.aneis.scale.setScalar(l.r * l.anel); m.aneis.rotation.x = -Math.PI / 2; inclinado.add(m.aneis);
+    m.po = poeira(2600, 515, k => l.r * l.anel * (1.4 + k() * .88), .07, '#f3ddb8', .03);
     inclinado.add(m.po);
   }
-
-  /* o que só aparece quando o livro termina: um aro de poeira dourada e uma pequena companheira */
-  const premio = new THREE.Group(); m.premio = premio; grupo.add(premio);
-  const s = aleatorio(31 + i * 97), n = 900, pos = new Float32Array(n * 3);
-  for (let k = 0; k < n; k++) {
-    const a = s() * Math.PI * 2, r = l.r * ((l.aneis ? 2.55 : 1.62) + (s() - .5) * s() * .5);
-    pos.set([Math.cos(a) * r, (s() - .5) * .05 * l.r, Math.sin(a) * r], k * 3);
+  if (l.tipo === 'rochoso') { // fragmentos soltos que vão se juntando em luas
+    m.cacos = poeira(700, 31 + i, k => l.r * (1.45 + k() * 1.0), .5 * l.r, '#cfc6bb', .05);
+    m.cacos.rotation.z = -.25; grupo.add(m.cacos);
   }
-  const aro = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(pos, 3)),
-    new THREE.PointsMaterial({ color: '#ffd98a', size: .045, transparent: true, opacity: .85, depthWrite: false, blending: THREE.AdditiveBlending, map: brilhinho() }));
-  aro.rotation.set(.42, 0, -.3); premio.add(aro); m.aro = aro;
   cena.add(grupo);
   mundos.push(m);
   return m;
+}
+function poeira(n, semente, raio, altura, cor, tamanho) {
+  const s = aleatorio(semente), onde = new Float32Array(n * 3);
+  for (let k = 0; k < n; k++) { const a = s() * Math.PI * 2, r = raio(s); onde.set([Math.cos(a) * r, (s() - .5) * altura, Math.sin(a) * r], k * 3); }
+  return new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(onde, 3)),
+    new THREE.PointsMaterial({ color: cor, size: tamanho, map: brilhinho(), transparent: true, opacity: 0, depthWrite: false }));
 }
 
 /* as luas: pedras de verdade, moldadas no Blender */
@@ -224,11 +310,10 @@ async function criarLuas(mapa) {
     .setAttribute('position', new THREE.Float32BufferAttribute(f.p, 3)).setAttribute('normal', new THREE.Float32BufferAttribute(f.n, 3)));
   const mat = new THREE.ShaderMaterial({ uniforms: { mapa: { value: mapa }, sol: { value: SOL } }, vertexShader: LUA_VERT, fragmentShader: LUA });
   mundos.forEach((m, i) => {
-    const fixas = m.l.luas || 0;
-    for (let k = 0; k <= fixas; k++) {
+    if (m.l.tipo !== 'rochoso') return;
+    for (let k = 0; k < 2; k++) {
       const lua = new THREE.Mesh(geo[(i + k) % 2], mat);
-      lua.userData = { a: k * 2.4 + i, vel: .22 - k * .05, dist: m.l.r * ((m.l.aneis ? 2.75 : 1.55) + k * .38), alto: .28 - k * .2, premio: k === fixas };
-      lua.scale.setScalar(m.l.r * (.17 - k * .04));
+      lua.userData = { a: k * 2.4 + i, vel: .22 - k * .05, dist: m.l.r * (1.6 + k * .42), alto: .28 - k * .34, nasce: [.18, .55][k], tam: m.l.r * (.17 - k * .045) };
       m.grupo.add(lua); m.luas.push(lua);
     }
   });
@@ -327,6 +412,8 @@ function ligarSerie(a, b) {
 const orbita = { alvo: V(0, -.15, 0), giro: 0, alto: .04, longe: 20 };
 const meta = { alvo: V(0, -.15, 0), giro: 0, alto: .04, longe: 20 };
 let longeGeral = 20, foco = null;
+const meioGeral = V(0, -.15, 0);
+const daRegiao = () => mundos.filter(m => m.l.regiao === regiao);
 function enquadrar() {
   const L = innerWidth, A = innerHeight, asp = L / A;
   desenhista.setPixelRatio(nitidezAgora()); desenhista.setSize(L, A, false);
@@ -337,9 +424,17 @@ function enquadrar() {
   for (const l of LIVROS) l.pos.copy(deitado ? l.deitado : l.empe); // os planetas se rearrumam com o aparelho
   for (const m of mundos) m.grupo.position.copy(m.l.pos);
   if (orbitaSerie) { cena.remove(orbitaSerie); orbitaSerie.geometry.dispose(); ligarSerie(mundos[1], mundos[2]); }
-  longeGeral = (deitado ? Math.max(4.6 / t, 8.6 / (t * asp)) : Math.max(8.1 / t, 3.5 / (t * asp))) * 1.04;
+  /* a câmera se ajusta a quantos mundos há */
+  const x = [], y = [];
+  for (const { l } of daRegiao()) {
+    const lado = l.r * (l.tipo === 'gigante' ? 2.05 * l.anel : 1.35);
+    x.push(l.pos.x - lado, l.pos.x + lado); y.push(l.pos.y - l.r - 1.2, l.pos.y + l.r + .4);
+  }
+  const [x0, x1, y0, y1] = x.length ? [Math.min(...x), Math.max(...x), Math.min(...y), Math.max(...y)] : [-3, 3, -5, 6];
+  meioGeral.set((x0 + x1) / 2, (y0 + y1) / 2 - .2, 0);
+  longeGeral = Math.max(12, Math.max((y1 - y0) / 2 / (t * .8), (x1 - x0) / 2 / (t * asp)) * 1.05);
   escalaEstrela.value = nitidezAgora();
-  if (!foco) meta.longe = longeGeral;
+  if (!foco) { meta.longe = longeGeral; meta.alvo.copy(meioGeral); }
 }
 addEventListener('resize', () => { enquadrar(); if (window.universoPronto) desenhista.render(cena, camera); });
 function posCamera(o) {
@@ -350,10 +445,10 @@ function posCamera(o) {
 const DURA = calmo ? 0 : 5.6;
 let abertura = null;
 function prepararAbertura() {
-  const g = LIVROS[0].pos, R = LIVROS[0].r;
-  const fim = posCamera({ alvo: V(0, -.15, 0), giro: 0, alto: .04, longe: longeGeral });
+  const g = daRegiao()[0].l.pos, R = daRegiao()[0].l.r;
+  const fim = posCamera({ alvo: meioGeral, giro: 0, alto: .04, longe: longeGeral });
   const caminho = new THREE.CatmullRomCurve3([V(-6, 9, 56), V(-5.5, 7, 30), V(g.x - R * 2.5, g.y + R * .78, g.z + R * 1.7), V(g.x - R * .2, g.y + R * .6, g.z + R * 2.45), V(g.x + 2.4, g.y - .8, g.z + 11), fim], false, 'centripetal');
-  const olhar = new THREE.CatmullRomCurve3([V(34, 26, 30), g.clone(), V(g.x - .5, g.y, g.z), V(g.x + .9, g.y - .2, g.z), V(0, 2, -1), V(0, -.15, 0)], false, 'centripetal');
+  const olhar = new THREE.CatmullRomCurve3([V(34, 26, 30), g.clone(), V(g.x - .5, g.y, g.z), V(g.x + .9, g.y - .2, g.z), V(0, 2, -1), meioGeral.clone()], false, 'centripetal');
   return { caminho, olhar };
 }
 function abrir() {
@@ -369,9 +464,10 @@ function terminar() {
   abertura = null;
   if (vinha) { enquadrar(); desenhista.render(cena, camera); }
   document.body.classList.remove('abrindo'); $('#pular').hidden = true;
-  Object.assign(orbita, { giro: 0, alto: .04, longe: longeGeral }); orbita.alvo.set(0, -.15, 0);
+  Object.assign(orbita, { giro: 0, alto: .04, longe: longeGeral }); orbita.alvo.copy(meioGeral);
   Object.assign(meta, { giro: 0, alto: .04, longe: longeGeral }); meta.alvo.copy(orbita.alvo);
-  try { localStorage.setItem('universo-demo-visto-2', '1'); } catch {}
+  guardado(CHAVE_ABERTURA, 1);
+  chegou = performance.now();
 }
 $('#pular').onclick = terminar;
 $('#rever').onclick = () => abrir();
@@ -393,48 +489,86 @@ function desenharCapa(c, l) {
   g.font = '700 9px Manrope, sans-serif'; g.fillText(l.autor.toUpperCase(), 68, 190);
 }
 
-const texto = p => p >= 1 ? 'Concluído: este mundo ganhou um aro de poeira dourada e uma nova companheira.'
-  : p <= 0 ? 'Ainda adormecido. As cores e a atmosfera despertam conforme a leitura avança.'
-    : 'As cores, a atmosfera e as luzes despertam conforme a leitura avança. Ao concluir, algo novo aparece.';
 function cartao(m) {
-  const l = m.l, pct = () => Math.round(m.u.vivo.value * 100);
-  $('#cartao').innerHTML = `<div class="livro"><canvas></canvas><div>${l.serie ? `<p class="marca">${l.serie}</p>` : ''}<h2>${l.titulo}</h2><p>${l.autor}</p><p id="andamento"></p></div></div>
+  const l = m.l;
+  const pct = () => porCento(m.u.vivo.value);
+  const botao = l.status === 'lido' ? 'Ver o livro' : l.p > 0 ? 'Continuar lendo' : 'Começar a ler';
+  $('#cartao').innerHTML = `<div class="livro">${l.capaUrl ? `<img src="${esc(l.capaUrl)}" alt="">` : '<canvas></canvas>'}<div>${l.serie ? `<p class="marca">${esc(l.serie)}</p>` : ''}<h2>${esc(l.titulo)}</h2><p>${esc(l.autor)}</p><p id="andamento"></p></div></div>
     <div class="barra"><i></i></div><p id="estado"></p>
-    <label>Experimente<input type="range" min="0" max="100" value="${pct()}" aria-label="Ver o planeta com outro progresso"></label>
-    <div class="acoes"><button class="dourado" id="ler">${pct() >= 100 ? 'Reler' : 'Continuar lendo'}</button><button id="voltar">Visão geral</button></div><p id="aviso" role="status"></p>`;
-  desenharCapa($('#cartao canvas'), l);
+    ${DEMO ? `<label>Experimente<input type="range" min="0" max="100" value="${pct()}" aria-label="Ver o planeta com outro progresso"></label>` : ''}
+    <div class="acoes"><button class="dourado" id="ler">${botao}</button><button id="voltar">Visão geral</button></div><p id="aviso" role="status"></p>`;
+  if (!l.capaUrl) desenharCapa($('#cartao canvas'), l);
+  else $('#cartao img').onerror = e => { const c = document.createElement('canvas'); e.target.replaceWith(c); desenharCapa(c, l); };
   const mostrar = () => {
     const p = m.u.vivo.value;
-    $('#andamento').textContent = `${pct()}% · página ${Math.round(p * l.paginas)} de ${l.paginas}`;
+    $('#andamento').textContent = DEMO ? `${pct()}% · página ${Math.round(p * l.paginas)} de ${l.paginas}`
+      : l.status === 'lido' ? 'Concluído' : l.paginas && !l.digital ? `${pct()}% · página ${l.pagina} de ${l.paginas}` : `${pct()}% lido`;
     $('#cartao .barra i').style.width = pct() + '%';
-    $('#estado').textContent = texto(p);
+    $('#estado').textContent = estadoDe(l.tipo, p);
   };
   mostrar();
-  $('#cartao input').oninput = e => { m.u.vivo.value = e.target.value / 100; mostrar(); };
+  m.mostrar = mostrar;
+  if (DEMO) $('#cartao input').oninput = e => {
+    const p = e.target.value / 100, antes = m.u.vivo.value;
+    m.u.vivo.value = p; m.u.fim.value = 0; mostrar();
+    if (p >= 1 && antes < 1) revelar(m);
+  };
   $('#voltar').onclick = () => focar(null);
-  $('#ler').onclick = () => { $('#aviso').textContent = 'Na demonstração o livro não abre. Na estante de verdade, ele leva à sua leitura.'; };
+  $('#ler').onclick = () => {
+    if (DEMO) $('#aviso').textContent = 'Na demonstração o livro não abre. No seu universo, ele leva à sua leitura.';
+    else location.href = `../index.html#ler=${encodeURIComponent(l.id)}`;
+  };
 }
 
 function focar(m) {
   foco = m;
+  revelando = null;
+  document.body.classList.remove('revelando');
+  $('#revela').hidden = true;
   document.body.classList.toggle('focado', !!m);
   if (!m) {
-    meta.alvo.set(0, -.15, 0); meta.longe = longeGeral; meta.alto = .04;
+    meta.alvo.copy(meioGeral); meta.longe = longeGeral; meta.alto = .04;
     meta.giro = Math.round(orbita.giro / (Math.PI * 2)) * Math.PI * 2;
     return;
   }
   cartao(m);
-  const t = Math.tan(THREE.MathUtils.degToRad(20)), largo = m.l.r * (m.l.aneis ? 2.45 : 1.75);
-  meta.longe = Math.max(largo / (t * camera.aspect) , m.l.r * 4.4);
-  meta.alto = .12;
+  aproximarDe(m);
+  if (m.u.vivo.value >= 1 && m.u.fim.value < 1) revelar(m); // um mundo concluído se mostra na primeira visita
+}
+function aproximarDe(m, semCartao) {
+  const t = Math.tan(THREE.MathUtils.degToRad(20)), largo = m.l.r * (m.aneis ? 2.45 * m.l.anel : m.luas.length ? 2.2 : 1.75);
   const deitado = camera.aspect > 1.05;
-  if (deitado) meta.longe = Math.max(largo / (t * camera.aspect * .55), m.l.r * 3.6);
-  /* vira para o lado iluminado, sem perder o relevo da sombra */
-  meta.giro = -.34;
+  meta.longe = deitado ? Math.max(largo / (t * camera.aspect * (semCartao ? .9 : .55)), m.l.r * 3.6) : Math.max(largo / (t * camera.aspect), m.l.r * 4.4);
+  meta.alto = .12;
+  meta.giro = -.34; /* vira para o lado iluminado, sem perder o relevo da sombra */
   meta.alvo.copy(m.l.pos);
+  if (semCartao) return;
   /* o planeta fica fora do cartão: acima dele, ou ao lado quando a tela está deitada */
   if (deitado) { meta.alvo.x += Math.cos(meta.giro) * meta.longe * t * camera.aspect * .45; meta.alvo.z -= Math.sin(meta.giro) * meta.longe * t * camera.aspect * .45; }
   else meta.alvo.y -= meta.longe * t * .42;
+}
+
+/* a revelação de um livro concluído: a câmera chega perto e uma onda de luz traz a aparência final */
+let revelando = null;
+function revelar(m) {
+  foco = m;
+  document.body.classList.add('focado', 'revelando');
+  cartao(m);
+  aproximarDe(m, true);
+  meta.giro = -.9;
+  revelando = { m, t: calmo ? 1 : 0 };
+  $('#revela').innerHTML = `<small>Mundo concluído</small><b>${esc(m.l.titulo)}</b>`;
+  $('#revela').hidden = false;
+}
+function terminarRevelacao() {
+  if (!revelando) return;
+  const { m } = revelando;
+  revelando = null;
+  m.u.fim.value = 1;
+  document.body.classList.remove('revelando');
+  $('#revela').hidden = true;
+  aproximarDe(m);
+  if (!DEMO) { revelados.add(m.l.id); guardado('universo-revelados', [...revelados]); }
 }
 
 /* ---------- toque ---------- */
@@ -465,7 +599,9 @@ tela.addEventListener('pointermove', e => {
 function soltar(e) {
   if (!dedos.delete(e.pointerId)) return;
   afastamento = 0;
-  if (!abertura && andou < 9 && e.type === 'pointerup') tocar(e.clientX, e.clientY);
+  if (abertura || andou >= 9 || e.type !== 'pointerup') return;
+  if (revelando) return terminarRevelacao();
+  tocar(e.clientX, e.clientY);
 }
 tela.addEventListener('pointerup', soltar);
 tela.addEventListener('pointercancel', soltar);
@@ -482,7 +618,7 @@ function naTela(m) {
   return { x: (p.x + 1) / 2 * innerWidth, y: (1 - p.y) / 2 * innerHeight, r: m.l.r / (d * Math.tan(THREE.MathUtils.degToRad(20))) * innerHeight / 2, atras: p.z > 1, d };
 }
 function tocar(x, y) {
-  const achados = mundos.map(m => ({ m, t: naTela(m) }))
+  const achados = daRegiao().map(m => ({ m, t: naTela(m) }))
     .filter(({ t }) => !t.atras && Math.hypot(t.x - x, t.y - y) < Math.max(t.r * 1.15, 34))
     .sort((a, b) => a.t.d - b.t.d);
   if (achados.length) return focar(achados[0].m);
@@ -490,12 +626,60 @@ function tocar(x, y) {
 }
 addEventListener('keydown', e => { if (e.key === 'Escape') abertura ? terminar() : focar(null); });
 
+const porCento = p => p >= 1 ? 100 : Math.min(99, Math.round(p * 100));
+const rotulo = (l, extra) => `${esc(l.titulo)}<small>${extra || l.serie || (l.p >= 1 ? (revelados.has(l.id) ? 'concluído' : 'toque para revelar') : l.p > 0 ? porCento(l.p) + '% lido' : 'a começar')}</small>`;
 const nomes = LIVROS.map(l => {
   const el = document.createElement('span');
   if (l.serie) el.className = 'serie';
-  el.innerHTML = `${l.titulo}<small>${l.serie || (l.p >= 1 ? 'concluído' : Math.round(l.p * 100) + '% lido')}</small>`;
+  el.innerHTML = rotulo(l);
   $('#nomes').append(el); return el;
 });
+
+/* ---------- regiões: cinco mundos de cada vez ---------- */
+function irParaRegiao(r) {
+  if (abertura) terminar();
+  regiao = (r + REGIOES) % REGIOES;
+  focar(null);
+  for (const m of mundos) m.grupo.visible = m.l.regiao === regiao;
+  enquadrar();
+  Object.assign(orbita, { giro: 0, alto: .04, longe: longeGeral * 1.5 }); orbita.alvo.copy(meioGeral);
+  Object.assign(meta, { giro: 0, alto: .04, longe: longeGeral });
+  $('#regiao').textContent = `${regiao + 1} de ${REGIOES}`;
+  chegou = performance.now();
+}
+$('#antes').onclick = () => irParaRegiao(regiao - 1);
+$('#depois').onclick = () => irParaRegiao(regiao + 1);
+$('#regioes').hidden = REGIOES < 2;
+$('#regiao').textContent = `1 de ${REGIOES}`;
+
+/* quem cresceu desde a última visita começa como estava e muda diante dos olhos */
+let chegou = 0;
+const crescendo = new Map();
+function prepararNovidades() {
+  for (const m of mundos) {
+    const n = mudou.get(m.l.id);
+    if (n?.cresceu == null) continue;
+    m.u.vivo.value = n.cresceu; m.u.fim.value = 0;
+    crescendo.set(m, { de: n.cresceu, ate: m.l.p, t: 0 });
+  }
+  if (!DEMO) guardado('universo-visto', Object.fromEntries(LIVROS.map(l => [l.id, l.p])));
+}
+function crescer(dt, agora) {
+  if (abertura || revelando || agora - chegou < 1100) return;
+  for (const [m, c] of crescendo) {
+    if (m.l.regiao !== regiao) continue;
+    c.t = Math.min(1, c.t + dt / (calmo ? .01 : 4.5));
+    const k = c.t * c.t * (3 - 2 * c.t);
+    m.u.vivo.value = c.de + (c.ate - c.de) * k;
+    const i = mundos.indexOf(m);
+    nomes[i].innerHTML = rotulo(m.l, `+${Math.max(1, Math.round((c.ate - c.de) * 100))}% desde a última visita`);
+    if (foco === m) m.mostrar?.();
+    if (c.t >= 1) {
+      crescendo.delete(m);
+      if (mudou.get(m.l.id).concluiu && !foco) revelar(m);
+    }
+  }
+}
 
 /* ---------- o tempo ---------- */
 let antes = 0, lentos = 0, quadro = 0, nevoa = 0;
@@ -505,17 +689,31 @@ function passo(agora) {
   tempo.value += dt;
   const vivo = calmo ? 0 : 1;
 
+  crescer(dt, agora);
+  if (revelando) {
+    revelando.t = Math.min(1, revelando.t + dt / 5.2);
+    const k = revelando.t, onda = THREE.MathUtils.smoothstep(k, .16, .82);
+    revelando.m.u.fim.value = onda;
+    meta.giro = -.9 + .7 * k;
+    if (k >= 1) terminarRevelacao();
+  }
+  const liso = THREE.MathUtils.smoothstep;
   for (const m of mundos) {
+    if (!m.grupo.visible) continue;
+    const p = m.u.vivo.value, tipo = m.l.tipo, fim = m.u.fim.value;
     m.corpo.rotation.y += dt * .045 * vivo;
-    if (m.po) m.po.rotation.y += dt * .02 * vivo;
+    m.u.forcaNuvem.value = tipo === 'oceano' ? .1 + .85 * liso(p, .15, .8) : tipo === 'violeta' ? .15 + .55 * p : tipo === 'deserto' ? .95 * fim : 0;
     if (m.ceuNuvem) { m.ceuNuvem.rotation.y = m.corpo.rotation.y; m.u.giroNuvem.value = (m.u.giroNuvem.value + dt * .0022 * vivo) % 1; }
-    const p = m.u.vivo.value, pronto = p >= 1 ? 1 : 0;
-    m.premio.visible = !!pronto;
-    m.aro.rotation.y += dt * .05 * vivo;
-    if (m.aneis) { m.aneis.material.uniforms.forca.value = .35 + .65 * p; m.u.temAnel.value = .35 + .65 * p; }
+    if (m.aneis) {
+      const forca = liso(p, .08, .3) * (.45 + .55 * p);
+      m.aneis.material.uniforms.forca.value = forca; m.aneis.material.uniforms.cresce.value = 1.5 + .9 * liso(p, .1, 1);
+      m.u.temAnel.value = forca; m.po.material.opacity = .7 * liso(p, .03, .3); m.po.rotation.y += dt * .02 * vivo;
+    }
+    if (m.cacos) { m.cacos.material.opacity = .9 * (1 - .82 * liso(p, .15, .9)); m.cacos.rotation.y += dt * .05 * vivo; }
     for (const lua of m.luas) {
-      const d = lua.userData;
-      if (d.premio) lua.visible = !!pronto;
+      const d = lua.userData, nasceu = liso(p, d.nasce, d.nasce + .25);
+      lua.visible = nasceu > .01;
+      lua.scale.setScalar(Math.max(.001, d.tam * nasceu));
       d.a += dt * d.vel * vivo;
       lua.position.set(Math.cos(d.a) * d.dist, Math.sin(d.a) * d.dist * d.alto, Math.sin(d.a) * d.dist * .9);
       lua.rotation.y += dt * .2 * vivo;
@@ -548,8 +746,8 @@ function passo(agora) {
 
   mundos.forEach((m, i) => {
     const t = naTela(m), el = nomes[i];
-    el.style.transform = `translate(${t.x}px, ${t.y + t.r * (m.l.aneis ? 1.16 : 1.22) + 6}px)`;
-    el.style.opacity = t.atras ? 0 : 1;
+    el.style.transform = `translate(${t.x}px, ${t.y + t.r * (m.aneis ? 1.16 : 1.22) + 6}px)`;
+    el.style.opacity = t.atras || !m.grupo.visible ? 0 : 1;
   });
 }
 document.addEventListener('visibilitychange', () => {
@@ -558,10 +756,13 @@ document.addEventListener('visibilitychange', () => {
 });
 
 /* ---------- começar: tudo pronto antes da abertura, para ela não engasgar ---------- */
+const CHAVE_ABERTURA = DEMO ? 'universo-demo-visto-2' : 'universo-abertura';
 (async () => {
   try {
+    if (!LIVROS.length) return semLivros();
+    const nomesDasImagens = [...new Set(LIVROS.flatMap(l => [l.tex, l.tex + '-n', l.brilho, l.luz, l.nuvens].filter(Boolean)))];
     let feitos = 0;
-    const total = LIVROS.length * 2 + LIVROS.filter(l => l.brilho).length + LIVROS.filter(l => l.luz).length + LIVROS.filter(l => l.nuvens).length + 3;
+    const total = nomesDasImagens.length + 3;
     const contar = v => { $('#veu p').textContent = `Acendendo os mundos… ${Math.round(++feitos / total * 90)}%`; return v; };
     /* baixar, abrir a imagem e mandar para a placa: as três coisas travam se acontecerem no meio do movimento */
     const pronta = async nome => {
@@ -570,28 +771,34 @@ document.addEventListener('visibilitychange', () => {
       desenhista.initTexture(t);
       return contar(t);
     };
+    LIVROS.forEach(criarMundo);
     enquadrar();
-    LIVROS.forEach((l, i) => criarMundo(l, i, PRETO));
-    ligarSerie(mundos[1], mundos[2]);
+    if (DEMO) ligarSerie(mundos[1], mundos[2]);
     estrelas(2600, 150, 240, 1.2, 3.4, 11);
     estrelas(700, 60, 130, 1.4, 5.5, 27);
     estrelas(260, 14, 55, 1, 4.5, 39);
     gas(); solDistante();
-    const [ceu, lua] = await Promise.all([pronta('nebulosa'), pronta('lua'), ...mundos.map(async m => {
+    const imagens = new Map();
+    const [ceu, lua] = await Promise.all([pronta('nebulosa'), pronta('lua'), ...nomesDasImagens.map(async n => imagens.set(n, await pronta(n)))]);
+    for (const m of mundos) {
       const l = m.l;
-      const [mapa, relevo, brilho, luz, nuvens] = await Promise.all([l.tex, l.tex + '-n', l.brilho, l.luz, l.nuvens].map(n => n && pronta(n)));
-      m.u.mapa.value = mapa; m.u.relevo.value = relevo;
-      if (brilho) m.u.brilho.value = brilho;
-      if (luz) m.u.luz.value = luz;
-      if (nuvens) { m.u.nuvens.value = nuvens; m.u.temNuvem.value = 1; m.ceuNuvem.visible = true; }
-    })]);
+      m.u.mapa.value = imagens.get(l.tex); m.u.relevo.value = imagens.get(l.tex + '-n');
+      for (const k of ['brilho', 'luz', 'nuvens']) if (l[k]) m.u[k].value = imagens.get(l[k]);
+    }
     ceuDistante(ceu);
     await criarLuas(lua); contar();
     await aquecer();
+    for (const m of mundos) m.grupo.visible = m.l.regiao === regiao;
+    enquadrar();
+    prepararNovidades();
     window.universoPronto = true;
     comecar();
   } catch (e) { console.error(e); semTresDimensoes(); }
 })();
+function semLivros() {
+  semTresDimensoes();
+  $('#plano').innerHTML = '<img src="plano.webp" alt="Cinco mundos de exemplo"><ul><li><b>Seu universo ainda está vazio</b><small>Adicione um livro na estante e ele vira um mundo aqui.</small></li><li><a class="botao" href="index.html?demo">Ver a demonstração</a></li></ul>';
+}
 /* desenha tudo uma vez, escondido atrás do véu: compila os sombreadores e sobe as formas */
 async function aquecer() {
   await document.fonts?.ready;
@@ -603,12 +810,15 @@ async function aquecer() {
   for (const [o, v] of todos) o.frustumCulled = v;
 }
 function comecar() {
-  let visto = false;
-  try { visto = !!localStorage.getItem('universo-demo-visto-2'); } catch {}
-  if (visto) terminar(); else abrir();
+  let visto_ = false;
+  try { visto_ = !!localStorage.getItem(CHAVE_ABERTURA); } catch {}
+  if (visto_) terminar(); else abrir();
   quadro = requestAnimationFrame(passo);
   $('#veu').classList.add('some');
 }
 
 /* para os testes */
-window.universo = { mundos: () => mundos.map(naTela), focar: i => focar(i == null ? null : mundos[i]), pular: terminar, rever: abrir, progresso: (i, p) => { mundos[i].u.vivo.value = p; }, abertura: () => abertura && abertura.t, ir: t => { if (abertura) abertura.t = t; }, nitidez: () => nitidez };
+window.universo = { mundos: () => daRegiao().map(naTela), focar: i => focar(i == null ? null : daRegiao()[i]), pular: () => { terminar(); terminarRevelacao(); }, rever: abrir, progresso: (i, p) => { daRegiao()[i].u.vivo.value = p; daRegiao()[i].u.fim.value = p >= 1 ? 1 : 0; },
+  abertura: () => abertura && abertura.t, ir: t => { if (abertura) abertura.t = t; }, nitidez: () => nitidez, regiao: irParaRegiao,
+  estado: () => daRegiao().map(m => ({ id: m.l.id, tipo: m.l.tipo, vivo: +m.u.vivo.value.toFixed(3), fim: +m.u.fim.value.toFixed(2) })), revelando: () => !!revelando };
+addEventListener('pageshow', e => { if (e.persisted) location.reload(); }); // voltando de outra tela, o progresso é relido
