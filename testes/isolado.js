@@ -114,5 +114,16 @@ const AJUDA = `
   };
 `;
 
-const pasta = nome => fs.mkdtempSync(path.join(os.tmpdir(), `leitor-${nome}-`));
+/* Cada perfil de teste pesa dezenas de MB: o que se cria aqui sai quando o teste termina.
+   Só no fim do processo, porque há teste que fecha e reabre o mesmo "aparelho". */
+const criadas = new Set();
+const apagar = p => { try { fs.rmSync(p, { recursive: true, force: true, maxRetries: 3, retryDelay: 100 }); } catch { /* fica para a próxima rodada */ } };
+process.on('exit', () => criadas.forEach(apagar));
+// sobras de um teste interrompido no meio
+for (const d of fs.readdirSync(os.tmpdir(), { withFileTypes: true })) {
+  if (!d.isDirectory() || !d.name.startsWith('leitor-')) continue;
+  const p = path.join(os.tmpdir(), d.name);
+  try { if (Date.now() - fs.statSync(p).mtimeMs > 86400000) apagar(p); } catch { /* já saiu */ }
+}
+const pasta = nome => { const p = fs.mkdtempSync(path.join(os.tmpdir(), `leitor-${nome}-`)); criadas.add(p); return p; };
 module.exports = { servir, abrir, pasta, espera, ENDERECO };
