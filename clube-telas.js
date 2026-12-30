@@ -259,6 +259,46 @@ const Conversas = (() => {
 
   const nomesEmLinha = m => m.length <= 1 ? (m[0]?.nome || '') : m.length === 2 ? `${m[0].nome} e ${m[1].nome}` : `${m[0].nome}, ${m[1].nome} e mais ${m.length - 2}`;
 
+  /* ---------- as conversas pelo caminho do livro ---------- */
+  const PERGUNTAS = ['O que mais te marcou até aqui?', 'O que você acha que vai acontecer?', 'De quem você desconfia, e por quê?'];
+  let verAdiante = ''; // o clube em que a pessoa pediu para ver o que está à frente
+  const temLugar = r => r.capitulo_num != null || !!r.capitulo || r.pagina != null || r.pct != null;
+  /* Só é "adiante" quando dá para saber; na dúvida, a conversa fica no lugar dela, escondida como sempre. */
+  function estaAdiante(r, l) {
+    const ref = r.spoiler && r.spoiler_ref ? { ...r.spoiler_ref, pos: r.spoiler_ref.pos || r.pos } : r;
+    return temLugar(ref) && Margens.alcancou(ref, Margens.leitorDe(l, dados.sessoes)) === false;
+  }
+  /* O ponto em que a pessoa está, para escrever já no lugar certo. */
+  function aqui(k) {
+    const l = meuLivro(k), d = l?.digital, p = d?.pos;
+    if (!l) return { ref: {}, onde: '' };
+    if (p) {
+      const pagina = d.formato === 'pdf' ? p.pagina || null : null;
+      return {
+        ref: { livroId: l.id, capitulo: p.capitulo || '', pct: p.pct ?? null, pagina, pos: { formato: d.formato, hash: d.hash, ...(pagina ? { pagina } : { cfi: p.cfi }) } },
+        onde: pagina ? `página ${pagina}` : `${Math.round((p.pct || 0) * 100)}% do livro`,
+      };
+    }
+    const cap = l.capituloAtual || null, pagina = !d && l.pagina ? l.pagina : null;
+    return { ref: { livroId: l.id, pagina, capitulo: cap ? `Capítulo ${cap}` : '' }, onde: pagina ? `página ${pagina}` : cap ? `capítulo ${cap}` : '' };
+  }
+  function trilha(k, conversas, item) {
+    const l = meuLivro(k), { onde } = aqui(k);
+    const no = (r, classe = '') => `<li class="mg-no ${classe}">${item(r)}</li>`;
+    const gerais = conversas.filter(r => !temLugar(r));
+    const comLugar = conversas.filter(temLugar), frente = comLugar.filter(r => estaAdiante(r, l)), atras = comLugar.filter(r => !frente.includes(r));
+    const marco = onde ? `<li class="mg-aqui"><span><b>Você está aqui</b><small>${esc(onde.charAt(0).toUpperCase() + onde.slice(1))}</small></span>
+      <button data-mg="escrever" data-c="${k.id}">Comentar aqui</button></li>` : '';
+    const aberta = verAdiante === k.id;
+    return `<ol class="mg-trilha">${gerais.map(r => no(r, 'geral')).join('')}${atras.map(r => no(r)).join('')}${marco}
+      ${frente.length ? `<li class="mg-frente"><button data-mg="adiante" data-c="${k.id}" aria-expanded="${aberta}">${Ph('eye-slash')}<span><b>${plural1(frente.length, 'conversa mais adiante', 'conversas mais adiante')}</b>${aberta ? 'Toque para recolher' : 'Sem spoiler: o texto continua escondido'}</span></button></li>
+        ${aberta ? frente.map(r => no(r, 'adiante')).join('') : ''}` : ''}</ol>`;
+  }
+  function puxarConversa(k) {
+    if (soMinhas || raizes(k).length >= 3) return '';
+    return `<div class="mg-puxar"><p>Para puxar conversa</p>${PERGUNTAS.map((p, i) => `<button data-mg="puxar" data-c="${k.id}" data-v="${i}">${p}</button>`).join('')}</div>`;
+  }
+
   function telaUm(k) {
     const l = meuLivro(k), dono = k.dono === Clubes.eu(), gente = plural1(k.membros.length, 'participante', 'participantes');
     let conversas = raizes(k).sort(Margens.porPosicao);
@@ -295,12 +335,14 @@ const Conversas = (() => {
           <button data-mg="escopo" data-v="1" aria-pressed="${soMinhas}">Meus comentários</button>
           <button data-mg="filtrar" aria-haspopup="dialog">Filtrar</button></div>
         ${ordem !== 'capitulo' ? `<p class="mg-ativo">Ordem: ${ORDENS.find(o => o[0] === ordem)[1]} <button data-mg="limpar-filtro">Limpar</button></p>` : ''}
-        ${novidades(k).map(n => `<button class="mg-aviso" data-mg="conversa" data-c="${k.id}" data-v="${n.raiz}">${esc(n.texto)}</button>`).join('')}
+        ${novidades(k).filter((n, i, todas) => todas.findIndex(x => x.texto === n.texto) === i).map(n => `<button class="mg-aviso" data-mg="conversa" data-c="${k.id}" data-v="${n.raiz}">${esc(n.texto)}</button>`).join('')}
         ${revisar.length ? `<p class="mg-aviso">${plural1(revisar.length, 'aviso de spoiler', 'avisos de spoiler')} para você revisar.</p>
           ${revisar.map(c => `<button class="mg-cartao mg-oculto" data-mg="conversa" data-c="${k.id}" data-v="${c.pai || c.id}"><small>${esc(Margens.onde(c, true))}</small><p>Abrir para revisar</p></button>`).join('')}` : ''}
         ${Clubes.rascunhos().filter(r => r.clube_id === k.id).map(cartaoRascunho).join('')}
         ${nota ? `<p class="fraco">${nota}</p>` : ''}
-        ${conversas.map(item).join('') || `<p class="fraco">${soMinhas ? 'Você ainda não comentou.' : 'Ainda não há comentários.'}</p>`}
+        ${ordem === 'capitulo' || ordem === 'pagina' ? (conversas.length || aqui(k).onde ? trilha(k, conversas, item) : '') : conversas.map(item).join('')}
+        ${conversas.length ? '' : `<p class="fraco">${soMinhas ? 'Você ainda não comentou.' : 'Ainda não há comentários.'}</p>`}
+        ${puxarConversa(k)}
       </section>
     </div>`;
   }
@@ -621,7 +663,9 @@ const Conversas = (() => {
         return Leitor.abrir(meuLivro(k).id, raiz.pos);
       }
       if (acao === 'copiar') return void navigator.clipboard?.writeText(v).then(() => avisarSalvo('Convite copiado'), () => avisarSalvo('Não consegui copiar'));
-      if (acao === 'escrever') return folhaEscrever(cid, { livroId: meuLivro(Clubes.clube(cid))?.id });
+      if (acao === 'escrever') return folhaEscrever(cid, aqui(Clubes.clube(cid)).ref);
+      if (acao === 'puxar') return folhaEscrever(cid, { ...aqui(Clubes.clube(cid)).ref, texto: PERGUNTAS[+v] });
+      if (acao === 'adiante') { verAdiante = verAdiante === cid ? '' : cid; return desenhar(); }
       if (acao === 'conversa') { painelAtual = { raiz: v, noTrecho: !!b.dataset.balao || !!painelAtual?.noTrecho }; return folhaConversa(cid, v); }
       if (acao === 'menu-leitor') { painelAtual = {}; return folhaDoLeitor(); }
       if (acao === 'aqui') { const lista = aquiNaTela(contexto()); painelAtual = { noTrecho: true }; if (lista.length === 1) return folhaConversa(lista[0].k.id, lista[0].r.id); return folhaLista(lista, 'Comentários do trecho'); }
