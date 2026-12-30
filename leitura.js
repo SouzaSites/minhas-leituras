@@ -50,7 +50,7 @@ function telaCronometro() {
   const voltar = `<button class="voltar" data-l="voltar">${traco('voltar')}Voltar</button>`;
   if (!c || !l) return telaPreparo(voltar);
   const ativa = Tempo.rodando(c);
-  tela.innerHTML = `<div class="leitura ${ativa ? 'ativa' : 'parada'}">
+  tela.innerHTML = `<div class="leitura l-sessao ${ativa ? 'ativa' : 'parada'}">
     <div class="l-topo">${voltar}<span class="estado" role="status">${ativa ? 'Lendo agora' : 'Pausado'}</span></div>
     <div class="l-livro">${capa(l)}<div><h2>${esc(l.titulo)}</h2><p class="fraco">${esc(l.autor || 'Autor não informado')}</p>
       <p class="fraco">${c.digital && c.paginaInicial == null ? `Começou em ${Math.round((c.posInicial?.pct || 0) * 100)}%` : `Começou na página ${c.paginaInicial ?? l.pagina ?? 0}`}</p></div></div>
@@ -59,15 +59,23 @@ function telaCronometro() {
       <svg viewBox="0 0 240 240" aria-hidden="true"><circle class="trilho" cx="120" cy="120" r="112"/><circle class="arco" cx="120" cy="120" r="112" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
       <div><div class="digitos" data-relogio role="timer"></div><small id="meta-hoje"></small></div>
     </div>
-    <div class="l-progresso">${barraLivro(l, l.pagina || 0)}<button class="l-link" data-l="ver-livro">Abrir o livro e o diário</button></div>
-    ${atalhosDoCompanheiro(l)}
-    <div class="d-acoes"><button class="contorno" data-d="novo" data-v="anotacao">Anotar</button><button class="contorno" data-d="novo" data-v="citacao">Guardar citação</button><button class="contorno d-palavra" data-voc="nova">Adicionar palavra</button></div>
-    <div class="l-controles">
+    <div class="l-progresso">${barraLivro(l, l.pagina || 0)}<button class="l-link" data-l="ver-livro">Livro e diário ${Ph('caret-right')}</button></div>
+    <div class="d-acoes l-atalhos" role="group" aria-label="Guardar algo desta leitura">
+      <button class="a-nota" data-d="novo" data-v="anotacao"><i>${Ph('pencil-simple')}</i><span>Anotar</span></button>
+      <button class="a-citacao" data-d="novo" data-v="citacao"><i>${Ph('quotes')}</i><span>Guardar citação</span></button>
+      <button class="d-palavra" data-voc="nova"><i aria-hidden="true">Aa</i><span>Adicionar palavra</span></button>
+      <button class="a-foto" data-comp="foto" data-v="${l.id}"><i>${Ph('camera')}</i><span>Fotografar página</span></button>
+    </div>
+    <div class="comp-atalhos l-lembrar">${botaoLembrar(l)}</div>
+    <section class="l-opcoes" aria-label="Opções da sessão">
+      <h3>Opções da sessão</h3>
+      <button class="l-bloqueio" role="switch" aria-checked="${player.ligado()}" data-l="bloqueio"><span><b>Mostrar na tela de bloqueio</b><small id="bloqueio-estado">${player.ligado() ? player.situacao() : 'Em teste. Usa o áudio do celular, então sua música para.'}</small></span><i></i></button>
+      <button class="l-link perigo" data-l="descartar">Descartar sessão</button>
+    </section>
+    <div class="l-controles l-dock">
       <button class="dourado" data-l="${ativa ? 'pausar' : 'continuar'}">${traco(ativa ? 'pausa' : 'play')}${ativa ? 'Pausar' : 'Continuar'}</button>
       <button class="contorno" data-l="finalizar">${traco('fim')}Finalizar</button>
     </div>
-    <button class="l-bloqueio" role="switch" aria-checked="${player.ligado()}" data-l="bloqueio"><span><b>Mostrar na tela de bloqueio</b><small id="bloqueio-estado">${player.ligado() ? player.situacao() : 'Em teste. Usa o áudio do celular, então sua música para.'}</small></span><i></i></button>
-    <button class="l-link perigo" data-l="descartar">Descartar sessão</button>
   </div>`;
   pulsarRelogio();
 }

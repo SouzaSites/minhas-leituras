@@ -32,7 +32,7 @@
 #tela .vocabulario header{display:block}
 #tela .vocabulario header h1{margin:0}
 #tela .vocabulario header p{margin:4px 0 0}
-#tela .d-acoes .d-palavra{grid-column:1/-1}
+
 #tela .voc-acoes{display:flex;gap:8px;margin:14px 0 10px}
 #tela .voc-acoes button{min-height:48px;padding:0 18px;white-space:nowrap}#tela .voc-acoes .dourado{flex:1}
 #tela .voc-acoes button:disabled{opacity:.45}

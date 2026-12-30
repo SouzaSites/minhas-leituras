@@ -15,12 +15,15 @@ const lugarEm = l => {
 };
 
 /* O botão que aparece no livro e no cronômetro. */
-function atalhosDoCompanheiro(l) {
-  if (!l) return '';
+function botaoLembrar(l) {
   const dias = Memoria.diasSem(dados, l);
   const faz = dias >= 3 ? `<small>Faz ${dias} dias desde a última leitura</small>` : '<small>Suas anotações até aqui e um trecho para entender</small>';
+  return `<button class="comp-lembrar${dias >= 3 ? ' chama' : ''}" data-comp="abrir" data-v="${l.id}">${Ph('book-open-text')}<span><b>Relembrar onde parei</b>${faz}</span></button>`;
+}
+function atalhosDoCompanheiro(l) {
+  if (!l) return '';
   return `<div class="comp-atalhos">
-    <button class="comp-lembrar${dias >= 3 ? ' chama' : ''}" data-comp="abrir" data-v="${l.id}">${Ph('book-open-text')}<span><b>Relembrar onde parei</b>${faz}</span></button>
+    ${botaoLembrar(l)}
     <button class="contorno" data-comp="foto" data-v="${l.id}">${Ph('camera')} Fotografar página</button>
   </div>`;
 }

@@ -179,3 +179,30 @@ dialog#folha:has(.d-form.cad){position:fixed;inset:0 0 auto 0;margin:0 auto;widt
 #folha.teclado .d-form.cad textarea.cad-texto{min-height:102px}
 #folha.teclado .d-form.cad .d-salvar{padding-bottom:8px}
 
+/* ---------- cronômetro: atalhos em grade, pausar e finalizar sempre à mão ---------- */
+#tela .l-sessao{padding-bottom:84px}
+#tela .l-sessao>.l-livro{margin:6px 0;padding:8px 12px}
+#tela .l-sessao>.l-livro .capa{width:42px;height:62px;font-size:18px}
+#tela .l-sessao .mostrador{width:min(56vw,216px,30vh);min-width:176px;margin:4px auto}
+#tela .l-sessao .l-progresso{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:10px;padding:10px 12px 2px;text-align:left}
+#tela .l-sessao .l-progresso .barra{grid-column:1/-1}
+#tela .l-sessao .l-progresso p{margin:0}
+#tela .l-sessao .l-progresso .l-link{display:flex;align-items:center;gap:4px;width:auto;min-height:40px;margin:0;font-size:13px}
+#tela .l-progresso .l-link svg{width:14px;height:14px}
+#tela .l-atalhos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:10px}
+#tela .l-atalhos button{display:flex;align-items:center;gap:10px;min-height:64px;margin:0;padding:8px 10px;text-align:left;border-radius:20px;border:1px solid #8f7ce844;background:linear-gradient(150deg,#17245ce6,#111a38e6);color:#eef0ff;font:700 14px/1.25 var(--font-ui)}
+#tela .l-atalhos i{display:grid;place-content:center;width:38px;height:38px;flex:none;border-radius:13px;font-style:normal}
+#tela .l-atalhos svg{width:21px;height:21px}
+#tela .l-atalhos .a-nota i{background:#f5bd3226;color:#ffd76a}
+#tela .l-atalhos .a-citacao i{background:#9b7bff2e;color:#c9b4ff}
+#tela .l-atalhos .a-foto i{background:#ffffff14;color:#e4e7ff}
+#tela .l-atalhos .d-palavra{border-color:#67c7ffaa;background:linear-gradient(150deg,#0f4a78f2,#10305ef2)}
+#tela .l-atalhos .d-palavra i{background:#67c7ff;color:#06213a;font:800 17px var(--font-editorial)}
+#tela .l-lembrar{margin:10px 0 0}
+#tela .l-lembrar .comp-lembrar{padding:10px 14px}
+.l-opcoes{margin-top:22px;text-align:center}
+.l-opcoes h3{margin:0 2px;text-align:left;font:700 12px var(--font-ui);letter-spacing:.1em;text-transform:uppercase;color:#aab1d8}
+#tela .l-sessao .l-dock{position:fixed;left:12px;right:12px;bottom:calc(max(env(safe-area-inset-bottom),6px) + 70px);z-index:9;max-width:520px;margin:0 auto;padding:8px;border-radius:999px;border:1px solid #8f7ce855;background:#0a1024f2;box-shadow:0 12px 30px -10px #000}
+#tela .l-sessao .l-dock button{min-height:52px}
+body:has(.l-dock) #salvo{bottom:calc(env(safe-area-inset-bottom) + 160px)}
+body.digitando .l-dock{display:none!important}
