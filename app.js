@@ -320,9 +320,10 @@ document.addEventListener('change', async e => {
 
 /* Quem vem do Meu Universo cai direto na leitura do livro escolhido. */
 function abrirPeloEndereco() {
-  const pedido_ = /^#ler=(.+)$/.exec(location.hash);
+  const pedido_ = /^#(?:ler=(.+)|estante)$/.exec(location.hash);
   if (!pedido_) return;
   history.replaceState(null, '', location.pathname + location.search);
+  if (!pedido_[1]) { aba = 'minha'; return desenhar(); }
   const l = livro(decodeURIComponent(pedido_[1]));
   if (!l) return;
   if (l.status === 'lido') { aba = 'minha'; livroAberto = l.id; return desenhar(); }

@@ -1,7 +1,7 @@
 /* Meu Universo: cada livro é um mundo que muda conforme a leitura avança. Com ?demo, cinco livros inventados.
    As superfícies foram feitas no Blender (arte-fonte/universo_texturas.py); aqui o Three.js ilumina e move. */
 import * as THREE from './lib/three.module.js';
-import { TIPOS, POR_REGIAO, mundosDe, novidades, estadoDe } from './dados.js';
+import { TIPOS, mundosDe, mapear, novidades, estadoDe } from './dados.js';
 
 const $ = s => document.querySelector(s);
 const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -21,23 +21,38 @@ const MODELOS = {
   rochoso: { ar: '#9fb2d8', capa: ['#22212a', '#b9ab98'], incl: [.1, 0, -.1] },
 };
 const LUGARES = [
-  { r: 2.05, empe: V(.5, 4.3, -3), deitado: V(-3, .5, -2.4) }, { r: 1.12, empe: V(-1.75, .55, .6), deitado: V(2.6, 1.5, .5) },
-  { r: .9, empe: V(1.3, -.75, -.9), deitado: V(5, .2, -.8) }, { r: 1.14, empe: V(1.55, -3.75, .9), deitado: V(2.9, -1.35, .9) },
-  { r: .9, empe: V(-1.45, -4.55, -.4), deitado: V(6.3, -1.2, -.2) },
+  { r: 2.05, empe: V(.5, 4.3, -3), deitado: V(-4.4, .6, -2.4) }, { r: 1.12, empe: V(-1.75, .55, .6), deitado: V(-.4, 1, .5) },
+  { r: .9, empe: V(1.3, -.75, -.9), deitado: V(2.6, -.1, -.8) }, { r: 1.14, empe: V(1.55, -3.75, .9), deitado: V(5.4, .9, .9) },
+  { r: .9, empe: V(-1.45, -4.55, -.4), deitado: V(8.2, -.1, -.2) },
 ];
 const INVENTADOS = [
   { id: 'd1', titulo: 'Cartas de Saturnino', autor: 'Helena Prado', p: 1, paginas: 612, tipo: 'gigante' },
-  { id: 'd2', titulo: 'O Farol Submerso', autor: 'Tiago Amaral', p: .62, paginas: 348, tipo: 'oceano', serie: 'Marés · livro 1' },
-  { id: 'd3', titulo: 'A Maré Violeta', autor: 'Tiago Amaral', p: .18, paginas: 402, tipo: 'violeta', serie: 'Marés · livro 2' },
+  { id: 'd2', titulo: 'O Farol Submerso', autor: 'Tiago Amaral', p: .62, paginas: 348, tipo: 'oceano', serie: { chave: 'mares', nome: 'Marés', volume: 1 } },
+  { id: 'd3', titulo: 'A Maré Violeta', autor: 'Tiago Amaral', p: .18, paginas: 402, tipo: 'violeta', serie: { chave: 'mares', nome: 'Marés', volume: 2 } },
   { id: 'd4', titulo: 'Sal e Silêncio', autor: 'Nádia Ferraz', p: .41, paginas: 521, tipo: 'deserto' },
   { id: 'd5', titulo: 'Atlas das Pequenas Ruínas', autor: 'Caio Bentes', p: 1, paginas: 274, tipo: 'rochoso' },
-].map((l, i) => ({ ...l, status: l.p >= 1 ? 'lido' : 'lendo', pagina: Math.round(l.p * l.paginas), matiz: 0, giro: i * 1.9 }));
-const LIVROS = (DEMO ? INVENTADOS : mundosDe(guardado('minhas-leituras'))).map((l, i) => {
-  const lugar = LUGARES[i % POR_REGIAO];
-  return { ...MODELOS[l.tipo], ...l, tex: l.tipo, regiao: Math.floor(i / POR_REGIAO), r: l.tipo === 'gigante' ? (i % POR_REGIAO ? lugar.r * .9 : lugar.r) : Math.min(lugar.r, 1.6), anel: i % POR_REGIAO ? .78 : 1, empe: lugar.empe, deitado: lugar.deitado, pos: lugar.empe.clone() };
-});
-const REGIOES = Math.max(1, Math.ceil(LIVROS.length / POR_REGIAO));
-let regiao = 0;
+].map((l, i) => ({ ...l, status: l.p >= 1 ? 'lido' : 'lendo', pagina: Math.round(l.p * l.paginas), matiz: 0, giro: i * 1.9, tombo: 0, porte: 1 }));
+const meus = DEMO ? null : guardado('minhas-leituras');
+const origem = DEMO ? INVENTADOS : mundosDe(meus);
+const mapa = DEMO ? Object.fromEntries(origem.map((l, i) => [l.id, [0, i]])) : mapear(origem, guardado('universo-mapa'));
+if (!DEMO && origem.length) guardado('universo-mapa', mapa);
+const usadas = [...new Set(origem.map(l => mapa[l.id][0]))].sort((a, b) => a - b); // regiões que ficaram vazias são puladas
+const LIVROS = origem.map(l => {
+  const [r, s] = mapa[l.id], lugar = LUGARES[s];
+  return { ...MODELOS[l.tipo], ...l, tex: l.tipo, regiao: usadas.indexOf(r), vaga: s, r: (l.tipo === 'gigante' ? (s ? lugar.r * .9 : lugar.r) : Math.min(lugar.r, 1.6)) * l.porte, anel: s ? .78 : 1, empe: lugar.empe, deitado: lugar.deitado, pos: lugar.empe.clone() };
+}).sort((a, b) => a.regiao - b.regiao || a.vaga - b.vaga);
+const REGIOES = Math.max(1, usadas.length);
+/* abre onde está a leitura mais recente */
+const recente = [...(meus?.sessoes || [])].sort((a, b) => (b.fim || 0) - (a.fim || 0)).map(x => LIVROS.find(l => l.id === x.livro)).find(Boolean)
+  || LIVROS.find(l => l.status === 'lendo') || LIVROS[0];
+let regiao = recente?.regiao || 0;
+const nomeDaRegiao = r => {
+  const nela = LIVROS.filter(l => l.regiao === r), s = nela[0]?.serie;
+  return s && nela.length > 1 && nela.every(l => l.serie?.chave === s.chave) ? `Sistema ${s.nome}` : `Região ${r + 1}`;
+};
+/* livros que ainda não tinham aparecido aqui ganham estreia */
+const conhecidos = DEMO ? null : guardado('universo-conhecidos') || (guardado('universo-visto') && Object.keys(guardado('universo-visto')));
+const estreias = conhecidos ? LIVROS.filter(l => !conhecidos.includes(l.id)).sort((a, b) => b.adicionado - a.adicionado).slice(0, 3) : [];
 
 /* o que já foi visto: só para perceber o que mudou. Os dados de leitura nunca são tocados. */
 const visto = DEMO ? null : guardado('universo-visto');
@@ -244,7 +259,7 @@ const esfera = new THREE.SphereGeometry(1, 96, 64);
 let aneisFeitos;
 function criarMundo(l, i) {
   const grupo = new THREE.Group(); grupo.position.copy(l.pos);
-  const inclinado = new THREE.Group(); inclinado.rotation.set(...l.incl); grupo.add(inclinado);
+  const inclinado = new THREE.Group(); inclinado.rotation.set(l.incl[0] + l.tombo, l.incl[1], l.incl[2] + l.tombo * .6); grupo.add(inclinado);
   const corDoAr = new THREE.Color().setStyle(l.ar, THREE.LinearSRGBColorSpace).offsetHSL(-l.matiz / 6.283, 0, 0);
   const u = {
     mapa: { value: PRETO }, relevo: { value: PLANO }, brilho: { value: PRETO }, luz: { value: PRETO }, nuvens: { value: PRETO },
@@ -255,13 +270,14 @@ function criarMundo(l, i) {
   const material = (frag, extra) => new THREE.ShaderMaterial({ uniforms: u, vertexShader: VERT, fragmentShader: frag, ...extra });
   const corpo = new THREE.Mesh(esfera, material(SUPERFICIE));
   corpo.scale.setScalar(l.r); corpo.rotation.y = l.giro;
+  if (l.espelho) corpo.rotation.z = Math.PI; // de cabeça para baixo: outro desenho de terras e faixas
   inclinado.add(corpo);
   const halo = new THREE.Mesh(esfera, material(HALO, { side: THREE.BackSide, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
   halo.scale.setScalar(l.r * 1.095); inclinado.add(halo);
   let ceuNuvem = null;
   if (l.nuvens) {
     ceuNuvem = new THREE.Mesh(esfera, material(NUVENS, { transparent: true, depthWrite: false }));
-    ceuNuvem.scale.setScalar(l.r * 1.014); ceuNuvem.rotation.y = corpo.rotation.y; inclinado.add(ceuNuvem);
+    ceuNuvem.scale.setScalar(l.r * 1.014); ceuNuvem.rotation.copy(corpo.rotation); inclinado.add(ceuNuvem);
   }
   const m = { l, grupo, inclinado, corpo, ceuNuvem, u, luas: [], aneis: null };
 
@@ -279,9 +295,30 @@ function criarMundo(l, i) {
     m.cacos = poeira(700, 31 + i, k => l.r * (1.45 + k() * 1.0), .5 * l.r, '#cfc6bb', .05);
     m.cacos.rotation.z = -.25; grupo.add(m.cacos);
   }
+  m.nome = document.createElement('span');
+  if (l.serie) m.nome.className = 'serie';
+  m.nome.innerHTML = rotulo(l);
+  $('#nomes').append(m.nome);
   cena.add(grupo);
   mundos.push(m);
   return m;
+}
+
+/* os mundos de uma região só são montados quando ela é visitada: cem livros não pesam mais que cinco */
+const feitas = new Set();
+let imagens, moldesDeLua;
+function garantir(r) {
+  if (feitas.has(r)) return;
+  feitas.add(r);
+  for (const l of LIVROS.filter(l => l.regiao === r)) {
+    const m = criarMundo(l);
+    m.u.mapa.value = imagens.get(l.tex); m.u.relevo.value = imagens.get(l.tex + '-n');
+    for (const k of ['brilho', 'luz', 'nuvens']) if (l[k]) m.u[k].value = imagens.get(l[k]);
+    porLuas(m);
+    const n = mudou.get(l.id);
+    if (n?.cresceu != null) { m.u.vivo.value = n.cresceu; m.u.fim.value = 0; crescendo.set(m, { de: n.cresceu, ate: l.p, t: 0 }); }
+    if (estreias.includes(l)) m.grupo.scale.setScalar(.001);
+  }
 }
 function poeira(n, semente, raio, altura, cor, tamanho) {
   const s = aleatorio(semente), onde = new Float32Array(n * 3);
@@ -309,14 +346,16 @@ async function criarLuas(mapa) {
   const geo = formas.map(f => new THREE.BufferGeometry()
     .setAttribute('position', new THREE.Float32BufferAttribute(f.p, 3)).setAttribute('normal', new THREE.Float32BufferAttribute(f.n, 3)));
   const mat = new THREE.ShaderMaterial({ uniforms: { mapa: { value: mapa }, sol: { value: SOL } }, vertexShader: LUA_VERT, fragmentShader: LUA });
-  mundos.forEach((m, i) => {
-    if (m.l.tipo !== 'rochoso') return;
-    for (let k = 0; k < 2; k++) {
-      const lua = new THREE.Mesh(geo[(i + k) % 2], mat);
-      lua.userData = { a: k * 2.4 + i, vel: .22 - k * .05, dist: m.l.r * (1.6 + k * .42), alto: .28 - k * .34, nasce: [.18, .55][k], tam: m.l.r * (.17 - k * .045) };
-      m.grupo.add(lua); m.luas.push(lua);
-    }
-  });
+  moldesDeLua = { geo, mat };
+}
+function porLuas(m) {
+  if (m.l.tipo !== 'rochoso') return;
+  const { geo, mat } = moldesDeLua, i = m.l.vaga;
+  for (let k = 0; k < 2; k++) {
+    const lua = new THREE.Mesh(geo[(i + k) % 2], mat);
+    lua.userData = { a: k * 2.4 + m.l.giro, vel: .22 - k * .05, dist: m.l.r * (1.6 + k * .42), alto: .28 - k * .34, nasce: [.18, .55][k], tam: m.l.r * (.17 - k * .045) };
+    m.grupo.add(lua); m.luas.push(lua);
+  }
 }
 
 /* ---------- céu ---------- */
@@ -380,6 +419,51 @@ function gas() {
   for (let i = 0; i < 26; i++) { por(-6 + s() * 16, 1 + s() * 10, 14 + s() * 44, 6 + s() * 9, cores[i % 4], .22 + s() * .24); gases.at(-1).userData.passagem = true; }
 }
 
+/* galáxias distantes e algumas estrelas fortes: o céu fica cheio mesmo com um livro só */
+function galaxia(semente, tom) {
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const g = c.getContext('2d'), s = aleatorio(semente);
+  const meio = g.createRadialGradient(128, 128, 0, 128, 128, 56);
+  meio.addColorStop(0, '#fff6e0'); meio.addColorStop(.25, tom + 'aa'); meio.addColorStop(1, tom + '00');
+  g.fillStyle = meio; g.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 2400; i++) {
+    const d = Math.pow(s(), .7) * 116, a = d * .055 + (i % 2) * Math.PI + (s() - .5) * (1.1 - d / 160);
+    g.fillStyle = s() < .8 ? tom : '#ffffff';
+    g.globalAlpha = (1 - d / 124) * (.25 + s() * .6);
+    g.fillRect(128 + Math.cos(a) * d, 128 + Math.sin(a) * d, 1 + s() * 1.6, 1 + s() * 1.6);
+  }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.NoColorSpace; return t;
+}
+function cruz() {
+  const c = document.createElement('canvas'); c.width = c.height = 128;
+  const g = c.getContext('2d');
+  g.drawImage(brilhinho().image, 40, 40, 48, 48);
+  for (const [w, h] of [[128, 2], [2, 128]]) {
+    const d = g.createRadialGradient(64, 64, 0, 64, 64, 64); d.addColorStop(0, '#ffffffcc'); d.addColorStop(1, '#ffffff00');
+    g.fillStyle = d; g.fillRect(64 - w / 2, 64 - h / 2, w, h);
+  }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.NoColorSpace; return t;
+}
+function enfeites() {
+  const por = (mapa, x, y, z, larga, alta, forca, gira = 0, cor = '#ffffff') => {
+    const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: mapa, color: new THREE.Color().setStyle(cor, THREE.LinearSRGBColorSpace), opacity: forca, rotation: gira, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+    s.position.set(x, y, z); s.scale.set(larga, alta, 1); cena.add(s);
+  };
+  por(galaxia(91, '#9db4ff'), 7.5, 9, -30, 13, 5.5, .8, .5);
+  por(galaxia(47, '#d8a0ff'), -10, -8, -34, 11, 5, .65, -.7);
+  por(galaxia(13, '#ffd59a'), -12, 13, -46, 9, 6, .55, 1.2);
+  const estrela = cruz(), s = aleatorio(222);
+  for (let i = 0; i < 16; i++) por(estrela, (s() - .5) * 30, (s() - .5) * 36, -14 - s() * 24, .9 + s() * 1.8, .9 + s() * 1.8, .35 + s() * .45, 0, ['#cfe0ff', '#fff0d0', '#e8d0ff'][i % 3]);
+}
+/* cada região tem o seu tom de nebulosa */
+function tingir() {
+  const volta = ((regiao * .137) % 1) - (regiao % 2 ? .12 : 0);
+  for (const s of gases) {
+    s.userData.cor ||= s.material.color.clone();
+    s.material.color.copy(s.userData.cor).offsetHSL(regiao ? volta * .5 : 0, 0, 0);
+  }
+}
+
 let fundoCeu;
 function ceuDistante(t) {
   fundoCeu = new THREE.Mesh(new THREE.SphereGeometry(280, 48, 32), new THREE.MeshBasicMaterial({ map: t, side: THREE.BackSide, depthWrite: false }));
@@ -393,8 +477,7 @@ function solDistante() {
 }
 
 /* a órbita que liga os livros de uma mesma série */
-let orbitaSerie = null;
-function ligarSerie(a, b) {
+function ligarDois(a, b) {
   const meio = a.l.pos.clone().add(b.l.pos).multiplyScalar(.5), eixo = a.l.pos.clone().sub(b.l.pos);
   const raio = eixo.length() / 2, x = eixo.normalize(), z = V(.1, .35, 1).cross(x).normalize().cross(x).normalize();
   const n = 420, pos = [], s = aleatorio(808);
@@ -404,8 +487,18 @@ function ligarSerie(a, b) {
     pos.push(p.x, p.y, p.z);
   }
   const g = new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-  orbitaSerie = new THREE.Points(g, new THREE.PointsMaterial({ color: '#aebcff', size: .075, map: brilhinho(), transparent: true, opacity: .55, depthWrite: false, blending: THREE.AdditiveBlending }));
-  cena.add(orbitaSerie);
+  const orbita_ = new THREE.Points(g, new THREE.PointsMaterial({ color: '#aebcff', size: .11, map: brilhinho(), transparent: true, opacity: .8, depthWrite: false, blending: THREE.AdditiveBlending }));
+  cena.add(orbita_); orbitas.push(orbita_);
+}
+/* na região à vista, cada série é ligada volume a volume */
+const orbitas = [];
+function ligarSeries() {
+  for (const o of orbitas.splice(0)) { cena.remove(o); o.geometry.dispose(); o.material.dispose(); }
+  const grupos = Map.groupBy ? Map.groupBy(daRegiao().filter(m => m.l.serie), m => m.l.serie.chave) : daRegiao().filter(m => m.l.serie).reduce((g, m) => g.set(m.l.serie.chave, [...g.get(m.l.serie.chave) || [], m]), new Map());
+  for (const g of grupos.values()) {
+    g.sort((a, b) => a.l.serie.volume - b.l.serie.volume);
+    for (let i = 1; i < g.length; i++) ligarDois(g[i - 1], g[i]);
+  }
 }
 
 /* ---------- câmera ---------- */
@@ -423,12 +516,12 @@ function enquadrar() {
   const deitado = asp > 1.05;
   for (const l of LIVROS) l.pos.copy(deitado ? l.deitado : l.empe); // os planetas se rearrumam com o aparelho
   for (const m of mundos) m.grupo.position.copy(m.l.pos);
-  if (orbitaSerie) { cena.remove(orbitaSerie); orbitaSerie.geometry.dispose(); ligarSerie(mundos[1], mundos[2]); }
+  ligarSeries();
   /* a câmera se ajusta a quantos mundos há */
   const x = [], y = [];
   for (const { l } of daRegiao()) {
     const lado = l.r * (l.tipo === 'gigante' ? 2.05 * l.anel : 1.35);
-    x.push(l.pos.x - lado, l.pos.x + lado); y.push(l.pos.y - l.r - 1.2, l.pos.y + l.r + .4);
+    x.push(l.pos.x - lado, l.pos.x + lado); y.push(l.pos.y - l.r - (deitado ? 2.8 : 1.2), l.pos.y + l.r + .4);
   }
   const [x0, x1, y0, y1] = x.length ? [Math.min(...x), Math.max(...x), Math.min(...y), Math.max(...y)] : [-3, 3, -5, 6];
   meioGeral.set((x0 + x1) / 2, (y0 + y1) / 2 - .2, 0);
@@ -493,7 +586,7 @@ function cartao(m) {
   const l = m.l;
   const pct = () => porCento(m.u.vivo.value);
   const botao = l.status === 'lido' ? 'Ver o livro' : l.p > 0 ? 'Continuar lendo' : 'Começar a ler';
-  $('#cartao').innerHTML = `<div class="livro">${l.capaUrl ? `<img src="${esc(l.capaUrl)}" alt="">` : '<canvas></canvas>'}<div>${l.serie ? `<p class="marca">${esc(l.serie)}</p>` : ''}<h2>${esc(l.titulo)}</h2><p>${esc(l.autor)}</p><p id="andamento"></p></div></div>
+  $('#cartao').innerHTML = `<div class="livro">${l.capaUrl ? `<img src="${esc(l.capaUrl)}" alt="">` : '<canvas></canvas>'}<div>${l.serie ? `<p class="marca">${esc(daSerie(l))}</p>` : ''}<h2>${esc(l.titulo)}</h2><p>${esc(l.autor)}</p><p id="andamento"></p></div></div>
     <div class="barra"><i></i></div><p id="estado"></p>
     ${DEMO ? `<label>Experimente<input type="range" min="0" max="100" value="${pct()}" aria-label="Ver o planeta com outro progresso"></label>` : ''}
     <div class="acoes"><button class="dourado" id="ler">${botao}</button><button id="voltar">Visão geral</button></div><p id="aviso" role="status"></p>`;
@@ -521,6 +614,7 @@ function cartao(m) {
 }
 
 function focar(m) {
+  if (revelando?.novo) formar(revelando);
   foco = m;
   revelando = null;
   document.body.classList.remove('revelando');
@@ -560,8 +654,10 @@ function revelar(m) {
   $('#revela').innerHTML = `<small>Mundo concluído</small><b>${esc(m.l.titulo)}</b>`;
   $('#revela').hidden = false;
 }
+function formar({ m, po }) { m.grupo.scale.setScalar(1); po.removeFromParent(); po.geometry.dispose(); po.material.dispose(); }
 function terminarRevelacao() {
   if (!revelando) return;
+  if (revelando.novo) { chegou = performance.now() - 400; return focar(null); }
   const { m } = revelando;
   revelando = null;
   m.u.fim.value = 1;
@@ -627,52 +723,80 @@ function tocar(x, y) {
 addEventListener('keydown', e => { if (e.key === 'Escape') abertura ? terminar() : focar(null); });
 
 const porCento = p => p >= 1 ? 100 : Math.min(99, Math.round(p * 100));
-const rotulo = (l, extra) => `${esc(l.titulo)}<small>${extra || l.serie || (l.p >= 1 ? (revelados.has(l.id) ? 'concluído' : 'toque para revelar') : l.p > 0 ? porCento(l.p) + '% lido' : 'a começar')}</small>`;
-const nomes = LIVROS.map(l => {
-  const el = document.createElement('span');
-  if (l.serie) el.className = 'serie';
-  el.innerHTML = rotulo(l);
-  $('#nomes').append(el); return el;
-});
+const daSerie = l => !l.serie.volume ? l.serie.nome : l.titulo.toLowerCase().includes(l.serie.nome.toLowerCase()) ? `livro ${l.serie.volume}` : `${l.serie.nome} · livro ${l.serie.volume}`;
+const rotulo = (l, extra) => `<b>${esc(l.titulo)}</b><small>${esc(extra || (l.serie && daSerie(l))) || (l.p >= 1 ? (revelados.has(l.id) ? 'concluído' : 'toque para revelar') : l.p > 0 ? porCento(l.p) + '% lido' : 'a começar')}</small>`;
 
 /* ---------- regiões: cinco mundos de cada vez ---------- */
 function irParaRegiao(r) {
   if (abertura) terminar();
   regiao = (r + REGIOES) % REGIOES;
   focar(null);
+  garantir(regiao);
   for (const m of mundos) m.grupo.visible = m.l.regiao === regiao;
+  tingir();
   enquadrar();
   Object.assign(orbita, { giro: 0, alto: .04, longe: longeGeral * 1.5 }); orbita.alvo.copy(meioGeral);
   Object.assign(meta, { giro: 0, alto: .04, longe: longeGeral });
-  $('#regiao').textContent = `${regiao + 1} de ${REGIOES}`;
+  marcarRegiao();
   chegou = performance.now();
 }
 $('#antes').onclick = () => irParaRegiao(regiao - 1);
 $('#depois').onclick = () => irParaRegiao(regiao + 1);
 $('#regioes').hidden = REGIOES < 2;
-$('#regiao').textContent = `1 de ${REGIOES}`;
+const marcarRegiao = () => { $('#regiao').textContent = `${nomeDaRegiao(regiao)} · ${regiao + 1}/${REGIOES}`; };
+marcarRegiao();
+
+/* o mapa: todas as regiões de uma vez, para não passar uma a uma */
+const CORES = { gigante: '#e2b47a', oceano: '#49c6d8', violeta: '#a873ef', deserto: '#e9a552', rochoso: '#b9ab98' };
+$('#regiao').onclick = () => {
+  const m = $('#mapa');
+  m.innerHTML = `<h2>Regiões do seu universo</h2>${Array.from({ length: REGIOES }, (_, r) => {
+    const nela = LIVROS.filter(l => l.regiao === r);
+    return `<button class="item" data-r="${r}" ${r === regiao ? 'aria-current="true"' : ''}><span>${esc(nomeDaRegiao(r))}<small>${esc(nela[0].titulo.length > 24 ? nela[0].titulo.slice(0, 23).trim() + '…' : nela[0].titulo)}${nela.length > 1 ? ` e mais ${nela.length - 1}` : ''}</small></span><span>${nela.map(l => `<i style="background:${CORES[l.tipo]}"></i>`).join('')}</span></button>`;
+  }).join('')}<button class="fechar">Fechar</button>`;
+  m.hidden = false;
+  m.querySelector('[aria-current]')?.scrollIntoView({ block: 'center' });
+};
+$('#mapa').onclick = e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  $('#mapa').hidden = true;
+  if (b.dataset.r != null) irParaRegiao(+b.dataset.r);
+};
 
 /* quem cresceu desde a última visita começa como estava e muda diante dos olhos */
 let chegou = 0;
 const crescendo = new Map();
-function prepararNovidades() {
-  for (const m of mundos) {
-    const n = mudou.get(m.l.id);
-    if (n?.cresceu == null) continue;
-    m.u.vivo.value = n.cresceu; m.u.fim.value = 0;
-    crescendo.set(m, { de: n.cresceu, ate: m.l.p, t: 0 });
-  }
-  if (!DEMO) guardado('universo-visto', Object.fromEntries(LIVROS.map(l => [l.id, l.p])));
+function lembrar() {
+  if (DEMO) return;
+  guardado('universo-visto', Object.fromEntries(LIVROS.map(l => [l.id, l.p])));
+  guardado('universo-conhecidos', LIVROS.map(l => l.id));
+}
+/* a estreia de um mundo: a poeira se junta, o planeta se forma e a câmera o recebe */
+function estrear() {
+  const l = estreias.shift();
+  if (!l) return;
+  if (l.regiao !== regiao) irParaRegiao(l.regiao);
+  const m = mundos.find(x => x.l === l);
+  foco = m;
+  document.body.classList.add('focado', 'revelando');
+  aproximarDe(m, true);
+  meta.giro = -.5;
+  const po = poeira(900, l.giro * 100 + 3, k => .2 + k() * k() * 1.6, 1.6, '#ffe2a8', .07);
+  m.grupo.parent.add(po); po.position.copy(l.pos);
+  revelando = { m, t: calmo ? 1 : 0, novo: true, po };
+  $('#revela').innerHTML = `<small>Novo mundo</small><b>${esc(l.titulo)}</b>`;
+  $('#revela').hidden = false;
 }
 function crescer(dt, agora) {
   if (abertura || revelando || agora - chegou < 1100) return;
+  if (estreias.length && !foco) return estrear();
   for (const [m, c] of crescendo) {
     if (m.l.regiao !== regiao) continue;
     c.t = Math.min(1, c.t + dt / (calmo ? .01 : 4.5));
     const k = c.t * c.t * (3 - 2 * c.t);
     m.u.vivo.value = c.de + (c.ate - c.de) * k;
-    const i = mundos.indexOf(m);
-    nomes[i].innerHTML = rotulo(m.l, `+${Math.max(1, Math.round((c.ate - c.de) * 100))}% desde a última visita`);
+    m.nome.innerHTML = rotulo(m.l, `+${Math.max(1, Math.round((c.ate - c.de) * 100))}% desde a última visita`);
     if (foco === m) m.mostrar?.();
     if (c.t >= 1) {
       crescendo.delete(m);
@@ -690,7 +814,16 @@ function passo(agora) {
   const vivo = calmo ? 0 : 1;
 
   crescer(dt, agora);
-  if (revelando) {
+  if (revelando?.novo) {
+    revelando.t = Math.min(1, revelando.t + dt / 4.6);
+    const k = revelando.t, { m, po } = revelando, cresce = THREE.MathUtils.smoothstep(k, .22, .7);
+    m.grupo.scale.setScalar(Math.max(.001, cresce * (1 + .12 * Math.sin(cresce * Math.PI))));
+    po.scale.setScalar(m.l.r * (4.2 - 3 * THREE.MathUtils.smoothstep(k, 0, .7)));
+    po.rotation.y += dt * (2.2 - 1.8 * k);
+    po.material.opacity = Math.min(1, k * 5) * (1 - THREE.MathUtils.smoothstep(k, .55, .9));
+    meta.giro = -.5 + .3 * k;
+    if (k >= 1) terminarRevelacao();
+  } else if (revelando) {
     revelando.t = Math.min(1, revelando.t + dt / 5.2);
     const k = revelando.t, onda = THREE.MathUtils.smoothstep(k, .16, .82);
     revelando.m.u.fim.value = onda;
@@ -744,10 +877,10 @@ function passo(agora) {
   if (lentos > 45 && !abertura && nitidez > 1) { nitidez = Math.max(1, nitidez - .5); lentos = 0; enquadrar(); }
   desenhista.render(cena, camera);
 
-  mundos.forEach((m, i) => {
-    const t = naTela(m), el = nomes[i];
+  mundos.forEach(m => {
+    const t = naTela(m), el = m.nome;
     el.style.transform = `translate(${t.x}px, ${t.y + t.r * (m.aneis ? 1.16 : 1.22) + 6}px)`;
-    el.style.opacity = t.atras || !m.grupo.visible ? 0 : 1;
+    el.style.opacity = t.atras || !m.grupo.visible || m.grupo.scale.x < .9 ? 0 : 1;
   });
 }
 document.addEventListener('visibilitychange', () => {
@@ -771,26 +904,20 @@ const CHAVE_ABERTURA = DEMO ? 'universo-demo-visto-2' : 'universo-abertura';
       desenhista.initTexture(t);
       return contar(t);
     };
-    LIVROS.forEach(criarMundo);
     enquadrar();
-    if (DEMO) ligarSerie(mundos[1], mundos[2]);
     estrelas(2600, 150, 240, 1.2, 3.4, 11);
     estrelas(700, 60, 130, 1.4, 5.5, 27);
     estrelas(260, 14, 55, 1, 4.5, 39);
-    gas(); solDistante();
-    const imagens = new Map();
+    gas(); solDistante(); enfeites();
+    imagens = new Map();
     const [ceu, lua] = await Promise.all([pronta('nebulosa'), pronta('lua'), ...nomesDasImagens.map(async n => imagens.set(n, await pronta(n)))]);
-    for (const m of mundos) {
-      const l = m.l;
-      m.u.mapa.value = imagens.get(l.tex); m.u.relevo.value = imagens.get(l.tex + '-n');
-      for (const k of ['brilho', 'luz', 'nuvens']) if (l[k]) m.u[k].value = imagens.get(l[k]);
-    }
     ceuDistante(ceu);
     await criarLuas(lua); contar();
-    await aquecer();
-    for (const m of mundos) m.grupo.visible = m.l.regiao === regiao;
+    garantir(regiao);
     enquadrar();
-    prepararNovidades();
+    await aquecer();
+    tingir();
+    lembrar();
     window.universoPronto = true;
     comecar();
   } catch (e) { console.error(e); semTresDimensoes(); }
@@ -820,5 +947,6 @@ function comecar() {
 /* para os testes */
 window.universo = { mundos: () => daRegiao().map(naTela), focar: i => focar(i == null ? null : daRegiao()[i]), pular: () => { terminar(); terminarRevelacao(); }, rever: abrir, progresso: (i, p) => { daRegiao()[i].u.vivo.value = p; daRegiao()[i].u.fim.value = p >= 1 ? 1 : 0; },
   abertura: () => abertura && abertura.t, ir: t => { if (abertura) abertura.t = t; }, nitidez: () => nitidez, regiao: irParaRegiao,
+  info: () => ({ regioes: REGIOES, regiao, criados: mundos.length, estreias: estreias.length, lugares: Object.fromEntries(LIVROS.map(l => [l.id, [l.regiao, l.vaga]])) }),
   estado: () => daRegiao().map(m => ({ id: m.l.id, tipo: m.l.tipo, vivo: +m.u.vivo.value.toFixed(3), fim: +m.u.fim.value.toFixed(2) })), revelando: () => !!revelando };
 addEventListener('pageshow', e => { if (e.persisted) location.reload(); }); // voltando de outra tela, o progresso é relido

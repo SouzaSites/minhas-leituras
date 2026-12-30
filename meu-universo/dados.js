@@ -17,6 +17,60 @@ export function progresso(l) {
   return Math.min(1, Math.max(0, papel, tela));
 }
 
+const simples = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+/* A série do livro: o campo preenchido na estante ou, na falta dele, o que o título diz. */
+const NO_TITULO = [
+  /\(([^()]+?),?\s*(?:#|vol\.?|volume|livro|book)\s*(\d+)\)\s*$/i,
+  /^(.+?)\s*[-–:,]\s*(?:vol\.?|volume|livro|book)\s*(\d+)\b/i,
+  /^(.+?)\s+(?:vol\.?|volume)\s*(\d+)\s*$/i,
+];
+export function serieDe(l) {
+  const nome = String(l.serie || '').trim();
+  if (nome) return { chave: simples(nome), nome, volume: +l.volume || 0 };
+  for (const forma of NO_TITULO) {
+    const a = forma.exec(String(l.titulo || ''));
+    if (a) return { chave: simples(a[1]), nome: a[1].trim(), volume: +a[2] };
+  }
+  return null;
+}
+
+/* Onde fica cada mundo. O que já tem lugar não se mexe; os novos ocupam vagas, e os de uma série ficam juntos.
+   Só muda de lugar o livro cuja série a própria pessoa mudou. Devolve { id: [região, vaga, série] }. */
+export function mapear(mundos, guardado) {
+  const porSerie = new Map();
+  for (const m of mundos) if (m.serie) porSerie.set(m.serie.chave, (porSerie.get(m.serie.chave) || 0) + 1);
+  const mapa = {}, regioes = [];
+  const por = (m, r, s) => {
+    const regiao = regioes[r] ||= { vagas: [], series: new Set() };
+    const chave = m.serie?.chave || '';
+    regiao.vagas[s] = m.id;
+    if (chave && porSerie.get(chave) > 1) regiao.series.add(chave);
+    mapa[m.id] = [r, s, chave];
+  };
+  const vaga = r => { for (let s = 0; s < POR_REGIAO; s++) if (!regioes[r]?.vagas[s]) return s; return -1; };
+  const emOrdem = [...mundos].sort((a, b) => a.adicionado - b.adicionado || b.ordem - a.ordem);
+  const semLugar = [];
+  for (const m of emOrdem) {
+    const g = guardado?.[m.id], r = g?.[0], s = g?.[1];
+    if (g && g[2] === (m.serie?.chave || '') && r >= 0 && s >= 0 && s < POR_REGIAO && !regioes[r]?.vagas[s]) por(m, r, s);
+    else semLugar.push(m);
+  }
+  for (const m of semLugar) {
+    const chave = m.serie && porSerie.get(m.serie.chave) > 1 ? m.serie.chave : '';
+    const total = regioes.length;
+    let r = -1;
+    for (let i = 0; i < total && r < 0; i++) {
+      if (vaga(i) < 0) continue;
+      const series = regioes[i]?.series;
+      if (chave ? series?.has(chave) : !series?.size) r = i;
+    }
+    if (r < 0) { r = 0; while (r < total && regioes[r]?.vagas.some(Boolean)) r++; } // sistema ou região nova
+    por(m, r, vaga(r));
+  }
+  return mapa;
+}
+
 const ORDEM = { lendo: 0, lido: 1, quero: 2, abandonado: 3 };
 
 /* Os livros da pessoa, na ordem em que aparecem: o que está lendo vem primeiro. */
@@ -27,6 +81,8 @@ export function mundosDe(dados) {
       id: String(l.id), titulo: String(l.titulo), autor: String(l.autor || ''), capaUrl: /^(https:|data:image\/)/.test(l.capa || '') ? l.capa : '',
       status: l.status || 'quero', p: progresso(l), pagina: l.pagina || 0, paginas: l.paginas || 0, digital: !!l.digital,
       tipo: TIPOS[s % TIPOS.length], matiz: (((s >>> 8) % 101) / 100 - .5) * .7, giro: ((s >>> 16) % 628) / 100, ordem: i,
+      // do mesmo número saem a inclinação, o porte e o rumo das faixas: dois mundos do mesmo tipo não ficam iguais
+      tombo: (((s >>> 4) % 101) / 100 - .5) * .5, porte: .9 + ((s >>> 20) % 101) / 500, espelho: !!(s & 8), serie: serieDe(l), adicionado: l.adicionado || 0,
     };
   }).sort((a, b) => (ORDEM[a.status] ?? 9) - (ORDEM[b.status] ?? 9) || a.ordem - b.ordem);
 }

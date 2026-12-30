@@ -47,11 +47,23 @@ input[type=range]{flex:1;accent-color:#ffd76a;min-height:32px}
   #cartao{left:auto;width:min(380px,48vw);max-height:calc(100% - 20px);overflow:auto;right:calc(env(safe-area-inset-right) + 10px)}
   .focado header a{opacity:0;pointer-events:none}
   .livro img,.livro canvas{width:52px;height:78px}
-  #rodape{justify-content:flex-start;padding-left:calc(env(safe-area-inset-left) + 16px);background:none}
+  #rodape{justify-content:flex-start;align-items:center;flex-wrap:nowrap;padding-left:calc(env(safe-area-inset-left) + 16px);background:none}
+  #regioes{width:auto;order:2;margin-left:auto}
+  #rodape button{white-space:nowrap}
+  #nomes span{width:118px;margin-left:-59px;font-size:12px}
+  #nomes small{font-size:9px;letter-spacing:.06em}
 }
 #regioes{display:flex;align-items:center;justify-content:center;gap:14px;width:100%}
 #regioes button{width:44px;padding:0;font-size:22px}
-#regioes span{font-size:12.5px;color:#aeb4dc;min-width:56px;text-align:center}
+#regioes #regiao{width:auto;min-width:150px;max-width:62vw;padding:0 16px;font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+#nomes b{font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#mapa{position:fixed;inset:0;z-index:4;overflow:auto;padding:calc(env(safe-area-inset-top) + 18px) 16px calc(env(safe-area-inset-bottom) + 20px);background:#03040ff0}
+#mapa h2{font:600 22px Lora,Georgia,serif;max-width:460px;margin:0 auto 14px}
+#mapa .item{display:flex;width:100%;max-width:460px;margin:0 auto 10px;justify-content:space-between;text-align:left;border-radius:30px;min-height:60px;padding:10px 20px}
+#mapa .item small{display:block;font-weight:500;color:#aeb4dc}
+#mapa .item[aria-current]{border-color:#ffd76a}
+#mapa .item i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-left:5px}
+#mapa .fechar{display:flex;margin:6px auto 0}
 .revelando #cartao{transform:translateY(115%);visibility:hidden}
 .revelando header{opacity:0;pointer-events:none}
 .revelando header *{pointer-events:none}
@@ -73,10 +85,11 @@ header p a{color:#b9c6ff}
 <div id="nomes" aria-hidden="true"></div>
 <header>
   <div><h1>Meu Universo</h1><p id="sub"></p></div>
-  <a class="botao" href="../">Estante</a>
+  <a class="botao" href="../index.html#estante">Estante</a>
 </header>
-<div id="rodape"><div id="regioes" hidden><button id="antes" aria-label="Região anterior">‹</button><span id="regiao"></span><button id="depois" aria-label="Próxima região">›</button></div><button id="rever">Rever abertura</button><button id="geral">Visão geral</button></div>
+<div id="rodape"><div id="regioes" hidden><button id="antes" aria-label="Região anterior">‹</button><button id="regiao" aria-haspopup="dialog"></button><button id="depois" aria-label="Próxima região">›</button></div><button id="rever">Rever abertura</button><button id="geral">Visão geral</button></div>
 <div id="revela" hidden></div>
+<div id="mapa" role="dialog" aria-label="Regiões do universo" hidden></div>
 <button id="pular">Pular abertura</button>
 <div id="cartao" role="dialog" aria-label="Livro do planeta"></div>
 <div id="veu"><i></i><p>Acendendo os mundos…</p></div>

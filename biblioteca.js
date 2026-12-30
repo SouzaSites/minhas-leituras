@@ -215,6 +215,7 @@ function folhaLivro(base = {}, livroId = '') {
     <label>Data de conclusão (se concluído)<input type="date" name="terminado" max="${dataDeHoje()}" value="${l.terminado ? dia(l.terminado) : ''}"></label>
     <label>Gênero<select name="genero"><option value="">Não informado</option>${Object.keys(Estante.GENEROS).map(g => `<option ${l.genero === g ? 'selected' : ''}>${g}</option>`).join('')}</select></label>
     ${campo('editora', 'Editora (opcional)')}
+    <div class="l-dupla">${campo('serie', 'Série (opcional)', 'maxlength="80"')}${campo('volume', 'Volume', numero)}</div>
     <div class="l-dupla">${campo('ano', 'Ano (opcional)', numero)}${campo('isbn', 'ISBN (opcional)', 'inputmode="numeric" maxlength="20"')}</div>
     <label>${l.capa ? 'Trocar a capa' : 'Capa (opcional)'}<input type="file" name="foto" accept="image/*"></label>
     ${livroId ? '' : `${colecoes().length ? `<label>Coleção<select name="colecao"><option value="">Nenhuma</option>${colecoes().map(c => `<option value="${c.id}" ${bib.colecao === c.id ? 'selected' : ''}>${esc(c.nome)}</option>`).join('')}</select></label>` : ''}
@@ -239,7 +240,7 @@ async function gravarLivro(form, mesmoRepetido) {
   if (erro) return mostrarErro('lf-erro', erro);
   const { id: livroId, base } = formulario;
   const antigo = livroId && livro(livroId);
-  const campos = { titulo, autor: t('autor'), paginas, genero: t('genero'), editora: t('editora'), ano: t('ano'), isbn: t('isbn') };
+  const campos = { titulo, autor: t('autor'), paginas, genero: t('genero'), editora: t('editora'), ano: t('ano'), isbn: t('isbn'), serie: t('serie'), volume: +t('volume').replace(/\D/g, '') || 0 };
   const foto = d.get('foto');
   if (foto?.size) try { campos.capa = await reduzirFoto(foto); } catch { alert('Não consegui ler a foto; a capa não foi trocada.'); }
 
@@ -344,7 +345,7 @@ function telaLivro(l) {
     : `<button class="dourado" data-l="preparar" data-v="${l.id}">${Ph('play-cheio')} ${l.status === 'lendo' ? 'Continuar leitura' : 'Iniciar leitura'}</button>`;
   const vistas = Metricas.naJanela(sessoes, dia(Date.now()));
   const secao = (k, corpo) => `<div id="s-${k}" role="tabpanel" ${bib.secao === k ? '' : 'hidden'}>${corpo}</div>`;
-  const info = [['Autor', l.autor], ['Editora', l.editora], ['Ano', l.ano], ['ISBN', l.isbn], ['Gênero', l.genero], ['Total de páginas', l.paginas],
+  const info = [['Autor', l.autor], ['Editora', l.editora], ['Ano', l.ano], ['ISBN', l.isbn], ['Gênero', l.genero], ['Série', l.serie && `${l.serie}${l.volume ? ` · livro ${l.volume}` : ''}`], ['Total de páginas', l.paginas],
     ['Na estante desde', l.adicionado && dataLonga(dia(l.adicionado))], ['Coleções', Estante.colecoesDe(colecoes(), l.id).map(x => x.nome).join(', ')]].filter(x => x[1]);
 
   tela.innerHTML = `<div class="b-detalhe" style="--cor:${Estante.corGenero(l.genero)}">
