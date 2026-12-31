@@ -19214,6 +19214,116 @@ muezim|m|Quem chama à oração na mesquita.|almuadem|O muezim chamou.
 mureta|f|Muro baixo.|muro|Sentou na mureta.
 musculatura|f|Conjunto de músculos.||Fortaleceu a musculatura.
 musgoso|a|Coberto de musgo.|limoso|Sentou no muro musgoso.
+nababesco|a|De grande luxo.|suntuoso|Deu um jantar nababesco.
+nacarado|a|Com brilho de madrepérola.|perolado|Tinha a pele nacarada.
+nacionalidade|f|Pertencer a um país.||Qual a sua nacionalidade?
+nacionalismo|m|Amor exaltado à nação.|patriotismo|Critica o nacionalismo.
+nacionalizar|v|Passar ao Estado; naturalizar.|estatizar|Quiseram nacionalizar o petróleo.
+nadadeira|f|Membro com que o peixe nada.|barbatana|A nadadeira cortava a água.
+nadir|m|Ponto oposto ao alto do céu; o ponto mais baixo.||Vivia o nadir da carreira.
+nafta|f|Líquido tirado do petróleo.||A nafta vira plástico.
+naftalina|f|Bolinha contra traças.||A roupa cheira a naftalina.
+náiade|f|Ninfa das águas.|ninfa|A náiade surgiu na fonte.
+naja|f|Cobra venenosa que abre o pescoço.||A naja se ergueu.
+namorador|a|Que namora muito.|galanteador|Era um rapaz namorador.
+narceja|f|Ave de brejo de bico longo.||A narceja levantou voo.
+narcisista|a|Que se admira demais.|vaidoso|É um narrador narcisista.
+narcose|f|Sono provocado por droga.||Entrou em narcose.
+narcotizar|v|Dar narcótico.|entorpecer|A voz parecia narcotizar.
+narigão|m|Nariz grande.||Cyrano tinha um narigão.
+narrativo|a|De narração.||É um poema narrativo.
+nasalado|a|Que soa pelo nariz.|fanhoso|Falou em tom nasalado.
+nascituro|m|Quem ainda vai nascer.||A lei protege o nascituro.
+nassa|f|Armadilha de pesca.|covo|Armou a nassa no rio.
+natalino|a|Do Natal.||É um conto natalino.
+natimorto|a|Que nasce morto; que falha no começo.||Foi um projeto natimorto.
+nativismo|m|Valorização do que é da terra.||Há nativismo no poema.
+naturalismo|m|Estilo que mostra o homem movido pelo meio e pelo instinto.||O Cortiço é do naturalismo.
+naturalista|s|Estudioso da natureza.||O naturalista coletou plantas.
+naturalmente|d|Claro, de modo natural.|certamente|Naturalmente, aceitei.
+natureba|s|Quem só quer coisa natural, em tom de brincadeira.||Virou natureba.
+nausear|v|Causar enjoo.|enjoar|O balanço vai nausear.
+náutica|f|Arte de navegar.|navegação|Estuda náutica.
+navalhada|f|Golpe de navalha.||Levou uma navalhada.
+navegabilidade|f|Condição de ser navegado.||O rio tem navegabilidade.
+navegador|s|Quem navega; programa de internet.|navegante|O navegador traçou a rota.
+navegável|a|Que se pode navegar.||O rio é navegável.
+nazareno|m|Nome dado a Jesus.||O Nazareno é citado no sermão.
+nazismo|m|Regime racista e violento de Hitler.||O livro denuncia o nazismo.
+nazista|a|Do nazismo.||Fugiu do terror nazista.
+nebulosidade|f|Céu encoberto.||Há muita nebulosidade.
+necromancia|f|Adivinhação pelos mortos.||Praticava necromancia.
+necropsia|f|Exame do corpo morto.|autópsia|A necropsia esclareceu.
+necrose|f|Morte de tecido do corpo.|gangrena|Houve necrose.
+necrotério|m|Lugar onde ficam os mortos.||Foi ao necrotério.
+nefelibata|a|Que vive nas nuvens.|sonhador|Era um poeta nefelibata.
+nefrite|f|Inflamação dos rins.||Sofreu de nefrite.
+negligente|a|Descuidado.|relapso|Era um guarda negligente.
+negociata|f|Negócio desonesto.|tramoia|Descobriram a negociata.
+negrito|m|Letra mais grossa.||O título está em negrito.
+nênia|f|Canto fúnebre.|elegia|Compôs uma nênia.
+neolatino|a|Vindo do latim.|românico|O português é neolatino.
+neônio|m|Gás de letreiros.|néon|O tubo tem neônio.
+nêspera|f|Fruta amarela da nespereira.|ameixa-amarela|Colheu nêsperas.
+neurastenia|f|Esgotamento nervoso.|irritabilidade|Sofria de neurastenia.
+neurologia|f|Medicina do sistema nervoso.||Fez neurologia.
+neurologista|s|Médico dos nervos.||Consultou o neurologista.
+neurônio|m|Célula do cérebro.||O neurônio transmite sinais.
+neurótico|a|Que tem neurose; muito ansioso.|obsessivo|É um leitor neurótico.
+nêutron|m|Partícula sem carga.||O núcleo tem nêutrons.
+nevada|f|Queda de neve.|nevasca|Houve uma nevada.
+nevado|a|Coberto de neve.|níveo|Viu o pico nevado.
+nevoento|a|Com névoa.|brumoso|Era uma manhã nevoenta.
+nevralgia|f|Dor num nervo.||Sente nevralgia.
+nhoque|m|Massa de batata em bolinhas.||Comeu nhoque.
+nica|f|Ninharia; implicância.|bagatela|Brigam por nicas.
+niilista|a|Que em nada crê.|cético|É um herói niilista.
+nipônico|a|Do Japão.|japonês|É a cultura nipônica.
+niquelar|v|Cobrir de níquel.||Mandou niquelar a peça.
+nítrico|a|De um ácido forte.||Usou ácido nítrico.
+nitrogênio|m|Gás abundante no ar.||O ar tem muito nitrogênio.
+nitroglicerina|f|Líquido explosivo.||Manusear nitroglicerina é arriscado.
+nobiliárquico|a|Da nobreza.||Citou um título nobiliárquico.
+nocaute|m|Queda que encerra a luta.||Venceu por nocaute.
+nódulo|m|Pequeno caroço.|caroço|O exame achou um nódulo.
+noivar|v|Ficar noivo.||Vão noivar.
+nojeira|f|Porcaria.|imundície|Que nojeira!
+nomeadamente|d|A saber, em especial.|especialmente|Cita autores, nomeadamente Eça.
+nonada|f|Ninharia.|bagatela|"Nonada" abre o Grande Sertão.
+nordestino|a|Do Nordeste.||É um autor nordestino.
+nórdico|a|Do norte da Europa.|escandinavo|Lê mitos nórdicos.
+normalizar|v|Voltar ao normal; padronizar.|regularizar|Tudo vai se normalizar.
+normando|a|Da Normandia.||Os normandos invadiram.
+normativo|a|Que dita regras.|prescritivo|É uma gramática normativa.
+nortista|a|Do Norte.||É escritor nortista.
+norueguês|a|Da Noruega.||Leu um autor norueguês.
+nós|d|Eu e outras pessoas.|a gente|Nós lemos.
+nosocômio|m|Hospital.|hospital|Levaram-no ao nosocômio.
+nosso|a|Que nos pertence.||É o nosso clube.
+noticiário|m|Programa de notícias.|jornal|Ouviu o noticiário.
+novecentos|a|Nove vezes cem.||Pagou novecentos.
+novelista|s|Quem escreve novelas.||O novelista matou o vilão.
+novidadeiro|a|Que gosta de novidades.|curioso|É um leitor novidadeiro.
+noz-moscada|f|Semente usada como tempero.||Ralou noz-moscada.
+nuance|f|Variação sutil.|matiz|A voz tem nuances.
+nuclear|a|Do núcleo ou da energia atômica.|central|É uma usina nuclear.
+numeração|f|Sequência de números.||Errou a numeração.
+numerário|m|Dinheiro vivo.|dinheiro|Pagou em numerário.
+numérico|a|De números.||Segue ordem numérica.
+nutricionista|s|Profissional da alimentação.||A nutricionista orientou.
+nutrido|a|Alimentado; forte.|robusto|É um bebê bem nutrido.
+nutriente|m|Substância que alimenta.||A fruta tem nutrientes.
+nascedouro|m|Lugar de origem.|berço|No nascedouro do movimento.
+natividade|f|Nascimento de Jesus.|nascimento|Pintou a natividade.
+nauta|m|Navegante.|marinheiro|O nauta olhou os astros.
+neoclássico|a|Que retoma o clássico.||É um prédio neoclássico.
+neon|m|Gás de letreiros luminosos.||Brilhava o neon.
+nervudo|a|De nervos saltados.|musculoso|Tinha braços nervudos.
+netuno|m|Deus do mar; planeta.|posêidon|Netuno ergueu o tridente.
+noitinha|f|Começo da noite.|anoitecer|Chegou à noitinha.
+nortada|f|Vento norte frio.||Soprava a nortada.
+notarial|a|De tabelião.||Fez ato notarial.
+noticioso|a|De notícias.|informativo|É um boletim noticioso.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
