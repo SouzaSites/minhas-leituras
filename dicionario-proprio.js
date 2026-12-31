@@ -4388,6 +4388,421 @@ irreprimível|a|Que não se segura.|incontido|Sentiu um riso irreprimível.
 irrequietude|f|Falta de sossego.|inquietação|A irrequietude do menino cansava a todos.
 irrigar|v|Regar uma terra.|regar|Irrigavam a horta com a água do rio.
 isópode|m|Pequeno crustáceo, como o tatuzinho-de-jardim.||Achou um isópode sob a pedra.
+já|d|Neste momento ou antes do esperado.|agora|O trem já partiu.
+jabuti|m|Tartaruga que vive em terra.||O jabuti atravessava o quintal sem pressa.
+jabuticaba|f|Fruta preta e doce que nasce no tronco.||Chupou jabuticaba direto do pé.
+jaca|f|Fruta grande de casca áspera e gomos doces.||O cheiro da jaca madura encheu a cozinha.
+jacaré|m|Réptil de boca grande que vive em rios e brejos.||O jacaré tomava sol na margem.
+jacente|a|Que está deitado.|estendido|Sobre o túmulo havia uma figura jacente.
+jacinto|m|Flor perfumada em cacho.||Plantou jacintos no vaso.
+jade|m|Pedra verde usada em enfeites.||Tinha um dragão de jade sobre a mesa.
+jaguar|m|Onça.|onça|Os olhos do jaguar brilhavam na mata.
+jagunço|m|Homem armado a serviço de um mandante.|capanga|Os jagunços cercaram a fazenda.
+jamais|d|Nunca.|nunca|Jamais esqueceu aquele verão.
+jangada|f|Embarcação de troncos amarrados, com vela.||A jangada saiu antes do sol.
+jangadeiro|m|Quem navega em jangada.||O jangadeiro lia o vento.
+janota|a|Vestido com exagero de capricho.|almofadinha|Apareceu todo janota para o baile.
+jantar|m|A refeição da noite.|ceia|O jantar esfriou à espera dele.
+japona|f|Casaco curto e grosso.|jaqueta|Vestiu a japona para enfrentar o frio.
+jaqueta|f|Casaco curto.|blusão|Pôs a carta no bolso da jaqueta.
+jarda|f|Antiga medida inglesa de cerca de um metro.||O alvo estava a cem jardas.
+jardim|m|Terreno com flores e plantas cultivadas.||Lia no jardim pela manhã.
+jardineiro|m|Quem cuida de jardins.||O jardineiro podava as roseiras.
+jargão|m|Linguagem própria de um grupo ou profissão.|gíria|O médico evitou o jargão.
+jarra|f|Vaso com asa para servir líquidos.|cântaro|Trouxe uma jarra de água fresca.
+jasmim|m|Flor branca de perfume forte.||O jasmim perfumava a noite.
+jato|m|Líquido ou gás que sai com força; avião veloz.|jorro|Um jato de água o acertou.
+jaula|f|Prisão de grades para animais.|gaiola|O tigre andava de um lado a outro na jaula.
+jazer|v|Estar deitado, morto ou parado.|repousar|Ali jaz o poeta.
+jazida|f|Depósito natural de minério.|mina|Descobriram uma jazida de ferro.
+jeito|m|Modo de ser ou fazer; habilidade.|maneira|Tinha jeito com crianças.
+jejuar|v|Ficar sem comer.||Jejuou antes do exame.
+jejum|m|Tempo sem comer.|abstinência|Quebrou o jejum com pão e café.
+jerico|m|Jumento; pessoa pouco esperta.|burro|Teve uma ideia de jerico.
+jérsei|m|Tecido de malha fino e macio.||Usava um vestido de jérsei.
+jesuíta|m|Padre da Companhia de Jesus.||Os jesuítas fundaram o colégio.
+jiboia|f|Cobra grande que aperta a presa.||A jiboia dormia depois de comer.
+jipe|m|Carro forte para estradas ruins.||O jipe atolou na lama.
+joalheiro|m|Quem faz ou vende joias.|ourives|O joalheiro avaliou a pedra.
+joalheria|f|Loja de joias.||Parou diante da joalheria.
+joelho|m|A articulação no meio da perna.||Caiu de joelhos.
+jogada|f|Lance de um jogo; manobra esperta.|lance|Foi uma jogada de mestre.
+jogador|m|Quem joga.||O jogador apostou o relógio.
+jogar|v|Praticar um jogo; atirar.|atirar|Jogou a chave sobre a mesa.
+jogo|m|Divertimento com regras; conjunto.|partida|O jogo de cartas durou a noite.
+jogral|m|Antigo artista que cantava e recitava.|menestrel|O jogral alegrava a corte.
+jogatina|f|Vício de jogar.|jogo|Perdeu a casa na jogatina.
+joguete|m|Quem é usado pela vontade alheia.|marionete|Sentia-se um joguete do destino.
+joia|f|Enfeite precioso; algo de grande valor.|preciosidade|Esse livro é uma joia.
+joio|m|Erva que nasce no meio do trigo.|cizânia|Era preciso separar o joio do trigo.
+jóquei|m|Quem monta cavalos de corrida.||O jóquei era leve e nervoso.
+jornal|m|Publicação de notícias.|gazeta|Leu o jornal no café.
+jornaleiro|m|Quem vende jornais; trabalhador pago por dia.||O jornaleiro gritava as manchetes.
+jornalista|s|Quem trabalha com notícias.|repórter|A jornalista apurou o caso.
+jorrar|v|Sair com força um líquido.|esguichar|A água jorrava da rocha.
+jorro|m|Jato forte.|golfada|Um jorro de luz entrou pela porta.
+jovem|a|De pouca idade.|moço|Era jovem demais para a guerra.
+juba|f|Os pelos do pescoço do leão.|crina|O leão sacudiu a juba.
+jubileu|m|Comemoração de muitos anos.||Festejaram o jubileu da escola.
+jubiloso|a|Cheio de júbilo.|exultante|Voltaram jubilosos.
+jucundo|a|Alegre, agradável.|jovial|Tinha um riso jucundo.
+judiar|v|Maltratar.|maltratar|Não judie do bicho.
+judiaria|f|Maldade; palavra antiga e ofensiva ligada a preconceito.|maus-tratos|O velho usava judiaria no sentido de maldade.
+judô|m|Luta japonesa de derrubar o adversário.||Treinava judô aos sábados.
+juiz|m|Quem julga.|magistrado|O juiz leu a sentença.
+juízo|m|Bom senso; julgamento.|siso|Tenha juízo na estrada.
+jujuba|f|Bala gelatinosa.||Ofereceu jujubas às crianças.
+julgamento|m|Ato de avaliar e decidir.|sentença|Aguardou o julgamento.
+julgar|v|Avaliar, decidir; achar.|considerar|Julgou que era tarde demais.
+jumento|m|Animal parecido com cavalo, menor, de orelhas longas.|burro|O jumento carregava os sacos.
+junção|f|Ponto onde duas coisas se unem.|união|Na junção das ruas há um poço.
+juntar|v|Pôr junto.|reunir|Juntou moedas num pote.
+junto|a|Ao lado, unido.|próximo|Sentaram-se juntos.
+juntura|f|Lugar de união.|articulação|A água entrava pelas junturas.
+jura|f|Juramento; praga.|promessa|Trocaram juras de amor.
+jurado|m|Quem julga num júri.||Um jurado cochilou.
+juramento|m|Promessa solene.|voto|Quebrou o juramento.
+júri|m|Grupo que julga.||O júri voltou depois de horas.
+jurídico|a|Do direito.|legal|Procurou apoio jurídico.
+jurisdição|f|Área onde uma autoridade manda.|alçada|O caso não era de sua jurisdição.
+juro|m|Valor pago pelo uso do dinheiro emprestado.||Os juros dobraram a dívida.
+jururu|a|Tristonho, quieto.|cabisbaixo|O menino ficou jururu.
+justa|f|Antigo combate a cavalo com lanças.|torneio|O cavaleiro venceu a justa.
+justiça|f|O que é certo e devido a cada um.|equidade|Pedia justiça.
+justiceiro|a|Que quer fazer justiça a todo custo.|vingador|O herói era um justiceiro solitário.
+justificar|v|Explicar a razão.|explicar|Justificou a ausência.
+justificativa|f|Razão apresentada.|motivo|A justificativa não convenceu.
+juvenil|a|Próprio da juventude.|jovem|Tinha um entusiasmo juvenil.
+juventude|f|Fase jovem da vida.|mocidade|Passou a juventude no mar.
+lá|d|Naquele lugar.|ali|Lá fora nevava.
+lã|f|Pelo da ovelha usado em tecidos.||Vestiu um casaco de lã.
+lábaro|m|Estandarte, bandeira.|estandarte|O lábaro tremulava.
+labéu|m|Mancha na reputação.|desonra|Carregava o labéu de traidor.
+lábio|m|Borda da boca.||Mordeu o lábio.
+labirinto|m|Caminhos confusos difíceis de sair.|dédalo|A cidade era um labirinto.
+labor|m|Trabalho.|lida|Voltou do labor do campo.
+laboratório|m|Lugar de experiências.||Passava a noite no laboratório.
+laborioso|a|Trabalhador; que dá trabalho.|diligente|Era um povo laborioso.
+labrego|a|Rude, sem modos.|rústico|Chamaram-no de labrego.
+labutar|v|Trabalhar muito.|lidar|Labutou a vida inteira.
+laca|f|Verniz brilhante.|verniz|A caixa era coberta de laca.
+laçada|f|Nó fácil de desfazer.|laço|Deu uma laçada no cadarço.
+lacaio|m|Criado; quem serve de modo servil.|criado|O lacaio abriu a carruagem.
+laçar|v|Prender com laço.|enlaçar|Laçou o bezerro.
+laço|m|Nó com alças; vínculo.|vínculo|Criaram laços de amizade.
+lacraia|f|Bicho de muitas pernas que pica.|centopeia|Achou uma lacraia no sapato.
+lacrar|v|Fechar com lacre.|selar|Lacrou o envelope.
+lacre|m|Selo que fecha e prova que não abriram.|selo|O lacre estava rompido.
+lacrimejar|v|Soltar lágrimas.|chorar|A fumaça o fez lacrimejar.
+lacuna|f|Espaço que falta.|vazio|Havia lacunas no relato.
+ladear|v|Estar ao lado.|flanquear|Árvores ladeavam a estrada.
+ladeira|f|Rua ou terreno inclinado.|encosta|Desceu a ladeira correndo.
+lado|m|Parte à direita, à esquerda ou em volta.|flanco|Sentou ao seu lado.
+ladrão|m|Quem rouba.|gatuno|O ladrão levou só os livros.
+ladrar|v|Latir.|latir|Os cães ladravam ao longe.
+ladrilho|m|Placa de revestir o chão.|azulejo|O chão era de ladrilhos.
+lagarta|f|Larva da borboleta.||A lagarta roía a folha.
+lagartixa|f|Pequeno réptil que anda em paredes.||Uma lagartixa espiava do teto.
+lago|m|Grande porção de água parada.|lagoa|Remaram pelo lago.
+lagoa|f|Lago pequeno e raso.|lago|Os patos nadavam na lagoa.
+lagosta|f|Crustáceo grande do mar.||Serviram lagosta.
+lágrima|f|Gota que sai dos olhos.|pranto|Uma lágrima caiu na carta.
+laia|f|Tipo, em tom de desprezo.|espécie|Não confiava em gente daquela laia.
+laje|f|Placa de pedra ou concreto.|lousa|Sentou numa laje ao sol.
+lama|f|Terra molhada e mole.|lodo|Atolou na lama.
+lamaçal|m|Lugar cheio de lama.|atoleiro|A rua virou um lamaçal.
+lambada|f|Golpe com chicote ou vara.|chicotada|Levou uma lambada nas pernas.
+lamber|v|Passar a língua.||O cão lambeu sua mão.
+lambuzar|v|Sujar com algo pegajoso.|melar|Lambuzou-se de doce.
+lameira|f|Atoleiro.|lamaçal|O carro parou na lameira.
+lamentável|a|Que causa pena.|deplorável|Foi um engano lamentável.
+lâmina|f|Folha fina e cortante.|folha|A lâmina refletia o sol.
+lâmpada|f|Peça que dá luz.|luz|A lâmpada queimou.
+lamparina|f|Pequena luz de pavio e óleo.|candeia|Acendeu a lamparina.
+lampejo|m|Clarão rápido; ideia súbita.|clarão|Teve um lampejo de esperança.
+lampião|m|Lanterna com pavio e combustível.|candeeiro|O lampião balançava.
+lamuriar|v|Queixar-se chorando.|lastimar|Vivia a se lamuriar.
+lança|f|Arma de haste e ponta.|pique|O cavaleiro ergueu a lança.
+lançar|v|Atirar; publicar.|arremessar|Lançou a rede ao mar.
+lance|m|Jogada; acontecimento.|episódio|Foi um lance de sorte.
+lancha|f|Barco a motor.||A lancha cortava a baía.
+languidez|f|Moleza, falta de energia.|abatimento|O calor trazia languidez.
+lanho|m|Corte.|talho|Tinha um lanho no rosto.
+lanterna|f|Luz portátil.||Apontou a lanterna para o porão.
+lanugem|f|Pelo muito fino.|penugem|O rosto do rapaz tinha só lanugem.
+lapa|f|Gruta ou laje que abriga.|gruta|Dormiram numa lapa.
+lapela|f|Parte dobrada da gola do paletó.||Usava uma flor na lapela.
+lápide|f|Pedra com inscrição num túmulo.|campa|Leu o nome na lápide.
+lápis|m|Bastão de escrever com grafite.||Anotou a lápis.
+lar|m|A casa da família.|casa|Sentia falta do lar.
+laranja|f|Fruta cítrica redonda.||Descascou uma laranja.
+larápio|m|Ladrão.|gatuno|O larápio fugiu pelo muro.
+lareira|f|Lugar do fogo dentro da casa.||Leu junto à lareira.
+largada|f|Começo de uma corrida.|partida|Deram a largada.
+largo|a|De grande largura.|amplo|O rio era largo.
+largura|f|A medida de lado a lado.||Mediu a largura da porta.
+laringe|f|Parte da garganta onde está a voz.||O frio irritou a laringe.
+larva|f|Fase inicial de um inseto.||A larva virou besouro.
+lasca|f|Pedaço fino que se soltou.|estilhaço|Uma lasca entrou no dedo.
+lastro|m|Peso que dá equilíbrio ao navio; base.|base|Seu saber tinha lastro.
+lata|f|Folha de metal; recipiente.||Guardava botões numa lata.
+lateral|a|Do lado.||Saiu pela porta lateral.
+latido|m|A voz do cão.||Um latido o acordou.
+latifúndio|m|Propriedade rural enorme.||Herdou um latifúndio.
+latim|m|Língua dos antigos romanos.||Estudou latim no colégio.
+latir|v|Fazer o som do cão.|ladrar|O cão latiu a noite toda.
+latitude|f|Distância ao equador; liberdade de ação.|amplitude|Deram-lhe grande latitude.
+lato|a|Amplo.|extenso|Era artista em sentido lato.
+lauda|f|Página de texto.|folha|Escreveu vinte laudas.
+laudatório|a|Que só elogia.|elogioso|Fez um discurso laudatório.
+laudo|m|Parecer de um especialista.|parecer|O laudo confirmou a causa.
+laurear|v|Premiar.|galardoar|Laurearam o poeta.
+lava|f|Rocha derretida do vulcão.||A lava descia devagar.
+lavabo|m|Pequeno lavatório.|pia|Lavou as mãos no lavabo.
+lavadeira|f|Mulher que lava roupa.||A lavadeira cantava no rio.
+lavanda|f|Planta perfumada.|alfazema|O lençol cheirava a lavanda.
+lavar|v|Limpar com água.|banhar|Lavou o rosto.
+lavor|m|Trabalho manual delicado.|obra|A toalha tinha belos lavores.
+lavra|f|Cultivo; extração de minério; autoria.|autoria|Eram versos de sua própria lavra.
+lavrador|m|Quem cultiva a terra.|agricultor|O lavrador olhava as nuvens.
+lazer|m|Tempo livre para descanso.|ócio|Ler era o seu lazer.
+lealdade|f|Fidelidade.|fidelidade|Pôs à prova a sua lealdade.
+leão|m|Grande felino de juba.||O leão rugiu.
+lebre|f|Animal parecido com o coelho, muito veloz.||A lebre sumiu no capim.
+lecionar|v|Ensinar.|ensinar|Lecionou história por anos.
+legal|a|Conforme a lei.|lícito|O contrato era legal.
+legar|v|Deixar em herança.|deixar|Legou os livros à escola.
+legenda|f|Texto que explica imagem; lenda.|inscrição|A foto não tinha legenda.
+legendário|a|Famoso como lenda.|lendário|Era um herói legendário.
+legião|f|Grande tropa; multidão.|multidão|Tinha uma legião de leitores.
+legionário|m|Soldado de uma legião.||O legionário marchava no deserto.
+legislar|v|Fazer leis.||O rei legislava sozinho.
+legitimar|v|Tornar legítimo.|validar|O voto legitimou a escolha.
+legítimo|a|Verdadeiro, de direito.|autêntico|Era o herdeiro legítimo.
+legível|a|Que se consegue ler.|claro|A letra mal era legível.
+légua|f|Antiga medida de uns seis quilômetros.||Andou três léguas a pé.
+legume|m|Verdura que se come cozida ou crua.|hortaliça|Fez uma sopa de legumes.
+lei|f|Regra que todos devem cumprir.|norma|A lei proibia a caça.
+leigo|a|Que não entende de um assunto; não religioso.|profano|Sou leigo em astronomia.
+leilão|m|Venda a quem der mais.|hasta|Arrematou o quadro num leilão.
+leira|f|Sulco de terra para plantar.|canteiro|Semeou duas leiras de feijão.
+leitão|m|Porco novo.|bácoro|Assaram um leitão.
+leito|m|Cama; fundo de um rio.|cama|Morreu no próprio leito.
+leitor|m|Quem lê.||O leitor marcou a página.
+leitura|f|Ato de ler; interpretação.||A leitura o salvou do tédio.
+lema|m|Frase que guia alguém.|divisa|Seu lema era nunca desistir.
+lembrar|v|Trazer à memória.|recordar|Lembrava o nome de cada estrela.
+leme|m|Peça que dirige o barco.|timão|Segurou o leme na tempestade.
+lenço|m|Pedaço de pano para o nariz ou o pescoço.||Enxugou os olhos com o lenço.
+lençol|m|Pano que cobre a cama.||Estendeu lençóis limpos.
+lenda|f|História antiga com fantasia.|mito|A lenda falava de um tesouro.
+lendário|a|Das lendas; muito famoso.|mítico|Era um marinheiro lendário.
+lengalenga|f|Conversa longa e repetitiva.|ladainha|Ninguém aguentava a lengalenga.
+lenha|f|Madeira para queimar.||Cortou lenha para o inverno.
+lenhador|m|Quem corta lenha.||O lenhador voltou ao anoitecer.
+lentamente|d|Devagar.|vagarosamente|Abriu a carta lentamente.
+lente|f|Vidro que aumenta ou corrige a visão.||Limpou as lentes dos óculos.
+lentidão|f|Falta de rapidez.|vagar|A lentidão da fila o irritava.
+leoa|f|Fêmea do leão.||Defendeu os filhos como uma leoa.
+leonino|a|Próprio do leão; contrato abusivo.|injusto|Assinou um contrato leonino.
+lepra|f|Nome antigo da hanseníase.|hanseníase|O romance conta o medo da lepra.
+leque|m|Objeto que se abre para abanar; variedade.|abano|Abriu o leque.
+ler|v|Entender o que está escrito.||Lia antes de dormir.
+lerdo|a|Lento.|vagaroso|O boi era lerdo.
+lesão|f|Ferimento, dano.|ferida|Sofreu uma lesão no pé.
+lesar|v|Prejudicar.|prejudicar|O sócio o lesou.
+lesma|f|Bicho mole e lento sem casca.||Uma lesma subia o muro.
+leste|m|O lado onde o sol nasce.|oriente|O vento vinha do leste.
+lesto|a|Ligeiro.|ágil|Com passo lesto, sumiu.
+letal|a|Que mata.|mortal|A dose era letal.
+letargia|f|Sono profundo; apatia.|torpor|Saiu da letargia.
+letra|f|Sinal do alfabeto.|caractere|Começava com a letra A.
+letrado|a|Instruído.|culto|Era um homem letrado.
+letreiro|m|Placa com palavras.|tabuleta|O letreiro piscava.
+leva|f|Grupo que vai junto.|grupo|Chegou outra leva de imigrantes.
+levadiço|a|Que se levanta.||Baixaram a ponte levadiça.
+levado|a|Travesso.|traquinas|Era um menino levado.
+levantar|v|Erguer.|erguer|Levantou-se cedo.
+levante|m|Revolta; o lado do nascente.|revolta|O levante começou nas docas.
+levar|v|Transportar de um lugar a outro.|conduzir|Levou o livro na viagem.
+leve|a|Que pesa pouco.|ligeiro|A mala estava leve.
+levedo|m|Fermento.|levedura|O pão precisa de levedo.
+leviandade|f|Falta de juízo.|imprudência|Falou com leviandade.
+léxico|m|O conjunto de palavras de uma língua.|vocabulário|Tinha um léxico rico.
+lhaneza|f|Simplicidade amável.|franqueza|Tratava todos com lhaneza.
+lhano|a|Simples e amável.|afável|Era um senhor lhano.
+libélula|f|Inseto de asas transparentes.||Uma libélula pairava sobre a água.
+liberal|a|Generoso; de ideias abertas.|generoso|Foi liberal na gorjeta.
+liberalidade|f|Generosidade.|prodigalidade|Ajudou com liberalidade.
+liberar|v|Deixar livre.|soltar|Liberaram a passagem.
+liberdade|f|Poder de agir por si.|autonomia|Sonhava com a liberdade.
+liberto|a|Que foi libertado.|livre|O liberto recomeçou a vida.
+libido|f|Desejo sexual.||O estudo falava da libido.
+libra|f|Moeda ou medida de peso.||Pagou uma libra pelo mapa.
+libreto|m|Texto de uma ópera.||Leu o libreto antes do espetáculo.
+lição|f|Aula ou ensinamento.|ensinamento|Aprendeu a lição.
+licença|f|Permissão.|autorização|Pediu licença para entrar.
+licenciar|v|Dar licença.|autorizar|Licenciou o empregado.
+licencioso|a|Contrário ao pudor.|indecente|Era um poema licencioso.
+liceu|m|Escola de ensino médio.|colégio|Estudou no liceu.
+licitar|v|Oferecer preço em leilão.|arrematar|Licitou pelo manuscrito.
+lícito|a|Permitido.|legal|Ganhou por meios lícitos.
+licor|m|Bebida doce e alcoólica.||Serviu licor de jabuticaba.
+lida|f|Trabalho diário.|labuta|A lida da casa não acabava.
+lidar|v|Tratar, trabalhar com.|tratar|Sabia lidar com crianças.
+líder|s|Quem guia um grupo.|chefe|Era uma líder nata.
+liderar|v|Guiar um grupo.|comandar|Liderou a marcha.
+lido|a|Que leu muito.|culto|Era um homem muito lido.
+liga|f|União; mistura de metais.|aliança|O bronze é uma liga.
+ligação|f|O que une.|vínculo|Havia uma ligação entre os fatos.
+ligar|v|Unir; pôr a funcionar.|conectar|Ligou o rádio.
+ligeireza|f|Rapidez; falta de cuidado.|agilidade|Subiu com ligeireza.
+ligeiro|a|Rápido; leve.|veloz|Deu um passo ligeiro.
+lilás|a|De cor roxa clara.||Usava um vestido lilás.
+lima|f|Ferramenta para desgastar; fruta.||Passou a lima no ferro.
+limar|v|Desgastar com lima; aprimorar.|polir|Limou o soneto.
+limbo|m|Lugar de esquecimento ou indefinição.|esquecimento|O projeto ficou no limbo.
+limitação|f|Limite.|restrição|Conhecia as próprias limitações.
+limitar|v|Pôr limites.|restringir|Limitou-se a ouvir.
+limite|m|Linha final.|fronteira|Chegou ao limite da paciência.
+limo|m|Lama ou musgo escorregadio.|lodo|As pedras tinham limo.
+limoeiro|m|Árvore do limão.||O limoeiro estava carregado.
+limpo|a|Sem sujeira.|asseado|Vestiu uma camisa limpa.
+lince|m|Felino de vista aguçada.||Tinha olhos de lince.
+linchar|v|Matar em grupo sem julgamento.||A turba quis linchar o preso.
+lindeiro|a|Vizinho, que faz divisa.|limítrofe|Comprou o terreno lindeiro.
+lindo|a|Muito bonito.|belo|Fazia um dia lindo.
+linear|a|Em linha.|reto|A história não é linear.
+língua|f|Órgão da boca; idioma.|idioma|Falava três línguas.
+linguagem|f|Modo de se expressar.|fala|Usava linguagem simples.
+linguarudo|a|Que fala demais.|fofoqueiro|A vizinha era linguaruda.
+linha|f|Fio; traço.|traço|Leu cada linha.
+linhaça|f|Semente do linho.||Pintava com óleo de linhaça.
+linho|m|Fibra e tecido fresco.||Usava um terno de linho.
+lio|m|Feixe, pacote amarrado.|fardo|Carregava um lio de cartas.
+liquefazer|v|Tornar líquido.|derreter|O calor liquefez a cera.
+líquen|m|Mancha viva que cresce em pedras e troncos.||A pedra estava coberta de líquen.
+liquidar|v|Pagar; acabar com.|quitar|Liquidou a dívida.
+líquido|a|Que escorre; valor sem descontos.||O ouro líquido do mel pingava.
+lira|f|Antigo instrumento de cordas; inspiração poética.||O poeta afinava a lira.
+lírico|a|Cheio de sentimento poético.|poético|É um romance lírico.
+lírio|m|Flor grande e perfumada.||Levou lírios ao altar.
+lirismo|m|Tom poético e sentimental.|poesia|A prosa tem lirismo.
+liso|a|Sem rugas ou asperezas.|plano|A pedra era lisa.
+lista|f|Relação de itens.|rol|Fez a lista de compras.
+listra|f|Risca de cor.|faixa|A camisa tinha listras azuis.
+lisura|f|Honestidade; superfície lisa.|honradez|Agiu com lisura.
+liteira|f|Cadeira coberta carregada por homens ou animais.||A dama seguia de liteira.
+literal|a|No sentido exato das palavras.|textual|Fez uma tradução literal.
+literário|a|Da literatura.||Criou um clube literário.
+literato|m|Homem de letras.|escritor|Os literatos se reuniam no café.
+literatura|f|A arte de escrever; o conjunto de obras.|letras|Amava a literatura russa.
+litografia|f|Gravura feita a partir de pedra.|gravura|Pendurou uma litografia.
+litoral|m|Terra à beira-mar.|costa|Viajou pelo litoral.
+liturgia|f|Os ritos de uma religião.|rito|Seguia a liturgia.
+livrar|v|Soltar, salvar.|libertar|Livrou-se da culpa.
+livraria|f|Loja de livros.||Passou a tarde na livraria.
+livre|a|Sem prisão nem obstáculo.|solto|Sentia-se livre.
+livreiro|m|Quem vende livros.||O livreiro indicou um romance.
+livro|m|Obra escrita em folhas reunidas.|obra|Abriu o livro na página marcada.
+lixa|f|Papel áspero para alisar.||Passou a lixa na tábua.
+lixo|m|O que se joga fora.|detrito|Jogou o rascunho no lixo.
+lobisomem|m|Homem que vira lobo, nas lendas.||Diziam que o lobisomem saía na lua cheia.
+lobo|m|Animal selvagem parecido com o cão.||Um lobo uivava na serra.
+lobrigar|v|Ver a custo.|entrever|Lobrigou um vulto na névoa.
+locação|f|Aluguel.|arrendamento|Assinou a locação.
+local|m|Lugar.|sítio|Voltou ao local do encontro.
+localidade|f|Povoado, lugar.|povoado|Não conhecia aquela localidade.
+localizar|v|Achar onde está.|encontrar|Localizou a ilha no mapa.
+locomoção|f|Ato de ir de um lugar a outro.|deslocamento|A locomoção era difícil.
+locomotiva|f|Máquina que puxa o trem.||A locomotiva apitou.
+loção|f|Líquido para pele ou cabelo.||Cheirava a loção de barba.
+locução|f|Grupo de palavras com um só sentido.|expressão|"De repente" é uma locução.
+locutor|m|Quem fala no rádio.|apresentador|O locutor anunciou a guerra.
+lodaçal|m|Lugar cheio de lodo.|atoleiro|Afundou no lodaçal.
+lodo|m|Lama escura e mole.|limo|O poço tinha lodo no fundo.
+lógica|f|Modo coerente de raciocinar.|coerência|A história não tinha lógica.
+lógico|a|Que tem coerência.|coerente|Era lógico que ele voltaria.
+loiça|f|Louça.|louça|Lavou a loiça.
+loja|f|Lugar de venda.|armazém|A loja fechou cedo.
+lomba|f|Encosta, elevação.|ladeira|Do alto da lomba via-se o rio.
+lombada|f|O lado do livro por onde as folhas são presas.|dorso|O título estava na lombada.
+lombo|m|As costas, sobretudo de animal.|dorso|Levava o saco no lombo.
+lona|f|Tecido grosso e resistente.||Cobriram a carga com lona.
+longe|d|A grande distância.|distante|Morava longe.
+longevidade|f|Vida longa.||A avó era famosa pela longevidade.
+longitude|f|Distância a leste ou oeste no globo.||Anotou a longitude.
+longo|a|Comprido; demorado.|extenso|Foi um longo inverno.
+lonjura|f|Grande distância.|distância|Cansou-se da lonjura.
+lontra|f|Animal que nada em rios.||A lontra mergulhou.
+loquacidade|f|Gosto de falar muito.|tagarelice|A loquacidade do guia era famosa.
+lorde|m|Nobre inglês.|nobre|Vivia como um lorde.
+lorota|f|Mentira contada como verdade.|balela|Não caio nessa lorota.
+losango|m|Figura de quatro lados iguais inclinada.||A bandeira tem um losango.
+lotar|v|Encher por completo.|abarrotar|O público lotou o teatro.
+lote|m|Porção; terreno.|porção|Comprou um lote.
+loteria|f|Jogo de sorteio; questão de sorte.|sorte|Casar era uma loteria, dizia.
+louça|f|Pratos e vasilhas.|baixela|Quebrou a louça da avó.
+louco|a|Sem juízo.|doido|Era um plano louco.
+loureiro|m|Árvore do louro.||Plantou um loureiro.
+louro|a|De cabelo amarelo-claro.|loiro|O menino era louro.
+lousa|f|Pedra ou quadro para escrever; laje de túmulo.|quadro|Escreveu na lousa.
+louvação|f|Elogio solene.|louvor|Fez uma louvação ao santo.
+louvar|v|Elogiar.|enaltecer|Louvou a coragem dela.
+louvável|a|Digno de elogio.|admirável|Foi um gesto louvável.
+louvor|m|Elogio.|aplauso|Recebeu louvores.
+lua|f|Astro que gira em volta da Terra.|satélite|A lua subiu atrás do morro.
+luar|m|A luz da lua.||Caminharam ao luar.
+lubricidade|f|Sensualidade exagerada.|lascívia|O livro foi censurado por lubricidade.
+lubrificar|v|Pôr óleo para deslizar.|olear|Lubrificou as dobradiças.
+lucerna|f|Lanterna, candeia.|candeia|A lucerna iluminava a cela.
+lucidez|f|Clareza de pensamento.|clareza|Manteve a lucidez até o fim.
+lúcido|a|Que pensa com clareza.|claro|O avô seguia lúcido.
+lúcifer|m|Nome dado ao diabo.|diabo|O poema narra a queda de Lúcifer.
+lucrar|v|Ganhar.|ganhar|Lucrou com a venda.
+lucrativo|a|Que dá lucro.|rentável|Era um negócio lucrativo.
+lucro|m|Ganho.|proveito|Repartiram o lucro.
+lufa-lufa|f|Correria.|azáfama|Na lufa-lufa, esqueceu a chave.
+lugar|m|Espaço, local.|local|Guardou o livro no lugar.
+lugarejo|m|Povoado pequeno.|aldeola|Nasceu num lugarejo.
+luminária|f|Peça que dá luz.|lampião|Acendeu a luminária.
+luminosidade|f|Claridade.|brilho|A luminosidade cegava.
+lunar|a|Da lua.||A paisagem parecia lunar.
+lunático|a|Aluado, de ideias estranhas.|excêntrico|Chamavam-no de lunático.
+luneta|f|Instrumento de ver longe.|telescópio|Apontou a luneta para Saturno.
+lupa|f|Lente que aumenta.||Examinou o selo com a lupa.
+lura|f|Toca.|toca|O coelho voltou à lura.
+lusitano|a|De Portugal.|português|Citou um poeta lusitano.
+lustrar|v|Dar brilho.|polir|Lustrou os sapatos.
+lustre|m|Luminária de teto; brilho.|brilho|O lustre de cristal tilintou.
+lustroso|a|Brilhante.|reluzente|O gato tinha o pelo lustroso.
+luta|f|Combate; esforço.|peleja|Foi uma luta vencer o vício.
+lutar|v|Combater; esforçar-se.|batalhar|Lutou pela família.
+luva|f|Peça que veste a mão.||Calçou as luvas.
+luxo|m|Riqueza exibida.|fausto|Vivia sem luxo.
+luxuoso|a|Cheio de luxo.|faustoso|Hospedou-se num quarto luxuoso.
+luxuriante|a|Que cresce com fartura.|exuberante|A mata era luxuriante.
+luxúria|f|Desejo sexual desmedido.|lascívia|A luxúria é um dos sete pecados.
+luz|f|O que ilumina.|claridade|Lia à luz da vela.
+luzeiro|m|Coisa que brilha; astro.|astro|Os luzeiros da noite o guiavam.
+luzente|a|Que brilha.|reluzente|Trazia a espada luzente.
+luzir|v|Brilhar.|reluzir|Algo luzia no fundo do poço.
+jeitoso|a|Habilidoso; bem-arrumado.|habilidoso|O marceneiro era jeitoso.
+joça|f|Coisa sem valor, na fala popular.|porcaria|Essa joça não liga.
+jônico|a|Estilo grego de colunas com enfeites em espiral.||O templo tinha colunas jônicas.
+jovialidade|f|Alegria de espírito.|alegria|Sua jovialidade contagiava.
+justeza|f|Exatidão, acerto.|precisão|Admirou a justeza da resposta.
+laçarote|m|Laço grande de enfeite.|laço|Usava um laçarote no cabelo.
+laguna|f|Lagoa ligada ao mar.||A cidade ficava numa laguna.
+lampejar|v|Brilhar rapidamente.|relampejar|Uma ideia lampejou.
+laxo|a|Frouxo.|relaxado|Tinha costumes laxos.
+legação|f|Representação diplomática.|embaixada|Trabalhava na legação.
+limalha|f|Pó de metal limado.||A mesa estava cheia de limalha.
+limpidez|f|Clareza.|transparência|Admirou a limpidez da água.
+lintel|m|Viga sobre a porta.|verga|A data estava no lintel.
+lisonjeiro|a|Que agrada o amor-próprio.|elogioso|Ouviu um comentário lisonjeiro.
+livramento|m|Libertação.|salvação|Deu graças pelo livramento.
+luminar|m|Pessoa de grande saber.|sumidade|Era um luminar da ciência.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
