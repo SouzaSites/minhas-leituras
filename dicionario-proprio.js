@@ -6205,6 +6205,672 @@ onomástico|a|Dos nomes próprios.||Consultou o índice onomástico.
 opressivo|a|Que oprime.|sufocante|Havia um silêncio opressivo.
 opugnar|v|Atacar, combater.|impugnar|Opugnou a proposta.
 ossudo|a|De ossos salientes.|magro|Tinha mãos ossudas.
+pá|f|Ferramenta larga de cavar ou juntar.||Encheu a pá de terra.
+pachorra|f|Paciência lenta.|fleuma|Contava tudo com a maior pachorra.
+pachorrento|a|Lento e sossegado.|vagaroso|O boi pachorrento nem se mexeu.
+paciente|a|Que sabe esperar.|tolerante|Era um professor paciente.
+pacificar|v|Trazer paz.|apaziguar|Pacificou os irmãos.
+pacífico|a|Amigo da paz.|manso|Era um protesto pacífico.
+pacote|m|Embrulho.|volume|Abriu o pacote de livros.
+pacóvio|a|Tolo.|parvo|Não sou tão pacóvio.
+pacto|m|Acordo sério.|trato|Fizeram um pacto de silêncio.
+padaria|f|Loja que faz e vende pão.||Passou na padaria.
+padecer|v|Sofrer.|penar|Padecia de insônia.
+padecimento|m|Sofrimento.|tormento|Suportou longos padecimentos.
+padeiro|m|Quem faz pão.||O padeiro acordava de madrugada.
+padiola|f|Cama de carregar doentes.|maca|Levaram-no numa padiola.
+padrão|m|Modelo que se repete.|modelo|O tapete tinha um padrão geométrico.
+padrasto|m|O marido da mãe em relação aos filhos dela.||O padrasto o ensinou a ler.
+padre|m|Sacerdote católico.|sacerdote|O padre fez o sermão.
+padrinho|m|Quem apresenta a criança no batismo ou apoia alguém.|protetor|O padrinho pagou seus estudos.
+padroeiro|m|Santo protetor de um lugar.|patrono|Era a festa do padroeiro.
+pagamento|m|Ato de pagar.|quitação|Fez o pagamento.
+pagão|a|Que não é batizado ou segue antigos deuses.|gentio|Era um rito pagão.
+pagar|v|Dar o que se deve.|quitar|Pagou a conta.
+página|f|Cada lado da folha de um livro.|lauda|Virou a página.
+pagode|m|Templo oriental; festa com samba.||Foram ao pagode no sábado.
+pai|m|Homem que tem ou cria um filho.|genitor|O pai lia para ele.
+painel|m|Quadro grande.|mural|Pintou um painel.
+paio|m|Linguiça grossa de porco.|linguiça|Pôs paio no feijão.
+paiol|m|Depósito de pólvora ou grãos.|armazém|O paiol explodiu.
+pairar|v|Ficar suspenso no ar.|flutuar|Uma dúvida pairava.
+país|m|Território com governo próprio.|nação|Conheceu vários países.
+paisagem|f|Vista de um lugar.|panorama|Admirou a paisagem.
+paisano|m|Quem não é militar.|civil|O soldado conversava com um paisano.
+paixão|f|Sentimento muito forte.|ardor|Tinha paixão por livros.
+pajé|m|Líder espiritual indígena.|curandeiro|O pajé preparou as ervas.
+pajem|m|Jovem criado de um nobre.|escudeiro|O pajem levava a capa do rei.
+pala|f|Aba que protege os olhos.|aba|Puxou a pala do boné.
+palacete|m|Casa luxuosa.|mansão|Morava num palacete.
+palaciano|a|De palácio; muito cortês.|cortesão|Houve intrigas palacianas.
+palácio|m|Casa de rei ou governo.|paço|O palácio tinha cem salas.
+paladar|m|Sentido do gosto.|gosto|Tinha paladar apurado.
+palafita|f|Casa sobre estacas na água.||Viviam em palafitas.
+palanque|m|Estrado para discursos.|tribuna|Subiu no palanque.
+palatável|a|Agradável ao gosto; aceitável.|aceitável|Tornou a ideia palatável.
+palato|m|Céu da boca.|abóbada|O sorvete gelou o palato.
+palavra|f|Conjunto de sons com sentido.|vocábulo|Procurou a palavra.
+palavrão|m|Palavra grosseira.|obscenidade|Soltou um palavrão.
+palavreado|m|Muitas palavras sem valor.|lábia|Não caiu naquele palavreado.
+palco|m|Lugar onde os atores se apresentam.|tablado|Subiu ao palco.
+paleta|f|Placa onde o pintor mistura tintas.||Limpou a paleta.
+paletó|m|Casaco de terno.|casaco|Tirou o paletó.
+palha|f|Caule seco de cereais.||O chapéu era de palha.
+palhaçada|f|Ato de palhaço; coisa ridícula.|bobagem|Chega de palhaçada!
+palhaço|m|Artista que faz rir.|bufão|O palhaço tropeçou.
+palheiro|m|Lugar de guardar palha.||Procurou agulha no palheiro.
+palhoça|f|Casa coberta de palha.|choupana|Dormiram numa palhoça.
+paliar|v|Disfarçar ou aliviar um mal.|atenuar|Tentou paliar a culpa.
+paliativo|a|Que alivia sem curar.|lenitivo|Era só um remédio paliativo.
+paliçada|f|Cerca de estacas fortes.|estacada|Cercaram o forte com paliçada.
+palidez|f|Falta de cor no rosto.|lividez|A palidez assustou a mãe.
+pálido|a|Sem cor.|descorado|Ficou pálido.
+palito|m|Haste fina de madeira.||Pegou um palito de fósforo.
+palma|f|O lado de dentro da mão; folha de palmeira.||Leu a palma da mão.
+palmada|f|Tapa com a mão aberta.|tapa|Levou uma palmada.
+palmatória|f|Antiga peça de bater na mão do aluno; castiçal com cabo.|férula|O mestre usava palmatória.
+palmeira|f|Árvore de tronco reto e folhas no alto.||Descansou sob a palmeira.
+palmilhar|v|Percorrer a pé.|percorrer|Palmilhou o sertão.
+palmo|m|Medida da mão aberta.||A água subiu um palmo.
+palpar|v|Tocar com a mão para sentir.|apalpar|Palpou o bolso.
+palpável|a|Que se pode tocar; evidente.|concreto|Havia uma tensão palpável.
+palpitação|f|Batida forte do coração.|pulsação|Sentiu palpitações.
+palpitar|v|Bater com força; dar palpite.|pulsar|O coração palpitava.
+palpite|m|Suposição, opinião.|pressentimento|Deu um palpite sobre o final.
+palrar|v|Falar muito; tagarelar.|tagarelar|As crianças palravam.
+paludismo|m|Malária.|malária|Sofreu de paludismo.
+pampa|m|Grande planície do sul.|planície|Cavalgava pelo pampa.
+pâmpano|m|Ramo novo de videira.|sarmento|Coroou-se de pâmpanos.
+panca|f|Alavanca de madeira; pose.|pose|Andava cheio de panca.
+pança|f|Barriga grande.|barriga|Encheu a pança.
+pancada|f|Golpe.|batida|Deu uma pancada na mesa.
+pancadaria|f|Briga com muitos golpes.|briga|A festa acabou em pancadaria.
+panda|m|Urso branco e preto da China.||O panda comia bambu.
+pândega|f|Farra.|folia|Gastou tudo na pândega.
+pandeiro|m|Instrumento redondo de percussão.||Tocava pandeiro.
+pandemônio|m|Grande confusão.|balbúrdia|A sala virou um pandemônio.
+panegírico|m|Discurso de elogio.|louvor|Fez um panegírico ao morto.
+panela|f|Vasilha de cozinhar.|caçarola|Mexeu a panela.
+panfleto|m|Folheto de protesto ou propaganda.|folheto|Distribuía panfletos.
+pânico|m|Medo súbito e descontrolado.|pavor|Entrou em pânico.
+panificação|f|Fabricação de pão.||Trabalhava em panificação.
+pano|m|Tecido.|tecido|Limpou com um pano.
+panorama|m|Vista ampla; visão geral.|paisagem|O livro dá um panorama da época.
+pantalha|f|Quebra-luz do abajur; tela.|quebra-luz|A pantalha suavizava a luz.
+pantanal|m|Grande área alagada.|brejo|Viram aves no pantanal.
+pântano|m|Terreno alagado e lodoso.|brejo|O carro afundou no pântano.
+panteão|m|Monumento aos grandes mortos; conjunto de deuses.||Está no panteão dos grandes autores.
+pantera|f|Felino grande, sobretudo o preto.||A pantera saltou.
+pantufa|f|Chinelo macio.|chinelo|Calçou as pantufas.
+panturrilha|f|Parte de trás da perna.|batata da perna|Sentiu cãibra na panturrilha.
+pão|m|Alimento de farinha assado.||Partiu o pão.
+papa|m|Chefe da Igreja Católica.|pontífice|O papa abençoou a multidão.
+papagaio|m|Ave que imita a fala; pipa.|louro|O papagaio repetia o nome.
+papai|m|Pai, de modo carinhoso.|pai|O papai chegou.
+papal|a|Do papa.|pontifício|Era uma ordem papal.
+papalvo|m|Tolo.|pateta|Enganou os papalvos.
+papão|m|Monstro para assustar crianças.|bicho-papão|Tinha medo do papão.
+papaia|f|Mamão.|mamão|Comeu papaia.
+papear|v|Conversar sem compromisso.|tagarelar|Ficaram papeando na varanda.
+papel|m|Folha de escrever; função de um ator.|função|Fez o papel do rei.
+papelada|f|Monte de papéis.||Perdeu-se na papelada.
+papelão|m|Papel grosso; fiasco.|fiasco|Que papelão!
+papelaria|f|Loja de material de escrever.||Comprou cadernos na papelaria.
+papiro|m|Antigo material de escrever feito de planta.||Decifrou o papiro.
+papo|m|Conversa; bolsa no pescoço da ave.|conversa|Bateram um papo.
+papoula|f|Flor vermelha de pétalas finas.||O campo tinha papoulas.
+papudo|a|Convencido, que conta vantagem.|gabola|Era um papudo.
+paquete|m|Antigo navio de passageiros e cartas.|vapor|Partiu no paquete.
+paquiderme|m|Animal grande de pele grossa, como o elefante.||O paquiderme se banhava.
+par|m|Conjunto de dois; companheiro.|dupla|Calçou um par de botas.
+para|s|Palavra que indica destino ou fim.||Foi para casa.
+parábola|f|História que ensina uma lição; curva.|alegoria|Contou a parábola.
+parado|a|Sem movimento.|imóvel|Ficou parado à porta.
+paradoxal|a|Que parece contradizer a si mesmo.|contraditório|Era um sentimento paradoxal.
+paradoxo|m|Ideia que parece contraditória mas faz sentido.|contradição|O amor é um paradoxo.
+parafernália|f|Muitos objetos ou apetrechos.|tralha|Levou toda a parafernália.
+parafrasear|v|Dizer com outras palavras.||Parafraseou o poema.
+paráfrase|f|O mesmo dito com outras palavras.||Fez uma paráfrase do texto.
+parafuso|m|Peça com rosca que prende.||Apertou o parafuso.
+parágrafo|m|Trecho de texto que começa em nova linha.||Releu o parágrafo.
+paraíso|m|Lugar de felicidade.|éden|A praia era um paraíso.
+paralela|f|Linha que nunca cruza outra.||Traçou duas paralelas.
+paralelo|m|Comparação.|comparação|Fez um paralelo entre os dois.
+paralisar|v|Fazer parar.|imobilizar|O medo o paralisou.
+paralisia|f|Perda do movimento.|imobilidade|Sofreu uma paralisia.
+paralítico|a|Que não consegue se mover.||O braço ficou paralítico.
+paramento|m|Roupa de cerimônia; enfeite.|adorno|Guardavam os paramentos.
+páramo|m|Planalto deserto; o céu, em poesia.|planalto|Cruzou os páramos.
+parapeito|m|Muro baixo de janela ou sacada.|peitoril|Apoiou-se no parapeito.
+parar|v|Deixar de se mover.|deter|O relógio parou.
+parasita|s|Ser que vive à custa de outro.|sanguessuga|Era um parasita da família.
+parceiro|m|Companheiro numa atividade.|sócio|Era seu parceiro de leitura.
+parcela|f|Parte.|porção|Pagou a primeira parcela.
+parceria|f|Trabalho em conjunto.|sociedade|Fizeram uma parceria.
+parcial|a|Só em parte; que toma partido.|tendencioso|O juiz foi parcial.
+parco|a|Pouco, escasso.|escasso|Vivia de parcos recursos.
+pardal|m|Passarinho comum das cidades.||Um pardal bicava o pão.
+pardieiro|m|Casa velha em ruínas.|casebre|Morava num pardieiro.
+pardo|a|De cor entre branco e preto.|acinzentado|Embrulhou em papel pardo.
+parecer|v|Ter a aparência de.|aparentar|Parecia cansado.
+parecido|a|Semelhante.|semelhante|Eram muito parecidos.
+paredão|m|Parede alta ou encosta.|muralha|O eco batia no paredão.
+parede|f|Muro que fecha a casa.|muro|Pendurou o quadro na parede.
+parelha|f|Par de animais; igual.|par|Uma parelha de bois puxava o carro.
+parelho|a|Igual.|semelhante|Foi uma disputa parelha.
+parente|s|Pessoa da mesma família.|familiar|Visitou uns parentes.
+parentela|f|O conjunto dos parentes.|família|Veio toda a parentela.
+parentesco|m|Laço de família.|vínculo|Não havia parentesco.
+parêntese|m|Sinal que separa um comentário; desvio do assunto.|digressão|Abriu um parêntese na conversa.
+páreo|m|Corrida; disputa.|disputa|Ele é duro no páreo.
+pária|m|Pessoa rejeitada pela sociedade.|excluído|Sentia-se um pária.
+paridade|f|Igualdade.|equivalência|Exigiam paridade de salários.
+parir|v|Dar à luz.||A cadela pariu seis filhotes.
+parlamentar|v|Conversar para um acordo.|negociar|Parlamentaram antes da luta.
+parlamento|m|Assembleia que faz leis.|congresso|O parlamento votou.
+parlapatão|a|Que fala muito e conta vantagem.|fanfarrão|Era um parlapatão.
+pároco|m|Padre de uma paróquia.|vigário|O pároco tocou o sino.
+paródia|f|Imitação engraçada de uma obra.|sátira|Fez uma paródia do hino.
+paróquia|f|Comunidade de uma igreja.|freguesia|Era da mesma paróquia.
+parque|m|Área verde de passeio.|jardim|Leu no parque.
+parra|f|Folha de videira.|pâmpano|A parra cobria o muro.
+parreira|f|Videira que sobe numa armação.|videira|Almoçaram sob a parreira.
+parricida|s|Quem mata o pai ou a mãe.||O julgamento do parricida abalou a cidade.
+parte|f|Pedaço de um todo.|porção|Leu a primeira parte.
+parteira|f|Mulher que ajuda no parto.||A parteira chegou a tempo.
+partição|f|Divisão.|repartição|Fizeram a partição das terras.
+participação|f|Ato de tomar parte.|colaboração|Agradeceu a participação.
+participante|s|Quem toma parte.||Os participantes chegaram.
+participar|v|Tomar parte; comunicar.|integrar|Participou do clube.
+partícula|f|Pedaço muito pequeno.|fragmento|Flutuavam partículas de pó.
+particular|a|De uma pessoa só; especial.|privado|Tinha aulas particulares.
+particularidade|f|Detalhe próprio.|peculiaridade|Cada edição tem sua particularidade.
+partida|f|Saída; um jogo.|saída|Chorou na partida.
+partidário|a|Que apoia uma ideia ou grupo.|adepto|Era partidário da reforma.
+partido|m|Grupo político; lado.|facção|Não tomou partido.
+partilha|f|Divisão.|repartição|A partilha gerou brigas.
+partilhar|v|Dividir com outros.|compartilhar|Partilhou o pão.
+partir|v|Ir embora; quebrar.|sair|Partiu sem se despedir.
+partitura|f|Música escrita.||Lia a partitura.
+parto|m|Nascimento de um filho.|nascimento|O parto foi tranquilo.
+parturiente|s|Mulher que está dando à luz.||A parturiente descansava.
+parvoíce|f|Tolice.|asneira|Deixe de parvoíces.
+pascácio|m|Bobalhão.|palerma|Fez papel de pascácio.
+pascer|v|Pastar.|apascentar|As ovelhas pasciam no vale.
+pasmado|a|Muito espantado.|atônito|Ficou pasmado.
+pasmar|v|Espantar.|assombrar|A cena pasmou a todos.
+passada|f|Passo.|passo|Deu largas passadas.
+passadeira|f|Tapete comprido; mulher que passa roupa.|tapete|Uma passadeira cobria o corredor.
+passadiço|m|Passagem estreita.|corredor|Atravessou o passadiço.
+passado|m|O tempo que já foi.|outrora|Não falava do passado.
+passageiro|a|Que passa depressa.|efêmero|Foi uma tristeza passageira.
+passagem|f|Lugar por onde se passa; trecho de um texto.|trecho|Releu a passagem.
+passamento|m|Morte.|falecimento|Chorou o passamento do mestre.
+passaporte|m|Documento para viajar a outro país.||Guardou o passaporte.
+passar|v|Ir de um lugar a outro; correr o tempo.|transcorrer|As horas passavam.
+passarela|f|Ponte de pedestres; caminho de desfile.||Cruzou a passarela.
+pássaro|m|Ave pequena.|ave|Um pássaro pousou na janela.
+passatempo|m|Distração.|divertimento|Ler era seu passatempo.
+passe|m|Licença de passagem.|salvo-conduto|Mostrou o passe.
+passear|v|Andar para se distrair.|caminhar|Passeavam no jardim.
+passeio|m|Caminhada de lazer; calçada.|caminhada|Saíram a passeio.
+passional|a|Movido pela paixão.|apaixonado|Foi um crime passional.
+passível|a|Sujeito a.|suscetível|O plano é passível de erro.
+passividade|f|Falta de reação.|inércia|Sua passividade irritava.
+passivo|a|Que não reage.|inerte|Ficou passivo diante da injustiça.
+passo|m|Cada movimento do pé ao andar.|passada|Deu um passo atrás.
+pastagem|f|Campo onde o gado come.|pasto|A pastagem secou.
+pastar|v|Comer erva no campo.|pascer|O cavalo pastava.
+pastel|m|Massa recheada e frita; lápis de cor suave.||Comeu um pastel.
+pasteleiro|m|Quem faz pastéis e doces.|confeiteiro|O pasteleiro abriu cedo.
+pastiche|m|Obra que imita o estilo de outra.|imitação|O conto é um pastiche.
+pastilha|f|Pequeno comprimido ou bala.|bala|Chupou uma pastilha.
+pasto|m|Erva que o gado come.|pastagem|Levou os bois ao pasto.
+pastor|m|Quem cuida de ovelhas; líder religioso.|guardador|O pastor contava as ovelhas.
+pastoral|a|Da vida no campo.|bucólico|Era uma cena pastoral.
+pastorear|v|Guardar o rebanho.|apascentar|Pastoreava cabras.
+pastoril|a|De pastor, do campo.|campestre|Lia poesia pastoril.
+pata|f|Pé de animal; fêmea do pato.||O cão deu a pata.
+patacoada|f|Bobagem.|asneira|Só dizia patacoadas.
+patada|f|Golpe com a pata; grosseria.|coice|Respondeu com uma patada.
+patamar|m|Piso entre escadas; nível.|nível|Parou no patamar.
+patavina|f|Coisa nenhuma.|nada|Não entendi patavina.
+patear|v|Bater os pés em sinal de desagrado.|vaiar|A plateia pateou.
+patena|f|Pequeno prato usado na missa.||O padre ergueu a patena.
+patente|a|Evidente.|manifesto|Seu cansaço era patente.
+paternal|a|Próprio de pai.|paterno|Deu um conselho paternal.
+paternidade|f|Condição de pai; autoria.|autoria|Negou a paternidade da obra.
+paterno|a|Do pai.|paternal|Voltou à casa paterna.
+pateta|a|Bobo.|tonto|Fez cara de pateta.
+patético|a|Que comove ou é ridículo.|comovente|Foi uma cena patética.
+patifaria|f|Canalhice.|velhacaria|Que patifaria!
+patife|m|Canalha.|velhaco|O patife fugiu com o dinheiro.
+patim|m|Sapato com rodas ou lâmina para deslizar.||Calçou os patins.
+pátina|f|Camada que o tempo deixa nos objetos.|verniz|A estátua tinha uma pátina verde.
+patinar|v|Deslizar de patins.|deslizar|Patinou no gelo.
+pátio|m|Área aberta dentro de uma casa.|terreiro|Brincavam no pátio.
+pato|m|Ave que nada.||Os patos nadavam.
+patranha|f|Mentira grande.|balela|Contou uma patranha.
+patrão|m|O dono do trabalho.|chefe|O patrão pagou atrasado.
+pátria|f|Terra onde se nasceu.|torrão|Sentia falta da pátria.
+patriarca|m|Chefe de família antigo e respeitado.||O patriarca reuniu os netos.
+patrício|m|Quem é da mesma terra; nobre romano.|conterrâneo|Encontrou um patrício.
+patrimônio|m|Conjunto de bens.|herança|Perdeu o patrimônio.
+patriota|s|Quem ama sua pátria.||Era um patriota.
+patriótico|a|De amor à pátria.|cívico|Cantou um hino patriótico.
+patrocinar|v|Apoiar com dinheiro.|financiar|Patrocinou o sarau.
+patrocínio|m|Apoio.|amparo|Teve o patrocínio de um nobre.
+patrono|m|Protetor.|padroeiro|É o patrono da academia.
+patrulha|f|Grupo que vigia.|ronda|A patrulha passou.
+patrulhar|v|Vigiar.|rondar|Patrulhavam a fronteira.
+patuá|m|Amuleto num saquinho.|amuleto|Levava um patuá no pescoço.
+patuleia|f|O povo pobre, em tom de desprezo.|plebe|O barão temia a patuleia.
+patuscada|f|Festa com comida e bebida.|farra|Fizeram uma patuscada.
+paul|m|Pântano.|brejo|As rãs viviam no paul.
+paulada|f|Golpe com pau.|cacetada|Levou uma paulada.
+paulatino|a|Feito aos poucos.|gradual|Houve um progresso paulatino.
+pausa|f|Parada curta.|intervalo|Fez uma pausa na leitura.
+pausado|a|Lento e calmo.|vagaroso|Falava pausado.
+pauta|f|Linhas do papel; lista de assuntos.|roteiro|O tema entrou na pauta.
+pautar|v|Orientar por uma regra.|regrar|Pautava a vida pela honra.
+pavão|m|Ave de cauda colorida.||O pavão abriu a cauda.
+pavilhão|m|Construção isolada; bandeira.|barraca|Visitou o pavilhão da feira.
+pavimentar|v|Cobrir o chão.|calçar|Pavimentaram a rua.
+pavimento|m|Piso; andar de um prédio.|piso|Morava no terceiro pavimento.
+pavio|m|Cordão que se acende na vela.|mecha|O pavio se apagou.
+pavonear|v|Exibir-se com vaidade.|ostentar|Pavoneava-se pelo salão.
+pavoroso|a|Que dá pavor.|horrendo|Ouviu um grito pavoroso.
+paz|f|Sossego, falta de guerra.|tranquilidade|Lia em paz.
+pé|m|Parte do corpo que toca o chão; base.|base|Ficou de pé.
+peanha|f|Base de uma imagem ou estátua.|pedestal|O santo estava numa peanha.
+peão|m|Trabalhador do campo; peça do xadrez.|boiadeiro|Avançou o peão.
+peça|f|Parte de um conjunto; obra de teatro.|espetáculo|Assistiu à peça.
+pecado|m|Falta contra a lei de Deus; erro.|culpa|Confessou os pecados.
+pecador|m|Quem peca.||Sentia-se um pecador.
+pecaminoso|a|Que envolve pecado.|culposo|Teve um pensamento pecaminoso.
+pecar|v|Cometer pecado ou erro.|errar|Pecou por excesso.
+pechincha|f|Compra muito barata.|barganha|O livro foi uma pechincha.
+pechinchar|v|Pedir desconto.|regatear|Pechinchou na feira.
+peçonhento|a|Venenoso.|venenoso|Cuidado com bichos peçonhentos.
+pecuária|f|Criação de gado.||Vivia da pecuária.
+peculato|m|Desvio de dinheiro público.|desvio|Foi acusado de peculato.
+peculiar|a|Próprio, especial.|singular|Tinha um riso peculiar.
+pecúlio|m|Dinheiro guardado.|economia|Juntou um pequeno pecúlio.
+pecúnia|f|Dinheiro.|dinheiro|Só pensava em pecúnia.
+pecuniário|a|Em dinheiro.|financeiro|Sofreu perda pecuniária.
+pedaço|m|Parte.|fragmento|Comeu um pedaço de bolo.
+pedágio|m|Taxa para passar numa estrada.||Pagou o pedágio.
+pedagogia|f|Ciência de ensinar.||Estudou pedagogia.
+pedagogo|m|Especialista em ensino.|educador|O pedagogo mudou a escola.
+pedal|m|Peça que se move com o pé.||Pisou no pedal.
+pedalar|v|Mover os pedais.||Pedalou até o rio.
+pedante|a|Que exibe saber para se mostrar.|presunçoso|Era um crítico pedante.
+pedantismo|m|Exibição de saber.|presunção|Falava sem pedantismo.
+pederneira|f|Pedra que solta faísca.|sílex|Acendeu o fogo com pederneira.
+pedestal|m|Base de estátua.|peanha|Pôs o mestre num pedestal.
+pedestre|s|Quem anda a pé.|transeunte|O pedestre atravessou.
+pedido|m|O que se pede.|solicitação|Atendeu ao pedido.
+pedinte|s|Quem pede esmola.|mendigo|Deu pão a um pedinte.
+pedir|v|Solicitar.|solicitar|Pediu um favor.
+pedra|f|Pedaço duro de rocha.|rocha|Atirou uma pedra.
+pedrada|f|Golpe de pedra.||Quebrou o vidro numa pedrada.
+pedregoso|a|Cheio de pedras.|rochoso|Era um caminho pedregoso.
+pedregulho|m|Pedra miúda.|cascalho|O pedregulho rangia sob os pés.
+pedreira|f|Lugar de onde se tira pedra.||Trabalhava na pedreira.
+pedreiro|m|Quem constrói com pedra e tijolo.||O pedreiro ergueu o muro.
+pegada|f|Marca do pé no chão.|rastro|Seguiu as pegadas.
+pegajoso|a|Que gruda.|viscoso|Tinha as mãos pegajosas.
+pegar|v|Segurar, apanhar.|apanhar|Pegou o livro.
+pego|m|Parte mais funda de um rio.|poço|Mergulhou no pego.
+pegureiro|m|Pastor.|pastor|O pegureiro tocava flauta.
+peia|f|Corda que prende as patas; impedimento.|estorvo|Falava sem peias.
+peita|f|Suborno.|propina|O guarda aceitou a peita.
+peitar|v|Enfrentar.|encarar|Peitou o chefe.
+peito|m|Parte da frente do tronco; coragem.|tórax|Apertou o livro contra o peito.
+peitoral|a|Do peito.||Tinha músculos peitorais fortes.
+peitoril|m|Parte baixa da janela onde se apoia.|parapeito|Pôs o vaso no peitoril.
+peixaria|f|Loja de peixe.||Foi à peixaria.
+peixe|m|Animal que vive na água e respira por guelras.||Fritou um peixe.
+pejar|v|Encher, carregar.|abarrotar|As árvores pejavam de frutos.
+pejo|m|Vergonha.|pudor|Pediu sem pejo.
+pejorativo|a|Que desmerece.|depreciativo|Usou um termo pejorativo.
+pela|s|União de "por" e "a".||Andou pela praia.
+pelada|f|Jogo informal de futebol.||Jogaram uma pelada.
+pelado|a|Sem roupa ou sem pelo.|nu|Era um cão de dorso pelado.
+pelagem|f|Os pelos de um animal.|pelo|O gato tinha pelagem cinza.
+pélago|m|Mar profundo; abismo.|abismo|Caiu num pélago de dúvidas.
+pelame|m|Couro ou pele de animal.|couro|Curtia pelames.
+pelanca|f|Pele mole e caída.||Puxou a pelanca do braço.
+pelar|v|Tirar a pele ou o pelo.|descascar|Pelou a batata quente.
+pele|f|Revestimento do corpo.|cútis|O sol queimou a pele.
+pelego|m|Pele de carneiro sobre a sela; capacho dos patrões.|bajulador|Sentou sobre o pelego.
+peleja|f|Luta.|combate|A peleja durou o dia.
+pelejar|v|Lutar.|batalhar|Pelejou a vida toda.
+pelica|f|Couro fino.||Usava luvas de pelica.
+pelicano|m|Ave de bico com bolsa.||O pelicano mergulhou.
+película|f|Pele ou camada fina; filme.|membrana|Havia uma película de pó.
+pelo|m|Fio que cresce na pele.||O pelo do gato era macio.
+pelotão|m|Grupo de soldados.|tropa|O pelotão marchou.
+pelouro|m|Antiga bala de canhão.|bala|Os pelouros cruzavam o ar.
+pelúcia|f|Tecido macio de pelos.||Abraçava um urso de pelúcia.
+peludo|a|Cheio de pelos.|cabeludo|Era um cão peludo.
+pena|f|Pluma; castigo; dó.|dó|Teve pena do velho.
+penacho|m|Tufo de penas.|cocar|O capacete tinha um penacho.
+penal|a|Das penas e crimes.|criminal|Estudava direito penal.
+penalidade|f|Castigo.|punição|Sofreu a penalidade.
+penar|v|Sofrer.|padecer|Penou muito na vida.
+penca|f|Cacho de frutos.|cacho|Comprou uma penca de bananas.
+pendão|m|Bandeira.|estandarte|Ergueram o pendão.
+pendência|f|Assunto sem solução.|disputa|Resolveu as pendências.
+pendente|a|Pendurado; ainda não resolvido.|suspenso|Havia uma questão pendente.
+pender|v|Estar pendurado; inclinar-se.|inclinar|A lâmpada pendia do teto.
+pêndulo|m|Peso que balança num relógio.||O pêndulo marcava os segundos.
+pendurar|v|Suspender.|dependurar|Pendurou o casaco.
+penedo|m|Grande rochedo.|fraga|As ondas batiam no penedo.
+peneira|f|Utensílio furado para separar.|crivo|Passou a farinha na peneira.
+peneirar|v|Passar na peneira; selecionar.|joeirar|Peneirou a areia.
+penetra|s|Quem entra sem convite.|intruso|Entrou de penetra na festa.
+penetração|f|Ato de entrar; esperteza.|perspicácia|Analisou com penetração.
+penetrante|a|Que atravessa; perspicaz.|agudo|Tinha um olhar penetrante.
+penetrar|v|Entrar a fundo.|adentrar|A luz penetrou na gruta.
+penha|f|Rochedo.|penedo|A capela ficava sobre a penha.
+penhasco|m|Rochedo alto e íngreme.|precipício|Parou à beira do penhasco.
+penhor|m|Objeto dado como garantia.|garantia|Deixou o relógio em penhor.
+penhorar|v|Tomar bens como garantia; deixar grato.|apreender|Penhoraram a mobília.
+penicilina|f|Remédio que combate bactérias.|antibiótico|A penicilina salvou muitos.
+península|f|Terra cercada de água por quase todos os lados.||Viajou pela península.
+penitência|f|Castigo que se cumpre por uma falta.|expiação|Cumpriu a penitência.
+penitenciária|f|Prisão.|presídio|Foi levado à penitenciária.
+penitente|s|Quem faz penitência.||Os penitentes andavam descalços.
+pensamento|m|O que passa pela mente.|ideia|Perdeu-se em pensamentos.
+pensão|f|Quantia mensal; hospedaria.|hospedaria|Morava numa pensão.
+pensar|v|Formar ideias.|refletir|Pensou antes de falar.
+pensativo|a|Absorto em pensamentos.|meditativo|Ficou pensativo.
+penso|m|Curativo.|curativo|Pôs um penso na ferida.
+pentagrama|m|Cinco linhas da música; estrela de cinco pontas.|pauta|Escreveu as notas no pentagrama.
+pente|m|Objeto de dentes para o cabelo.||Passou o pente.
+penteado|m|Arranjo do cabelo.||Fez um penteado alto.
+pentear|v|Arrumar o cabelo.||Penteou a filha.
+penugem|f|Pelos ou penas muito finos.|lanugem|O pintinho tinha penugem.
+penúltimo|a|Antes do último.||Leu o penúltimo capítulo.
+pepino|m|Legume verde e comprido; problema.||Cortou o pepino.
+pepita|f|Pedaço de ouro natural.||Achou uma pepita.
+pequenez|f|Qualidade do que é pequeno.|insignificância|Sentiu sua pequenez diante do mar.
+pequeno|a|De pouco tamanho.|reduzido|Era um quarto pequeno.
+pera|f|Fruta de polpa suculenta.||Comeu uma pera.
+peralta|a|Travesso.|arteiro|Era um menino peralta.
+perambular|v|Andar sem destino.|vaguear|Perambulava pelas ruas.
+perante|s|Na presença de.|diante de|Jurou perante o juiz.
+percalço|m|Contratempo.|transtorno|A viagem teve percalços.
+perceber|v|Notar, entender.|notar|Percebeu o erro.
+percentagem|f|Parte em cem.|porcentagem|Recebia uma percentagem.
+percepção|f|Capacidade de notar.|compreensão|Tinha percepção aguda.
+percevejo|m|Inseto que suga sangue; tachinha.||A cama tinha percevejos.
+percurso|m|Caminho feito.|trajeto|O percurso levou horas.
+percussão|f|Choque; instrumentos de bater.||O tambor é de percussão.
+percutir|v|Bater, tocar com golpe.|golpear|Percutiu o tambor.
+perda|f|Ato de perder; dano.|prejuízo|Sofreu uma grande perda.
+perdão|m|Ato de perdoar.|indulto|Pediu perdão.
+perder|v|Ficar sem algo.|extraviar|Perdeu a chave.
+perdição|f|Ruína.|desgraça|O jogo foi a sua perdição.
+perdido|a|Que não sabe onde está; sumido.|extraviado|Sentia-se perdido.
+perdigão|m|O macho da perdiz.||O perdigão cantou.
+perdiz|f|Ave do campo parecida com a galinha.||Caçava perdizes.
+perdoar|v|Deixar de guardar mágoa.|absolver|Perdoou o irmão.
+perdurar|v|Durar muito.|persistir|A lembrança perdurou.
+perecer|v|Morrer, acabar.|sucumbir|Muitos pereceram no naufrágio.
+perecível|a|Que estraga ou acaba.|efêmero|A beleza é perecível.
+peregrinação|f|Viagem a lugar santo; longa caminhada.|romaria|Fez uma peregrinação.
+peregrinar|v|Andar por terras distantes.|vagar|Peregrinou por anos.
+peregrino|m|Quem viaja em devoção.|romeiro|O peregrino pediu água.
+pereira|f|Árvore da pera.||A pereira floriu.
+perfazer|v|Completar um total.|totalizar|Os volumes perfazem mil páginas.
+perfeição|f|Falta de defeito.|primor|Buscava a perfeição.
+perfeito|a|Sem defeito.|impecável|Foi um dia perfeito.
+pérfido|a|Traidor.|desleal|O pérfido sorria.
+perfil|m|O rosto de lado; descrição.|silhueta|Desenhou o perfil dela.
+perfilar|v|Pôr em linha.|alinhar|Perfilou os soldados.
+perfumar|v|Dar bom cheiro.|aromatizar|As flores perfumavam a sala.
+perfume|m|Cheiro agradável.|fragrância|Sentiu o perfume.
+perfurar|v|Furar.|varar|A bala perfurou o casaco.
+pergaminho|m|Pele preparada para escrever.||Desenrolou o pergaminho.
+pérgula|f|Armação aberta para plantas.|caramanchão|Tomavam chá sob a pérgula.
+pergunta|f|O que se quer saber.|indagação|Fez uma pergunta.
+perguntar|v|Pedir resposta.|indagar|Perguntou as horas.
+perícia|f|Habilidade; exame técnico.|destreza|Conduziu o barco com perícia.
+periferia|f|A parte afastada do centro.|arredores|Morava na periferia.
+perífrase|f|Dizer com muitas palavras.|rodeio|Usou uma perífrase.
+perigar|v|Correr risco.|periclitar|A vida dele perigava.
+perigo|m|Risco.|ameaça|Não temia o perigo.
+perigoso|a|Que traz risco.|arriscado|Era um caminho perigoso.
+perímetro|m|Contorno de uma área.|contorno|Cercaram o perímetro.
+periódico|m|Jornal ou revista.|revista|Escrevia num periódico.
+período|m|Espaço de tempo; frase completa.|época|Foi um período feliz.
+peripécia|f|Acontecimento inesperado.|aventura|Contou suas peripécias.
+periquito|m|Pequena ave verde.||O periquito piava.
+perito|m|Especialista.|conhecedor|O perito examinou a letra.
+perjúrio|m|Juramento falso.|falsidade|Cometeu perjúrio.
+perjuro|a|Que jura em falso.|desleal|Chamaram-no de perjuro.
+permanecer|v|Continuar.|ficar|Permaneceu calado.
+permanência|f|Ato de ficar.|estada|A permanência foi curta.
+permanente|a|Que dura.|duradouro|Deixou marca permanente.
+permear|v|Atravessar, estar em todo o texto.|impregnar|A saudade permeia o livro.
+permeio|m|Meio; usado em "de permeio".|intervalo|Havia um rio de permeio.
+permissão|f|Licença.|autorização|Pediu permissão.
+permitir|v|Deixar.|consentir|Não permitiu a saída.
+permuta|f|Troca.|câmbio|Fizeram uma permuta.
+permutar|v|Trocar.|cambiar|Permutaram os livros.
+perna|f|Membro que sustenta o corpo.||Cruzou as pernas.
+pernada|f|Passo largo; golpe de perna.|passada|Deu uma boa pernada até a vila.
+pernicioso|a|Que faz muito mal.|nocivo|Era um hábito pernicioso.
+pernil|m|Perna de porco assada.||Serviram pernil.
+pernilongo|m|Mosquito de pernas longas.|mosquito|O pernilongo zumbia.
+pernoitar|v|Passar a noite.|dormir|Pernoitaram na estalagem.
+pernoite|m|Noite passada num lugar.|pousada|Pagou o pernoite.
+pérola|f|Bolinha preciosa que se forma na ostra.||Usava um colar de pérolas.
+perorar|v|Discursar; concluir um discurso.|discursar|Perorou por uma hora.
+perpassar|v|Passar de leve ou através.|atravessar|Um arrepio perpassou o corpo.
+perpendicular|a|Que forma ângulo reto.|vertical|A rua é perpendicular à praia.
+perpetrar|v|Cometer um crime.|cometer|Perpetrou a fraude.
+perpétua|f|Flor que não murcha.|sempre-viva|Levou perpétuas ao túmulo.
+perpetuar|v|Fazer durar para sempre.|eternizar|O livro perpetuou o nome.
+perpétuo|a|Eterno.|eterno|Fez voto de silêncio perpétuo.
+perplexidade|f|Confusão de quem não sabe o que pensar.|atordoamento|Olhou com perplexidade.
+perquirir|v|Investigar a fundo.|indagar|Perquiriu os motivos.
+persa|a|Da antiga Pérsia.||Tinha um tapete persa.
+perseguição|f|Ato de ir atrás.|caça|A perseguição durou a noite.
+perseguir|v|Ir atrás.|caçar|Perseguiu o ladrão.
+perseverança|f|Constância até conseguir.|persistência|Venceu pela perseverança.
+persiana|f|Cortina de lâminas.||Baixou a persiana.
+persistência|f|Qualidade de quem não desiste.|tenacidade|Sua persistência deu resultado.
+persistente|a|Que não desiste.|tenaz|Tinha uma tosse persistente.
+personagem|s|Figura de uma história.|figura|A personagem principal é cativante.
+personalidade|f|Modo de ser de alguém.|caráter|Tinha personalidade forte.
+personificar|v|Representar como pessoa.|encarnar|Ela personificava a paciência.
+perspectiva|f|Ponto de vista; expectativa.|ângulo|Viu de outra perspectiva.
+perspicácia|f|Agudeza para perceber.|sagacidade|O detetive tinha perspicácia.
+persuasão|f|Arte de convencer.|convencimento|Usou a persuasão.
+persuasivo|a|Que convence.|convincente|Tinha um tom persuasivo.
+pertença|f|Aquilo que pertence a algo.|posse|Sentia pertença ao lugar.
+pertencer|v|Ser de.|caber|A casa pertence à avó.
+pertences|m|Objetos pessoais.|objetos|Juntou seus pertences.
+pertinácia|f|Teimosia firme.|obstinação|Insistiu com pertinácia.
+pertinente|a|Que vem ao caso.|oportuno|Fez uma pergunta pertinente.
+perto|d|A pouca distância.|próximo|Morava perto.
+perturbação|f|Desordem, agitação.|transtorno|Sua chegada causou perturbação.
+peru|m|Ave grande de criação.||Assaram um peru.
+peruca|f|Cabeleira postiça.|cabeleira|O juiz usava peruca.
+perversão|f|Desvio para o mal.|corrupção|Falou da perversão do poder.
+perversidade|f|Maldade cruel.|crueldade|Agiu com perversidade.
+perverter|v|Corromper.|corromper|O ouro o perverteu.
+pesadelo|m|Sonho assustador.||Acordou de um pesadelo.
+pesado|a|Que tem muito peso.|maciço|A mala estava pesada.
+pesaroso|a|Triste, sentido.|magoado|Ficou pesaroso.
+pesca|f|Ato de pescar.|pescaria|Viviam da pesca.
+pescada|f|Peixe de carne branca.||Fritou uma pescada.
+pescador|m|Quem pesca.||O pescador remendava a rede.
+pescar|v|Apanhar peixe; entender.|apanhar|Pescava no rio.
+pescaria|f|Ida para pescar.|pesca|Voltou da pescaria.
+pescoço|m|Parte que une a cabeça ao tronco.|colo|Usava um lenço no pescoço.
+peso|m|Quanto algo pesa; importância.|carga|A palavra dele tinha peso.
+pespegar|v|Aplicar com força ou de surpresa.|aplicar|Pespegou-lhe um beijo.
+pesquisa|f|Busca de informação.|investigação|Fez uma pesquisa.
+pesquisar|v|Investigar.|indagar|Pesquisou em arquivos.
+pêssego|m|Fruta de casca aveludada.||Mordeu um pêssego.
+pessimismo|m|Tendência a esperar o pior.|desânimo|Seu pessimismo cansava.
+pessimista|a|Que espera o pior.|descrente|Era um narrador pessimista.
+péssimo|a|Muito ruim.|horrível|Fez um tempo péssimo.
+pessoa|f|Ser humano.|indivíduo|Era uma boa pessoa.
+pessoal|a|De cada um.|particular|É um assunto pessoal.
+pestana|f|Cílio; aba.|cílio|Piscou as longas pestanas.
+pestanejar|v|Piscar; hesitar.|piscar|Respondeu sem pestanejar.
+peste|f|Doença que se espalha; pessoa chata.|epidemia|A peste dizimou a cidade.
+pestilência|f|Doença contagiosa; mau cheiro.|peste|Fugiram da pestilência.
+pestilento|a|Que cheira mal ou espalha peste.|fétido|Saía um ar pestilento.
+pétala|f|Cada folha colorida da flor.||Uma pétala marcava a página.
+petardo|m|Pequena bomba.|bomba|Soltaram petardos.
+petição|f|Pedido escrito.|requerimento|Assinou a petição.
+petisco|m|Comida saborosa em pequena porção.|tira-gosto|Serviu uns petiscos.
+petiz|m|Criança.|garoto|O petiz adormeceu.
+petizada|f|Grupo de crianças.|criançada|A petizada corria.
+pétreo|a|De pedra; frio.|rochoso|Tinha um olhar pétreo.
+petrificar|v|Virar pedra; paralisar.|paralisar|O susto o petrificou.
+petróleo|m|Óleo mineral de que se faz combustível.||Acharam petróleo.
+petulância|f|Atrevimento.|insolência|Teve a petulância de rir.
+pevide|f|Semente de abóbora ou melão.|semente|Torrou as pevides.
+pez|m|Piche.|breu|Negro como pez.
+pia|f|Bacia com torneira.|lavatório|Lavou a xícara na pia.
+piada|f|História engraçada curta.|anedota|Contou uma piada.
+pianista|s|Quem toca piano.||A pianista fechou os olhos.
+piano|m|Instrumento de teclas e cordas.||Sentou ao piano.
+pião|m|Brinquedo que gira.||Rodou o pião.
+piar|v|Fazer o som das aves pequenas.||Os filhotes piavam.
+picada|f|Ferida de ferrão; trilha na mata.|trilha|Abriram uma picada.
+picadeiro|m|Arena do circo.|arena|O palhaço entrou no picadeiro.
+picante|a|Que arde na boca; malicioso.|apimentado|Contou um caso picante.
+picar|v|Ferir com ponta; cortar miúdo.|ferroar|A abelha o picou.
+picardia|f|Malícia, provocação.|malandragem|Sorriu com picardia.
+picareta|f|Ferramenta de cavar pedra.||Quebrou a rocha com a picareta.
+pícaro|m|Malandro esperto.|velhaco|O pícaro vivia de enganos.
+piche|m|Substância negra e pegajosa.|breu|Sujou-se de piche.
+pico|m|O ponto mais alto.|cume|Alcançaram o pico.
+picuinha|f|Provocação mesquinha.|implicância|Viviam de picuinhas.
+piedoso|a|Compassivo; devoto.|devoto|Era uma senhora piedosa.
+piegas|a|Exageradamente sentimental.|meloso|O final é piegas.
+pífaro|m|Flauta pequena e aguda.|flautim|Tocava pífaro.
+pigmento|m|Substância que dá cor.|corante|Misturou o pigmento ao óleo.
+pigmeu|m|Pessoa muito baixa; insignificante.|anão|Diante do mestre era um pigmeu.
+pijama|m|Roupa de dormir.||Passou o dia de pijama.
+pilantra|a|Desonesto.|malandro|Era um sujeito pilantra.
+pilar|m|Coluna de apoio.|coluna|O pilar rachou.
+pilastra|f|Coluna encostada à parede.|pilar|Encostou-se à pilastra.
+pilha|f|Coisas umas sobre as outras.|monte|Havia uma pilha de livros.
+pilhagem|f|Roubo em massa.|saque|Os soldados fizeram pilhagem.
+pilhar|v|Saquear; apanhar em flagrante.|saquear|Pilharam a vila.
+pilotar|v|Dirigir avião ou barco.|conduzir|Pilotou a lancha.
+piloto|m|Quem dirige avião ou barco.|timoneiro|O piloto evitou as pedras.
+pílula|f|Remédio em bolinha.|comprimido|Tomou a pílula.
+pimenta|f|Fruto ardido de tempero.||Pôs pimenta no feijão.
+pimentão|m|Legume grande, verde ou vermelho.||Ficou vermelho como um pimentão.
+pimpão|a|Vaidoso e enfeitado.|garboso|Saiu todo pimpão.
+pinça|f|Instrumento de duas hastes para segurar.||Tirou o espinho com a pinça.
+píncaro|m|Cume.|pico|A neve cobria os píncaros.
+pincel|m|Instrumento de pintar.|broxa|Lavou o pincel.
+pincelada|f|Traço de pincel.|toque|Deu a última pincelada.
+pinga|f|Cachaça; gota.|cachaça|Bebeu uma pinga.
+pingar|v|Cair gota a gota.|gotejar|A torneira pingava.
+pingente|m|Enfeite pendurado.|berloque|Usava um pingente.
+pingo|m|Gota.|gota|Caiu um pingo na página.
+pinguim|m|Ave do gelo que não voa.||O pinguim mergulhou.
+pinha|f|Fruto do pinheiro.||Juntou pinhas para o fogo.
+pinhal|m|Mata de pinheiros.|pinheiral|Atravessou o pinhal.
+pinhão|m|Semente do pinheiro.||Assou pinhões.
+pinheiro|m|Árvore de folhas em agulha.||O pinheiro balançava.
+pinho|m|Madeira do pinheiro; violão.|violão|Tocava seu pinho.
+pinote|m|Salto.|cabriola|O cabrito deu pinotes.
+pinta|f|Pequena mancha; aparência.|sinal|Tinha uma pinta no queixo.
+pintar|v|Cobrir de cor; retratar.|colorir|Pintou a porta de azul.
+pintassilgo|m|Passarinho amarelo de canto bonito.||O pintassilgo cantava.
+pinto|m|Filhote de galinha.|pintinho|O pinto piava.
+pintor|m|Quem pinta.|artista|O pintor limpou os pincéis.
+pintura|f|Obra pintada.|quadro|Admirou a pintura.
+pio|a|Devoto.|piedoso|Era um homem pio.
+piolho|m|Inseto que vive no cabelo.||Catava piolhos.
+pioneiro|m|O primeiro a fazer algo.|precursor|Foi um pioneiro do cinema.
+pior|a|Mais ruim.||Foi o pior dia.
+piorar|v|Ficar pior.|agravar|O tempo piorou.
+pipa|f|Barril de vinho; brinquedo de voar.|barril|Empinou uma pipa.
+pipilar|v|Piar.|chilrear|Os passarinhos pipilavam.
+pipoca|f|Milho estourado.||Comeu pipoca.
+pique|m|Lança; corrida; auge.|auge|Estava no pique da forma.
+piquenique|m|Refeição ao ar livre.|convescote|Fizeram um piquenique.
+piquete|m|Grupo de guarda.|patrulha|Um piquete vigiava a ponte.
+pira|f|Fogueira de cerimônia.|fogueira|Acenderam a pira.
+pirâmide|f|Construção de base quadrada e ponta.||Visitaram as pirâmides.
+piranha|f|Peixe de dentes afiados.||O rio tinha piranhas.
+pirata|m|Ladrão do mar.|corsário|O pirata enterrou o tesouro.
+pirataria|f|Roubo no mar; cópia ilegal.|saque|O livro trata de pirataria.
+pires|m|Pratinho debaixo da xícara.||Pôs a colher no pires.
+pirilampo|m|Vaga-lume.|vaga-lume|Os pirilampos piscavam.
+piroga|f|Canoa comprida.|canoa|Remaram numa piroga.
+pirraça|f|Teimosia para irritar.|birra|Fez por pirraça.
+pirralho|m|Criança pequena.|fedelho|O pirralho não parava.
+pisada|f|Marca ou ato de pisar.|passo|Ouviu pisadas.
+pisadela|f|Pisada leve.|pisão|Deu-lhe uma pisadela.
+pisar|v|Pôr o pé sobre.|calcar|Pisou na grama.
+piscadela|f|Piscada de um olho.|aceno|Deu uma piscadela.
+piscar|v|Fechar e abrir os olhos.|pestanejar|Piscou para a amiga.
+piscina|f|Tanque para nadar.||Caiu na piscina.
+piscoso|a|Que tem muito peixe.||Era um rio piscoso.
+piso|m|Chão; andar.|assoalho|O piso rangia.
+pisotear|v|Pisar com força.|calcar|Pisotearam as flores.
+pista|f|Rastro; indício.|indício|O detetive achou uma pista.
+pistola|f|Arma de fogo curta.||Sacou a pistola.
+pistoleiro|m|Quem vive de atirar.|jagunço|O pistoleiro entrou no bar.
+pitada|f|Porção que cabe entre dois dedos.|bocado|Pôs uma pitada de sal.
+pitéu|m|Comida gostosa.|iguaria|O doce era um pitéu.
+pivete|m|Menino de rua ou travesso.|garoto|O pivete sumiu.
+pivô|m|Eixo; a causa central.|centro|Foi o pivô da briga.
+pizza|f|Massa redonda assada com cobertura.||Pediram uma pizza.
+pagador|m|Quem paga.||Era um bom pagador.
+pantalona|f|Calça larga.|calça|Usava pantalonas.
+papada|f|Gordura debaixo do queixo.||Tinha uma bela papada.
+paradeiro|m|Lugar onde alguém está.|destino|Ninguém sabia seu paradeiro.
+paramentar|v|Vestir roupas de cerimônia.|adornar|O bispo se paramentou.
+parecença|f|Semelhança.|semelhança|Havia parecença entre os irmãos.
+páscoa|f|Festa que celebra a ressurreição ou a saída do Egito.||Viajaram na Páscoa.
+pasquim|m|Jornal ou folha de zombaria e ataque.|panfleto|O pasquim atacava o prefeito.
+passamanaria|f|Fitas e franjas de enfeite.|galões|A cortina tinha passamanaria.
+passarada|f|Muitos pássaros.||A passarada acordou cedo.
+passeata|f|Marcha de protesto.|manifestação|Foram à passeata.
+pasta|f|Massa mole; capa para guardar papéis.||Guardou os contos numa pasta.
+pastoso|a|Grosso como pasta.|viscoso|Falava com voz pastosa.
+patarata|f|Mentira de fanfarrão.|lorota|Ninguém crê em pataratas.
+patinhar|v|Agitar os pés na água ou lama.|chapinhar|O menino patinhava nas poças.
+pedregal|m|Lugar cheio de pedras.|pedreira|Atravessaram o pedregal.
+penada|f|Traço de pena de escrever.||Resolveu tudo de uma penada.
+penalizar|v|Causar pena ou castigar.|punir|A história o penalizou.
+penates|m|Deuses do lar; a própria casa.|lar|Voltou aos penates.
+pensador|m|Quem reflete sobre grandes questões.|filósofo|Era um pensador original.
+pênsil|a|Suspenso.|suspenso|Atravessou a ponte pênsil.
+pensionato|m|Casa de hóspedes, sobretudo estudantes.|internato|Vivia num pensionato.
+periclitar|v|Correr perigo.|perigar|O negócio periclitava.
+perlustrar|v|Percorrer observando.|percorrer|Perlustrou os arquivos.
+persignar-se|v|Fazer o sinal da cruz.|benzer-se|Persignou-se ao passar.
+pervagar|v|Andar por vários lugares.|percorrer|Pervagou os campos.
+pesadume|m|Tristeza.|pesar|Sentia um pesadume no peito.
+pêsames|m|Palavras de consolo por uma morte.|condolências|Deu os pêsames.
+pespontar|v|Coser com pontos pequenos.|costurar|Pespontou a bainha.
+petrechos|m|Utensílios para uma tarefa.|apetrechos|Juntou os petrechos de pesca.
+picaresco|a|De malandro esperto, em histórias.|burlesco|É um romance picaresco.
+pieguice|f|Sentimentalismo exagerado.|melosidade|Escrevia sem pieguice.
+pigarrear|v|Limpar a garganta com ruído.||Pigarreou antes de falar.
+pigarro|m|Ruído para limpar a garganta.||Tinha um pigarro insistente.
+pimpolho|m|Criança pequena.|menino|O pimpolho dormiu.
+pina|f|Peça curva da roda de carroça.||Trocou uma pina da roda.
+pirueta|f|Giro sobre um pé.|rodopio|A bailarina fez piruetas.
+pitar|v|Fumar.|fumar|Pitava na varanda.
+pitonisa|f|Mulher que fazia profecias.|profetisa|A pitonisa falou em enigmas.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
