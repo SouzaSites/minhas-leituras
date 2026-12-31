@@ -7571,6 +7571,852 @@ puerilidade|f|Atitude de criança.|infantilidade|Riu da própria puerilidade.
 pugilato|m|Luta a socos.|boxe|A discussão virou pugilato.
 pugnaz|a|Briguento, combativo.|combativo|Era um crítico pugnaz.
 puxada|f|Ato de puxar.|puxão|Deu uma puxada na corda.
+quadra|f|Quarteirão; campo de jogo; estrofe de quatro versos.|quarteirão|Deu a volta na quadra.
+quadrado|m|Figura de quatro lados iguais.||Desenhou um quadrado.
+quadragésimo|a|Que vem depois do trigésimo nono.||Leu o quadragésimo poema.
+quadrante|m|Quarta parte de um círculo; relógio de sol.||O quadrante marcava meio-dia.
+quadrar|v|Combinar, ajustar-se.|condizer|A resposta não quadrava com os fatos.
+quadriculado|a|Dividido em quadradinhos.|xadrez|Usou papel quadriculado.
+quadrilha|f|Bando de ladrões; dança de festa junina.|bando|A polícia prendeu a quadrilha.
+quadro|m|Pintura; painel de escrever.|tela|Pendurou o quadro.
+quadrúpede|m|Animal de quatro patas.||O cavalo é um quadrúpede.
+quádruplo|m|Quatro vezes a quantidade.||Pagou o quádruplo.
+qual|s|Palavra que pergunta por uma escolha.||Qual livro você quer?
+qualidade|f|Característica; virtude.|atributo|A paciência é sua maior qualidade.
+qualificar|v|Dar título ou classificar.|classificar|Qualificou o gesto de heroico.
+qualificativo|m|Palavra que dá uma qualidade.|epíteto|Não merecia tal qualificativo.
+qualitativo|a|Da qualidade.||Fez uma análise qualitativa.
+qualquer|s|Não importa qual.||Pegue qualquer um.
+quando|d|Em que momento.||Quando você chega?
+quantia|f|Soma de dinheiro.|soma|Guardou uma boa quantia.
+quantidade|f|Porção que se pode contar ou medir.|número|Tinha grande quantidade de livros.
+quantioso|a|Numeroso, avultado.|vultoso|Herdou bens quantiosos.
+quanto|d|Que quantidade.||Quanto custa?
+quão|d|Como, quanto.|quanto|Não sabia quão longe era.
+quarenta|s|Quatro vezes dez.||Fez quarenta anos.
+quarentena|f|Isolamento para evitar contágio.|isolamento|Ficou em quarentena.
+quaresma|f|Os quarenta dias antes da Páscoa.||Jejuava na quaresma.
+quarta-feira|f|O dia depois de terça.||Viajou na quarta-feira.
+quarteirão|m|Conjunto de casas entre ruas.|quadra|Morava no mesmo quarteirão.
+quartel|m|Casa de soldados.|caserna|Voltou ao quartel.
+quarteto|m|Grupo de quatro; estrofe de quatro versos.||Um quarteto tocava.
+quarto|m|Cômodo de dormir.|aposento|Leu no quarto.
+quartzo|m|Mineral duro e brilhante.|cristal|Achou um quartzo rosa.
+quase|d|Perto de, por pouco.||Quase perdeu o trem.
+quatro|s|O número depois do três.||Saíram às quatro.
+quatrocentos|s|Quatro vezes cem.||O livro tem quatrocentas páginas.
+quebra|f|Ato de quebrar; falência.|ruptura|Houve quebra de confiança.
+quebra-cabeça|m|Jogo de encaixe; problema difícil.|enigma|Montou o quebra-cabeça.
+quebrada|f|Encosta ou grota.|grota|A casa ficava numa quebrada.
+quebradiço|a|Que quebra fácil.|frágil|O papel velho era quebradiço.
+quebrado|a|Em pedaços; sem dinheiro.|partido|O copo está quebrado.
+quebranto|m|Fraqueza atribuída a mau-olhado.|mau-olhado|A avó benzeu o quebranto.
+quebrar|v|Partir em pedaços.|partir|Quebrou a xícara.
+queda|f|Ato de cair.|tombo|Sofreu uma queda.
+quedo|a|Parado, quieto.|imóvel|Ficou quedo no escuro.
+queijo|m|Alimento feito do leite coalhado.||Cortou o queijo.
+queimação|f|Sensação de ardor.|ardor|Sentia queimação no estômago.
+queimada|f|Fogo no mato.|incêndio|A fumaça vinha de uma queimada.
+queimadura|f|Ferida causada por calor.||Tratou a queimadura.
+queimar|v|Destruir pelo fogo; arder.|incendiar|Queimou as cartas.
+queixa|f|Reclamação.|reclamação|Fez uma queixa.
+queixada|f|Osso do queixo; porco do mato.|mandíbula|Tinha a queixada larga.
+queixar-se|v|Reclamar.|lamentar-se|Queixava-se do frio.
+queixo|m|A ponta de baixo do rosto.||Apoiou o queixo na mão.
+quelônio|m|Tartaruga.|tartaruga|O museu exibe um quelônio gigante.
+quem|s|Que pessoa.||Quem bateu à porta?
+quentar|v|Aquecer.|esquentar|Sentou para quentar ao sol.
+quente|a|De temperatura alta.|cálido|Bebeu um chá quente.
+quentura|f|Calor.|calor|Sentia a quentura do fogo.
+quepe|m|Boné de militar.|boné|O guarda tirou o quepe.
+quer|s|Usado em "quer... quer": tanto faz.||Irei, quer chova, quer faça sol.
+querela|f|Disputa, queixa.|contenda|Uma velha querela os separava.
+querelar|v|Apresentar queixa na justiça.|processar|Querelou contra o vizinho.
+querença|f|Afeto; lugar querido.|afeição|O gado voltava à querença.
+querer|v|Desejar.|desejar|Queria ler o final.
+querido|a|Muito amado.|amado|Escreveu ao amigo querido.
+quermesse|f|Festa beneficente ao ar livre.|bazar|Foram à quermesse.
+querosene|m|Líquido usado em lampião.||Encheu o lampião de querosene.
+querubim|m|Anjo.|anjo|O menino tinha rosto de querubim.
+quesito|m|Item de uma avaliação.|item|Ganhou nota alta nesse quesito.
+questão|f|Pergunta; assunto.|assunto|Era uma questão delicada.
+questionar|v|Pôr em dúvida; perguntar.|indagar|Questionou a versão oficial.
+questionário|m|Lista de perguntas.|formulário|Respondeu ao questionário.
+quiabo|m|Legume verde e viscoso.||Cozinhou frango com quiabo.
+quício|m|Dobradiça de porta.|gonzo|A porta saiu dos quícios.
+quietação|f|Calma, repouso.|sossego|Buscava a quietação do campo.
+quieto|a|Parado, calado.|sossegado|O menino ficou quieto.
+quietude|f|Calma.|serenidade|Amava a quietude da noite.
+quilate|m|Medida de pureza do ouro; valor.|valor|Era um autor de grande quilate.
+quilha|f|Peça de baixo do casco do navio.||A quilha tocou a areia.
+quilo|m|Mil gramas.||Comprou um quilo de café.
+quilombo|m|Povoado de pessoas que fugiam da escravidão.||Palmares foi o quilombo mais famoso.
+quilômetro|m|Mil metros.||Andou um quilômetro.
+quimérico|a|Imaginário.|fantasioso|Tinha planos quiméricos.
+química|f|Ciência das substâncias; afinidade.|afinidade|Havia química entre os dois.
+quimono|m|Roupa japonesa larga.||Vestia um quimono.
+quina|f|Canto, ângulo.|canto|Bateu na quina da mesa.
+quinado|a|Preparado com quina.||Tomava vinho quinado.
+quincha|f|Cobertura de palha.|colmo|O rancho tinha quincha nova.
+quinhentos|s|Cinco vezes cem.||Pagou quinhentos.
+quinquagésimo|a|Que vem depois do quadragésimo nono.||Era o quinquagésimo aniversário.
+quinquênio|m|Período de cinco anos.|lustro|Passou um quinquênio fora.
+quinquilharia|f|Objetos de pouco valor.|bugigangas|O baú guardava quinquilharias.
+quinta|f|Propriedade rural.|chácara|Passaram o verão na quinta.
+quinta-feira|f|O dia depois de quarta.||Chegou na quinta-feira.
+quintal|m|Terreno nos fundos da casa.||Brincava no quintal.
+quinteto|m|Grupo de cinco.||Ouviu um quinteto de sopros.
+quinto|a|Que vem depois do quarto.||Morava no quinto andar.
+quintuplicar|v|Multiplicar por cinco.||O preço quintuplicou.
+quinze|s|Catorze mais um.||Tinha quinze anos.
+quinzena|f|Período de quinze dias.||Recebia por quinzena.
+quiosque|m|Pequena barraca de venda.|barraca|Comprou o jornal no quiosque.
+quiproquó|m|Confusão de uma coisa com outra.|equívoco|A comédia vive de quiproquós.
+quiromancia|f|Leitura das linhas da mão.||A cigana praticava quiromancia.
+quisto|m|Bolsa que se forma no corpo.|cisto|O médico tirou um quisto.
+quitanda|f|Loja de frutas e verduras.|mercearia|Passou na quitanda.
+quitandeiro|m|Dono de quitanda.||O quitandeiro separou as maçãs.
+quitar|v|Pagar o que se deve.|liquidar|Quitou a dívida.
+quite|a|Sem dívida.|liberado|Agora estamos quites.
+quitute|m|Comida saborosa.|petisco|A mesa estava cheia de quitutes.
+quixotada|f|Ato generoso e sem juízo.|bravata|Meteu-se numa quixotada.
+quociente|m|Resultado de uma divisão.||Calculou o quociente.
+quota|f|Parte que cabe a cada um.|cota|Pagou a sua quota.
+quotidiano|a|De todo dia.|diário|Descreveu a vida quotidiana.
+rã|f|Animal parecido com o sapo, de pele lisa.||A rã pulou no lago.
+rabanada|f|Fatia de pão frita e doce; golpe de cauda.||Fez rabanadas no Natal.
+rabanete|m|Raiz vermelha e ardida.||Pôs rabanete na salada.
+rabear|v|Mexer a cauda; escapar de lado.|abanar|O carro rabeou na lama.
+rabeca|f|Violino rústico.|violino|O velho tocava rabeca.
+rabecão|m|Carro que leva mortos.||O rabecão parou na porta.
+rabi|m|Mestre judeu.|rabino|O rabi explicou o texto.
+rabicho|m|Trança ou rabo de cabelo; namorico.|trança|Usava um rabicho.
+rabino|m|Líder religioso judeu.|rabi|O rabino leu a oração.
+rabiscar|v|Riscar ou escrever sem cuidado.|garatujar|Rabiscou a margem.
+rabisco|m|Risco mal feito.|garatuja|A página estava cheia de rabiscos.
+rabo|m|Cauda.|cauda|O cão abanava o rabo.
+rabugem|f|Mau humor constante.|ranzinzice|A rabugem do avô era famosa.
+rabugento|a|Que reclama de tudo.|ranzinza|Era um velho rabugento.
+raça|f|Grupo de animais da mesma origem; garra.|linhagem|Era um cão de raça.
+ração|f|Porção de comida.|porção|Deu ração ao cavalo.
+racha|f|Fenda.|rachadura|Havia uma racha na parede.
+rachadura|f|Fenda.|trinca|A água entrava pela rachadura.
+rachar|v|Fender, partir.|fender|O frio rachou os lábios.
+raciocinar|v|Pensar com lógica.|refletir|Mal conseguia raciocinar.
+raciocínio|m|Encadeamento de ideias.|lógica|Acompanhou o raciocínio.
+racional|a|Que usa a razão.|lógico|Buscou uma explicação racional.
+racionar|v|Dividir em porções para durar.|poupar|Racionaram a água.
+racismo|m|Preconceito contra pessoas por sua raça.||O livro denuncia o racismo.
+radiação|f|Energia que se espalha em raios.||Mediram a radiação.
+radiar|v|Brilhar, irradiar.|irradiar|O rosto radiava alegria.
+radical|a|Que vai até a raiz; extremo.|extremo|Houve uma mudança radical.
+rádio|m|Aparelho que transmite som.||Ligou o rádio.
+radiografia|f|Imagem do interior do corpo.||A radiografia mostrou a fratura.
+radioso|a|Brilhante, alegre.|resplandecente|Fazia uma manhã radiosa.
+raer|v|Raspar.|rapar|Raeu o couro.
+rafeiro|m|Cão sem raça.|vira-lata|Um rafeiro o seguiu.
+raia|f|Linha, limite; peixe achatado.|limite|Chegou às raias da loucura.
+raiar|v|Começar a brilhar.|alvorecer|Partiram ao raiar do dia.
+rainha|f|Mulher que reina; esposa do rei.|soberana|A rainha abriu a sessão.
+raio|m|Descarga elétrica; feixe de luz.|faísca|Um raio riscou o céu.
+raiva|f|Ira.|fúria|Sentiu raiva.
+raivoso|a|Cheio de raiva.|furioso|Deu um grito raivoso.
+raiz|f|Parte da planta presa na terra; origem.|origem|A raiz do problema era antiga.
+rajada|f|Sopro forte e repentino.|lufada|Uma rajada abriu a janela.
+ralar|v|Desfazer no ralador; atormentar.|esfarelar|Ralou o queijo.
+ralé|f|Gente desprezada, em tom ofensivo.|plebe|O nobre chamava o povo de ralé.
+ralhar|v|Repreender.|repreender|Ralhou com o menino.
+ralho|m|Repreensão.|bronca|Levou um ralho.
+ralo|m|Buraco por onde a água escoa.||O anel caiu no ralo.
+rama|f|Os ramos das plantas.|ramagem|Pássaros escondiam-se na rama.
+ramagem|f|Conjunto de ramos.|folhagem|A luz passava pela ramagem.
+ramal|m|Ramificação de estrada ou linha.|desvio|Tomaram o ramal da esquerda.
+ramalhete|m|Pequeno buquê.|buquê|Levou um ramalhete de violetas.
+ramificar|v|Dividir-se em ramos.|bifurcar|O rio se ramificava.
+ramo|m|Galho; área de atividade.|galho|Um ramo bateu na janela.
+rampa|f|Plano inclinado.|ladeira|Subiu a rampa.
+rancho|m|Casa rústica; grupo em festa.|choupana|Pernoitaram num rancho.
+ranço|m|Gosto de gordura velha; antipatia.|bafio|A manteiga tinha ranço.
+rançoso|a|Com ranço; antiquado.|antiquado|Tinha ideias rançosas.
+ranger|v|Fazer ruído de atrito.|chiar|A porta rangia.
+ranhura|f|Sulco estreito.|fenda|A peça encaixa na ranhura.
+rapace|a|Que rouba; ave de rapina.|voraz|Tinha um olhar rapace.
+rapariga|f|Moça, em Portugal.|moça|No romance português, a rapariga canta.
+rapaz|m|Homem jovem.|moço|Um rapaz pediu informação.
+rapé|m|Tabaco em pó para cheirar.||O barão tomava rapé.
+rapidez|f|Velocidade.|presteza|Leu com rapidez.
+rápido|a|Veloz.|ligeiro|Deu um olhar rápido.
+rapina|f|Roubo violento; caça das aves de garras.|saque|A águia é ave de rapina.
+rapinar|v|Roubar.|pilhar|Os bandos rapinavam as vilas.
+raposa|f|Animal de cauda peluda, tido como esperto.||A raposa rondava o galinheiro.
+raptar|v|Levar alguém à força.|sequestrar|Raptaram a princesa.
+rapto|m|Sequestro.|sequestro|O rapto abalou a corte.
+raquítico|a|Fraco e mal desenvolvido.|mirrado|Era um arbusto raquítico.
+raramente|d|Poucas vezes.||Raramente saía.
+rarear|v|Ficar escasso.|escassear|As visitas rarearam.
+rarefazer|v|Tornar menos denso.|diluir|No alto, o ar se rarefaz.
+raridade|f|Coisa difícil de achar.|preciosidade|Aquela edição é uma raridade.
+raro|a|Pouco comum.|incomum|Achou um selo raro.
+rasante|a|Muito baixo, rente.||O avião deu um voo rasante.
+rascunho|m|Primeira versão de um texto.|esboço|Jogou fora o rascunho.
+rasgão|m|Corte em tecido ou papel.|rasgo|A calça tinha um rasgão.
+rasgar|v|Romper, partir em pedaços.|romper|Rasgou a carta.
+rasgo|m|Corte; gesto marcante.|lance|Teve um rasgo de coragem.
+raso|a|Pouco fundo; plano.|superficial|O rio ali era raso.
+raspar|v|Tirar a superfície.|rapar|Raspou a tinta.
+rasteiro|a|Que se arrasta; vulgar.|vulgar|Era uma planta rasteira.
+rastejar|v|Arrastar-se.|arrastar-se|A cobra rastejava.
+rastelo|m|Ancinho.|ancinho|Juntou as folhas com o rastelo.
+rastilho|m|Fio que leva o fogo ao explosivo.|estopim|A notícia foi um rastilho.
+rasto|m|Marca deixada.|rastro|Seguiram o rasto.
+rastrear|v|Seguir pelas marcas.|seguir|Rastrearam o animal.
+rastro|m|Sinal que fica da passagem.|pegada|Sumiu sem deixar rastro.
+ratazana|f|Rato grande.|rato|Uma ratazana correu no porão.
+ratear|v|Dividir proporcionalmente.|repartir|Ratearam a despesa.
+rateio|m|Divisão de um valor.|divisão|Fizeram o rateio.
+ratificar|v|Confirmar.|confirmar|Ratificou o acordo.
+rato|m|Pequeno roedor.|camundongo|O rato roeu o livro.
+ratoeira|f|Armadilha para ratos.|armadilha|Armou a ratoeira.
+ravina|f|Vale estreito cavado pela água.|barranco|O carro caiu na ravina.
+razão|f|Capacidade de pensar; motivo.|motivo|Você tem razão.
+razoável|a|Aceitável, sensato.|sensato|Fez um preço razoável.
+ré|f|Parte de trás do navio; mulher acusada.|popa|O carro deu ré.
+reação|f|Resposta a um fato.|resposta|Teve uma reação estranha.
+reacionário|a|Contrário a mudanças.|retrógrado|Era um jornal reacionário.
+reaver|v|Recuperar.|recuperar|Reouve o anel.
+reagir|v|Responder a uma ação.|responder|Não reagiu à ofensa.
+real|a|Que existe; do rei.|verdadeiro|A história é real.
+realçar|v|Destacar.|salientar|A luz realçava o rosto.
+realce|m|Destaque.|destaque|Deu realce ao detalhe.
+realejo|m|Instrumento de manivela que toca músicas.||Um realejo tocava na esquina.
+realeza|f|Família dos reis; grandeza.|majestade|A realeza assistiu.
+realidade|f|O que existe de fato.|verdade|Fugia da realidade.
+realismo|m|Modo de ver as coisas como são.|objetividade|O realismo do romance impressiona.
+realista|a|Que vê as coisas como são.|objetivo|Seja realista.
+realizar|v|Fazer acontecer.|efetuar|Realizou um sonho.
+realmente|d|De fato.|deveras|Era realmente bom.
+reanimar|v|Dar ânimo de novo.|revigorar|O café o reanimou.
+reatar|v|Atar de novo; retomar.|retomar|Reataram a amizade.
+rebaixar|v|Baixar; humilhar.|diminuir|Não se rebaixava a mentir.
+rebanho|m|Grupo de gado.|manada|O pastor juntou o rebanho.
+rebate|m|Sinal de alarme.|alarme|Foi um falso rebate.
+rebater|v|Bater de volta; contestar.|contestar|Rebateu a acusação.
+rebelar|v|Revoltar.|insurgir|Os presos se rebelaram.
+rebelde|a|Que não obedece.|insubmisso|Era um jovem rebelde.
+rebeldia|f|Revolta.|insubmissão|A rebeldia o marcou.
+rebelião|f|Revolta armada ou coletiva.|levante|Houve uma rebelião.
+rebentar|v|Estourar; surgir com força.|estourar|A represa rebentou.
+rebento|m|Broto; filho.|broto|A roseira deu um rebento.
+rebite|m|Pino que prende chapas.||O rebite soltou.
+rebocar|v|Puxar um veículo; cobrir de reboco.|puxar|Rebocaram o carro.
+reboco|m|Massa que cobre a parede.|argamassa|O reboco caía.
+rebolar|v|Mexer os quadris.|requebrar|Dançava rebolando.
+rebolo|m|Pedra redonda de afiar.|esmeril|Afiou a faca no rebolo.
+reboliço|m|Agitação barulhenta.|alvoroço|Foi um reboliço na rua.
+reboque|m|Ato de puxar um veículo.||Levaram o carro a reboque.
+rebordar|v|Bordar de novo; enfeitar.||Rebordou a toalha.
+rebotalho|m|O que sobra sem valor.|refugo|Ficou só o rebotalho.
+rebuçado|m|Bala de açúcar.|bala|Deu um rebuçado ao neto.
+rebuçar|v|Esconder com capa ou disfarce.|encobrir|Rebuçou o rosto.
+rebuscar|v|Procurar com cuidado.|revolver|Rebuscou as gavetas.
+recado|m|Mensagem curta.|aviso|Deixou um recado.
+recair|v|Cair de novo.|reincidir|O doente recaiu.
+recaída|f|Volta de uma doença ou vício.|reincidência|Teve uma recaída.
+recalcar|v|Pisar ou reprimir.|reprimir|Recalcava a tristeza.
+recalcitrar|v|Resistir com teimosia.|resistir|Recalcitrou contra a ordem.
+recalque|m|Sentimento reprimido.|repressão|Falava dos seus recalques.
+recanto|m|Canto escondido e agradável.|refúgio|Achou um recanto para ler.
+recapitular|v|Resumir o que foi dito.|resumir|Recapitulou os fatos.
+recatado|a|Discreto, modesto.|reservado|Era uma moça recatada.
+receber|v|Aceitar o que é dado; acolher.|acolher|Recebeu a visita.
+recebimento|m|Ato de receber.|recepção|Acusou o recebimento.
+receita|f|Instrução de preparo; dinheiro que entra.|rendimento|Seguiu a receita.
+receitar|v|Indicar um remédio.|prescrever|O médico receitou repouso.
+recém|d|Há pouco tempo.||Era um recém-chegado.
+recender|v|Exalar perfume.|cheirar|A sala recendia a jasmim.
+recente|a|De pouco tempo.|novo|É um fato recente.
+receoso|a|Que teme.|temeroso|Ficou receoso.
+recepção|f|Ato de receber; festa.|acolhida|Teve boa recepção.
+receptáculo|m|Recipiente.|vaso|A urna é um receptáculo.
+receptivo|a|Aberto a receber.|acolhedor|Mostrou-se receptivo.
+recessivo|a|Que fica escondido ou recua.||É um traço recessivo.
+recesso|m|Pausa; lugar retirado.|férias|O tribunal está em recesso.
+rechaçar|v|Repelir.|repelir|Rechaçaram o ataque.
+rechear|v|Encher por dentro.|encher|Recheou o bolo.
+recheio|m|O que vai dentro.|conteúdo|O recheio era de doce de leite.
+rechonchudo|a|Gordinho.|roliço|O bebê era rechonchudo.
+recibo|m|Comprovante de pagamento.|comprovante|Pediu o recibo.
+recidiva|f|Volta de uma doença.|recaída|O médico temia a recidiva.
+recife|m|Rochas à flor do mar.|arrecife|O barco bateu num recife.
+recinto|m|Espaço fechado.|sala|Deixou o recinto.
+recipiente|m|Vasilha.|vasilhame|Pôs a água num recipiente.
+reciprocidade|f|Troca igual.|correspondência|Esperava reciprocidade.
+recíproco|a|De um para o outro.|mútuo|Havia respeito recíproco.
+recitação|f|Ato de dizer versos.|declamação|A recitação emocionou.
+recital|m|Apresentação de música ou poesia.|concerto|Foi a um recital.
+recitar|v|Dizer de cor em voz alta.|declamar|Recitou um soneto.
+reclamação|f|Queixa.|protesto|Fez uma reclamação.
+reclamar|v|Queixar-se; exigir.|protestar|Reclamou do barulho.
+reclamo|m|Anúncio; chamado.|anúncio|Os reclamos brilhavam na rua.
+reclusão|f|Isolamento, prisão.|retiro|Viveu em reclusão.
+recluso|a|Que vive isolado.|isolado|O autor era recluso.
+recobrar|v|Recuperar.|reaver|Recobrou os sentidos.
+recobrir|v|Cobrir de novo ou por inteiro.|revestir|A neve recobria tudo.
+recolher|v|Apanhar, guardar.|juntar|Recolheu os papéis.
+recolhimento|m|Isolamento para pensar.|retiro|Passou o dia em recolhimento.
+recomeçar|v|Começar de novo.|reiniciar|Recomeçou o capítulo.
+recomendação|f|Conselho ou indicação.|conselho|Seguiu a recomendação.
+recomendar|v|Indicar.|aconselhar|Recomendou o livro.
+recompensa|f|Prêmio.|retribuição|Ofereceram uma recompensa.
+recompensar|v|Premiar.|retribuir|O final recompensa o leitor.
+recôncavo|m|Terra em volta de uma baía.||Nasceu no recôncavo.
+reconciliar|v|Fazer as pazes.|congraçar|Reconciliou-se com o pai.
+reconfortar|v|Consolar.|consolar|A carta o reconfortou.
+reconhecer|v|Identificar; admitir.|identificar|Reconheceu a voz.
+reconhecido|a|Grato.|grato|Ficou muito reconhecido.
+reconhecimento|m|Ato de identificar; gratidão.|gratidão|Ganhou o reconhecimento tarde.
+reconquistar|v|Conquistar de novo.|recuperar|Reconquistou a confiança.
+reconsiderar|v|Pensar de novo.|repensar|Pediu que reconsiderasse.
+reconstituir|v|Montar de novo como era.|refazer|Reconstituíram o crime.
+reconstruir|v|Construir de novo.|reerguer|Reconstruíram a ponte.
+recontar|v|Contar de novo.||Recontou o dinheiro.
+recordação|f|Lembrança.|memória|Era uma recordação da infância.
+recorde|m|Melhor marca já feita.||Bateu o recorde.
+recorrer|v|Pedir ajuda; apelar.|apelar|Recorreu ao dicionário.
+recortar|v|Cortar as bordas.|talhar|Recortou a notícia.
+recorte|m|Pedaço cortado.|retalho|Guardava recortes de jornal.
+recostar|v|Encostar-se.|reclinar|Recostou-se na poltrona.
+recrear|v|Divertir.|entreter|Recreava-se com charadas.
+recreio|m|Intervalo para brincar.|intervalo|Lia no recreio.
+recriar|v|Criar de novo.||O filme recria a época.
+recriminar|v|Censurar.|repreender|Não o recriminou.
+recruta|m|Soldado novo.|novato|O recruta errou o passo.
+recrutar|v|Alistar.|convocar|Recrutaram voluntários.
+récua|f|Fila de animais de carga.|tropa|Passou uma récua de mulas.
+recuo|m|Ato de recuar.|retirada|Houve um recuo.
+recuperar|v|Reaver.|reaver|Recuperou a saúde.
+recurso|m|Meio; apelação.|meio|Era o último recurso.
+recusa|f|Ato de não aceitar.|negativa|Ouviu uma recusa.
+recusar|v|Não aceitar.|rejeitar|Recusou o convite.
+redação|f|Texto escrito; equipe de um jornal.|texto|Fez uma redação.
+redarguir|v|Responder argumentando.|replicar|Redarguiu sem demora.
+redator|m|Quem escreve ou revisa textos.|escritor|O redator cortou o final.
+rede|f|Malha de fios; cama suspensa.|malha|Dormiu na rede.
+rédea|f|Correia que guia o cavalo; controle.|freio|Tomou as rédeas da casa.
+redemoinho|m|Giro de água ou vento.|turbilhão|Um redemoinho ergueu o pó.
+redenção|f|Salvação.|salvação|O herói busca redenção.
+redentor|m|Quem salva.|salvador|Esperavam um redentor.
+redigir|v|Escrever um texto.|escrever|Redigiu a carta.
+redil|m|Curral de ovelhas.|aprisco|As ovelhas voltaram ao redil.
+redimir|v|Salvar, reparar uma culpa.|resgatar|O gesto o redimiu.
+redistribuir|v|Distribuir de novo.||Redistribuíram as tarefas.
+redobrar|v|Aumentar muito.|intensificar|Redobrou o cuidado.
+redoma|f|Campânula de vidro que protege.|campânula|Guardava a flor numa redoma.
+redondeza|f|Os arredores.|arredores|Era conhecido nas redondezas.
+redondo|a|Em forma de círculo.|circular|A mesa era redonda.
+redor|m|A volta.|arredor|Olhou ao redor.
+redução|f|Diminuição.|corte|Houve redução de preço.
+redundância|f|Repetição desnecessária.|excesso|O texto tinha redundâncias.
+redundante|a|Repetido sem necessidade.|supérfluo|Era uma frase redundante.
+reduto|m|Lugar de defesa; refúgio.|baluarte|O café era um reduto de poetas.
+reduzir|v|Diminuir.|diminuir|Reduziu o passo.
+reedificar|v|Construir de novo.|reconstruir|Reedificaram a capela.
+reeditar|v|Publicar de novo.|reimprimir|Reeditaram o romance.
+reeducar|v|Educar de novo.||Reeducou a postura.
+reeleger|v|Eleger de novo.||Reelegeram o prefeito.
+reembolsar|v|Devolver o dinheiro gasto.|ressarcir|Reembolsaram a passagem.
+reembolso|m|Devolução de dinheiro.|restituição|Pediu reembolso.
+reencarnar|v|Voltar a nascer em outro corpo.||Acreditava que ia reencarnar.
+reentrar|v|Entrar de novo.|regressar|Reentrou na sala.
+reentrância|f|Parte que entra para dentro.|cavidade|Escondeu a chave numa reentrância.
+refazer|v|Fazer de novo.|reconstruir|Refez o caminho.
+refece|a|Vil, baixo.|reles|Tratou-o como gente refece.
+refego|m|Dobra ou prega.|prega|O bebê tinha refegos nas pernas.
+refeição|f|Comida de uma hora do dia.|repasto|Fez uma refeição leve.
+refeito|a|Recuperado.|restabelecido|Já estava refeito do susto.
+refeitório|m|Sala de refeições.||Comeram no refeitório.
+refém|s|Pessoa presa para exigir algo.|cativo|Fizeram-no refém.
+referência|f|Menção; fonte.|alusão|Fez referência ao poema.
+referendar|v|Confirmar, aprovar.|endossar|Referendaram a decisão.
+referendo|m|Consulta ao povo.|plebiscito|Fizeram um referendo.
+referir|v|Mencionar.|citar|Referiu-se ao pai.
+refinado|a|Elegante, apurado.|requintado|Tinha gosto refinado.
+refinar|v|Tornar mais puro.|apurar|Refinou o estilo.
+reflexão|f|Pensamento demorado.|meditação|O livro convida à reflexão.
+reflexivo|a|Que reflete.|meditativo|Estava reflexivo.
+reflexo|m|Imagem devolvida; reação automática.|imagem|Viu seu reflexo na água.
+refluir|v|Correr para trás.|recuar|A maré refluiu.
+refluxo|m|Movimento de volta.|vazante|O refluxo descobriu a areia.
+reforçar|v|Tornar mais forte.|fortalecer|Reforçou a porta.
+reforço|m|Ajuda a mais.|auxílio|Chegou o reforço.
+reforma|f|Mudança para melhorar; conserto.|melhoria|A casa está em reforma.
+reformar|v|Mudar para melhor; consertar.|remodelar|Reformou a cozinha.
+reformatório|m|Casa de correção para menores.||Passou anos num reformatório.
+refrão|m|Parte repetida de uma canção.|estribilho|Todos cantaram o refrão.
+refratário|a|Resistente; que não aceita.|avesso|Era refratário a conselhos.
+refrear|v|Conter.|conter|Refreou o impulso.
+refrescante|a|Que refresca.|fresco|Tomou uma bebida refrescante.
+refrescar|v|Tornar fresco.|arejar|A chuva refrescou a tarde.
+refresco|m|Bebida fresca.|suco|Ofereceu um refresco.
+refrigerar|v|Esfriar.|resfriar|Refrigerou o leite.
+refugiado|m|Quem fugiu do país por perigo.|exilado|Acolheu um refugiado.
+refugo|m|Sobra sem valor.|rebotalho|Vendeu o refugo.
+refulgente|a|Que brilha muito.|resplandecente|Usava armadura refulgente.
+refundir|v|Fundir de novo; reescrever.|reformular|Refundiu o romance.
+refutar|v|Provar que é falso.|contestar|Refutou o argumento.
+rega|f|Ato de molhar plantas.|irrigação|Era hora da rega.
+regaço|m|Colo.|colo|O gato dormia no seu regaço.
+regador|m|Vaso de molhar plantas.||Encheu o regador.
+regalar|v|Presentear; deleitar.|deliciar|Regalou-se com o doce.
+regalia|f|Privilégio.|vantagem|Gozava de regalias.
+regalo|m|Presente; prazer.|mimo|A vista era um regalo.
+regar|v|Molhar as plantas.|irrigar|Regou a horta.
+regata|f|Corrida de barcos.||Venceu a regata.
+regatear|v|Pechinchar.|pechinchar|Regateou o preço.
+regato|m|Riacho.|córrego|Um regato cortava o campo.
+regelar|v|Congelar, gelar muito.|enregelar|O vento regelava os ossos.
+regência|f|Governo provisório; arte de reger.|governo|O país viveu uma regência.
+regenerar|v|Recuperar, renovar.|restaurar|A pele se regenera.
+regente|s|Quem rege ou governa.|maestro|O regente ergueu a batuta.
+reger|v|Governar; dirigir orquestra.|dirigir|Regia o coro.
+região|f|Parte de um território.|zona|Conhecia bem a região.
+regicida|s|Quem mata um rei.||O regicida foi preso.
+regime|m|Forma de governo; dieta.|dieta|Fazia regime.
+regimento|m|Unidade do exército; regulamento.|regulamento|O regimento partiu.
+régio|a|Próprio de rei; magnífico.|real|Deu um presente régio.
+regional|a|De uma região.|local|Provou a comida regional.
+registrar|v|Anotar oficialmente.|anotar|Registrou o nascimento.
+registro|m|Anotação oficial.|assento|Não há registro disso.
+rego|m|Sulco por onde corre a água.|valeta|Abriu um rego na horta.
+regozijar|v|Alegrar muito.|exultar|Regozijou-se com a volta.
+regra|f|Norma.|norma|Não há regra sem exceção.
+regrado|a|Moderado, organizado.|metódico|Levava vida regrada.
+regrar|v|Pôr ordem.|regular|Regrava os gastos.
+regresso|m|Volta.|retorno|Esperava o seu regresso.
+régua|f|Instrumento para traçar retas e medir.||Sublinhou com a régua.
+regulamento|m|Conjunto de regras.|estatuto|Leu o regulamento.
+regular|a|Constante; médio.|constante|Tinha hábitos regulares.
+rei|m|Homem que governa um reino.|monarca|O rei convocou a corte.
+reimprimir|v|Imprimir de novo.|reeditar|Reimprimiram o livro.
+reinado|m|Tempo de governo de um rei.||Seu reinado foi longo.
+reinar|v|Governar como rei; dominar.|imperar|Reinava o silêncio.
+reincidente|a|Que repete a falta.||Era um infrator reincidente.
+reincidir|v|Cometer de novo o mesmo erro.|recair|Reincidiu na mentira.
+reiniciar|v|Começar de novo.|recomeçar|Reiniciaram a viagem.
+reino|m|Território de um rei.|monarquia|O reino estava em paz.
+reinol|a|Vindo do reino, de Portugal.||Era um comerciante reinol.
+reintegrar|v|Devolver ao lugar ou cargo.|readmitir|Reintegraram o funcionário.
+reiterar|v|Repetir, confirmar.|repetir|Reiterou o pedido.
+reitor|m|Quem dirige uma universidade.||O reitor discursou.
+reivindicar|v|Exigir um direito.|reclamar|Reivindicou a herança.
+rejeição|f|Recusa.|repúdio|Temia a rejeição.
+rejeitar|v|Não aceitar.|recusar|Rejeitou a proposta.
+rejubilar|v|Alegrar muito.|regozijar|Rejubilou com a notícia.
+rejuvenescer|v|Tornar ou parecer mais jovem.|remoçar|As férias o rejuvenesceram.
+relação|f|Ligação; lista.|vínculo|Tinham boa relação.
+relacionar|v|Ligar; listar.|associar|Relacionou os dois fatos.
+relâmpago|m|Clarão no céu antes do trovão.|raio|Um relâmpago iluminou o quarto.
+relampejar|v|Haver relâmpagos; brilhar.|faiscar|Relampejou a noite toda.
+relance|m|Olhada rápida.|vislumbre|Viu-o de relance.
+relapso|a|Que repete a falta; descuidado.|negligente|Era um aluno relapso.
+relatar|v|Contar.|narrar|Relatou o ocorrido.
+relativo|a|Que depende de outra coisa.|condicional|Tudo é relativo.
+relato|m|Narração.|narrativa|Ouviu o relato.
+relator|m|Quem apresenta um relatório.||O relator deu o voto.
+relatório|m|Exposição escrita.|parecer|Entregou o relatório.
+relaxar|v|Afrouxar; descansar.|descontrair|Relaxou os ombros.
+relegar|v|Pôr de lado.|desterrar|Relegaram o livro ao esquecimento.
+relembrar|v|Lembrar de novo.|recordar|Relembrou a viagem.
+relento|m|O sereno da noite ao ar livre.|sereno|Dormiu ao relento.
+reler|v|Ler de novo.||Relia sempre aquele livro.
+reles|a|Sem valor, ordinário.|ordinário|Era um reles impostor.
+relevante|a|Importante.|significativo|É um detalhe relevante.
+relevar|v|Perdoar; destacar.|perdoar|Relevou a falta.
+relevo|m|Saliência; destaque.|destaque|Era um autor de relevo.
+relicário|m|Caixa que guarda relíquias.||Abriu o relicário.
+religião|f|Crença e culto.|fé|Respeitava toda religião.
+religioso|a|Da religião; muito cuidadoso.|devoto|Era um homem religioso.
+relinchar|v|Fazer o som do cavalo.||O potro relinchou.
+relíquia|f|Objeto antigo e estimado.|preciosidade|A carta era uma relíquia.
+relógio|m|Aparelho que marca as horas.||O relógio parou.
+relojoeiro|m|Quem conserta relógios.||O relojoeiro trabalhava com lupa.
+relutância|f|Resistência em fazer algo.|hesitação|Aceitou com relutância.
+relutante|a|Que resiste, hesita.|hesitante|Estava relutante.
+relutar|v|Resistir, hesitar.|hesitar|Relutou em partir.
+reluzente|a|Que brilha.|luzidio|Usava botas reluzentes.
+reluzir|v|Brilhar.|resplandecer|Nem tudo que reluz é ouro.
+relva|f|Grama.|grama|Deitou na relva.
+relvado|m|Terreno coberto de relva.|gramado|Brincavam no relvado.
+remador|m|Quem rema.||Os remadores cansaram.
+remanescente|a|Que sobrou.|restante|Vendeu os exemplares remanescentes.
+remanso|m|Água parada; sossego.|calmaria|Pescava no remanso.
+remar|v|Mover o barco com remos.||Remaram até a ilha.
+rematado|a|Completo, total.|consumado|Era um rematado tolo.
+rematar|v|Concluir.|finalizar|Rematou a história.
+remate|m|Fim, acabamento.|desfecho|O remate surpreendeu.
+remedar|v|Imitar de modo zombeteiro.|arremedar|Remedava o professor.
+remediar|v|Corrigir, atenuar.|reparar|Não havia como remediar.
+remédio|m|O que cura; solução.|medicamento|Tomou o remédio.
+remela|f|Secreção que se junta no canto do olho.||Acordou com remela.
+remendar|v|Consertar com pedaço.|cerzir|Remendou a rede.
+remendo|m|Pedaço que conserta.|emenda|A calça tinha um remendo.
+remessa|f|Envio.|despacho|Chegou a remessa de livros.
+remetente|s|Quem envia.||A carta não tinha remetente.
+remeter|v|Enviar.|mandar|Remeteu o pacote.
+remexer|v|Mexer de novo, revirar.|revolver|Remexeu as gavetas.
+remir|v|Resgatar, livrar.|redimir|Quis remir a culpa.
+remissão|f|Perdão; pausa de uma doença.|perdão|Pediu remissão.
+remisso|a|Descuidado, lento.|negligente|Foi remisso no dever.
+remitir|v|Perdoar; diminuir.|abrandar|A febre remitiu.
+remo|m|Pá de mover o barco.||Perdeu um remo.
+remoçar|v|Ficar mais jovem.|rejuvenescer|O amor o remoçou.
+remoinho|m|Redemoinho.|turbilhão|A folha girou no remoinho.
+remontar|v|Vir de época antiga.|datar|A lenda remonta à Idade Média.
+remoto|a|Distante no tempo ou espaço.|longínquo|Era uma ilha remota.
+remover|v|Tirar do lugar.|retirar|Removeram as pedras.
+remuneração|f|Pagamento por trabalho.|salário|A remuneração era baixa.
+remunerar|v|Pagar.|recompensar|Remuneraram o serviço.
+rena|f|Animal do frio com chifres.||A rena puxava o trenó.
+renal|a|Dos rins.||Teve uma cólica renal.
+renascença|f|Renascimento; época de arte na Europa.|renascimento|Estudou a arte da Renascença.
+renascer|v|Nascer de novo.|ressurgir|A esperança renasceu.
+renda|f|Dinheiro que se recebe; tecido delicado.|rendimento|A toalha era de renda.
+render|v|Dar lucro; vencer.|produzir|O dia rendeu muito.
+rendição|f|Ato de se entregar.|capitulação|Assinaram a rendição.
+rendimento|m|Lucro; produção.|ganho|Vivia dos rendimentos.
+renegado|a|Que abandonou a fé ou o grupo.|apóstata|Chamavam-no de renegado.
+renegar|v|Rejeitar o que antes era seu.|abjurar|Não renegou as origens.
+renhido|a|Muito disputado.|acirrado|Foi um combate renhido.
+renitente|a|Teimoso.|obstinado|Tinha uma tosse renitente.
+renome|m|Fama.|prestígio|Era um autor de renome.
+renovação|f|Ato de tornar novo.|reforma|Pediu a renovação do contrato.
+renovar|v|Tornar novo.|restaurar|Renovou o empréstimo.
+rentável|a|Que dá lucro.|lucrativo|A loja é rentável.
+rente|a|Muito próximo.|junto|Passou rente ao muro.
+renunciar|v|Abrir mão.|abdicar|Renunciou ao cargo.
+reorganizar|v|Organizar de novo.|rearranjar|Reorganizou a estante.
+reparação|f|Conserto; compensação.|conserto|Exigiu reparação.
+reparar|v|Consertar; notar.|notar|Reparou na cicatriz.
+reparo|m|Conserto; observação.|conserto|Fez um reparo no telhado.
+repartição|f|Divisão; setor público.|seção|Trabalhava numa repartição.
+repartir|v|Dividir.|distribuir|Repartiu o bolo.
+repassar|v|Passar de novo; estar impregnado.|rever|Repassou a lição.
+repasto|m|Refeição.|banquete|Sentaram-se ao repasto.
+repatriar|v|Devolver à pátria.||Repatriaram os exilados.
+repelão|m|Puxão ou empurrão brusco.|sacudidela|Soltou-se com um repelão.
+repelente|a|Que causa repulsa.|repugnante|Era um cheiro repelente.
+repelir|v|Afastar, rejeitar.|rechaçar|Repeliu a oferta.
+repensar|v|Pensar de novo.|reconsiderar|Repensou a vida.
+repente|m|Ato súbito; verso improvisado.|impulso|De repente, choveu.
+repentino|a|Súbito.|inesperado|Houve um silêncio repentino.
+repercussão|f|Efeito que se espalha.|eco|O livro teve grande repercussão.
+repercutir|v|Ecoar; ter efeito.|ressoar|A notícia repercutiu.
+repertório|m|Conjunto do que se sabe ou apresenta.|acervo|Tinha vasto repertório.
+repetição|f|Ato de repetir.|reiteração|A repetição cansava.
+repetir|v|Fazer ou dizer de novo.|reiterar|Repetiu a pergunta.
+repicar|v|Soar repetidamente.|badalar|Os sinos repicaram.
+repisar|v|Insistir no mesmo.|reiterar|Repisava o assunto.
+repleto|a|Muito cheio.|abarrotado|A sala estava repleta.
+réplica|f|Resposta; cópia.|cópia|Era uma réplica da estátua.
+replicar|v|Responder contestando.|retrucar|Replicou com calma.
+repolho|m|Verdura de folhas fechadas em bola.||Picou o repolho.
+repor|v|Pôr de volta.|restituir|Repôs o livro na estante.
+reportagem|f|Matéria de jornal.|matéria|Leu a reportagem.
+reportar|v|Referir-se; noticiar.|remeter|Reportou-se ao passado.
+repórter|s|Quem busca notícias.|jornalista|O repórter anotava.
+reposição|f|Ato de repor.|devolução|Fez a reposição do estoque.
+reposteiro|m|Cortina pesada de porta.|cortina|Ergueu o reposteiro.
+repousar|v|Descansar.|descansar|Repousou um instante.
+repreender|v|Censurar.|ralhar|Repreendeu o aluno.
+repreensão|f|Censura.|bronca|Levou uma repreensão.
+repreensível|a|Que merece censura.|censurável|Teve um ato repreensível.
+represa|f|Água contida por uma barragem.|açude|A represa encheu.
+represália|f|Vingança contra um ataque.|retaliação|Temiam represálias.
+represar|v|Conter a água ou o sentimento.|conter|Represava as lágrimas.
+representação|f|Ato de representar; encenação.|encenação|Assistiu à representação.
+representante|s|Quem age em nome de outros.|delegado|Enviaram um representante.
+representar|v|Figurar; agir em nome de.|simbolizar|A pomba representa a paz.
+repressão|f|Ato de conter pela força.|coibição|Sofreram repressão.
+reprimenda|f|Repreensão.|censura|Ouviu uma reprimenda.
+reprimir|v|Conter.|refrear|Reprimiu o riso.
+réprobo|m|Condenado, maldito.|condenado|Sentia-se um réprobo.
+reprodução|f|Cópia; geração de filhos.|cópia|Pendurou uma reprodução.
+reproduzir|v|Copiar; gerar.|copiar|Reproduziu o quadro.
+reprovação|f|Desaprovação; não passar no exame.|censura|Temia a reprovação.
+reprovar|v|Desaprovar.|censurar|Reprovou a atitude.
+reptar|v|Desafiar.|desafiar|Reptou o rival.
+réptil|m|Animal que rasteja, como a cobra.||O lagarto é um réptil.
+república|f|Governo eleito pelo povo; casa de estudantes.||Proclamaram a república.
+repudiar|v|Rejeitar.|rejeitar|Repudiou a violência.
+repúdio|m|Rejeição.|rejeição|Manifestou repúdio.
+repugnância|f|Nojo, aversão.|asco|Sentiu repugnância.
+repugnante|a|Que causa nojo.|asqueroso|Era um cheiro repugnante.
+repugnar|v|Causar aversão.|enojar|A mentira lhe repugnava.
+repulsa|f|Aversão.|aversão|Olhou com repulsa.
+repulsivo|a|Que causa repulsa.|repugnante|Tinha um ar repulsivo.
+reputação|f|O que se pensa de alguém.|fama|Tinha boa reputação.
+reputar|v|Considerar.|julgar|Reputavam-no sábio.
+requentar|v|Esquentar de novo.||Requentou o café.
+requerer|v|Pedir; exigir.|solicitar|O texto requer atenção.
+requerimento|m|Pedido escrito.|petição|Entregou o requerimento.
+requintado|a|Muito fino.|sofisticado|Serviram um jantar requintado.
+requintar|v|Aprimorar ao máximo.|apurar|Requintou o estilo.
+requinte|m|Refinamento.|primor|Decorou com requinte.
+requisitar|v|Exigir para uso.|solicitar|Requisitaram o salão.
+requisito|m|Condição necessária.|exigência|Cumpria os requisitos.
+rês|f|Cabeça de gado.|boi|Perdeu uma rês.
+rescaldo|m|Cinza quente; o que sobra depois.|resíduo|No rescaldo da briga, fez-se silêncio.
+rescender|v|Exalar cheiro.|recender|O pomar rescendia.
+rescindir|v|Anular um contrato.|anular|Rescindiram o acordo.
+resenha|f|Texto que comenta uma obra.|crítica|Escreveu uma resenha do livro.
+reserva|f|O que se guarda; discrição.|discrição|Falou com reserva.
+reservado|a|Discreto; guardado.|discreto|Era um homem reservado.
+reservar|v|Guardar para depois.|separar|Reservou uma mesa.
+reservatório|m|Depósito de água.|tanque|O reservatório secou.
+resfriado|m|Doença leve com coriza.|constipação|Pegou um resfriado.
+resfriar|v|Esfriar.|arrefecer|O tempo resfriou.
+resgatar|v|Salvar; recuperar.|libertar|Resgataram o náufrago.
+resgate|m|Salvamento; preço da liberdade.|salvamento|Pagaram o resgate.
+resguardo|m|Cuidado, proteção; repouso.|cautela|Ficou de resguardo.
+residência|f|Casa onde se mora.|moradia|Mudou de residência.
+residente|a|Que mora.|morador|Era residente na vila.
+residir|v|Morar.|habitar|Residia no centro.
+resíduo|m|O que sobra.|resto|Ficou um resíduo no fundo.
+resiliência|f|Capacidade de se recuperar.|superação|Admirava sua resiliência.
+resina|f|Líquido pegajoso de árvores.||O pinheiro solta resina.
+resistência|f|Força de aguentar ou de se opor.|oposição|Não ofereceu resistência.
+resistente|a|Que aguenta.|forte|O tecido é resistente.
+resistir|v|Aguentar; opor-se.|suportar|Não resistiu ao sono.
+resma|f|Quinhentas folhas de papel.||Comprou uma resma.
+resmonear|v|Resmungar.|resmungar|Saiu resmoneando.
+resolução|f|Decisão; firmeza.|decisão|Tomou uma resolução.
+resolver|v|Solucionar; decidir.|solucionar|Resolveu o enigma.
+respaldo|m|Apoio; encosto.|apoio|Teve o respaldo dos amigos.
+respeitar|v|Tratar com consideração.|acatar|Respeitava os mais velhos.
+respeitável|a|Digno de respeito.|venerável|Era um senhor respeitável.
+respeito|m|Consideração.|deferência|Falou com respeito.
+respeitoso|a|Que demonstra respeito.|reverente|Fez um silêncio respeitoso.
+respingar|v|Espirrar gotas.|salpicar|A tinta respingou.
+respirar|v|Puxar e soltar o ar.||Respirou fundo.
+respiro|m|Pausa para descansar.|folga|Pediu um respiro.
+resplandecente|a|Que brilha muito.|refulgente|Era uma manhã resplandecente.
+resplandecer|v|Brilhar intensamente.|refulgir|O ouro resplandecia.
+resplendor|m|Brilho intenso; auréola.|esplendor|O resplendor cegava.
+responder|v|Dar resposta.|replicar|Respondeu à carta.
+responsabilidade|f|Dever de responder pelos atos.|compromisso|Assumiu a responsabilidade.
+responsável|a|Que responde por algo; ajuizado.|consciencioso|É um rapaz responsável.
+responso|m|Oração cantada pelos mortos.||Entoaram um responso.
+resposta|f|O que se diz a uma pergunta.|réplica|Esperava a resposta.
+resquício|m|Vestígio.|vestígio|Não sobrou um resquício.
+ressabiado|a|Desconfiado.|arisco|O cão ficou ressabiado.
+ressaca|f|Mal-estar depois de beber; mar agitado.|vagalhão|A ressaca cobriu a calçada.
+ressaltar|v|Destacar.|salientar|Ressaltou a coragem dela.
+ressalvar|v|Fazer exceção.|excetuar|Ressalvou os casos raros.
+ressarcir|v|Compensar um prejuízo.|indenizar|Ressarciram o dano.
+ressecar|v|Secar demais.|ressequir|O sol ressecou a terra.
+ressentir|v|Sentir-se magoado.|ofender-se|Ressentiu-se da ausência.
+ressequido|a|Muito seco.|esturricado|Tinha os lábios ressequidos.
+ressoar|v|Ecoar.|retumbar|Os passos ressoavam.
+ressonância|f|Som que se prolonga.|eco|A voz tinha ressonância.
+ressonar|v|Respirar dormindo; roncar.|roncar|O avô ressonava.
+ressudar|v|Soltar umidade.|transudar|A parede ressudava.
+ressurgir|v|Surgir de novo.|reaparecer|O sol ressurgiu.
+ressurreição|f|Volta à vida.|renascimento|O romance fala de ressurreição.
+ressuscitar|v|Voltar à vida.|reviver|Ressuscitou um velho costume.
+restabelecer|v|Pôr como antes; curar.|recuperar|Restabeleceu-se da gripe.
+restante|a|Que sobra.|remanescente|Leu as páginas restantes.
+restar|v|Sobrar.|sobrar|Restava pouco tempo.
+restaurante|m|Casa que serve refeições.||Jantaram num restaurante.
+restaurar|v|Recuperar o estado antigo.|recompor|Restauraram o quadro.
+réstia|f|Trança de cebolas; feixe de luz.|feixe|Uma réstia de sol entrava.
+restinga|f|Faixa de areia junto ao mar.||A vila ficava na restinga.
+restituir|v|Devolver.|devolver|Restituiu o dinheiro.
+resto|m|Sobra.|sobra|Guardou o resto.
+restolho|m|Sobra de palha depois da colheita.|palha|O gado comia o restolho.
+restrição|f|Limite.|limitação|Aceitou sem restrições.
+restringir|v|Limitar.|limitar|Restringiu os gastos.
+resultado|m|O que decorre de algo.|consequência|Saiu o resultado.
+resultar|v|Ser consequência.|decorrer|A pressa resultou em erro.
+resumir|v|Dizer em poucas palavras.|sintetizar|Resumiu a história.
+resumo|m|Versão curta.|síntese|Leu o resumo.
+resvaladiço|a|Escorregadio.|escorregadio|O chão estava resvaladiço.
+resvalar|v|Escorregar.|deslizar|O pé resvalou.
+retábulo|m|Painel pintado atrás do altar.||Admirou o retábulo.
+retaguarda|f|A parte de trás.|traseira|Ficou na retaguarda.
+retalhar|v|Cortar em pedaços.|esquartejar|Retalhou o pano.
+retalho|m|Pedaço que sobrou.|sobra|Fez uma colcha de retalhos.
+retaliação|f|Vingança.|represália|Temia retaliação.
+retaliar|v|Revidar.|revidar|Retaliou a ofensa.
+retardar|v|Atrasar.|demorar|A chuva retardou a viagem.
+retardatário|m|Quem chega tarde.||Esperaram os retardatários.
+retenção|f|Ato de reter.|detenção|Houve retenção de documentos.
+reter|v|Segurar, guardar.|conservar|Retinha tudo o que lia.
+retesar|v|Esticar muito.|tensionar|Retesou o arco.
+reticência|f|Silêncio sobre algo; hesitação.|reserva|Falou com reticências.
+retidão|f|Honestidade.|integridade|Era homem de retidão.
+retificar|v|Corrigir.|emendar|Retificou a informação.
+retinir|v|Soar de modo agudo.|tilintar|As moedas retiniam.
+retinto|a|De cor muito escura.|escuro|Era um cavalo preto retinto.
+retirada|f|Ato de sair ou recuar.|recuo|Ordenaram a retirada.
+retirado|a|Afastado, isolado.|isolado|Vivia num lugar retirado.
+retirante|s|Quem foge da seca.|migrante|O romance acompanha os retirantes.
+retirar|v|Tirar; afastar-se.|recolher|Retirou-se cedo.
+retiro|m|Lugar de recolhimento.|refúgio|Passou uma semana em retiro.
+retocar|v|Dar os últimos ajustes.|aperfeiçoar|Retocou o desenho.
+retomar|v|Voltar a fazer.|reatar|Retomou a leitura.
+retoque|m|Ajuste final.|acabamento|Deu um retoque.
+retórica|f|Arte de falar bem; palavras vazias.|eloquência|Era pura retórica.
+retornar|v|Voltar.|regressar|Retornou ao lar.
+retorno|m|Volta.|regresso|Aguardava o retorno.
+retorquir|v|Responder, retrucar.|replicar|Retorquiu depressa.
+retouçar|v|Brincar, saltar no pasto.|saltitar|Os cabritos retouçavam.
+retração|f|Ato de encolher.|encolhimento|Houve retração do gelo.
+retraído|a|Tímido.|acanhado|Era um menino retraído.
+retrair|v|Encolher; recuar.|recolher|O caracol se retraiu.
+retratar|v|Pintar ou descrever; desdizer-se.|descrever|O livro retrata a época.
+retrato|m|Imagem de uma pessoa.|foto|Guardava o retrato da mãe.
+retribuir|v|Dar em troca.|corresponder|Retribuiu o sorriso.
+retroagir|v|Ter efeito para trás no tempo.||A lei não retroage.
+retroceder|v|Voltar atrás.|recuar|Não dava para retroceder.
+retrocesso|m|Volta ao pior.|atraso|Foi um retrocesso.
+retrógrado|a|Atrasado nas ideias.|reacionário|Tinha opiniões retrógradas.
+retrós|m|Fio de seda para costura.|linha|Comprou um retrós azul.
+retrospecto|m|Olhar sobre o passado.|balanço|Em retrospecto, foi um bom ano.
+retrovisor|m|Espelho para ver atrás.||Olhou pelo retrovisor.
+retrucar|v|Responder contestando.|replicar|Retrucou irritado.
+retumbar|v|Ecoar forte.|estrondar|O tambor retumbava.
+réu|m|Quem é acusado num processo.|acusado|O réu ficou em silêncio.
+reumatismo|m|Dores nas juntas.||Queixava-se do reumatismo.
+reunião|f|Encontro de pessoas.|assembleia|Marcaram uma reunião.
+reunir|v|Juntar.|congregar|Reuniu os amigos.
+revanche|f|Vingança, desforra.|desforra|Pediu revanche.
+revelação|f|Aquilo que se descobre.|descoberta|A revelação mudou tudo.
+revelia|f|Ausência de quem devia estar.||Foi julgado à revelia.
+rever|v|Ver de novo.|revisar|Reviu o texto.
+reverberar|v|Refletir luz ou som.|repercutir|O som reverberava na nave.
+reverdecer|v|Ficar verde de novo.|rejuvenescer|Com a chuva, o campo reverdeceu.
+reverenciar|v|Tratar com grande respeito.|venerar|Reverenciava o mestre.
+reverendo|m|Título de padre ou pastor.|padre|O reverendo abriu a porta.
+reversível|a|Que se pode desfazer.||A decisão é reversível.
+reverso|m|O lado oposto.|verso|Escreveu no reverso da foto.
+reverter|v|Voltar ao estado anterior.|retornar|Tentou reverter o quadro.
+revés|m|Azar, derrota.|infortúnio|Sofreu um revés.
+revestir|v|Cobrir.|forrar|Revestiu o livro de couro.
+revezar|v|Trocar de vez.|alternar|Revezavam-se na vigília.
+revidar|v|Responder a um ataque.|retrucar|Não revidou o insulto.
+revigorar|v|Dar novas forças.|fortalecer|O sono o revigorou.
+reviravolta|f|Mudança brusca.|guinada|O enredo tem uma reviravolta.
+revisão|f|Nova leitura para corrigir.|correção|Fez a revisão do livro.
+revisar|v|Ler de novo para corrigir.|rever|Revisou as provas.
+revisor|m|Quem corrige textos.||O revisor achou o erro.
+revista|f|Publicação periódica; inspeção.|periódico|Folheou uma revista.
+revistar|v|Examinar à procura.|inspecionar|Revistaram as malas.
+reviver|v|Viver de novo.|recordar|Reviveu aquele dia.
+revoada|f|Voo de muitas aves.|bando|Uma revoada de pombos subiu.
+revogação|f|Anulação de uma lei ou ordem.|anulação|Pediram a revogação.
+revogar|v|Anular.|anular|Revogaram o decreto.
+revolta|f|Rebelião; indignação.|indignação|Sentiu revolta.
+revoltar|v|Indignar; rebelar.|indignar|A injustiça o revoltava.
+revoltoso|a|Que se revolta.|rebelde|Os soldados revoltosos cercaram o forte.
+revolução|f|Grande mudança; volta completa.|transformação|O livro causou uma revolução.
+revolucionário|a|Que muda tudo.|inovador|Foi uma ideia revolucionária.
+revolver|v|Remexer.|remexer|Revolveu a terra.
+revólver|m|Arma de fogo com tambor.||O detetive largou o revólver.
+reza|f|Oração.|prece|Murmurou uma reza.
+rezar|v|Orar.|orar|Rezou pela filha.
+rezingar|v|Resmungar.|resmungar|Vivia a rezingar.
+queijada|f|Doce de queijo.||Serviu queijadas com café.
+queijaria|f|Fábrica ou loja de queijos.||Visitou uma queijaria.
+queima-roupa|f|Usado em "à queima-roupa": de muito perto, de repente.||Perguntou à queima-roupa.
+queixoso|a|Que se queixa.|lamuriento|Falou num tom queixoso.
+questor|m|Antigo magistrado romano das finanças.||O questor guardava o tesouro.
+quinau|m|Correção de um erro.|emenda|O aluno deu um quinau no mestre.
+quinta-essência|f|O mais puro de algo.|essência|Ela era a quinta-essência da elegância.
+quizília|f|Antipatia, implicância.|birra|Tinha quizília com o vizinho.
+rabada|f|Ensopado de rabo de boi.||Almoçaram rabada.
+rábula|m|Advogado sem diploma; advogado ruim.||Um rábula redigiu a petição.
+radicar|v|Fixar-se num lugar.|estabelecer|Radicou-se no sul.
+ráfia|f|Fibra de uma palmeira.||A bolsa era de ráfia.
+ramoso|a|Com muitos ramos.|frondoso|Era uma árvore ramosa.
+rancheiro|m|Quem cuida de um rancho.||O rancheiro selou o cavalo.
+rangido|m|Ruído de atrito.|chiado|Ouviu um rangido na escada.
+rangífer|m|Rena.|rena|Um rangífer cruzava a neve.
+rapaziada|f|Grupo de rapazes.|turma|A rapaziada saiu cantando.
+raqueta|f|Peça de bater a bola.|raquete|Quebrou a raqueta.
+rasgado|a|Roto; franco e aberto.|franco|Fez um elogio rasgado.
+rasteira|f|Golpe que derruba pelos pés.|cambapé|A vida lhe deu uma rasteira.
+rastejante|a|Que se arrasta.|rasteiro|Viu um bicho rastejante.
+rasura|f|Risco para corrigir ou apagar.|emenda|O documento não tinha rasuras.
+rasurar|v|Riscar um texto.|riscar|Rasurou a data.
+razoar|v|Argumentar.|argumentar|Razoou com calma.
+reabrir|v|Abrir de novo.||Reabriram a livraria.
+rearmar|v|Armar de novo.||Rearmaram a tropa.
+rearranjar|v|Arrumar de outro modo.|reorganizar|Rearranjou a estante.
+reavaliar|v|Avaliar de novo.|rever|Reavaliou a decisão.
+rebarba|f|Sobra áspera nas bordas.|aresta|Lixou as rebarbas.
+rebarbativo|a|Desagradável, difícil.|antipático|Era um estilo rebarbativo.
+rebombar|v|Soar como trovão.|retumbar|O trovão rebombou.
+rebordo|m|Borda saliente.|beirada|Apoiou-se no rebordo.
+rebrilhar|v|Brilhar muito.|resplandecer|O lago rebrilhava.
+rebuliço|m|Agitação.|reboliço|A notícia causou rebuliço.
+recamar|v|Enfeitar com bordado.|bordar|Recamaram o manto de ouro.
+recâmara|f|Quarto interior.|alcova|Guardava joias na recâmara.
+recarregar|v|Carregar de novo.||Recarregou o aparelho.
+recatar|v|Resguardar.|resguardar|Recatava os sentimentos.
+recavar|v|Cavar de novo.||Recavaram o terreno.
+recensear|v|Fazer a contagem da população.|contar|Recensearam a vila.
+reclinar|v|Encostar, inclinar.|recostar|Reclinou a cabeça.
+recognição|f|Reconhecimento.|reconhecimento|Houve um instante de recognição.
+recompor|v|Compor de novo.|refazer|Recompôs-se depressa.
+reconduzir|v|Levar de volta.|devolver|Reconduziu-o à porta.
+recozer|v|Cozer de novo.||Recozeu o barro.
+redizer|v|Dizer de novo.|repetir|Vivia a redizer o mesmo.
+redundar|v|Resultar em.|resultar|A pressa redundou em erro.
+reencontrar|v|Encontrar de novo.||Reencontrou o amigo.
+referver|v|Ferver muito.|borbulhar|A raiva refervia nele.
+refestelar-se|v|Acomodar-se com prazer.|repimpar-se|Refestelou-se no sofá.
+reflorescer|v|Florescer de novo.|renascer|A praça refloresceu.
+refocilar|v|Descansar e se restaurar.|recrear|Foi refocilar no campo.
+refogado|m|Tempero frito para começar um prato.||Fez um refogado de cebola.
+refrigério|m|Alívio, frescor.|consolo|A sombra era um refrigério.
+refugiar-se|v|Abrigar-se.|abrigar-se|Refugiou-se nos livros.
+regrudar|v|Grudar de novo.||Regrudou a lombada.
+regularizar|v|Pôr em ordem.|legalizar|Regularizou os papéis.
+religar|v|Ligar de novo.||Religaram a luz.
+remancho|m|Vagar, demora.|lentidão|Fazia tudo com remancho.
+remido|a|Libertado, pago.|resgatado|Era sócio remido.
+remirar|v|Olhar de novo, com atenção.|contemplar|Mirou e remirou o retrato.
+remodelar|v|Dar nova forma.|reformar|Remodelaram a sala.
+rendilhar|v|Fazer desenhos como renda.|adornar|A luz rendilhava o chão.
+rendoso|a|Que dá lucro.|lucrativo|Era um negócio rendoso.
+repenicar|v|Fazer soar com toques agudos.|repicar|Os sinos repenicavam.
+repique|m|Toque festivo dos sinos.|badalada|Ouviu o repique.
+repontar|v|Começar a aparecer.|despontar|A lua repontava no morro.
+repovoar|v|Povoar de novo.||Repovoaram o lago.
+repuxar|v|Puxar com força.|esticar|Repuxou a corda.
+repuxo|m|Jato de água de fonte.|chafariz|O repuxo refrescava o pátio.
+requebrar|v|Mover o corpo com graça.|rebolar|Dançava a se requebrar.
+requestar|v|Cortejar.|galantear|Vários a requestavam.
+requestrar|v|Pedir com insistência.|solicitar|Requestrou um favor.
+resignar-se|v|Aceitar sem lutar.|conformar-se|Resignou-se à sorte.
+resmungo|m|Queixa em voz baixa.|murmúrio|Ouviu um resmungo.
+respigar|v|Catar o que sobrou; recolher aqui e ali.|recolher|Respigou frases nos diários.
+respondão|a|Que responde com atrevimento.|atrevido|Era um menino respondão.
+ressaibo|m|Gosto ruim que fica.|travo|Ficou um ressaibo de mágoa.
+ressalto|m|Saliência.|relevo|Apoiou o pé num ressalto.
+ressalva|f|Observação que limita.|restrição|Elogiou, com uma ressalva.
+ressumbrar|v|Deixar transparecer.|revelar|Do texto ressumbra tristeza.
+restilo|m|Aguardente destilada de novo.|aguardente|Bebeu um gole de restilo.
+retentiva|f|Memória.|lembrança|Tinha boa retentiva.
+retoar|v|Ressoar.|retumbar|O canto retoava no vale.
+retorcer|v|Torcer muito.|contorcer|Retorcia o lenço.
+retorta|f|Vaso de laboratório de gargalo curvo.||O alquimista aqueceu a retorta.
+retraimento|m|Timidez.|acanhamento|Venceu o retraimento.
+revelho|a|Muito velho.|decrépito|Sentou num banco revelho.
+revirar|v|Virar muitas vezes.|remexer|Revirou a casa.
+revivescer|v|Voltar a ter vida.|renascer|A praça revivesceu.
+revoar|v|Voar de volta ou em círculos.|esvoaçar|As andorinhas revoavam.
+revulsão|f|Perturbação forte.|abalo|Sentiu uma revulsão no estômago.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
