@@ -19459,6 +19459,232 @@ ostensório|m|Peça que expõe a hóstia.|custódia|O padre ergueu o ostensório
 ovalado|a|Quase oval.|oval|Tem rosto ovalado.
 óvni|m|Objeto voador não identificado.|disco voador|Jurou ter visto um óvni.
 ovular|a|Do óvulo.||Falou do ciclo ovular.
+pabulagem|f|Gabolice.|bazófia|Deixe de pabulagem.
+paca|f|Roedor grande do mato.||A paca saiu à noite.
+pacificação|f|Restabelecimento da paz.|apaziguamento|Veio a pacificação.
+pacifismo|m|Defesa da paz.||Aderiu ao pacifismo.
+pacifista|a|Que defende a paz.||É um autor pacifista.
+paço|m|Palácio.|palácio|O rei voltou ao paço.
+paçoca|f|Doce de amendoim; carne pilada.||Comeu paçoca.
+pactuar|v|Fazer acordo.|ajustar|Não vou pactuar com isso.
+padre-nosso|m|Oração do Pai-Nosso.|pai-nosso|Rezou um padre-nosso.
+padroado|m|Direito de proteger e nomear na Igreja.||O rei exercia o padroado.
+padronizar|v|Tornar uniforme.|uniformizar|Vão padronizar os nomes.
+paga|f|Pagamento, recompensa.|recompensa|Essa foi a paga.
+paganismo|m|Religiões não cristãs antigas.||O poema evoca o paganismo.
+pagável|a|Que se paga.||É um título pagável à vista.
+paginação|f|Numeração das páginas.||A paginação saiu errada.
+paginar|v|Numerar ou montar páginas.||Vou paginar o livro.
+pai-de-santo|m|Líder de terreiro.|babalorixá|O pai-de-santo abençoou.
+paisagismo|m|Arte de planejar jardins.||Estuda paisagismo.
+paisagista|s|Quem faz jardins ou pinta paisagens.||A paisagista plantou ipês.
+paixonite|f|Paixão passageira.|namorico|Foi só uma paixonite.
+palatino|a|Do palácio ou do céu da boca.||Sentiu dor na abóbada palatina.
+paleolítico|a|Da idade da pedra lascada.||É arte paleolítica.
+paleontologia|f|Estudo dos fósseis.||Estuda paleontologia.
+palerma|a|Tolo.|parvo|Ficou com cara de palerma.
+palestino|a|Da Palestina.||Leu um poeta palestino.
+palestra|f|Conferência.|conferência|Deu uma palestra.
+palestrar|v|Conversar ou discursar.|discorrer|Vai palestrar sobre Rosa.
+palheta|f|Lâmina de tocar ou de instrumento.||Tocou com a palheta.
+palimpsesto|m|Pergaminho raspado e escrito de novo.||A memória é um palimpsesto.
+palíndromo|m|Frase igual de trás para a frente.||"Ovo" é um palíndromo.
+palinódia|f|Retratação em versos.|retratação|Cantou a palinódia.
+palmar|m|Bosque de palmeiras.|palmeiral|Passou por um palmar.
+palmas|f|Aplausos.|aplauso|Bateram palmas.
+palmeiral|m|Bosque de palmeiras.|palmar|Caminhou no palmeiral.
+palmípede|a|De dedos unidos por membrana.||O pato é palmípede.
+palmito|m|Miolo comestível da palmeira.||Fez torta de palmito.
+palor|m|Palidez.|palidez|Assustou o palor do rosto.
+palpitante|a|Que pulsa; atual.|vibrante|É um assunto palpitante.
+pamonha|f|Massa de milho cozida na palha.||Comeu pamonha.
+panamá|m|Chapéu de palha fina.||Usava um panamá.
+pâncreas|m|Órgão da digestão.||O pâncreas produz insulina.
+pançudo|a|De barriga grande.|barrigudo|Era um frade pançudo.
+pandemia|f|Doença espalhada pelo mundo.|epidemia|Leu muito na pandemia.
+pandilha|f|Bando de velhacos.|corja|Andava com a pandilha.
+pandorga|f|Pipa de papel.|papagaio|Soltou pandorga.
+panelada|f|Conteúdo de uma panela.||Fez uma panelada de doce.
+panelinha|f|Grupo fechado.|igrejinha|Há uma panelinha no clube.
+panetone|m|Bolo de Natal com frutas.||Comeu panetone.
+pangaré|m|Cavalo ruim.|rocim|Montava um pangaré.
+panorâmico|a|De vista ampla.|abrangente|É uma vista panorâmica.
+panqueca|f|Massa fina frita e recheada.||Fez panquecas.
+pantalonas|f|Calças largas.||Usava pantalonas.
+pantanoso|a|Alagadiço.|lodoso|É um terreno pantanoso.
+panteísmo|m|Crença de que Deus está em tudo.||O poema tem panteísmo.
+pão-de-ló|m|Bolo leve e fofo.||Fez pão-de-ló.
+pão-duro|a|Avarento.|sovina|Que tio pão-duro!
+papagaiada|f|Falatório oco.|palhaçada|Que papagaiada!
+papar|v|Comer, na fala de criança.|comer|O neném vai papar.
+paparicar|v|Encher de mimos.|mimar|Vai paparicar o neto.
+paparico|m|Mimo exagerado.|agrado|Cheio de paparicos.
+papeira|f|Caxumba; papo.|caxumba|Teve papeira.
+papeleta|f|Papel avulso com anotações.|ficha|Guardou a papeleta.
+papelote|m|Papel para enrolar o cabelo.||Dormiu de papelotes.
+paquera|f|Flerte.|namorico|Começou na paquera.
+paquerar|v|Flertar.|flertar|Gosta de paquerar.
+paquistanês|a|Do Paquistão.||Conheceu um autor paquistanês.
+parabéns|m|Felicitações.|felicitação|Parabéns pelo livro!
+parabólico|a|Em forma de parábola.||Há uma antena parabólica.
+parada|f|Ato de parar; desfile.|pausa|Fez uma parada.
+paradisíaco|a|De paraíso.|edênico|É uma praia paradisíaca.
+parafina|f|Cera de velas.||A vela é de parafina.
+paragem|f|Parada; lugar.|sítio|Andou por essas paragens.
+paraguaio|a|Do Paraguai.||Leu um autor paraguaio.
+paraibano|a|Da Paraíba.||É um poeta paraibano.
+paraninfo|s|Padrinho de formatura.|patrono|O paraninfo discursou.
+paralelepípedo|m|Pedra de calçamento; sólido de seis faces.||A rua é de paralelepípedos.
+paralelismo|m|Semelhança de construção.|simetria|O verso usa paralelismo.
+paralelogramo|m|Figura de lados opostos paralelos.||Calculou a área do paralelogramo.
+paralisação|f|Parada de atividade.|suspensão|Houve paralisação.
+parâmetro|m|Referência de medida.|critério|Use outro parâmetro.
+paranaense|a|Do Paraná.||É um contista paranaense.
+paranoia|f|Desconfiança doentia.|mania de perseguição|Caiu na paranoia.
+paranoico|a|Que sofre de paranoia.|desconfiado|É um narrador paranoico.
+paranormal|a|Além do explicável.|sobrenatural|É um fenômeno paranormal.
+paraquedas|m|Aparelho que freia a queda.||Saltou de paraquedas.
+paraquedista|s|Quem salta de paraquedas.||A paraquedista pousou.
+para-raios|m|Haste que atrai o raio.||O prédio tem para-raios.
+parasitar|v|Viver à custa alheia.||Vive a parasitar os tios.
+parca|f|Deusa que cortava o fio da vida.||A Parca cortou o fio.
+parcialidade|f|Tomar partido.|favoritismo|Acusou o juiz de parcialidade.
+parcimonioso|a|Que economiza.|comedido|É parcimonioso nos elogios.
+parda|a|De cor entre branco e preto.||Usou uma capa parda.
+parear|v|Pôr aos pares; igualar.|emparelhar|Vai parear as meias.
+paredro|m|Figurão de um grupo.|mentor|Os paredros decidiram.
+paresia|f|Paralisia parcial.||Teve paresia na mão.
+pareô|m|Saída de praia.|canga|Amarrou o pareô.
+parietal|a|Da parede; osso do crânio.||Bateu o osso parietal.
+parisiense|a|De Paris.||Sentou num café parisiense.
+parkinson|m|Doença que causa tremores.||Sofre de Parkinson.
+parlamentarismo|m|Governo comandado pelo parlamento.||Defende o parlamentarismo.
+parlatório|m|Sala para visitas em convento ou prisão.|locutório|Falaram no parlatório.
+parmesão|m|Queijo duro italiano.||Ralou parmesão.
+parodiar|v|Imitar para rir.|satirizar|Gosta de parodiar o hino.
+parola|f|Conversa fiada.|lábia|Pura parola.
+parolar|v|Tagarelar.|prosear|Ficou a parolar.
+paroquial|a|Da paróquia; estreito.|local|É uma festa paroquial.
+paroxítono|a|Com a força na penúltima sílaba.||"Casa" é paroxítona.
+parricídio|m|Morte do próprio pai.||O tema é o parricídio.
+parrudo|a|Baixo e forte.|atarracado|Era um homem parrudo.
+particípio|m|Forma verbal como "lido".||"Amado" é particípio.
+particularizar|v|Detalhar.|especificar|Não vou particularizar.
+partitivo|a|Que indica parte.||"Um terço" tem sentido partitivo.
+pascal|a|Da Páscoa.||Celebrou o ciclo pascal.
+passa|f|Uva seca.||Pôs passas no arroz.
+passadio|m|Alimentação diária.|sustento|Tinha bom passadio.
+passarinhar|v|Caçar ou observar pássaros.||Saiu a passarinhar.
+passarinho|m|Ave pequena.|pássaro|Um passarinho cantou.
+passável|a|Regular.|razoável|É um filme passável.
+passista|s|Quem dança samba.||A passista brilhou.
+passiva|a|Voz em que o sujeito sofre a ação.||Reescreva na voz passiva.
+pastelão|m|Comédia de tombos.||É um filme pastelão.
+pastelaria|f|Casa de pastéis e doces.||Parou na pastelaria.
+pasteurizar|v|Aquecer para matar micróbios.||Vão pasteurizar o leite.
+pataca|f|Antiga moeda.|moeda|Valia uma pataca.
+pataco|m|Moeda de pouco valor.|vintém|Não vale um pataco.
+patê|m|Pasta de carne para pão.||Passou patê.
+patentear|v|Registrar invento; mostrar.|registrar|Vai patentear a ideia.
+paternalismo|m|Proteção que trata o outro como criança.||Criticou o paternalismo.
+patinação|f|Arte de patinar.||Assistiu à patinação.
+patinete|f|Prancha com rodas e guidão.||Andou de patinete.
+patoá|m|Dialeto local.|dialeto|Falavam um patoá.
+patogênico|a|Que causa doença.|nocivo|É um germe patogênico.
+patologia|f|Estudo das doenças.||Trabalha em patologia.
+patológico|a|Doentio.|mórbido|Tem um ciúme patológico.
+patriarcado|m|Domínio dos homens na sociedade.||O romance critica o patriarcado.
+patriarcal|a|Do patriarca.||É uma família patriarcal.
+patrimonial|a|Do patrimônio.||É uma questão patrimonial.
+pátrio|a|Da pátria ou do pai.|nacional|Cantou o hino pátrio.
+patriotismo|m|Amor à pátria.|civismo|Falou de patriotismo.
+patrocinador|s|Quem paga para apoiar.|mecenas|Achou um patrocinador.
+patronímico|a|Nome derivado do pai.||"Fernandes" é patronímico.
+pau|m|Pedaço de madeira.|vara|Juntou paus.
+pau-brasil|m|Árvore de tinta vermelha.||O pau-brasil deu nome ao país.
+paulista|a|Do estado de São Paulo.||É um autor paulista.
+paulistano|a|Da cidade de São Paulo.||É um cronista paulistano.
+paupérrimo|a|Muito pobre.|miserável|Era um bairro paupérrimo.
+pavê|m|Doce gelado em camadas.||Fez pavê.
+pávido|a|Cheio de pavor.|apavorado|Ficou pávido.
+pavimentação|f|Cobertura do chão.|calçamento|A pavimentação acabou.
+pechisbeque|m|Liga que imita ouro.|ouropel|O relógio era de pechisbeque.
+pecuário|a|Do gado.||É um centro pecuário.
+pecuarista|s|Criador de gado.|fazendeiro|O pecuarista vendeu.
+peculiaridade|f|Traço próprio.|particularidade|É uma peculiaridade dele.
+pedagógico|a|De ensino.|didático|É um material pedagógico.
+pedalada|f|Impulso no pedal.||Deu uma pedalada.
+pediatra|s|Médico de crianças.||A pediatra atendeu.
+pediatria|f|Medicina infantil.||Fez pediatria.
+pedicuro|s|Quem trata os pés.|calista|Foi à pedicure.
+pedraria|f|Pedras preciosas.|joias|O manto tinha pedraria.
+pegadiço|a|Que pega fácil.|contagioso|É um riso pegadiço.
+pegado|a|Grudado; vizinho.|contíguo|Mora na casa pegada.
+peixeira|f|Faca grande; vendedora de peixe.|faca|Levava uma peixeira.
+peleteria|f|Comércio de peles.||Trabalha numa peleteria.
+pelota|f|Bola pequena; bola de futebol.|bola|Chutou a pelota.
+pelourinho|m|Coluna de castigo na praça.||O réu foi ao pelourinho.
+pênalti|m|Falta máxima no futebol.||Perdeu o pênalti.
+penduricalho|m|Enfeite pendurado.|berloque|Cheio de penduricalhos.
+penhora|f|Apreensão judicial de bens.|apreensão|Sofreu a penhora.
+penhorado|a|Dado em garantia; muito grato.|grato|Fico penhorado.
+penico|m|Urinol.|urinol|Guardava o penico sob a cama.
+pensante|a|Que pensa.|racional|É um ser pensante.
+pensionista|s|Quem recebe pensão.||A pensionista reclamou.
+pentágono|m|Figura de cinco lados.||Desenhou um pentágono.
+penteadeira|f|Móvel com espelho para se arrumar.|toucador|Sentou à penteadeira.
+paetê|m|Lantejoula grande.|lantejoula|O vestido tem paetês.
+pagadoria|f|Lugar de pagar.||Foi à pagadoria.
+pagela|f|Folheto religioso; ficha.|folheto|Guardou a pagela.
+pajear|v|Cuidar de criança.|cuidar|Foi pajear o menino.
+palavroso|a|Cheio de palavras.|prolixo|É um texto palavroso.
+palilogia|f|Repetição de palavra.||O crítico citou a palilogia.
+palitar|v|Limpar os dentes com palito.||Pôs-se a palitar os dentes.
+paliteiro|m|Recipiente de palitos.||Pôs o paliteiro na mesa.
+palmear|v|Aplaudir.|aplaudir|Começaram a palmear.
+palmilha|f|Forro dentro do sapato.||Trocou a palmilha.
+palpiteiro|a|Que dá palpite em tudo.||Era muito palpiteiro.
+palude|m|Pântano.|brejo|Do palude subia névoa.
+palustre|a|De pântano.|pantanoso|É uma ave palustre.
+pampeiro|m|Vento forte do Sul.|minuano|Soprou o pampeiro.
+panfletário|a|Que ataca como panfleto.|virulento|É um tom panfletário.
+pantagruélico|a|De apetite enorme.|descomunal|Foi um banquete pantagruélico.
+pãozinho|m|Pão pequeno.||Comeu um pãozinho.
+papaguear|v|Repetir sem entender.|repisar|Não vá papaguear.
+papelório|m|Papelada.|papelada|Sumiu no papelório.
+papila|f|Saliência na língua que sente gosto.||As papilas sentem o doce.
+parangona|f|Letra grande de impressão.||O título saiu em parangona.
+paraplégico|a|Sem movimento nas pernas.||Ficou paraplégico.
+paraty|m|Cachaça.|aguardente|Tomou um gole de paraty.
+paratifo|m|Doença parecida com o tifo.||Teve paratifo.
+parcelar|v|Dividir em partes.|fracionar|Vou parcelar a compra.
+paronímia|f|Semelhança entre palavras diferentes.||Há paronímia em "eminente" e "iminente".
+parreiral|m|Plantação de parreiras.|vinhedo|Passeou pelo parreiral.
+partejar|v|Ajudar no parto.||Foi partejar a vizinha.
+parterre|m|Plateia térrea.|plateia|Sentou no parterre.
+partidarismo|m|Apego cego a um partido.|facciosismo|Escreve sem partidarismo.
+passadismo|m|Apego ao passado.|saudosismo|Acusou-o de passadismo.
+passante|s|Quem passa.|transeunte|Um passante ajudou.
+passarinheiro|s|Quem cria ou pega pássaros.||O passarinheiro armou o alçapão.
+passavante|m|Guia de passagem.|salvo-conduto|Mostrou o passavante.
+patetice|f|Tolice.|bobagem|Disse uma patetice.
+patrona|f|Protetora; bolsa de munição.|padroeira|É a patrona da academia.
+patronato|m|Os patrões; proteção.|proteção|Falou com o patronato.
+paulificante|a|Muito maçante.|enfadonho|Foi um discurso paulificante.
+pauperismo|m|Pobreza extrema e geral.|miséria|Estudou o pauperismo.
+pavana|f|Dança lenta antiga.||Dançaram uma pavana.
+paxá|m|Antigo governador turco; quem vive no conforto.||Vivia como um paxá.
+pazada|f|Porção que a pá leva.||Jogou uma pazada de terra.
+pedigree|m|Registro de raça.|linhagem|O cão tem pedigree.
+pedinchar|v|Pedir com insistência.|implorar|Vive a pedinchar.
+peditório|m|Coleta de donativos.|coleta|Fizeram um peditório.
+peixada|f|Ensopado de peixe.||Comeu uma peixada.
+pelerine|f|Capa curta.|capa|Usava uma pelerine.
+pelve|f|Bacia do corpo.|bacia|Fraturou a pelve.
+penitenciar|v|Castigar-se pela culpa.|expiar|Vai se penitenciar.
+pensionar|v|Dar pensão.||Vão pensionar a viúva.
+pentateuco|m|Os cinco primeiros livros da Bíblia.||Estudou o Pentateuco.
+pentecostes|m|Festa do Espírito Santo.||Celebrou Pentecostes.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
