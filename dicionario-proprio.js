@@ -18751,6 +18751,214 @@ lotear|v|Dividir em lotes.|repartir|Vão lotear a fazenda.
 lourejar|v|Ficar dourado.|dourar|O trigo começa a lourejar.
 luciferino|a|Diabólico.|satânico|Deu um riso luciferino.
 lugar-tenente|m|Quem substitui o chefe.|substituto|Era o lugar-tenente do rei.
+macadame|m|Calçamento de pedra britada.||A estrada era de macadame.
+maçaroca|f|Emaranhado.|rolo|O cabelo virou uma maçaroca.
+macedônio|a|Da Macedônia.||Alexandre era macedônio.
+maceração|f|Ato de deixar de molho.||Fez maceração das ervas.
+maceta|f|Martelo pequeno de cortar pedra.|marreta|Bateu com a maceta.
+macete|m|Truque que facilita.|truque|Aprendeu um macete.
+machadiano|a|De Machado de Assis.||É um narrador bem machadiano.
+machismo|m|Ideia de que o homem é superior.||O romance denuncia o machismo.
+machista|a|Que pratica machismo.||Era um sujeito machista.
+machucado|m|Ferimento leve.|ferida|Cuidou do machucado.
+maçom|m|Membro da maçonaria.|pedreiro-livre|O avô era maçom.
+maçonaria|f|Sociedade discreta de membros iniciados.||Entrou para a maçonaria.
+macróbio|s|Pessoa muito velha.|ancião|O macróbio passou dos cem.
+madalena|f|Bolinho; mulher arrependida.||A madalena de Proust traz a infância.
+madama|f|Senhora, em tom irônico.|senhora|A madama exigiu o lugar.
+madame|f|Senhora.|senhora|Madame chegou.
+madeireiro|s|Quem negocia madeira.||O madeireiro derrubou a mata.
+madeiro|m|Tronco grosso; a cruz.|lenho|Carregou o madeiro.
+madona|f|A Virgem Maria em pintura.|virgem|Pintou uma madona.
+madrileno|a|De Madri.|madrilense|Viveu a noite madrilena.
+madrugar|v|Acordar muito cedo.||Vou madrugar amanhã.
+maestrina|f|Mulher que rege orquestra.|regente|A maestrina ergueu a batuta.
+máfia|f|Organização criminosa.||O filme é sobre a máfia.
+mafioso|a|Da máfia.||Era um chefe mafioso.
+mafuá|m|Parque popular; bagunça.|feira|O quarto está um mafuá.
+maga|f|Feiticeira.|feiticeira|A maga preparou a poção.
+maganão|a|Malicioso e brincalhão.|brejeiro|Deu um riso maganão.
+magarefe|m|Quem abate gado.|açougueiro|O magarefe afiava a faca.
+magazine|m|Loja grande; revista.|loja|Folheou um magazine.
+magistratura|f|Carreira de juiz.|judicatura|Entrou na magistratura.
+magma|m|Rocha derretida no interior da Terra.||O magma sobe pelo vulcão.
+magnanimidade|f|Grandeza de alma.|generosidade|Perdoou com magnanimidade.
+magnésio|m|Metal leve necessário ao corpo.||Faltava magnésio.
+magnetizar|v|Imantar; fascinar.|fascinar|A voz vai magnetizar a sala.
+magnificar|v|Engrandecer.|exaltar|O poema vem magnificar o herói.
+magno|a|Grande, importante.|máximo|É o problema magno.
+magnólia|f|Flor grande e perfumada.||A magnólia se abriu.
+magoado|a|Ferido no sentimento.|ofendido|Ficou magoado.
+magricela|a|Muito magro.|esquelético|Era um menino magricela.
+maisena|f|Amido de milho.|amido|Engrossou com maisena.
+majoritário|a|Da maioria.||É sócio majoritário.
+malabarista|s|Quem faz malabarismo.||O malabarista usava cinco bolas.
+mal-acabado|a|Feito sem capricho.|tosco|É um livro mal-acabado.
+malagueta|f|Pimenta forte.||Pôs malagueta.
+malaio|a|Da Malásia.||Leu uma lenda malaia.
+mal-amado|a|Que não recebe amor.||Fez o papel do mal-amado.
+malandragem|f|Esperteza para tirar vantagem.|vadiagem|O samba canta a malandragem.
+mal-arrumado|a|Desarrumado.|desalinhado|Saiu mal-arrumado.
+malcheiroso|a|Que cheira mal.|fétido|Havia um beco malcheiroso.
+maldizente|a|Que fala mal dos outros.|maledicente|Tem língua maldizente.
+maleabilidade|f|Facilidade de se adaptar.|flexibilidade|Mostrou maleabilidade.
+mal-educado|a|Sem educação.|grosseiro|Não seja mal-educado.
+maleita|f|Malária.|impaludismo|Sofria de maleita.
+mal-encarado|a|De cara ameaçadora.|carrancudo|Um sujeito mal-encarado.
+maleta|f|Mala pequena.|valise|Levou uma maleta.
+malfazejo|a|Que gosta de fazer mal.|maléfico|Era um espírito malfazejo.
+malfeito|a|Feito sem cuidado.|tosco|O serviço ficou malfeito.
+malformação|f|Formação defeituosa.|deformidade|Nasceu com uma malformação.
+malhado|a|Com manchas.|manchado|É um gato malhado.
+malignidade|f|Qualidade de maligno.|maldade|O exame afastou a malignidade.
+mal-intencionado|a|Com má intenção.|maldoso|Era mal-intencionado.
+malmequer|m|Flor parecida com margarida.|bem-me-quer|Desfolhou um malmequer.
+maloca|f|Habitação indígena coletiva.|aldeia|Dormiu na maloca.
+malote|m|Saco de correspondência.||Chegou o malote.
+malpassado|a|Pouco cozido.|cru|Gosta de bife malpassado.
+malsucedido|a|Que não deu certo.|fracassado|Foi um negócio malsucedido.
+malucar|v|Fazer loucuras; matutar.|cismar|Ficou a malucar no caso.
+maluquice|f|Coisa de maluco.|doidice|Que maluquice!
+malversação|f|Mau uso de dinheiro.|desvio|Foi acusado de malversação.
+mamadeira|f|Frasco para o bebê mamar.||Preparou a mamadeira.
+mamãe|f|Mãe, na fala carinhosa.|mãe|Mamãe, lê pra mim?
+mambembe|a|Sem qualidade; grupo que viaja.|itinerante|Era um teatro mambembe.
+maná|m|Alimento do céu na Bíblia.||Caiu o maná no deserto.
+mancada|f|Erro, deslize.|gafe|Deu uma mancada.
+mancal|m|Peça que apoia um eixo.||Trocou o mancal.
+mandachuva|s|Quem manda.|chefão|É o mandachuva daqui.
+mandante|s|Quem ordena um ato.||Prenderam o mandante.
+mandonismo|m|Abuso de poder local.|autoritarismo|O romance retrata o mandonismo.
+mandriar|v|Vadiar.|vadiar|Passou o dia a mandriar.
+mangaba|f|Fruta pequena do cerrado.||Fez sorvete de mangaba.
+manicuro|s|Quem cuida das unhas.||Marcou com a manicure.
+manietar|v|Amarrar as mãos; impedir.|algemar|Vão manietar o preso.
+manifestante|s|Quem protesta.||Os manifestantes cantavam.
+manipulação|f|Controle disfarçado.||Denunciou a manipulação.
+manipular|v|Manusear; controlar alguém.|manejar|Tentou manipular o amigo.
+manirroto|a|Gastador.|perdulário|É um sujeito manirroto.
+manjado|a|Muito conhecido.|batido|É um truque manjado.
+manjerona|f|Erva aromática.||Temperou com manjerona.
+manobrista|s|Quem estaciona carros.||Deu a chave ao manobrista.
+manquejar|v|Mancar.|coxear|Saiu a manquejar.
+mantenedor|s|Quem sustenta.|patrono|É mantenedor do museu.
+mantra|m|Som ou frase repetida para meditar.||Repetia o mantra.
+manufaturar|v|Fabricar.|produzir|Vão manufaturar tecidos.
+manuscrever|v|Escrever à mão.||Preferiu manuscrever a carta.
+manuseio|m|Ato de mexer com as mãos.|manejo|O papel pede manuseio cuidadoso.
+mão-cheia|f|Usa-se em "de mão-cheia": excelente.||É uma contadora de mão-cheia.
+mão-de-obra|f|Trabalhadores; trabalho.||Falta mão-de-obra.
+maometano|a|Seguidor de Maomé.|muçulmano|O texto antigo diz maometano.
+mapa-múndi|m|Mapa do mundo.|planisfério|Há um mapa-múndi na sala.
+maquiagem|f|Pintura do rosto.|pintura|Tirou a maquiagem.
+maquiavélico|a|Astuto e sem escrúpulos.|ardiloso|É um plano maquiavélico.
+maquinaria|f|Conjunto de máquinas.||A maquinaria é velha.
+maquinismo|m|Mecanismo.|engrenagem|O maquinismo do relógio.
+maracá|m|Chocalho indígena.|chocalho|O pajé sacudia o maracá.
+marajá|m|Príncipe indiano; quem ganha muito sem trabalhar.||Vivia como um marajá.
+maranha|f|Emaranhado; confusão.|enredo|Meteu-se numa maranha.
+maratona|f|Corrida longa; esforço prolongado.||Fez uma maratona de leitura.
+marcação|f|Ato de marcar.||Fez a marcação da página.
+marcado|a|Com marca; combinado.|assinalado|Está marcado.
+marcador|m|O que marca página ou texto.||Usou um marcador de livro.
+marceneiro|s|Quem faz móveis.|carpinteiro|O marceneiro fez a estante.
+marcenaria|f|Oficina ou arte de fazer móveis.|carpintaria|Aprendeu marcenaria.
+marchetar|v|Enfeitar com peças embutidas.|embutir|Vai marchetar a caixa.
+marchetaria|f|Arte de embutir madeiras.||Fez um quadro em marchetaria.
+marciano|s|Habitante imaginário de Marte.|extraterrestre|O marciano pousou.
+mareado|a|Enjoado no mar.|enjoado|Ficou mareado.
+margarina|f|Gordura vegetal para pão.||Passou margarina.
+marginalizar|v|Excluir.|segregar|Não se deve marginalizar.
+marimbondo|m|Vespa de ferroada doída.|vespa|Levou uma picada de marimbondo.
+marina|f|Cais para barcos de passeio.||O barco está na marina.
+marmelo|m|Fruta amarela e azeda.||Fez doce de marmelo.
+marmota|f|Roedor que hiberna.||Dorme como uma marmota.
+marrão|m|Porco novo desmamado.|leitão|Criava um marrão.
+marreco|m|Ave parecida com pato.|pato|O marreco nadava.
+marroquino|a|Do Marrocos.||Provou um chá marroquino.
+marsupial|m|Animal que carrega o filhote numa bolsa.||O canguru é um marsupial.
+martelada|f|Golpe de martelo.||Deu uma martelada no dedo.
+marujada|f|Grupo de marujos.|tripulação|A marujada cantou.
+marxismo|m|Doutrina de Karl Marx.||O ensaio discute o marxismo.
+marxista|a|De Marx.||É um crítico marxista.
+mascarado|a|De máscara.|disfarçado|Um mascarado entrou.
+masculinidade|f|Qualidade do que é masculino.||O livro discute a masculinidade.
+masculino|a|De homem.|viril|É o banheiro masculino.
+masoquismo|m|Gosto pelo próprio sofrimento.||Reler aquilo é masoquismo.
+massacrar|v|Matar em massa; castigar.|chacinar|Não se deve massacrar.
+massagear|v|Fazer massagem.|friccionar|Vai massagear os pés.
+massagista|s|Quem faz massagem.||A massagista chegou.
+massapé|m|Terra escura e fértil do Nordeste.||A cana cresce no massapé.
+massudo|a|Volumoso, pesado.|compacto|É um tratado massudo.
+mastaréu|m|Pequeno mastro no alto do navio.||Quebrou o mastaréu.
+mastigação|f|Ato de mastigar.||A mastigação ajuda a digestão.
+mastodonte|m|Animal extinto parecido com elefante; coisa enorme.|colosso|O prédio é um mastodonte.
+mata-borrão|m|Papel que seca a tinta.||Usou o mata-borrão.
+matador|s|Quem mata.|assassino|O matador fugiu.
+matalotagem|f|Provisões de viagem.|farnel|Preparou a matalotagem.
+matemático|a|Da matemática.|exato|Tem precisão matemática.
+materialismo|m|Apego aos bens; doutrina da matéria.||Criticou o materialismo.
+materializar|v|Tornar real.|concretizar|Vai materializar o sonho.
+matéria-prima|f|Material bruto de que se faz algo.||A memória é sua matéria-prima.
+materno|a|De mãe.|maternal|É a língua materna.
+matinada|f|Barulho ao amanhecer.|alvorada|A matinada dos pássaros.
+matinê|f|Sessão de tarde.|vesperal|Foi à matinê.
+matraquear|v|Falar sem parar.|tagarelar|Começou a matraquear.
+matriarcado|m|Sociedade comandada por mulheres.||O mito fala de um matriarcado.
+matricida|s|Quem mata a própria mãe.||Orestes foi um matricida.
+matricular|v|Inscrever.|inscrever|Vou me matricular.
+matula|f|Trouxa de comida; bando ordinário.|farnel|Amarrou a matula.
+maturação|f|Amadurecimento.|amadurecimento|A ideia pede maturação.
+matusalém|m|Pessoa muito velha.|macróbio|O cágado é um matusalém.
+mau-caráter|s|Pessoa sem caráter.|canalha|O vilão é um mau-caráter.
+maxila|f|Osso da boca.|mandíbula|Fraturou a maxila.
+maxilar|m|Osso dos dentes.|queixo|O maxilar doía.
+maxixe|m|Fruto espinhento comestível; dança antiga.||Dançava maxixe.
+macaquear|v|Imitar de modo ridículo.|arremedar|Vive a macaquear o chefe.
+macaquice|f|Gracinha, careta.|momice|Parem de macaquices.
+macarrônico|a|Falado ou escrito de forma estropiada.|estropiado|Fala um inglês macarrônico.
+macegal|m|Mato baixo e fechado.|capinzal|O tatu sumiu no macegal.
+machadada|f|Golpe de machado.||Deu uma machadada no tronco.
+macramê|m|Trabalho artesanal com nós.||Fez uma cortina de macramê.
+macrocosmo|m|O universo como um todo.|universo|O homem espelha o macrocosmo.
+madeiramento|m|Armação de madeira.||O madeiramento do telhado cedeu.
+madraço|a|Preguiçoso.|mandrião|Era um madraço incorrigível.
+madrepérola|f|Camada brilhante de conchas.|nácar|O botão é de madrepérola.
+madrugador|a|Que acorda cedo.||Sou madrugador.
+magnésia|f|Pó usado como remédio.||Tomou leite de magnésia.
+magnificat|m|Cântico de louvor a Deus.||O coro cantou o magnificat.
+maioral|m|O chefe, o mais importante.|chefão|Era o maioral do bairro.
+mal-agradecido|a|Ingrato.|ingrato|Não seja mal-agradecido.
+mal-ajambrado|a|Desajeitado, mal vestido.|desalinhado|Chegou mal-ajambrado.
+mal-assombrado|a|Com assombrações.|assombrado|É um casarão mal-assombrado.
+malcontente|a|Descontente.|insatisfeito|Os malcontentes se reuniram.
+malcriação|f|Falta de educação.|grosseria|Pediu desculpa pela malcriação.
+maldisposto|a|Indisposto, mal-humorado.|indisposto|Acordou maldisposto.
+maledicente|a|Que fala mal.|maldizente|É uma vizinha maledicente.
+mal-entendido|m|Engano de interpretação.|equívoco|Desfez o mal-entendido.
+malevolência|f|Má vontade.|maldade|Falou com malevolência.
+malferir|v|Ferir gravemente.|machucar|Podia malferir o cavaleiro.
+maliciar|v|Ver maldade em tudo.||Não precisa maliciar.
+malnascido|a|De má sorte ou origem.|infeliz|Chamou-se de malnascido.
+malparado|a|Em situação ruim.|arriscado|O negócio está malparado.
+malsinar|v|Denunciar; falar mal.|difamar|Vivia a malsinar os outros.
+malvadez|f|Maldade.|perversidade|Fez por malvadez.
+malvisto|a|Mal considerado.|desacreditado|Ficou malvisto.
+maneirismo|m|Estilo cheio de artifícios.|afetação|Escreve com maneirismos.
+manejável|a|Fácil de usar.|cômodo|É um volume manejável.
+manguezal|m|Área de mangue.|mangue|O manguezal protege a costa.
+manigância|f|Trapaça miúda.|artimanha|Descobriu as manigâncias.
+manípulo|m|Manivela; destacamento romano.|cabo|Girou o manípulo.
+mão-aberta|a|Generoso.|pródigo|Meu tio é mão-aberta.
+mapear|v|Fazer mapa de.|cartografar|Vão mapear a região.
+mascatear|v|Vender de porta em porta.||Foi mascatear no sertão.
+masoquista|a|Que sente prazer em sofrer.||É um leitor masoquista.
+massificar|v|Levar a todos, padronizando.|padronizar|A moda tende a massificar.
+mata-burro|m|Ponte de travessas que detém o gado.||O carro passou no mata-burro.
+matacão|m|Pedra grande arredondada.|rochedo|Sentou num matacão.
+mata-rato|m|Veneno para ratos; cigarro ruim.|raticida|Comprou mata-rato.
+materialista|a|Que só vê o material.|interesseiro|É muito materialista.
+mazurca|f|Dança polonesa.||Tocaram uma mazurca.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
