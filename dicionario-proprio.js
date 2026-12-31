@@ -20085,6 +20085,86 @@ pungência|f|Qualidade do que fere a alma.|intensidade|A pungência do relato.
 putrefazer|v|Apodrecer.|decompor|A carne vai se putrefazer.
 puxadinho|m|Cômodo acrescentado.|anexo|Fez um puxadinho.
 puxado|a|Cansativo; caro.|árduo|Foi um dia puxado.
+quadragenário|a|De quarenta anos.|quarentão|Era um quadragenário.
+quadrangular|a|De quatro ângulos.||A torre é quadrangular.
+quadratura|f|Problema sem solução, como a do círculo.||É a quadratura do círculo.
+quadricular|v|Dividir em quadrinhos.||Vou quadricular a folha.
+quadriênio|m|Período de quatro anos.||Encerrou o quadriênio.
+quadriga|f|Carro puxado por quatro cavalos.||A quadriga disparou.
+quadril|m|Parte lateral abaixo da cintura.|anca|Machucou o quadril.
+quadrilátero|m|Figura de quatro lados.||O losango é um quadrilátero.
+quadrilheiro|s|Membro de um bando.|bandoleiro|Prenderam o quadrilheiro.
+quadrimestre|m|Período de quatro meses.||Fechou o quadrimestre.
+quadrinhos|m|História contada em desenhos.|gibi|Lê quadrinhos.
+quadrissílabo|m|Palavra de quatro sílabas.||"Borboleta" é um quadrissílabo.
+quadro-negro|m|Lousa.|lousa|Escreveu no quadro-negro.
+quadruplicar|v|Multiplicar por quatro.||As vendas vão quadruplicar.
+qualificação|f|Preparo; avaliação.|capacitação|Tem boa qualificação.
+qualificado|a|Preparado.|capacitado|É um tradutor qualificado.
+quantificar|v|Medir a quantidade.|contar|Difícil quantificar o afeto.
+quantitativo|a|Que se refere à quantidade.|numérico|É um dado quantitativo.
+quantum|m|Porção mínima de energia.||Falou do quantum de luz.
+quarar|v|Deixar a roupa ao sol.|corar|Pôs o lençol para quarar.
+quarentão|a|Na casa dos quarenta.|quadragenário|É um quarentão.
+quaresmeira|f|Árvore de flores roxas.||A quaresmeira floriu.
+quarta|f|Quarta-feira; quarta parte.||Volto na quarta.
+quartel-general|m|Sede do comando.||Voltou ao quartel-general.
+quaternário|a|De quatro partes; era geológica recente.||A música tem compasso quaternário.
+quati|m|Animal de focinho comprido e cauda listrada.||O quati subiu na árvore.
+quatorze|a|Dez mais quatro.|catorze|Tinha quatorze anos.
+que|d|Liga frases; pergunta.||Disse que vinha.
+quê|m|Alguma coisa indefinida.|algo|Tem um quê de mistério.
+quebradeira|f|Falta geral de dinheiro.|falência|Veio a quebradeira.
+quebra-luz|m|Peça que suaviza a lâmpada.|abajur|Ajustou o quebra-luz.
+quebra-mar|m|Muro que detém as ondas.|molhe|Sentou no quebra-mar.
+quebra-nozes|m|Instrumento de abrir nozes.||Usou o quebra-nozes.
+quebrantar|v|Abater, enfraquecer.|abater|Nada parece quebrantar o ânimo.
+quebra-queixo|m|Doce de coco puxa-puxa.||Comeu quebra-queixo.
+quebra-quebra|m|Tumulto com destruição.|tumulto|Houve um quebra-quebra.
+quebreira|f|Cansaço.|moleza|Sentiu uma quebreira.
+quéchua|a|Do povo e da língua dos Andes.||Aprendeu palavras quéchuas.
+queda-d'água|f|Cachoeira.|cachoeira|Ouviu a queda-d'água.
+queijeira|f|Vasilha de guardar queijo.||Tampou a queijeira.
+queijeiro|s|Quem faz ou vende queijo.||O queijeiro cortou um pedaço.
+queima|f|Ato de queimar.|combustão|Houve queima de livros.
+quenga|f|Metade da casca do coco.|cuia|Bebeu numa quenga.
+queniano|a|Do Quênia.||Leu um autor queniano.
+quentão|m|Bebida quente de festa junina.||Tomou quentão.
+quíchua|a|Dos Andes; quéchua.|quéchua|Ouviu um canto quíchua.
+quiche|f|Torta salgada aberta.|torta|Assou uma quiche.
+quietar|v|Acalmar.|aquietar|Mandou o menino se quietar.
+quilograma|m|Unidade de mil gramas.|quilo|Pesa um quilograma.
+quilombola|s|Habitante de quilombo.||A comunidade quilombola resiste.
+quilometragem|f|Distância em quilômetros.||Conferiu a quilometragem.
+quilométrico|a|Muito comprido.|longuíssimo|É um período quilométrico.
+quilowatt|m|Mil watts.||Gastou um quilowatt.
+químico|a|Da química.||É um produto químico.
+quimioterapia|f|Tratamento com remédios fortes.||Fez quimioterapia.
+quindim|m|Doce amarelo de gema e coco.||Comeu um quindim.
+quinino|m|Remédio contra a malária.|quinina|Levava quinino na viagem.
+quinquagenário|a|De cinquenta anos.|cinquentão|É um clube quinquagenário.
+quintilha|f|Estrofe de cinco versos.||Compôs uma quintilha.
+quinzenal|a|De quinze em quinze dias.||É um encontro quinzenal.
+quiromante|s|Quem lê as mãos.|cartomante|O quiromante olhou a palma.
+quitação|f|Pagamento completo da dívida.|pagamento|Recebeu a quitação.
+quizila|f|Antipatia, implicância.|birra|Tem quizila com o vizinho.
+quórum|m|Número mínimo para uma reunião valer.||Não houve quórum.
+quotizar|v|Dividir em cotas.|cotizar|Vamos nos quotizar para o presente.
+quadrimotor|m|Avião de quatro motores.||O quadrimotor decolou.
+quartanista|s|Aluno do quarto ano.||É um quartanista de Direito.
+quartilho|m|Antiga medida de meio litro.||Bebeu um quartilho.
+quartinha|f|Moringa de barro.|moringa|Encheu a quartinha.
+quebrador|s|Que quebra.||Trabalha como quebrador de coco.
+quebradura|f|Quebra, fratura.|fratura|Sarou da quebradura.
+querência|f|Lugar de origem a que se quer voltar.|rincão|Sente falta da querência.
+questionador|a|Que questiona.|inquisitivo|É um aluno questionador.
+questionável|a|Duvidoso.|discutível|É uma escolha questionável.
+questiúncula|f|Questão sem importância.|ninharia|Brigam por questiúnculas.
+quinina|f|Remédio contra a febre.||Tomou quinina.
+quinteiro|s|Quem cuida de uma quinta.|caseiro|O quinteiro abriu o portão.
+quíntuplo|a|Cinco vezes maior.||Gastou o quíntuplo.
+quixotismo|m|Idealismo que ignora a realidade.||Riam do seu quixotismo.
+quizilento|a|Que se irrita à toa.|rabugento|É um velho quizilento.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
