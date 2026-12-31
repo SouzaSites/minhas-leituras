@@ -5713,6 +5713,498 @@ monóculo|m|Lente para um só olho.||O barão ajeitou o monóculo.
 montanhês|m|Habitante das montanhas.|serrano|O montanhês conhecia os atalhos.
 multicor|a|De muitas cores.|colorido|Voava um pássaro multicor.
 multiforme|a|De muitas formas.|variado|É um talento multiforme.
+nabo|m|Raiz branca que se come.||Pôs nabo na sopa.
+nação|f|Povo com história e território em comum.|país|A nação chorou o poeta.
+nácar|m|Camada brilhante do interior das conchas.|madrepérola|O botão era de nácar.
+nacional|a|De um país.||Cantaram o hino nacional.
+naco|m|Pedaço.|bocado|Cortou um naco de queijo.
+nada|d|Coisa nenhuma.||Não disse nada.
+nadador|m|Quem nada.||O nadador atravessou a baía.
+nadar|v|Mover-se na água.||Aprendeu a nadar no rio.
+nádega|f|Cada lado do traseiro.||Tomou a injeção na nádega.
+nado|m|Ato de nadar.|natação|Chegou à ilha a nado.
+naipe|m|Cada um dos quatro grupos do baralho.||Copas era o seu naipe.
+namorar|v|Ter um romance; olhar com desejo.|cortejar|Namorava o livro na vitrine.
+namorado|m|Quem tem um romance com alguém.||O namorado trouxe flores.
+namorico|m|Namoro passageiro.|flerte|Foi só um namorico de verão.
+namoro|m|Relação amorosa antes do casamento.|romance|O namoro durou um ano.
+nanar|v|Dormir, na fala de criança.|dormir|O bebê foi nanar.
+nanico|a|Muito pequeno.|baixinho|Era um cachorro nanico.
+nanquim|m|Tinta preta de desenho.||Desenhou a nanquim.
+não|d|Palavra que nega.||Disse que não.
+narcisismo|m|Amor exagerado por si mesmo.|vaidade|Seu narcisismo cansava.
+narciso|m|Flor branca ou amarela; homem muito vaidoso.||Plantou narcisos.
+narcótico|m|Substância que entorpece e faz dormir.|entorpecente|O médico deu um narcótico.
+narigudo|a|De nariz grande.||O herói era narigudo.
+narina|f|Cada buraco do nariz.|venta|As narinas do cavalo se abriam.
+nariz|m|Parte do rosto que serve para respirar.||Franziu o nariz.
+narração|f|Ato de contar.|relato|A narração é em primeira pessoa.
+narrador|m|Quem conta a história.||O narrador não é confiável.
+narrar|v|Contar.|relatar|Narrou a viagem.
+narrativa|f|Aquilo que se conta.|história|A narrativa prende do começo ao fim.
+nasal|a|Do nariz.||Falava com voz nasal.
+nascente|f|Lugar onde brota a água; o leste.|fonte|Beberam na nascente.
+nascer|v|Vir ao mundo; surgir.|surgir|O sol nasceu.
+nascimento|m|Começo da vida.|origem|Anotou a data de nascimento.
+nata|f|Gordura do leite; o melhor de um grupo.|creme|Ali estava a nata da cidade.
+natação|f|Esporte de nadar.||Fazia natação.
+natal|a|Do lugar onde se nasceu.||Voltou à terra natal.
+natalício|m|Dia do aniversário.|aniversário|Festejou o natalício.
+nativo|a|Nascido no lugar.|natural|Eram árvores nativas.
+nato|a|De nascença.|inato|Era um contador de histórias nato.
+natural|a|Da natureza; sem fingimento.|espontâneo|Sorriu de modo natural.
+naturalidade|f|Jeito simples e sem esforço; lugar de nascimento.|espontaneidade|Falava com naturalidade.
+naturalizar|v|Dar ou obter nova nacionalidade.||Naturalizou-se brasileiro.
+natureza|f|O mundo que o homem não fez; o modo de ser.|índole|Era de natureza calma.
+nau|f|Navio antigo de vela.|embarcação|As naus partiram ao amanhecer.
+naufragar|v|Afundar; fracassar.|soçobrar|O navio naufragou na costa.
+naufrágio|m|Afundamento de um navio.|soçobro|Sobreviveu a um naufrágio.
+náufrago|m|Quem sobreviveu a um naufrágio.||O náufrago chegou à praia.
+náusea|f|Vontade de vomitar; repugnância.|enjoo|Sentiu náuseas no barco.
+nauseabundo|a|Que dá enjoo.|repugnante|Vinha um cheiro nauseabundo.
+náutico|a|Da navegação.|naval|Estudava cartas náuticas.
+naval|a|De navios.|náutico|Houve uma batalha naval.
+navalha|f|Lâmina de fazer barba.||O barbeiro afiou a navalha.
+nave|f|Embarcação do espaço; corpo central da igreja.|astronave|A nave pousou.
+navegação|f|Ato de viajar por água ou ar.||A navegação era perigosa.
+navegante|m|Quem navega.|navegador|Os navegantes seguiam as estrelas.
+navegar|v|Viajar pelo mar.|velejar|Navegaram por meses.
+navio|m|Embarcação grande.|embarcação|O navio atracou.
+neblina|f|Nuvem baixa junto ao chão.|névoa|A neblina escondia a estrada.
+nebulosa|f|Nuvem de gás e poeira no espaço.||Fotografou uma nebulosa.
+necedade|f|Tolice.|asneira|Só disse necedades.
+necessário|a|Que não se pode dispensar.|preciso|Era necessário partir.
+necessidade|f|O que é preciso; falta.|precisão|Passou necessidade.
+necessitado|a|Que passa falta.|carente|Ajudava os necessitados.
+necessitar|v|Precisar.|carecer|Necessitava de descanso.
+necrológio|m|Texto sobre alguém que morreu.|obituário|Leu o necrológio no jornal.
+necrópole|f|Cemitério grande.|cemitério|Visitaram a antiga necrópole.
+néctar|m|Líquido doce das flores; bebida deliciosa.||A abelha sugava o néctar.
+nédio|a|Gordo e lustroso.|rechonchudo|Era um gato nédio.
+negaça|f|Gesto para atrair e enganar.|engodo|Com negaças, adiava a resposta.
+negacear|v|Atrair e recusar.|esquivar|Negaceava diante do pedido.
+negação|f|Ato de dizer não.|recusa|A negação veio depressa.
+negar|v|Dizer que não; recusar.|recusar|Negou tudo.
+negativa|f|Resposta que nega.|recusa|Recebeu uma negativa.
+negativo|a|Que nega; desfavorável.|contrário|A resposta foi negativa.
+negligência|f|Falta de cuidado.|descuido|Houve negligência.
+negligenciar|v|Descuidar.|descurar|Negligenciou a saúde.
+negociação|f|Conversa para chegar a um acordo.|tratativa|A negociação durou dias.
+negociante|m|Quem faz comércio.|comerciante|O negociante baixou o preço.
+negociar|v|Tratar para acordo; comerciar.|comerciar|Negociou a dívida.
+negócio|m|Comércio; assunto.|transação|Fechou um bom negócio.
+negrejar|v|Aparecer escuro.|escurecer|Ao longe negrejava a serra.
+negro|a|De cor preta; de pele escura.|preto|Vestia um manto negro.
+negrume|m|Escuridão.|breu|Sumiu no negrume.
+nem|s|Palavra que soma uma negação.||Não leu nem uma linha.
+nenê|m|Bebê.|bebê|O nenê dormiu.
+nenhum|s|Nem um.||Nenhum deles voltou.
+nenúfar|m|Planta aquática de flores grandes.||Os nenúfares cobriam o lago.
+neófito|m|Iniciante.|novato|Era um neófito na arte.
+neologismo|m|Palavra nova.||O autor cria neologismos.
+nepotismo|m|Favorecimento de parentes.|favoritismo|Foi acusado de nepotismo.
+nereida|f|Ninfa do mar.|ninfa|O poeta invocava as nereidas.
+nervo|m|Fio do corpo que leva as sensações; energia.||A dor atingiu o nervo.
+nervosismo|m|Estado de agitação.|ansiedade|O nervosismo o fez gaguejar.
+nervoso|a|Agitado, tenso.|ansioso|Estava nervoso antes da prova.
+nervura|f|Veio saliente de uma folha.|veio|Seguiu as nervuras da folha.
+nesga|f|Pedaço estreito.|fresta|Via-se uma nesga de céu.
+neto|m|Filho do filho ou da filha.||O neto pedia histórias.
+neurastênico|a|Irritado, de nervos fracos.|irritadiço|Andava neurastênico.
+neurose|f|Perturbação nervosa com ansiedade.||Tratou a neurose.
+neutro|a|Que não toma partido.|imparcial|Manteve-se neutro.
+neutralidade|f|Falta de partido.|imparcialidade|Manteve a neutralidade.
+neutralizar|v|Anular o efeito.|anular|Neutralizou o veneno.
+nevar|v|Cair neve.||Nevou a noite toda.
+nevasca|f|Tempestade de neve.|nevada|A nevasca fechou a estrada.
+neve|f|Água que cai congelada em flocos.||A neve cobria os telhados.
+névoa|f|Neblina.|neblina|A névoa subia do rio.
+nevoeiro|m|Névoa densa.|cerração|Perderam-se no nevoeiro.
+nevrálgico|a|Muito sensível, central.|crucial|Era o ponto nevrálgico do caso.
+nexo|m|Ligação lógica.|coerência|A frase não tinha nexo.
+nicho|m|Cavidade na parede; espaço próprio.|vão|Havia um santo no nicho.
+nicotina|f|Substância do tabaco.||A nicotina vicia.
+nidificar|v|Fazer ninho.|aninhar|As aves nidificam na primavera.
+niilismo|m|Descrença em todos os valores.|descrença|O romance discute o niilismo.
+nimbo|m|Auréola; nuvem de chuva.|auréola|Um nimbo cercava a lua.
+ninar|v|Embalar para dormir.|acalentar|Ninava o filho.
+ninfa|f|Divindade jovem das fontes e bosques.||A lenda falava de uma ninfa.
+ninguém|s|Nenhuma pessoa.||Ninguém respondeu.
+ninhada|f|Filhotes nascidos juntos.|prole|A gata teve uma ninhada.
+ninharia|f|Coisa sem importância.|bagatela|Brigaram por ninharias.
+ninho|m|Casa que as aves fazem.||O ninho tinha três ovos.
+níquel|m|Metal prateado; moeda miúda.|moeda|Não tinha um níquel.
+nirvana|m|Estado de paz total.|beatitude|Lendo, sentia-se no nirvana.
+nítido|a|Claro, bem visível.|claro|A foto estava nítida.
+nitrato|m|Sal usado em adubos.||Usou nitrato na lavoura.
+nível|m|Altura; grau.|patamar|A água subiu de nível.
+nivelar|v|Deixar na mesma altura.|igualar|Nivelaram o terreno.
+nó|m|Laço apertado.|laço|Deu um nó na corda.
+nobiliário|a|Da nobreza.||Ostentava um título nobiliário.
+nobilitar|v|Tornar nobre.|enobrecer|O gesto o nobilitou.
+nobreza|f|A classe dos nobres; grandeza de alma.|dignidade|Agiu com nobreza.
+noção|f|Ideia, conhecimento.|ideia|Não tinha noção da hora.
+nocivo|a|Que faz mal.|prejudicial|O fumo é nocivo.
+nogueira|f|Árvore da noz.||Sentou sob a nogueira.
+noitada|f|Noite passada em claro ou em festa.|vigília|Cansou-se das noitadas.
+noite|f|Período sem a luz do sol.||Leu até alta noite.
+noivado|m|Compromisso antes do casamento.||Anunciaram o noivado.
+noivo|m|Quem vai casar.||O noivo esperava no altar.
+nojento|a|Que dá nojo.|asqueroso|Havia um lodo nojento.
+nojo|m|Repugnância; luto.|asco|Sentiu nojo.
+nômade|a|Que não tem morada fixa.|errante|Era um povo nômade.
+nome|m|Palavra que identifica.||Esqueceu o nome dele.
+nomeação|f|Ato de dar um cargo.|designação|Saiu a nomeação.
+nomeada|f|Fama.|reputação|Era um médico de nomeada.
+nomear|v|Dar nome; escolher para cargo.|designar|Nomearam-no juiz.
+nomenclatura|f|Conjunto de nomes de uma área.|terminologia|A nomenclatura é complicada.
+nominal|a|Só de nome.||Era um chefe nominal.
+nonagenário|a|De noventa e poucos anos.||A autora era nonagenária.
+nono|a|Que vem depois do oitavo.||Está no nono capítulo.
+nora|f|Mulher do filho.||A nora preparou o jantar.
+nordeste|m|Direção entre o norte e o leste.||O vento vinha do nordeste.
+norma|f|Regra.|regra|Seguiu as normas.
+normal|a|Comum, de costume.|usual|Era um dia normal.
+normalidade|f|Estado normal.||Tudo voltou à normalidade.
+noroeste|m|Direção entre o norte e o oeste.||Seguiram para noroeste.
+norte|m|Direção oposta ao sul; rumo.|rumo|Perdeu o norte.
+nortear|v|Orientar.|guiar|A honra o norteava.
+nota|f|Anotação; dinheiro em papel; avaliação.|apontamento|Fez notas na margem.
+notabilidade|f|Pessoa ilustre.|celebridade|Vieram as notabilidades da cidade.
+notar|v|Perceber.|perceber|Notou a porta aberta.
+notário|m|Tabelião.|tabelião|O notário leu o testamento.
+notável|a|Digno de nota.|admirável|Tinha memória notável.
+notícia|f|Informação nova.|nova|A notícia se espalhou.
+noticiar|v|Dar notícia.|informar|Os jornais noticiaram o caso.
+notificação|f|Aviso oficial.|intimação|Recebeu uma notificação.
+notificar|v|Avisar oficialmente.|intimar|Notificaram o dono.
+notívago|a|Que vive de noite.|noctívago|Os notívagos enchiam o café.
+notoriedade|f|Fama.|renome|Ganhou notoriedade.
+notório|a|Sabido por todos.|público|Era um fato notório.
+noturno|a|Da noite.|noctívago|Ouvia ruídos noturnos.
+nova|f|Notícia.|notícia|Trouxe boas novas.
+novato|m|Principiante.|calouro|O novato errou a porta.
+nove|s|O número depois do oito.||Chegou às nove.
+novel|a|Novo numa atividade.|principiante|Era um autor novel.
+novela|f|História maior que um conto e menor que um romance.||Escreveu uma novela.
+novelesco|a|Próprio de novela, cheio de reviravoltas.|romanesco|Teve uma vida novelesca.
+novelo|m|Bola de fio.|meada|O gato brincava com o novelo.
+novembro|m|Décimo primeiro mês.||Chovia em novembro.
+novena|f|Nove dias de reza.||Rezou uma novena.
+noventa|s|Nove vezes dez.||Viveu noventa anos.
+noviciado|m|Tempo de preparação de um religioso.|aprendizado|Terminou o noviciado.
+noviço|m|Quem se prepara para ser religioso; principiante.|aprendiz|O noviço varria o claustro.
+novidade|f|Coisa nova.|inovação|Contou a novidade.
+novilho|m|Boi novo.|garrote|Venderam dois novilhos.
+novo|a|Que tem pouco tempo.|recente|Comprou um livro novo.
+noz|f|Fruto de casca dura.||Quebrou uma noz.
+nu|a|Sem roupa; sem enfeite.|despido|As árvores estavam nuas.
+nuança|f|Diferença sutil.|matiz|Percebia cada nuança.
+nubente|s|Quem vai casar.|noivo|Os nubentes assinaram.
+nublado|a|Coberto de nuvens.|encoberto|O céu amanheceu nublado.
+nublar|v|Cobrir de nuvens; turvar.|toldar|As lágrimas nublaram a vista.
+nuca|f|A parte de trás do pescoço.|cangote|Sentiu o frio na nuca.
+núcleo|m|Parte central.|centro|Era o núcleo do problema.
+nudez|f|Estado de nu.||O quadro mostra a nudez.
+nulidade|f|Falta de valor ou efeito.|invalidez|Pediu a nulidade do contrato.
+nulo|a|Sem efeito.|inválido|O voto foi nulo.
+nume|m|Divindade protetora.|divindade|Invocou o nume do lar.
+numeral|m|Palavra que indica número.||"Três" é um numeral.
+numerar|v|Pôr números.||Numerou as páginas.
+número|m|Sinal que indica quantidade.|algarismo|Anotou o número.
+numeroso|a|Em grande quantidade.|abundante|Tinha família numerosa.
+numismática|f|Estudo das moedas.||Dedicava-se à numismática.
+nunca|d|Em tempo algum.|jamais|Nunca tinha visto o mar.
+núncio|m|Mensageiro; representante do papa.|emissário|O núncio trouxe a carta.
+nupcial|a|Do casamento.|matrimonial|Tocou a marcha nupcial.
+núpcias|f|Casamento.|bodas|Casou em segundas núpcias.
+nutrição|f|Alimentação.||Cuidava da nutrição.
+nutrir|v|Alimentar; guardar um sentimento.|alimentar|Nutria uma esperança.
+nutritivo|a|Que alimenta bem.|substancioso|Era um caldo nutritivo.
+nuvem|f|Massa de vapor no céu.||Uma nuvem cobriu o sol.
+oásis|m|Lugar com água no deserto; refúgio.|refúgio|A biblioteca era um oásis.
+obcecado|a|Com uma ideia fixa.|obstinado|Estava obcecado pelo mistério.
+obedecer|v|Cumprir ordens.|acatar|Obedeceu ao pai.
+obediência|f|Ato de obedecer.|submissão|Exigia obediência.
+obediente|a|Que obedece.|dócil|Era um cão obediente.
+obelisco|m|Coluna alta e pontuda.|monumento|Encontraram-se no obelisco.
+obeso|a|Muito gordo.|corpulento|O médico atendeu um paciente obeso.
+óbice|m|Obstáculo.|empecilho|Não havia óbice à viagem.
+óbito|m|Morte.|falecimento|Registraram o óbito.
+obituário|m|Notícia sobre quem morreu.|necrológio|Lia o obituário.
+objeção|f|Argumento contrário.|reparo|Fez uma objeção.
+objetar|v|Opor um argumento.|replicar|Objetou que era tarde.
+objetiva|f|Lente da câmera.|lente|Limpou a objetiva.
+objetivo|m|Aquilo que se quer alcançar.|meta|Seu objetivo era terminar o livro.
+objeto|m|Coisa material; assunto.|coisa|Achou um objeto estranho.
+oblação|f|Oferta a Deus.|oferenda|Fizeram uma oblação.
+oblíquo|a|Inclinado; indireto.|enviesado|Lançou um olhar oblíquo.
+oblívio|m|Esquecimento.|olvido|Caiu no oblívio.
+oblongo|a|Mais comprido que largo.|alongado|A mesa era oblonga.
+obra|f|Aquilo que se faz; construção; livro.|trabalho|Leu a obra completa.
+obrar|v|Agir, fazer.|atuar|Obrou com prudência.
+obreiro|m|Trabalhador.|operário|Era um obreiro incansável.
+obrigação|f|Dever.|compromisso|Cumpriu a obrigação.
+obrigar|v|Forçar.|compelir|Obrigou-o a confessar.
+obrigatório|a|Que se tem de fazer.|forçoso|A leitura era obrigatória.
+obsceno|a|Indecente.|indecoroso|Fez um gesto obsceno.
+obscurecer|v|Escurecer; tornar confuso.|toldar|A dor lhe obscurecia a razão.
+obscuridade|f|Escuridão; falta de fama.|anonimato|Morreu na obscuridade.
+obscuro|a|Escuro; difícil de entender; desconhecido.|confuso|O texto tinha trechos obscuros.
+obsequiar|v|Fazer um agrado.|presentear|Obsequiou-o com um livro.
+obséquio|m|Favor, gentileza.|fineza|Faça-me um obséquio.
+observação|f|Ato de olhar com atenção; comentário.|reparo|Fez uma observação justa.
+observador|a|Que repara em tudo.|atento|Era muito observador.
+observância|f|Cumprimento de regras.|obediência|Exigia observância das leis.
+observar|v|Olhar com atenção; cumprir.|reparar|Observava as estrelas.
+observatório|m|Lugar de observar o céu.||Visitaram o observatório.
+obsessão|f|Ideia fixa.|fixação|A baleia era sua obsessão.
+obsessivo|a|Que não larga uma ideia.|maníaco|Tinha um cuidado obsessivo.
+obsoleto|a|Fora de uso.|antiquado|O aparelho estava obsoleto.
+obstáculo|m|O que atrapalha o caminho.|empecilho|Venceu todos os obstáculos.
+obstar|v|Impedir.|obstruir|Nada obsta à sua ida.
+obstruir|v|Tapar a passagem.|entupir|A neve obstruiu a estrada.
+obter|v|Conseguir.|alcançar|Obteve a licença.
+obturar|v|Tapar.|vedar|O dentista obturou o dente.
+obus|m|Canhão curto; seu projétil.|granada|Um obus caiu perto.
+obviar|v|Evitar, resolver um mal.|remediar|Obviou ao atraso.
+óbvio|a|Muito claro.|evidente|A resposta era óbvia.
+ocasião|f|Momento oportuno.|oportunidade|Aproveitou a ocasião.
+ocasional|a|Que acontece às vezes.|eventual|Era um fumante ocasional.
+ocasionar|v|Causar.|provocar|A chuva ocasionou atrasos.
+oceano|m|Imensa extensão de mar.|mar|Cruzou o oceano.
+ocidental|a|Do oeste.||Estudou a cultura ocidental.
+ocidente|m|O lado onde o sol se põe.|oeste|O sol descia no ocidente.
+ócio|m|Tempo sem ocupação.|lazer|Aproveitava o ócio lendo.
+ociosidade|f|Falta do que fazer.|inércia|A ociosidade o entediava.
+oco|a|Vazio por dentro.|vazio|O tronco estava oco.
+ocorrência|f|Acontecimento.|incidente|Registrou a ocorrência.
+ocorrer|v|Acontecer; vir à mente.|suceder|Ocorreu-lhe uma ideia.
+ocre|a|Cor amarelo-terrosa.||As casas eram de tom ocre.
+octogenário|a|De oitenta e poucos anos.||O octogenário ainda lia sem óculos.
+ocular|a|Do olho.||Foi testemunha ocular.
+oculista|s|Médico ou vendedor de óculos.|oftalmologista|Foi ao oculista.
+óculos|m|Lentes para ver melhor.||Limpou os óculos.
+oculto|a|Escondido.|secreto|Havia um sentido oculto.
+ocupação|f|Trabalho; ato de tomar um lugar.|afazer|Não tinha ocupação.
+ocupante|s|Quem ocupa.||O ocupante da casa saiu.
+ocupar|v|Tomar lugar ou tempo.|preencher|A leitura ocupava as noites.
+odalisca|f|Mulher de um harém.||O quadro mostra uma odalisca.
+ode|f|Poema de louvor.|hino|Compôs uma ode à alegria.
+odiar|v|Sentir ódio.|detestar|Odiava despedidas.
+ódio|m|Raiva profunda.|rancor|Não guardava ódio.
+odioso|a|Que provoca ódio.|detestável|Era um vilão odioso.
+odisseia|f|Viagem cheia de aventuras e perigos.|epopeia|A volta foi uma odisseia.
+odontologia|f|Ciência dos dentes.||Estudou odontologia.
+odor|m|Cheiro.|aroma|Sentiu um odor de mofo.
+odorífero|a|Que cheira bem.|aromático|Colheu ervas odoríferas.
+odre|m|Saco de couro para líquidos.||Encheu o odre de vinho.
+oeste|m|O lado do pôr do sol.|poente|Cavalgaram para oeste.
+ofegar|v|Respirar com dificuldade.|arquejar|Ofegava na subida.
+ofender|v|Ferir com palavras.|insultar|Não quis ofender.
+ofensa|f|Insulto.|injúria|Perdoou a ofensa.
+ofensiva|f|Ataque.|investida|Começou a ofensiva.
+ofensivo|a|Que ofende.|insultuoso|Foi um comentário ofensivo.
+oferecer|v|Pôr à disposição.|ofertar|Ofereceu café.
+oferecimento|m|Ato de oferecer.|oferta|Aceitou o oferecimento.
+oferenda|f|Presente a uma divindade.|oblação|Deixaram oferendas no altar.
+oferta|f|Aquilo que se oferece; preço baixo.|promoção|Aproveitou a oferta.
+ofertar|v|Oferecer.|oferecer|Ofertou flores.
+oficial|a|Vindo da autoridade.||Saiu a nota oficial.
+oficiar|v|Celebrar um culto.|celebrar|O padre oficiou a missa.
+oficina|f|Lugar de consertar ou criar.|ateliê|Levou o relógio à oficina.
+ofício|m|Profissão; carta oficial.|profissão|Aprendeu o ofício do pai.
+oficioso|a|Sem caráter oficial.|informal|A notícia era oficiosa.
+ofídio|m|Cobra.|serpente|O soro combate o veneno dos ofídios.
+oftalmologista|s|Médico dos olhos.|oculista|O oftalmologista trocou as lentes.
+ogiva|f|Arco pontudo.|arco|A janela terminava em ogiva.
+ogro|m|Gigante que devora gente nas histórias.|monstro|O ogro dormia na torre.
+oitava|f|Intervalo ou estrofe de oito.||Recitou uma oitava.
+oitavo|a|Que vem depois do sétimo.||Morava no oitavo andar.
+oitenta|s|Oito vezes dez.||Fez oitenta anos.
+oitiva|f|Audiência em que se ouve alguém.|audiência|Sabia de oitiva.
+oito|s|O número depois do sete.||Acordou às oito.
+olaria|f|Fábrica de tijolos e potes.||Trabalhava numa olaria.
+olé|s|Grito de aplauso.||A torcida gritou olé.
+oleado|m|Pano impermeável.|lona|Cobriu a mesa com oleado.
+oleiro|m|Quem faz objetos de barro.|ceramista|O oleiro moldava um jarro.
+óleo|m|Líquido gorduroso.|azeite|Pintava a óleo.
+oleoso|a|Cheio de óleo.|gorduroso|Tinha a pele oleosa.
+olfato|m|Sentido do cheiro.||O cão tem olfato apurado.
+olhadela|f|Olhada rápida.|relance|Deu uma olhadela no relógio.
+olhar|v|Dirigir os olhos.|fitar|Olhou o céu.
+olheira|f|Mancha escura abaixo dos olhos.||Acordou com olheiras.
+olho|m|Órgão da visão.|vista|Fechou os olhos.
+olhudo|a|De olhos grandes; curioso.||A menina olhuda espiava tudo.
+oligarquia|f|Governo de poucos.||A oligarquia mandava na província.
+oliva|f|Azeitona.|azeitona|Usava óleo de oliva.
+oliveira|f|Árvore da azeitona.||Descansou sob a oliveira.
+olmo|m|Árvore grande de sombra.||Um olmo crescia na praça.
+olor|m|Perfume.|aroma|Sentia o olor das rosas.
+olvido|m|Esquecimento.|oblívio|O poeta caiu no olvido.
+ombreira|f|Lado da porta; enchimento no ombro.|umbral|Encostou-se à ombreira.
+ombro|m|Parte onde o braço se une ao tronco.|espádua|Deu de ombros.
+omelete|f|Ovos batidos e fritos.||Fez uma omelete.
+omissão|f|Falta do que devia ser feito ou dito.|lacuna|Pecou por omissão.
+omisso|a|Que deixa de fazer.|negligente|O pai era omisso.
+omitir|v|Deixar de dizer.|calar|Omitiu um detalhe.
+omoplata|f|Osso das costas, junto ao ombro.|escápula|Doía-lhe a omoplata.
+onça|f|Felino grande das matas.|jaguar|A onça rondava o curral.
+onda|f|Elevação da água do mar.|vaga|Uma onda molhou seus pés.
+onde|d|Em que lugar.||Onde está o livro?
+ondulação|f|Movimento em ondas.|oscilação|Via a ondulação do mar.
+ondulado|a|Em forma de ondas.|encrespado|Tinha cabelo ondulado.
+ondular|v|Fazer ondas.|ondear|A bandeira ondulava.
+ônibus|m|Veículo grande de passageiros.||Lia no ônibus.
+onipotente|a|Que pode tudo.|todo-poderoso|Invocou o Deus onipotente.
+onipresente|a|Que está em toda parte.|ubíquo|O barulho era onipresente.
+onisciente|a|Que sabe tudo.||O narrador é onisciente.
+ônix|m|Pedra de cores em camadas.||Usava um anel de ônix.
+onomatopeia|f|Palavra que imita um som.||"Tique-taque" é uma onomatopeia.
+ontem|d|No dia anterior a hoje.||Choveu ontem.
+ônus|m|Encargo, peso.|fardo|Coube-lhe o ônus da prova.
+onze|s|O número depois do dez.||Dormiu às onze.
+opa|f|Capa sem mangas de irmandade.|capa|Os irmãos vestiam opas.
+opaco|a|Que não deixa passar a luz.|turvo|O vidro era opaco.
+opala|f|Pedra de reflexos coloridos.||A opala mudava de cor.
+opção|f|Escolha.|alternativa|Não teve opção.
+ópera|f|Peça de teatro cantada.||Foi à ópera.
+operação|f|Ação planejada; cirurgia.|cirurgia|A operação correu bem.
+operar|v|Fazer funcionar; fazer cirurgia.|atuar|O médico operou o joelho.
+operariado|m|A classe dos operários.|proletariado|O operariado parou.
+operário|m|Trabalhador de fábrica ou obra.|trabalhador|O operário saiu às seis.
+operoso|a|Trabalhador, produtivo.|laborioso|Foi um autor operoso.
+opinar|v|Dar opinião.|julgar|Preferiu não opinar.
+opinião|f|O que se pensa sobre algo.|parecer|Mudou de opinião.
+ópio|m|Droga tirada da papoula.||O personagem fumava ópio.
+oponente|s|Adversário.|rival|Venceu o oponente.
+opor|v|Pôr contra.|contrapor|Opôs-se ao plano.
+oportunidade|f|Momento favorável.|ensejo|Não perdeu a oportunidade.
+oportunista|a|Que se aproveita das ocasiões.|aproveitador|Era um sócio oportunista.
+oportuno|a|Que vem na hora certa.|conveniente|Foi uma visita oportuna.
+oposição|f|Resistência, contraste.|contrariedade|Fez oposição ao governo.
+opositor|m|Quem se opõe.|adversário|Os opositores protestaram.
+oposto|a|Contrário.|inverso|Seguiu o caminho oposto.
+opressor|m|Quem oprime.|tirano|O povo derrubou o opressor.
+oprimir|v|Dominar com injustiça.|subjugar|A culpa o oprimia.
+optar|v|Escolher.|preferir|Optou por ficar.
+óptico|a|Da visão ou da luz.||Foi uma ilusão óptica.
+opúsculo|m|Livro pequeno.|folheto|Publicou um opúsculo.
+ora|d|Agora.|agora|Por ora, é só.
+oração|f|Reza; frase com verbo.|prece|Fez uma oração.
+oráculo|m|Quem ou o que revela o futuro.|profecia|Consultaram o oráculo.
+orador|m|Quem discursa.|tribuno|O orador empolgou a plateia.
+oral|a|Falado.|verbal|Fez um exame oral.
+orar|v|Rezar; discursar.|rezar|Orou em silêncio.
+oratória|f|Arte de falar em público.|eloquência|Admirava sua oratória.
+oratório|m|Pequeno altar em casa.|altar|Acendeu uma vela no oratório.
+orbe|m|Globo; o mundo.|globo|A fama correu o orbe.
+órbita|f|Caminho de um astro; cavidade do olho.||A lua segue sua órbita.
+orçamento|m|Cálculo de gastos.|cálculo|Pediu um orçamento.
+orçar|v|Calcular o valor.|estimar|Orçou a obra.
+ordeiro|a|Amigo da ordem.|pacato|Era um povo ordeiro.
+ordem|f|Arrumação; comando.|comando|Pôs os livros em ordem.
+ordenação|f|Arrumação; cerimônia que faz um padre.|organização|Refez a ordenação dos capítulos.
+ordenado|m|Salário.|salário|Recebeu o ordenado.
+ordenança|m|Soldado às ordens de um oficial.||O ordenança trouxe o cavalo.
+ordenar|v|Mandar; arrumar.|mandar|Ordenou silêncio.
+ordenhar|v|Tirar leite.|mungir|Ordenhava as vacas cedo.
+ordinário|a|Comum; de má qualidade.|vulgar|Era um papel ordinário.
+orelha|f|Órgão da audição; aba do livro.||Leu a orelha do livro.
+orfanato|m|Casa que abriga órfãos.|asilo|Cresceu num orfanato.
+orfandade|f|Condição de órfão.||A orfandade o marcou.
+órfão|m|Quem perdeu pai ou mãe.||Ficou órfão cedo.
+orgânico|a|Dos seres vivos; natural.||Plantava adubo orgânico.
+organismo|m|Ser vivo; corpo.|corpo|O organismo reagiu.
+organização|f|Arrumação; entidade.|ordem|Elogiou a organização.
+organizar|v|Pôr em ordem.|arrumar|Organizou a estante.
+órgão|m|Parte do corpo; instrumento de tubos.||O órgão soou na catedral.
+orgia|f|Festa sem limites.|bacanal|A festa virou orgia.
+orgulhar|v|Encher de orgulho.|envaidecer|Orgulhava-se da filha.
+orgulho|m|Satisfação consigo; soberba.|brio|Sentiu orgulho.
+orgulhoso|a|Cheio de orgulho.|altivo|Era orgulhoso demais para pedir.
+orientação|f|Direção, conselho.|guia|Pediu orientação.
+orientador|m|Quem orienta.|mentor|O orientador leu a tese.
+oriental|a|Do leste.||Gostava de poesia oriental.
+orientar|v|Dar rumo.|guiar|Orientou-se pelas estrelas.
+oriente|m|O lado onde nasce o sol.|leste|Viajou pelo Oriente.
+orifício|m|Buraco pequeno.|furo|Espiou pelo orifício.
+origem|f|Começo, procedência.|princípio|Qual a origem da lenda?
+original|a|Primeiro; diferente dos outros.|inédito|Teve uma ideia original.
+originalidade|f|Qualidade do que é novo.|novidade|Faltava originalidade.
+originar|v|Dar origem.|gerar|A briga originou o romance.
+originário|a|Que vem de um lugar.|oriundo|Era originário do sul.
+oriundo|a|Vindo de.|proveniente|Era oriundo do interior.
+orla|f|Beira, margem.|borda|Caminhou pela orla.
+ornamentar|v|Enfeitar.|adornar|Ornamentaram o salão.
+ornamento|m|Enfeite.|adorno|A sala não tinha ornamentos.
+ornar|v|Enfeitar.|decorar|Flores ornavam a mesa.
+ornato|m|Enfeite.|ornamento|A fachada tinha ornatos.
+ornitologia|f|Estudo das aves.||Interessou-se por ornitologia.
+orquestra|f|Conjunto de músicos.|filarmônica|A orquestra afinava.
+orquídea|f|Flor rara e delicada.||Cultivava orquídeas.
+ortodoxo|a|Fiel à doutrina tradicional.|conservador|Usou um método pouco ortodoxo.
+ortografia|f|O modo certo de escrever.|grafia|Errou a ortografia.
+orvalhar|v|Cair orvalho; molhar de leve.|borrifar|A noite orvalhou o campo.
+orvalho|m|Gotas que amanhecem nas plantas.|sereno|A relva brilhava de orvalho.
+oscilar|v|Balançar; hesitar.|vacilar|Oscilava entre ir e ficar.
+ósculo|m|Beijo.|beijo|Deu-lhe um ósculo na testa.
+osga|f|Lagartixa; aversão.|lagartixa|Uma osga subia a parede.
+ossada|f|Os ossos de um corpo.|esqueleto|Acharam uma ossada.
+ossário|m|Lugar onde se guardam ossos.|ossuário|Havia um ossário na cripta.
+ósseo|a|De osso.||Sofreu uma lesão óssea.
+osso|m|Parte dura do esqueleto.||O cão roía um osso.
+ostensivo|a|Feito para ser visto.|aparente|Havia vigilância ostensiva.
+ostentação|f|Exibição vaidosa.|alarde|Gastava por ostentação.
+ostentar|v|Exibir com vaidade.|alardear|Ostentava o anel.
+ostra|f|Molusco de concha que pode dar pérola.||A ostra guardava uma pérola.
+ostracismo|m|Exclusão, esquecimento forçado.|exílio|O autor caiu no ostracismo.
+otário|m|Quem se deixa enganar.|trouxa|Não sou otário.
+otimismo|m|Tendência a esperar o melhor.|esperança|Seu otimismo animava todos.
+otimista|a|Que espera o melhor.|confiante|Continuava otimista.
+ótimo|a|Muito bom.|excelente|O livro é ótimo.
+otomana|f|Sofá sem encosto.|divã|Reclinou-se na otomana.
+ou|s|Palavra que indica escolha.||Fica ou vai?
+ourela|f|Beira de um tecido ou terreno.|orla|Sentou na ourela do caminho.
+ouriço|m|Animal coberto de espinhos.||O ouriço se enrolou.
+ourives|m|Quem trabalha o ouro.|joalheiro|O ourives refez o anel.
+ourivesaria|f|Arte ou loja do ourives.|joalheria|Era uma peça de fina ourivesaria.
+ouro|m|Metal amarelo precioso.||A moeda era de ouro.
+ousado|a|Que arrisca.|audaz|Foi um plano ousado.
+ousar|v|Atrever-se.|arriscar|Não ousou bater à porta.
+outeiro|m|Pequeno monte.|colina|A capela ficava num outeiro.
+outonal|a|Do outono.||Havia uma luz outonal.
+outono|m|Estação entre o verão e o inverno.||As folhas caem no outono.
+outrem|s|Outra pessoa.||Não cobiçava o que era de outrem.
+outro|s|Diferente deste.||Pegou outro livro.
+outubro|m|Décimo mês.||Nasceu em outubro.
+ouvido|m|Órgão ou sentido de ouvir.|audição|Falou ao seu ouvido.
+ouvinte|s|Quem ouve.||Os ouvintes aplaudiram.
+ouvir|v|Perceber sons.|escutar|Ouviu passos.
+ova|f|Ovos de peixe.||Comeu ovas fritas.
+ovação|f|Aplauso entusiasmado.|aclamação|Recebeu uma ovação.
+ovacionar|v|Aplaudir com entusiasmo.|aclamar|O público o ovacionou.
+ovelha|f|Fêmea do carneiro.||Uma ovelha se perdeu.
+ovil|m|Curral de ovelhas.|aprisco|Recolheu o rebanho ao ovil.
+ovino|a|De ovelha.||Criavam gado ovino.
+ovo|m|Célula com casca de que nascem as aves.||Fritou um ovo.
+óxido|m|Composto de oxigênio com outro elemento.||A ferrugem é um óxido.
+oxigênio|m|Gás que respiramos.||No alto falta oxigênio.
+ozônio|m|Gás que protege a Terra dos raios do sol.||A camada de ozônio nos protege.
+nascença|f|Nascimento.|origem|Tinha um sinal de nascença.
+natalidade|f|Número de nascimentos.||A natalidade caiu.
+noctâmbulo|a|Que anda de noite.|notívago|Era um poeta noctâmbulo.
+nodoso|a|Cheio de nós.||Apoiava-se num cajado nodoso.
+nostálgico|a|Cheio de saudade.|saudoso|Ficou nostálgico.
+notabilizar|v|Tornar famoso.|celebrizar|Notabilizou-se pelos contos.
+olimpo|m|Morada dos deuses gregos.|céu|Zeus reinava no Olimpo.
+ombrear|v|Estar à altura de.|rivalizar|Ombreava com os mestres.
+onagro|m|Jumento selvagem.|jumento|O onagro corria no deserto.
+ondear|v|Mover-se em ondas.|ondular|O trigo ondeava.
+onomástico|a|Dos nomes próprios.||Consultou o índice onomástico.
+opressivo|a|Que oprime.|sufocante|Havia um silêncio opressivo.
+opugnar|v|Atacar, combater.|impugnar|Opugnou a proposta.
+ossudo|a|De ossos salientes.|magro|Tinha mãos ossudas.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
