@@ -8838,6 +8838,689 @@ sarilho|m|Peça de enrolar corda; confusão.|confusão|Meteu-se num sarilho.
 satã|m|O diabo.|diabo|O poema fala de Satã.
 saveiro|m|Barco de vela.|barco|O saveiro partiu cedo.
 sazonar|v|Amadurecer.|maturar|O sol sazonou as uvas.
+se|s|Palavra que indica condição.|caso|Se chover, fico.
+sé|f|Igreja principal de um bispado.|catedral|Visitou a sé.
+seara|f|Campo de cereais; área de atuação.|campo|Não entro em seara alheia.
+sebe|f|Cerca de plantas.|cerca|Pulou a sebe do jardim.
+sebo|m|Gordura; loja de livros usados.|alfarrábio|Achou uma raridade no sebo.
+seca|f|Falta de chuva.|estiagem|A seca matou o gado.
+secante|a|Que seca; muito chato.|enfadonho|Era uma conversa secante.
+secar|v|Tirar a umidade.|enxugar|Secou as lágrimas.
+seção|f|Parte de um todo; setor.|divisão|Foi à seção de poesia.
+secessão|f|Separação de um território.|separação|Houve guerra de secessão.
+seco|a|Sem água; ríspido.|enxuto|Deu uma resposta seca.
+secreção|f|Líquido que o corpo solta.||A febre veio com secreção.
+secretaria|f|Setor que cuida de papéis.||Entregou na secretaria.
+secretária|f|Quem organiza papéis e agenda; escrivaninha.|escrivaninha|A carta estava na secretária.
+secretariar|v|Fazer o trabalho de secretário.|assessorar|Secretariou a reunião.
+secretário|m|Auxiliar que cuida de papéis e agenda.|assistente|O secretário anotou tudo.
+secreto|a|Escondido.|oculto|Tinha um diário secreto.
+secular|a|De séculos; não religioso.|milenar|Sentou sob a árvore secular.
+século|m|Período de cem anos.||Viveu no século passado.
+secundar|v|Apoiar.|apoiar|Secundou a proposta.
+secundário|a|De menor importância.|acessório|Era um personagem secundário.
+secura|f|Falta de umidade; frieza.|aridez|Respondeu com secura.
+seda|f|Tecido fino e macio.||Usava um lenço de seda.
+sedar|v|Acalmar com remédio.|acalmar|Sedaram o doente.
+sedativo|a|Que acalma.|calmante|O chá tem efeito sedativo.
+sede|f|Vontade de beber; desejo forte.|avidez|Tinha sede de saber.
+sedentário|a|Que não se exercita ou não muda de lugar.|parado|Levava vida sedentária.
+sedento|a|Com sede; ansioso.|ávido|Era um leitor sedento de histórias.
+sedição|f|Revolta.|motim|Abafaram a sedição.
+sedimentar|v|Assentar no fundo; firmar.|consolidar|O tempo sedimentou a amizade.
+sedimento|m|O que se deposita no fundo.|depósito|O rio deixa sedimentos.
+sedoso|a|Macio como seda.|macio|Tinha cabelos sedosos.
+sedução|f|Poder de atrair.|encanto|Cedeu à sedução do mar.
+sedutor|a|Que atrai.|encantador|Tinha um sorriso sedutor.
+seduzir|v|Atrair, encantar.|encantar|A capa o seduziu.
+segar|v|Ceifar.|ceifar|Segaram o trigo.
+segredar|v|Dizer em segredo.|sussurrar|Segredou-lhe o nome.
+segredo|m|O que não se conta.|mistério|Guardou o segredo.
+segregar|v|Separar, isolar; soltar um líquido.|isolar|A lei segregava as pessoas.
+seguida|f|Usado em "em seguida": logo depois.|sequência|Leu e em seguida dormiu.
+seguidor|m|Quem segue alguém ou uma ideia.|adepto|O poeta tinha seguidores.
+seguinte|a|Que vem depois.|posterior|Voltou no dia seguinte.
+seguir|v|Ir atrás; continuar.|acompanhar|Seguiu a trilha.
+segunda-feira|f|O dia depois de domingo.||Começou na segunda-feira.
+segundo|a|Que vem depois do primeiro.||Leu o segundo volume.
+segurança|f|Estado de quem está protegido; certeza.|firmeza|Falou com segurança.
+segurar|v|Pegar firme.|agarrar|Segurou a mão dela.
+seguro|a|Protegido; certo.|firme|Sentia-se seguro em casa.
+seio|m|Peito; o íntimo.|âmago|Voltou ao seio da família.
+seis|s|O número depois do cinco.||Acordou às seis.
+seita|f|Grupo religioso separado.||Entrou para uma seita.
+seiva|f|Líquido das plantas; vigor.|vigor|A seiva escorria do tronco.
+seixo|m|Pedra lisa de rio.|pedrinha|Atirou um seixo na água.
+sela|f|Assento posto no cavalo.|arreio|Ajustou a sela.
+selar|v|Pôr sela ou selo; confirmar.|lacrar|Selaram o acordo.
+seleção|f|Escolha.|escolha|Fez uma seleção de contos.
+selecionar|v|Escolher.|escolher|Selecionou os melhores.
+seleto|a|Escolhido, fino.|distinto|Era um público seleto.
+selim|m|Assento de bicicleta ou sela pequena.|assento|Ajustou o selim.
+selo|m|Estampa colada na carta; marca.|estampilha|Colecionava selos.
+selva|f|Floresta densa.|mata|Perderam-se na selva.
+selvagem|a|Da selva; não domado.|bravio|Era um cavalo selvagem.
+selvageria|f|Brutalidade.|barbárie|Condenou a selvageria.
+sem|s|Indica falta.||Saiu sem casaco.
+semáforo|m|Sinal de trânsito.|sinaleira|Parou no semáforo.
+semana|f|Sete dias.||Leu o livro em uma semana.
+semanada|f|Dinheiro dado por semana.|mesada|Gastou a semanada.
+semanal|a|De cada semana.|hebdomadário|Ia à feira semanal.
+semanário|m|Jornal que sai uma vez por semana.|hebdomadário|Escrevia num semanário.
+semântica|f|Estudo do sentido das palavras.||Discutiam semântica.
+semblante|m|O rosto, a expressão.|fisionomia|Tinha o semblante sereno.
+semeadura|f|Ato de semear.|plantio|Era tempo de semeadura.
+semear|v|Lançar sementes; espalhar.|plantar|Semeou o campo.
+semelhança|f|Parecença.|analogia|Havia semelhança entre os dois.
+semelhante|a|Parecido.|similar|Contou um caso semelhante.
+semente|f|Grão que gera a planta.|grão|Plantou a semente.
+sementeira|f|Lugar onde se semeia.|viveiro|Regou a sementeira.
+semestre|m|Seis meses.||Estudou um semestre fora.
+semestral|a|De seis em seis meses.||É uma revista semestral.
+semicírculo|m|Metade de um círculo.|meia-lua|Sentaram em semicírculo.
+semideus|m|Filho de deus e mortal.|herói|Hércules era um semideus.
+seminário|m|Casa de formar padres; encontro de estudo.|colóquio|Apresentou um seminário.
+semita|a|Dos povos como hebreus e árabes.||Estudava as línguas semitas.
+sem-número|m|Quantidade enorme.|infinidade|Fez um sem-número de perguntas.
+sêmola|f|Farinha grossa de trigo.||Fez massa de sêmola.
+sempiterno|a|Eterno.|perpétuo|Jurou amor sempiterno.
+sempre|d|Em todo o tempo.|constantemente|Sempre lia antes de dormir.
+senado|m|Assembleia de senadores.||O senado votou.
+senador|m|Membro do senado.||O senador discursou.
+senão|s|Caso contrário.||Corra, senão perde o trem.
+senda|f|Caminho estreito.|vereda|Seguiu a senda do bosque.
+senha|f|Palavra ou número secreto.|código|Esqueceu a senha.
+senhor|m|Homem adulto, tratado com respeito; dono.|amo|O senhor deseja café?
+senhora|f|Mulher tratada com respeito; dona.|dona|A senhora sentou.
+senhoria|f|Tratamento de respeito; dona de casa alugada.|proprietária|A senhoria cobrou o aluguel.
+senhorio|m|Dono do imóvel alugado.|proprietário|O senhorio bateu à porta.
+senil|a|Próprio da velhice.|caduco|O velho temia ficar senil.
+senilidade|f|Fraqueza da velhice.|caduquice|Sinais de senilidade apareceram.
+sênior|a|Mais velho ou experiente.|veterano|Era o sócio sênior.
+seno|m|Medida usada no cálculo de ângulos.||Calculou o seno do ângulo.
+sensabor|a|Sem graça.|insípido|Era um rapaz sensabor.
+sensação|f|O que se sente; grande impacto.|impressão|Teve uma sensação estranha.
+sensacional|a|Extraordinário.|formidável|Foi um final sensacional.
+sensatez|f|Bom senso.|juízo|Agiu com sensatez.
+sensato|a|De bom senso.|ajuizado|Deu um conselho sensato.
+sensibilidade|f|Capacidade de sentir.|delicadeza|Escrevia com sensibilidade.
+sensibilizar|v|Comover.|comover|O gesto a sensibilizou.
+sensitivo|a|Que sente muito.|sensível|Era uma alma sensitiva.
+sensível|a|Que sente ou se comove facilmente.|delicado|Era um menino sensível.
+senso|m|Juízo, capacidade de perceber.|tino|Tinha senso de humor.
+sensual|a|Que excita os sentidos.|voluptuoso|Tinha uma voz sensual.
+sensualidade|f|Qualidade do que é sensual.|volúpia|O poema tem sensualidade.
+sentar|v|Apoiar-se num assento.|assentar|Sentou para ler.
+sentença|f|Decisão de um juiz; frase.|veredicto|Ouviu a sentença.
+sentenciar|v|Julgar, decidir.|condenar|Sentenciaram o réu.
+sentencioso|a|Que fala por máximas.|grave|Disse num tom sentencioso.
+sentido|m|Significado; direção; cada um dos cinco.|significado|A frase não fazia sentido.
+sentimental|a|Que se comove.|romântico|Ficou sentimental.
+sentimento|m|O que se sente.|emoção|Escondia os sentimentos.
+sentinela|f|Soldado de guarda.|vigia|A sentinela dormiu.
+sentir|v|Perceber; ter um sentimento.|perceber|Sentiu frio.
+senzala|f|Alojamento dos escravizados nas fazendas.||O romance descreve a senzala.
+separação|f|Afastamento.|apartamento|Sofreu com a separação.
+separar|v|Afastar, apartar.|apartar|Separou os livros por autor.
+septo|m|Divisória no corpo.||Desviou o septo do nariz.
+séptico|a|Que tem infecção.|infectado|O quadro era séptico.
+septuagenário|a|De setenta e poucos anos.||O septuagenário ainda nadava.
+sepulcro|m|Túmulo.|jazigo|Depositaram flores no sepulcro.
+sepultar|v|Enterrar.|enterrar|Sepultaram o poeta.
+sepultura|f|Cova onde se enterra.|túmulo|Visitou a sepultura.
+sequaz|m|Seguidor, cúmplice.|acólito|O chefe e seus sequazes fugiram.
+sequela|f|Marca que fica de uma doença.||Ficou com sequelas.
+sequência|f|Continuação em ordem.|série|Leu a sequência.
+sequer|d|Ao menos.||Não olhou sequer para trás.
+sequestrar|v|Prender alguém ilegalmente.|raptar|Sequestraram o herdeiro.
+sequestro|m|Rapto.|rapto|O sequestro durou dias.
+séquito|m|Comitiva.|cortejo|O rei chegou com seu séquito.
+ser|v|Existir; ter certa qualidade.|existir|Quis ser poeta.
+serafim|m|Anjo de alta ordem.|anjo|Cantava como um serafim.
+serão|m|Trabalho ou conversa à noite.|vigília|Fizeram serão na cozinha.
+sereia|f|Ser metade mulher, metade peixe.||A sereia cantou.
+serenar|v|Acalmar.|apaziguar|O mar serenou.
+serenata|f|Canto à noite sob a janela.|seresta|Fez uma serenata.
+serenidade|f|Calma.|placidez|Enfrentou com serenidade.
+seresta|f|Serenata.|serenata|Iam à seresta.
+serial|a|Em série.||Publicou um conto serial.
+seriedade|f|Modo sério.|gravidade|Tratou o caso com seriedade.
+série|f|Coisas em sequência.|sucessão|Fez uma série de perguntas.
+seringa|f|Peça de aplicar injeção.||Preparou a seringa.
+seringal|m|Mata de seringueiras.||Trabalhou num seringal.
+seringueira|f|Árvore da borracha.||Sangrou a seringueira.
+sério|a|Que não brinca; grave.|grave|Falou a sério.
+sermão|m|Discurso na igreja; bronca.|pregação|Ouviu um sermão.
+serpente|f|Cobra.|cobra|A serpente se enrolou.
+serpentina|f|Fita de papel de festa; cano em espiral.||Jogaram serpentina.
+serra|f|Ferramenta de dentes; cadeia de montanhas.|cordilheira|Subiram a serra.
+serrador|m|Quem serra madeira.||O serrador afiou a serra.
+serragem|f|Pó que sai da madeira serrada.||O chão tinha serragem.
+serralheiro|m|Quem trabalha com ferro.||Chamou o serralheiro.
+serrar|v|Cortar com serra.||Serrou a tábua.
+serrote|m|Serra pequena de mão.||Pegou o serrote.
+sertanejo|m|Quem vive no sertão.|matuto|O sertanejo olhava o céu.
+sertão|m|Interior seco e distante.|interior|Atravessou o sertão.
+serva|f|Criada.|criada|A serva trouxe água.
+servente|s|Quem faz serviços gerais.|ajudante|O servente varreu a sala.
+serventia|f|Utilidade.|préstimo|Não tinha serventia.
+serviçal|a|Pronto a servir.|prestativo|Era um moço serviçal.
+serviço|m|Trabalho; favor.|trabalho|Fez um bom serviço.
+servidão|f|Condição de servo.|escravidão|Libertou-se da servidão.
+servidor|m|Quem serve; funcionário público.|funcionário|Era servidor do Estado.
+servil|a|Que se rebaixa para agradar.|subserviente|Tinha um jeito servil.
+servilismo|m|Submissão excessiva.|subserviência|Desprezava o servilismo.
+servir|v|Prestar serviço; ser útil.|prestar|Para que serve isso?
+servo|m|Criado; quem não é livre.|criado|O servo acompanhava o senhor.
+sésamo|m|Gergelim.|gergelim|Abre-te, sésamo!
+sesmaria|f|Terra antigamente doada para cultivo.||Recebeu uma sesmaria.
+sessão|f|Reunião ou exibição.|reunião|Foi à sessão das oito.
+sessenta|s|Seis vezes dez.||Aposentou-se aos sessenta.
+séssil|a|Fixo no lugar, sem haste.||A craca é um animal séssil.
+sesta|f|Cochilo depois do almoço.|soneca|Fez a sesta na rede.
+sestro|m|Mania, cacoete.|cacoete|Tinha o sestro de piscar.
+sestroso|a|Manhoso.|manhoso|Era um cavalo sestroso.
+seta|f|Flecha; sinal de direção.|flecha|Siga a seta.
+sete|s|O número depois do seis.||Saiu às sete.
+setecentos|s|Sete vezes cem.||Pagou setecentos.
+setembro|m|Nono mês.||Florescem em setembro.
+setenta|s|Sete vezes dez.||Tinha setenta anos.
+setentrional|a|Do norte.|boreal|Viajou pela Europa setentrional.
+sétimo|a|Que vem depois do sexto.||Leu o sétimo livro.
+setor|m|Parte, área.|seção|Trabalhava no setor de livros.
+seu|s|Que pertence a ele, ela ou você.||Guardou o seu livro.
+severidade|f|Rigor.|austeridade|Julgou com severidade.
+sevo|a|Cruel.|feroz|Falou do destino sevo.
+sexagenário|a|De sessenta e poucos anos.||O sexagenário voltou a estudar.
+sexo|m|Divisão entre macho e fêmea; ato sexual.||O formulário pede o sexo.
+sexta-feira|f|O dia depois de quinta.||Chegou na sexta-feira.
+sexteto|m|Grupo de seis.||Um sexteto tocava.
+sexto|a|Que vem depois do quinto.||Morava no sexto andar.
+sexual|a|Do sexo.||Estudava a reprodução sexual.
+sexualidade|f|O que diz respeito ao sexo.||O livro trata de sexualidade.
+si|s|Ele mesmo, ela mesma.||Caiu em si.
+sibarita|m|Quem vive para os prazeres.|epicurista|Vivia como um sibarita.
+sibila|f|Profetisa da Antiguidade.|profetisa|A sibila anunciou o destino.
+sibilante|a|Que assobia.|assobiante|Ouviu um som sibilante.
+sibilar|v|Assobiar como cobra ou vento.|silvar|O vento sibilava.
+sicrano|m|Uma pessoa qualquer, depois de fulano.||Falavam de fulano e sicrano.
+sideral|a|Dos astros.|estelar|Sonhava com o espaço sideral.
+sidra|f|Bebida de maçã fermentada.||Brindaram com sidra.
+siderurgia|f|Indústria do ferro e do aço.||Trabalhava na siderurgia.
+sifão|m|Cano curvo para passar líquidos.||Limpou o sifão da pia.
+sigilo|m|Segredo.|segredo|Pediu sigilo.
+sigiloso|a|Secreto.|confidencial|É um assunto sigiloso.
+sigla|f|Iniciais que formam um nome.|abreviatura|Não conhecia a sigla.
+signatário|m|Quem assina.|assinante|Os signatários concordaram.
+significação|f|Sentido.|significado|Buscava a significação do sonho.
+significado|m|O que algo quer dizer.|sentido|Procurou o significado.
+significar|v|Querer dizer.|representar|O que significa isso?
+significativo|a|Que tem sentido ou importância.|expressivo|Fez um silêncio significativo.
+signo|m|Sinal; cada parte do zodíaco.|sinal|Qual é seu signo?
+sílaba|f|Cada som de uma palavra.||Separou as sílabas.
+silenciar|v|Calar.|calar|Silenciaram o jornal.
+silêncio|m|Ausência de ruído.|quietude|Lia em silêncio.
+sílex|m|Pedra dura que faz faísca.|pederneira|Fizeram facas de sílex.
+silhueta|f|Contorno escuro de uma figura.|perfil|Viu uma silhueta na janela.
+sílica|f|Mineral principal da areia.||O vidro é feito de sílica.
+silo|m|Depósito de grãos.|celeiro|Encheram o silo.
+silogismo|m|Raciocínio com duas ideias e uma conclusão.||Montou um silogismo.
+silva|f|Planta espinhosa.|sarça|Arranhou-se numa silva.
+silvar|v|Assobiar.|sibilar|A serpente silvou.
+silvestre|a|Que nasce no mato.|selvagem|Colheu flores silvestres.
+silvícola|s|Quem vive na selva.||O relato fala dos silvícolas.
+silvicultura|f|Cultivo de florestas.||Estudou silvicultura.
+silvo|m|Assobio agudo.|apito|Ouviu o silvo do trem.
+sim|d|Palavra que afirma.||Respondeu que sim.
+símbolo|m|Sinal que representa uma ideia.|emblema|A pomba é símbolo da paz.
+simbólico|a|Que representa algo.|figurado|Foi um gesto simbólico.
+simbolizar|v|Representar.|representar|A coroa simboliza o poder.
+simetria|f|Equilíbrio entre os lados.|proporção|A fachada tem simetria.
+simétrico|a|Igual dos dois lados.|proporcional|O desenho é simétrico.
+símil|m|Comparação.|comparação|Usou um símil bonito.
+similar|a|Parecido.|semelhante|Viveu algo similar.
+similitude|f|Semelhança.|parecença|Notou a similitude.
+símio|m|Macaco.|macaco|O símio imitava gestos.
+simonia|f|Venda de coisas sagradas.||O papa condenou a simonia.
+simpatia|f|Afinidade; jeito agradável.|afeição|Sentiu simpatia por ela.
+simpático|a|Agradável.|afável|Era um velhinho simpático.
+simpatizar|v|Gostar de alguém.|afeiçoar-se|Simpatizou com o vizinho.
+simples|a|Sem complicação.|singelo|Era uma casa simples.
+simplicidade|f|Falta de complicação.|singeleza|Falava com simplicidade.
+simplificar|v|Tornar simples.|facilitar|Simplificou a explicação.
+simplório|a|Ingênuo demais.|tolo|O simplório acreditou.
+simpósio|m|Reunião de estudiosos.|congresso|Falou num simpósio.
+simular|v|Fingir.|fingir|Simulou um desmaio.
+simultâneo|a|Ao mesmo tempo.|concomitante|Foram dois gritos simultâneos.
+sina|f|Destino.|fado|Era a sua sina.
+sinagoga|f|Templo judaico.||Rezou na sinagoga.
+sinal|m|Marca; gesto de aviso.|indício|Fez um sinal com a mão.
+sinalizar|v|Avisar por sinais.|assinalar|Sinalizou a curva.
+sinceridade|f|Falta de fingimento.|franqueza|Falou com sinceridade.
+sincero|a|Franco.|verdadeiro|Fez um elogio sincero.
+síncope|f|Desmaio.|desfalecimento|Teve uma síncope.
+sincrônico|a|Ao mesmo tempo.|simultâneo|Os passos eram sincrônicos.
+sincronizar|v|Ajustar ao mesmo tempo.|ajustar|Sincronizaram os relógios.
+sindicância|f|Investigação.|inquérito|Abriram sindicância.
+sindicato|m|Associação de trabalhadores.||Filiou-se ao sindicato.
+síndico|m|Quem administra um prédio.|administrador|O síndico convocou a reunião.
+síndrome|f|Conjunto de sintomas.||Sofria de uma síndrome rara.
+sineiro|m|Quem toca o sino.||O sineiro subiu à torre.
+sinete|m|Carimbo com brasão.|selo|Marcou a cera com o sinete.
+sinfonia|f|Grande obra para orquestra.||Ouviu a nona sinfonia.
+singeleza|f|Simplicidade.|candura|Encantou pela singeleza.
+singrar|v|Navegar.|navegar|O barco singrava o mar.
+singular|a|Único; estranho.|peculiar|Tinha um talento singular.
+singularidade|f|Qualidade do que é único.|peculiaridade|Essa era sua singularidade.
+sino|m|Peça de metal que soa.||O sino tocou ao meio-dia.
+sinônimo|m|Palavra de mesmo sentido.||"Belo" é sinônimo de "bonito".
+sinopse|f|Resumo de uma obra.|resumo|Leu a sinopse.
+sintaxe|f|Ordem das palavras na frase.||Cuidava da sintaxe.
+síntese|f|Resumo das ideias.|resumo|Fez uma síntese.
+sintético|a|Resumido; artificial.|artificial|Usava tecido sintético.
+sintetizar|v|Resumir.|resumir|Sintetizou o livro numa frase.
+sintoma|m|Sinal de doença ou problema.|indício|Febre é um sintoma.
+sintonizar|v|Ajustar o rádio; entrar em acordo.|afinar|Sintonizou a estação.
+sinuca|f|Jogo de mesa com tacos; aperto.|bilhar|Ficou numa sinuca.
+sinuosidade|f|Curva.|meandro|Seguiu as sinuosidades do rio.
+sinuoso|a|Cheio de curvas.|tortuoso|Era um caminho sinuoso.
+sinusite|f|Inflamação na face.||A sinusite o atacava.
+sirene|f|Aparelho de alarme sonoro.||A sirene tocou.
+sísmico|a|De terremoto.||Houve abalo sísmico.
+siso|m|Juízo; último dente.|juízo|Não tem muito siso.
+sistema|m|Conjunto organizado.|método|Criou um sistema de notas.
+sistemático|a|Que segue um método.|metódico|Era muito sistemático.
+sistematizar|v|Organizar em sistema.|ordenar|Sistematizou os dados.
+sisudez|f|Seriedade excessiva.|gravidade|A sisudez do juiz intimidava.
+sitiar|v|Cercar uma cidade.|cercar|Sitiaram o castelo.
+sítio|m|Lugar; pequena propriedade rural; cerco.|chácara|Passou o fim de semana no sítio.
+sito|a|Situado.|localizado|A casa, sita na praça, era antiga.
+situação|f|Estado das coisas.|circunstância|A situação era grave.
+situar|v|Localizar.|localizar|O romance se situa no sul.
+só|a|Sozinho.|solitário|Vivia só.
+soalho|m|Piso de madeira.|assoalho|O soalho rangia.
+soante|a|Que soa.|sonoro|Tinha voz soante.
+soar|v|Produzir som.|ressoar|O sino soou.
+sob|s|Debaixo de.|debaixo|Leu sob a árvore.
+sobejar|v|Sobrar.|exceder|Sobejavam razões.
+soberania|f|Poder supremo.|supremacia|Defendeu a soberania.
+soberano|m|Rei.|monarca|O soberano acenou.
+soberbo|a|Orgulhoso; magnífico.|esplêndido|Era um pôr do sol soberbo.
+sobra|f|O que resta.|resto|Guardou as sobras.
+sobraçar|v|Levar debaixo do braço.|abraçar|Sobraçava uns livros.
+sobrado|m|Casa de dois andares.||Morava num sobrado.
+sobrancelha|f|Pelos acima do olho.|supercílio|Ergueu a sobrancelha.
+sobrar|v|Ficar além do necessário.|restar|Sobrou bolo.
+sobre|s|Em cima de; a respeito de.||Falou sobre o mar.
+sobrecapa|f|Capa solta de um livro.||Guardou a sobrecapa.
+sobrecarga|f|Peso excessivo.|excesso|Houve sobrecarga.
+sobrecarregar|v|Carregar demais.|oprimir|Sobrecarregaram o aluno.
+sobrecasaca|f|Antigo casaco longo.|casaca|Vestia sobrecasaca preta.
+sobreiro|m|Árvore da cortiça.||Descansou sob o sobreiro.
+sobrelevar|v|Superar.|exceder|Sobrelevava os demais.
+sobremaneira|d|Muito.|extremamente|O fato o alegrou sobremaneira.
+sobremesa|f|Doce depois da comida.||Serviu a sobremesa.
+sobrenatural|a|Além das leis da natureza.|fantástico|É um conto sobrenatural.
+sobrenome|m|Nome de família.|apelido|Qual é o seu sobrenome?
+sobrepor|v|Pôr por cima.|superpor|Sobrepôs as folhas.
+sobrescrito|m|Endereço no envelope.|endereço|Leu o sobrescrito.
+sobressair|v|Destacar-se.|destacar-se|Sobressaía pela voz.
+sobressalente|a|Que serve de reserva.|extra|Levou uma roda sobressalente.
+sobressaltar|v|Assustar de repente.|alarmar|O grito o sobressaltou.
+sobrestar|v|Parar, suspender.|interromper|Sobrestaram o processo.
+sobretudo|d|Principalmente.|mormente|Gostava de ler, sobretudo poesia.
+sobrevir|v|Acontecer depois.|suceder|Sobreveio a tempestade.
+sobrevivência|f|Ato de continuar vivo.|subsistência|Lutou pela sobrevivência.
+sobrevivente|s|Quem escapou vivo.||Havia um sobrevivente.
+sobreviver|v|Continuar vivo.|subsistir|Sobreviveu ao naufrágio.
+sobriedade|f|Moderação.|comedimento|Vestia-se com sobriedade.
+sobrinho|m|Filho do irmão ou da irmã.||O sobrinho chegou.
+sóbrio|a|Sem estar bêbado; discreto.|comedido|Usava um terno sóbrio.
+sobrolho|m|Sobrancelha.|sobrancelha|Franziu o sobrolho.
+socalco|m|Degrau de terra numa encosta.|terraço|Plantavam vinhas em socalcos.
+socapa|f|Usado em "à socapa": às escondidas.|disfarce|Riu à socapa.
+socar|v|Dar socos; amassar.|esmurrar|Socou a mesa.
+sociabilidade|f|Gosto de conviver.|convivência|Tinha pouca sociabilidade.
+social|a|Da sociedade.|coletivo|Era um romance social.
+socialismo|m|Doutrina que defende a propriedade coletiva.||Discutiam o socialismo.
+sociável|a|Que gosta de convívio.|comunicativo|Era muito sociável.
+sociedade|f|Conjunto das pessoas; associação.|comunidade|Criticava a sociedade.
+sócio|m|Membro ou parceiro.|associado|Era sócio do clube.
+sociologia|f|Estudo da sociedade.||Estudou sociologia.
+soco|m|Murro.|murro|Levou um soco.
+socorrer|v|Ajudar na hora do perigo.|acudir|Socorreu o ferido.
+socorro|m|Ajuda urgente.|auxílio|Gritou por socorro.
+soda|f|Substância usada em sabão; água com gás.||Bebeu uma soda.
+sódio|m|Elemento presente no sal.||O sal contém sódio.
+soer|v|Costumar.|costumar|Como sói acontecer, atrasou.
+soerguer|v|Erguer um pouco.|levantar|Soergueu a cabeça.
+soez|a|Grosseiro, vil.|reles|Usou uma linguagem soez.
+sofá|m|Assento estofado para vários.|divã|Dormiu no sofá.
+sofisma|m|Argumento enganoso.|falácia|Rebateu o sofisma.
+sofista|m|Quem argumenta para enganar.||Era um sofista esperto.
+sofisticado|a|Refinado ou complexo.|requintado|Tinha gosto sofisticado.
+sôfrego|a|Ansioso, apressado.|ávido|Leu com olhos sôfregos.
+sofrer|v|Sentir dor.|padecer|Sofreu calado.
+sofrimento|m|Dor.|padecimento|O livro fala de sofrimento.
+sofrível|a|Que dá para aguentar, mediano.|regular|Fez uma tradução sofrível.
+sogra|f|Mãe do cônjuge.||A sogra veio almoçar.
+sogro|m|Pai do cônjuge.||O sogro contava casos.
+soja|f|Planta de grãos nutritivos.||Plantavam soja.
+sol|m|Estrela que ilumina a Terra.||O sol se pôs.
+sola|f|A parte de baixo do pé ou do sapato.|planta|A sola furou.
+solapar|v|Minar por baixo, enfraquecer.|minar|O boato solapou a confiança.
+solar|m|Casa nobre antiga.|palacete|A família vivia num solar.
+solavanco|m|Sacudida.|tranco|O carro deu um solavanco.
+solaz|m|Consolo, distração.|alívio|A música era seu solaz.
+soldada|f|Salário antigo de criado ou marinheiro.|paga|Recebeu a soldada.
+soldado|m|Quem serve no exército.|militar|O soldado escrevia à mãe.
+soldar|v|Unir metais.|unir|Soldou o cano.
+soldo|m|Pagamento do militar.|pagamento|Gastou o soldo.
+soleira|f|Pedra da entrada da porta.|limiar|Parou na soleira.
+solene|a|Sério e cerimonioso.|grave|Fez um juramento solene.
+solenidade|f|Cerimônia.|cerimônia|Houve uma solenidade.
+soletrar|v|Ler letra por letra.||Soletrou o nome.
+solfejar|v|Cantar as notas.|entoar|Solfejava a melodia.
+solfejo|m|Treino de cantar as notas.||Estudava solfejo.
+solicitação|f|Pedido.|requerimento|Atendeu à solicitação.
+solicitar|v|Pedir.|requerer|Solicitou uma cópia.
+solicitude|f|Atenção cuidadosa.|desvelo|Cuidou dele com solicitude.
+solidariedade|f|Apoio a quem precisa.|fraternidade|Mostrou solidariedade.
+solidário|a|Que apoia os outros.|fraterno|Foi solidário com os vizinhos.
+solidez|f|Firmeza.|consistência|Admirou a solidez do muro.
+solidificar|v|Tornar sólido.|endurecer|O frio solidificou a água.
+sólido|a|Firme.|consistente|Era uma amizade sólida.
+sólio|m|Trono.|trono|Subiu ao sólio.
+solípede|a|De um só casco em cada pata.||O cavalo é um animal solípede.
+solista|s|Quem toca ou canta sozinho.||A solista se adiantou.
+solo|m|Chão; trecho tocado por um só.|terra|O solo era fértil.
+solstício|m|Dia em que começa o verão ou o inverno.||O solstício de junho chegou.
+soltar|v|Deixar livre.|libertar|Soltou o pássaro.
+solteiro|a|Que não se casou.|celibatário|O tio continuava solteiro.
+solto|a|Livre, sem prender.|livre|Usava o cabelo solto.
+soltura|f|Ato de soltar um preso.|libertação|Pediram a soltura.
+solução|f|Resposta a um problema.|saída|Achou a solução.
+soluçar|v|Chorar com sacudidas.|chorar|Soluçava no quarto.
+solucionar|v|Resolver.|resolver|Solucionou o caso.
+soluço|m|Contração que faz um som; choro entrecortado.||Teve soluços.
+solúvel|a|Que se dissolve.||Tomava café solúvel.
+solvente|a|Que pode pagar; líquido que dissolve.||A firma era solvente.
+solver|v|Resolver; pagar.|saldar|Solveu a dívida.
+som|m|O que se ouve.|ruído|Ouviu um som estranho.
+soma|f|Resultado de adição.|total|Pagou uma grande soma.
+somar|v|Juntar valores.|adicionar|Somou as parcelas.
+somático|a|Do corpo.|corporal|Tinha sintomas somáticos.
+sombra|f|Área sem luz direta.|penumbra|Sentou à sombra.
+sombrear|v|Fazer sombra.|toldar|Árvores sombreavam a rua.
+sombrinha|f|Guarda-sol pequeno.|guarda-sol|Abriu a sombrinha.
+somenos|a|De pouca importância.|inferior|É um detalhe de somenos.
+somente|d|Apenas.|só|Leu somente o começo.
+sonambulismo|m|Andar dormindo.||O sonambulismo o assustava.
+sonâmbulo|m|Quem anda dormindo.||Andava como um sonâmbulo.
+sonante|a|Que soa; dinheiro em moeda.|sonoro|Pagou em moeda sonante.
+sonata|f|Peça musical para um ou dois instrumentos.||Tocou uma sonata.
+sonda|f|Instrumento de examinar o fundo.||Lançaram a sonda.
+sondagem|f|Pesquisa, investigação.|levantamento|Fez uma sondagem.
+sondar|v|Investigar com cuidado.|perscrutar|Sondou a opinião do pai.
+soneca|f|Cochilo.|cochilo|Tirou uma soneca.
+sonegar|v|Esconder o que devia declarar.|ocultar|Sonegou informações.
+soneto|m|Poema de catorze versos.||Escreveu um soneto.
+sonhador|a|Que sonha acordado.|idealista|Era um jovem sonhador.
+sonhar|v|Ver imagens dormindo; desejar.|devanear|Sonhava em viajar.
+sonho|m|Imagens do sono; desejo.|devaneio|Realizou um sonho.
+sonido|m|Som.|ruído|Ouviu um sonido agudo.
+sonífero|m|Remédio para dormir.|soporífero|Tomou um sonífero.
+sono|m|Estado de quem dorme.|repouso|Teve um sono profundo.
+sonolência|f|Vontade de dormir.|torpor|O calor dava sonolência.
+sonolento|a|Com sono.|ensonado|Respondeu sonolento.
+sonoridade|f|Qualidade do som.|timbre|O verso tem sonoridade.
+sonoro|a|Que soa bem.|harmonioso|Tinha um nome sonoro.
+sonso|a|Que se faz de bobo.|dissimulado|Não se faça de sonso.
+sopa|f|Caldo com legumes ou carne.|caldo|Tomou sopa.
+sopé|m|A base de um monte.|base|A vila ficava no sopé.
+sopesar|v|Avaliar o peso.|ponderar|Sopesou as palavras.
+sopitar|v|Acalmar, adormecer.|abrandar|Tentou sopitar a raiva.
+soprano|f|Voz feminina aguda; quem a tem.||A soprano cantou.
+soprar|v|Expelir ar.|bafejar|Soprou a vela.
+sopro|m|Ar expelido; aragem.|aragem|Sentiu um sopro de vento.
+sórdido|a|Sujo; vil.|imundo|Contou um caso sórdido.
+sordidez|f|Sujeira ou baixeza.|baixeza|Revelou a sordidez do crime.
+sorna|a|Preguiçoso.|indolente|Era um rapaz sorna.
+soro|m|Líquido usado na medicina; parte aquosa do leite.||Tomou soro no hospital.
+sóror|f|Irmã, título de freira.|freira|Sóror Maria escrevia versos.
+sorrir|v|Rir de leve.||Ela sorriu.
+sorriso|m|Riso leve.||Deu um sorriso.
+sorte|f|Destino; boa ventura.|fortuna|Teve sorte.
+sortear|v|Escolher ao acaso.|rifar|Sortearam um livro.
+sorteio|m|Escolha pela sorte.|rifa|Ganhou no sorteio.
+sortilégio|m|Feitiço, encanto.|feitiço|A noite tinha um sortilégio.
+sortir|v|Abastecer de coisas variadas.|abastecer|Sortiu a despensa.
+sorvedouro|m|Redemoinho que engole; o que consome.|voragem|O jogo era um sorvedouro.
+sorver|v|Beber aos poucos; aspirar.|tragar|Sorveu o chá.
+sorvete|m|Doce gelado.|gelado|Tomou um sorvete.
+sorvo|m|Gole.|trago|Bebeu num sorvo.
+sósia|m|Pessoa muito parecida com outra.|duplo|Tinha um sósia.
+soslaio|m|Usado em "de soslaio": de lado.|esguelha|Olhou de soslaio.
+sossegado|a|Calmo.|tranquilo|Era um lugar sossegado.
+sossegar|v|Acalmar.|aquietar|Sossegue o coração.
+sótão|m|Cômodo junto ao telhado.|desvão|Achou o baú no sótão.
+sotaque|m|Modo de falar de uma região.|acento|Tinha sotaque mineiro.
+sotavento|m|O lado para onde o vento vai.||A ilha ficava a sotavento.
+sova|f|Surra.|surra|Levou uma sova.
+sovaco|m|Axila.|axila|Levava o jornal no sovaco.
+sovar|v|Amassar bem; bater.|amassar|Sovou a massa do pão.
+sovina|a|Avarento.|mesquinho|O velho era sovina.
+sozinho|a|Sem companhia.|só|Viajou sozinho.
+suã|f|Carne da espinha do porco.||Cozinhou a suã.
+suado|a|Coberto de suor; conseguido com esforço.|árduo|Foi um dinheiro suado.
+suar|v|Soltar suor.|transpirar|Suava na subida.
+suavidade|f|Delicadeza.|brandura|Falou com suavidade.
+suavizar|v|Tornar suave.|amenizar|A música suavizava a dor.
+subalterno|a|Que está abaixo de outro.|subordinado|Tratava bem os subalternos.
+subconsciente|m|Parte da mente fora da consciência.|inconsciente|O medo vivia no subconsciente.
+subentender|v|Entender o que não foi dito.|deduzir|Subentendeu a recusa.
+subida|f|Ato de subir; ladeira.|ascensão|A subida cansava.
+subir|v|Ir para cima.|ascender|Subiu a escada.
+súbito|a|Repentino.|inesperado|Houve um súbito silêncio.
+subjacente|a|Que está por baixo, escondido.|implícito|Há uma crítica subjacente.
+subjetivo|a|Que depende de cada um.|pessoal|O gosto é subjetivo.
+subjugar|v|Dominar.|submeter|Subjugaram o povo.
+sublevar|v|Revoltar.|amotinar|Sublevou a tropa.
+sublimar|v|Elevar; transformar em algo nobre.|exaltar|Sublimou a dor em versos.
+sublinhar|v|Riscar embaixo; destacar.|salientar|Sublinhou a frase.
+submarino|m|Navio que anda debaixo d'água.||O submarino emergiu.
+submergir|v|Afundar.|imergir|A cheia submergiu a ponte.
+submeter|v|Sujeitar; apresentar.|sujeitar|Submeteu o texto ao editor.
+submissão|f|Obediência sem resistência.|sujeição|Exigiam submissão.
+subordinação|f|Dependência de uma autoridade.|sujeição|Rejeitava a subordinação.
+subordinar|v|Pôr abaixo de outro.|sujeitar|Não se subordinava a ninguém.
+subornar|v|Comprar alguém para agir mal.|corromper|Tentou subornar o guarda.
+suborno|m|Dinheiro para corromper.|propina|Recusou o suborno.
+subscrever|v|Assinar embaixo.|assinar|Subscreveu o manifesto.
+subsequente|a|Que vem depois.|seguinte|Nos anos subsequentes, escreveu muito.
+subserviência|f|Obediência exagerada.|servilismo|Agia com subserviência.
+subsídio|m|Ajuda em dinheiro; informação útil.|auxílio|Recebeu um subsídio.
+subsistência|f|O necessário para viver.|sustento|Plantava para a subsistência.
+subsistir|v|Continuar existindo.|perdurar|A dúvida subsistia.
+subsolo|m|Camada abaixo do chão.|porão|Desceu ao subsolo.
+substância|f|Matéria; o essencial.|essência|O discurso não tinha substância.
+substancial|a|Grande, essencial.|considerável|Houve mudança substancial.
+substantivo|m|Palavra que dá nome às coisas.||"Casa" é um substantivo.
+substituição|f|Troca.|permuta|Fizeram a substituição.
+substituir|v|Pôr no lugar de outro.|trocar|Substituiu o professor.
+substituto|m|Quem ocupa o lugar de outro.|suplente|Chegou o substituto.
+substrato|m|Base que sustenta.|fundamento|A lenda tem um substrato real.
+subterfúgio|m|Desculpa para escapar.|evasiva|Usou de subterfúgios.
+subterrâneo|a|Debaixo da terra.||Havia um rio subterrâneo.
+subtil|a|Sutil.|sutil|Notou uma subtil diferença.
+subtrair|v|Tirar; diminuir.|deduzir|Subtraiu dois de dez.
+suburbano|a|Do subúrbio.|periférico|Tomou o trem suburbano.
+subúrbio|m|Bairro afastado do centro.|periferia|Cresceu no subúrbio.
+subvenção|f|Ajuda oficial em dinheiro.|subsídio|A escola recebe subvenção.
+subversão|f|Derrubada da ordem.|insurreição|Acusaram-no de subversão.
+subverter|v|Virar a ordem de cabeça para baixo.|transtornar|O livro subverte o gênero.
+sucata|f|Ferro velho.|ferro-velho|Vendeu a sucata.
+sucção|f|Ato de chupar ou aspirar.|aspiração|A bomba funciona por sucção.
+suceder|v|Acontecer; vir depois.|ocorrer|O que sucedeu?
+sucedido|m|Fato ocorrido.|acontecimento|Contou o sucedido.
+sucessão|f|Série; passagem de cargo.|sequência|Houve uma sucessão de erros.
+sucesso|m|Bom resultado; acontecimento.|êxito|O livro fez sucesso.
+sucessor|m|Quem vem depois num cargo.|herdeiro|Nomeou um sucessor.
+suco|m|Líquido de fruta.|sumo|Bebeu suco de laranja.
+suculento|a|Cheio de suco.|sumarento|Mordeu uma pera suculenta.
+sucumbir|v|Ceder; morrer.|perecer|Sucumbiu ao cansaço.
+sucursal|f|Filial.|filial|Abriu uma sucursal.
+sudário|m|Pano que envolve o morto.|mortalha|O corpo estava no sudário.
+sudeste|m|Entre o sul e o leste.||O vento vinha do sudeste.
+súdito|m|Quem obedece a um rei.|vassalo|O rei ouvia os súditos.
+sudoeste|m|Entre o sul e o oeste.||Seguiram a sudoeste.
+sueto|m|Folga, feriado escolar.|folga|Os alunos tiveram sueto.
+suficiente|a|Que basta.|bastante|Havia luz suficiente.
+sufixo|m|Parte que vem no fim da palavra.||Em "livraria", "aria" é sufixo.
+sufocar|v|Tirar o ar; reprimir.|asfixiar|Sufocou o choro.
+sufrágio|m|Voto.|votação|Defendia o sufrágio universal.
+sugar|v|Chupar.|chupar|A abelha sugava a flor.
+sugerir|v|Propor, insinuar.|propor|Sugeriu um passeio.
+sugestão|f|Proposta.|proposta|Aceitou a sugestão.
+sugestivo|a|Que faz imaginar.|evocativo|Tem um título sugestivo.
+suicida|s|Quem tira a própria vida.||A carta falava de um suicida.
+suicídio|m|Ato de tirar a própria vida.||O romance aborda o suicídio com cuidado.
+suíno|m|Porco.|porco|Criava suínos.
+suíte|f|Quarto com banheiro.||Alugaram uma suíte.
+sujar|v|Tornar sujo.|emporcalhar|Sujou a camisa.
+sujeição|f|Submissão.|submissão|Vivia em sujeição.
+sujeitar|v|Submeter.|dominar|Não se sujeitou à ordem.
+sujeito|m|Indivíduo; quem faz a ação na frase.|indivíduo|Era um sujeito calado.
+sujidade|f|Sujeira.|imundície|Limpou a sujidade.
+sujo|a|Que não está limpo.|imundo|Tinha as mãos sujas.
+sul|m|Direção oposta ao norte.||Mudou-se para o sul.
+sulcar|v|Abrir riscos; navegar.|singrar|O barco sulcava as águas.
+sulco|m|Risco fundo.|rego|O arado abre sulcos.
+sultão|m|Rei muçulmano.|soberano|O sultão ouvia histórias.
+suma|f|Resumo.|síntese|Em suma, foi bom.
+sumarento|a|Com muito sumo.|suculento|Era uma laranja sumarenta.
+sumário|m|Lista de capítulos; resumo.|índice|Consultou o sumário.
+sumiço|m|Desaparecimento.|desaparecimento|Ninguém explicou o sumiço.
+sumir|v|Desaparecer.|desaparecer|O gato sumiu.
+sumo|m|Suco.|suco|Espremeu o sumo do limão.
+súmula|f|Pequeno resumo.|sinopse|Leu a súmula.
+suor|m|Líquido que sai pela pele.|transpiração|Enxugou o suor.
+superabundância|f|Fartura excessiva.|excesso|Houve superabundância de frutas.
+superar|v|Vencer; ir além.|vencer|Superou o medo.
+supérfluo|a|Que não faz falta.|desnecessário|Cortou o que era supérfluo.
+superintender|v|Dirigir, fiscalizar.|supervisionar|Superintendia as obras.
+superior|a|Que está acima; melhor.|elevado|Morava no andar superior.
+superioridade|f|Vantagem sobre outro.|primazia|Falava com ar de superioridade.
+superlativo|a|Que está no mais alto grau.|supremo|Era de uma beleza superlativa.
+superlotar|v|Encher demais.|abarrotar|Superlotaram o teatro.
+superstição|f|Crença em sorte e azar sem razão.|crendice|Tinha a superstição do gato preto.
+supersticioso|a|Que acredita em sinais de sorte.|crédulo|Era muito supersticioso.
+supervisionar|v|Acompanhar um trabalho.|fiscalizar|Supervisionou a reforma.
+suplantar|v|Passar à frente.|sobrepujar|O filho suplantou o pai.
+suplemento|m|Acréscimo; caderno extra.|complemento|Lia o suplemento literário.
+suplente|s|Quem substitui.|substituto|O suplente assumiu.
+súplica|f|Pedido humilde.|rogo|Ouviu a súplica.
+supliciar|v|Torturar.|torturar|Supliciaram o prisioneiro.
+suplício|m|Tortura; grande sofrimento.|tormento|A espera foi um suplício.
+supor|v|Imaginar que é.|presumir|Suponho que sim.
+suportar|v|Aguentar.|tolerar|Não suportava barulho.
+suporte|m|Apoio.|apoio|Pôs o livro num suporte.
+suposição|f|O que se supõe.|hipótese|É só uma suposição.
+suposto|a|Imaginado, não provado.|presumido|O suposto culpado fugiu.
+supremacia|f|Poder acima dos outros.|hegemonia|Disputavam a supremacia.
+supremo|a|O mais alto.|sumo|Foi o momento supremo.
+suprimento|m|Abastecimento.|provisão|Acabou o suprimento.
+suprimir|v|Tirar, cortar.|eliminar|Suprimiu um capítulo.
+suprir|v|Completar o que falta.|abastecer|Supriu a ausência.
+surdez|f|Falta de audição.||A surdez não o impedia de ler.
+surdina|f|Peça que abafa o som; em segredo.|sigilo|Fez tudo na surdina.
+surdo|a|Que não ouve; som abafado.|mouco|Ouviu um ruído surdo.
+surgir|v|Aparecer.|aparecer|A lua surgiu.
+surpreendente|a|Que espanta.|inesperado|O final é surpreendente.
+surpresa|f|O que não se esperava.|espanto|Preparou uma surpresa.
+surra|f|Pancadas.|sova|Levou uma surra.
+surrado|a|Muito usado.|gasto|Usava um casaco surrado.
+surrar|v|Bater; gastar.|espancar|Surraram o ladrão.
+surripiar|v|Furtar.|afanar|Surripiou um doce.
+surtir|v|Produzir efeito.|produzir|O remédio surtiu efeito.
+surto|m|Aparecimento súbito.|irrupção|Houve um surto de gripe.
+sus|s|Grito para animar.|eia|Sus, companheiros!
+susceptível|a|Que se ofende fácil; sujeito a.|sensível|Era muito susceptível.
+suscitar|v|Provocar, fazer surgir.|provocar|O livro suscitou debate.
+suserano|m|Senhor feudal.|senhor|Jurou fidelidade ao suserano.
+suspeição|f|Desconfiança.|suspeita|Caiu sob suspeição.
+suspeita|f|Desconfiança.|desconfiança|Tinha uma suspeita.
+suspeitar|v|Desconfiar.|desconfiar|Suspeitava do mordomo.
+suspeito|a|Que desperta desconfiança.|duvidoso|Era um ruído suspeito.
+suspender|v|Pendurar; interromper.|interromper|Suspenderam a aula.
+suspensão|f|Interrupção.|pausa|Veio a suspensão.
+suspense|m|Expectativa tensa.|tensão|O livro tem suspense.
+suspenso|a|Pendurado; interrompido.|pendente|Ficou com o braço suspenso.
+suspensório|m|Alça que segura a calça.||Usava suspensórios.
+suspicaz|a|Desconfiado.|desconfiado|Lançou um olhar suspicaz.
+suspiro|m|Respiração longa de emoção; doce de clara.|ai|Deu um suspiro.
+sussurro|m|Voz muito baixa.|murmúrio|Ouviu um sussurro.
+sustar|v|Interromper.|deter|Sustaram o pagamento.
+sustenido|m|Sinal que sobe meio tom.||Tocou um fá sustenido.
+sustentação|f|Apoio.|suporte|A viga dá sustentação.
+sustentar|v|Segurar; manter.|manter|Sustentava a família.
+sustento|m|O necessário para viver.|alimento|Tirava do mar o sustento.
+suster|v|Segurar.|conter|Susteve a respiração.
+susto|m|Medo súbito.|sobressalto|Levou um susto.
+sutiã|m|Peça que sustenta os seios.||Comprou um sutiã.
+sutileza|f|Delicadeza, detalhe fino.|finura|Percebia as sutilezas.
+sutura|f|Costura de um ferimento.||Fez uma sutura no corte.
+sebento|a|Sujo de gordura.|ensebado|Usava um chapéu sebento.
+seborreia|f|Excesso de gordura na pele.||Tratava a seborreia.
+segador|m|Quem ceifa.|ceifeiro|Os segadores cantavam.
+seleta|f|Coletânea de textos escolhidos.|antologia|Leu uma seleta de poemas.
+semelhar|v|Parecer-se.|assemelhar|A nuvem semelhava um navio.
+semicerrar|v|Fechar pela metade.|entrecerrar|Semicerrou os olhos.
+seminu|a|Quase sem roupa.||O náufrago chegou seminu.
+sem-razão|f|Injustiça, absurdo.|despropósito|Sofreu as sem-razões do mundo.
+senhorear|v|Dominar.|dominar|Senhoreava toda a região.
+sensaboria|f|Falta de graça.|insipidez|A festa foi uma sensaboria.
+sentina|f|Lugar imundo.|cloaca|O porão era uma sentina.
+sépala|f|Folhinha verde que protege a flor.||As sépalas envolvem o botão.
+sequente|a|Seguinte.|subsequente|Nos dias sequentes, choveu.
+serosidade|f|Líquido aquoso do corpo.||A bolha soltou serosidade.
+serpear|v|Andar em curvas como cobra.|serpentear|O rio serpeava no vale.
+serpentário|m|Lugar onde se criam cobras.||Visitou o serpentário.
+serpentear|v|Fazer curvas.|serpear|A estrada serpenteava.
+serrania|f|Conjunto de serras.|cordilheira|Ao longe via-se a serrania.
+setentrião|m|O norte.|norte|O vento vinha do setentrião.
+silvado|m|Mata de espinheiros.||O coelho sumiu no silvado.
+sirgar|v|Puxar barco com corda.|rebocar|Sirgavam o barco rio acima.
+siroco|m|Vento quente do deserto.||Soprava o siroco.
+sisal|m|Fibra para cordas.||Fez um tapete de sisal.
+sitiante|m|Quem cerca uma praça; dono de sítio.|assediador|Os sitiantes esperavam.
+soalheira|f|Sol muito forte.|calorão|Caminhou na soalheira.
+sobranceria|f|Altivez.|arrogância|Falou com sobranceria.
+sobreaviso|m|Alerta.|prevenção|Ficou de sobreaviso.
+sobrelotar|v|Encher além do limite.|superlotar|Sobrelotaram o barco.
+sobrenadar|v|Boiar.|flutuar|Restos sobrenadavam no rio.
+sobrepairar|v|Pairar acima.|pairar|Uma sombra sobrepairava.
+sobretaxa|f|Taxa a mais.|acréscimo|Pagou uma sobretaxa.
+sobrevoar|v|Voar por cima.||Sobrevoaram a cidade.
+soga|f|Corda grossa.|corda|Prendeu o boi pela soga.
+soirée|f|Festa à noite.|sarau|Foi a uma soirée.
+soldadesca|f|Bando de soldados.|tropa|A soldadesca invadiu a vila.
+solércia|f|Esperteza maliciosa.|astúcia|Agiu com solércia.
+sopeira|f|Vasilha de servir sopa.||Trouxe a sopeira.
+soporífero|a|Que dá sono.|enfadonho|Foi um discurso soporífero.
+sortido|a|Variado.|diverso|Comprou balas sortidas.
+sotaina|f|Batina.|batina|O padre ergueu a sotaina.
+soterrar|v|Cobrir de terra.|enterrar|A avalanche soterrou a casa.
+sovinice|f|Avareza.|mesquinhez|Sua sovinice era famosa.
+subarrendar|v|Alugar o que já é alugado.|sublocar|Subarrendou o quarto.
+subdividir|v|Dividir de novo.||Subdividiu o capítulo.
+subestimar|v|Dar menos valor do que tem.|menosprezar|Não subestime o rival.
+submersão|f|Ato de afundar.|imersão|A submersão durou minutos.
+subsidiar|v|Ajudar com dinheiro.|financiar|Subsidiaram a edição.
+substancioso|a|Nutritivo; rico em conteúdo.|nutritivo|Serviu um caldo substancioso.
+sufocante|a|Que sufoca.|abafado|Fazia um calor sufocante.
+sumidouro|m|Buraco por onde algo some.|sorvedouro|O rio entra num sumidouro.
+supurar|v|Soltar pus.||A ferida supurou.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
