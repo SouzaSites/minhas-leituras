@@ -14877,6 +14877,637 @@ compressa|f|Pano dobrado posto sobre o corpo.||Pôs uma compressa fria.
 compunção|f|Arrependimento sincero.|contrição|Confessou com compunção.
 compungir|v|Causar pena ou remorso.|afligir|A cena veio compungir a todos.
 comunicativo|a|Que conversa com facilidade.|expansivo|É uma menina comunicativa.
+conceito|m|Ideia sobre algo; reputação.|noção|É um conceito simples.
+concentração|f|Atenção toda num ponto.|foco|A leitura pede concentração.
+concentrar|v|Juntar num ponto; prestar atenção.|focar|Não consigo me concentrar.
+concêntrico|a|Com o mesmo centro.||Desenhou círculos concêntricos.
+concepção|f|Ideia ou criação.|noção|Tem outra concepção de arte.
+concernente|a|Relativo a.|relativo|Leu tudo concernente ao caso.
+concertar|v|Combinar, ajustar.|acordar|Iam concertar um plano.
+concessão|f|Ato de ceder ou permitir.|permissão|Fez uma concessão.
+concessionária|f|Empresa autorizada a vender ou explorar algo.||Levou o carro à concessionária.
+concha|f|Casca dura de molusco.||Achou uma concha na praia.
+conciliação|f|Acordo entre partes em briga.|acordo|Tentaram a conciliação.
+concílio|m|Assembleia de bispos.|sínodo|O concílio mudou regras.
+concisão|f|Qualidade de dizer muito com pouco.|brevidade|Escreve com concisão.
+concitar|v|Incentivar a agir.|instigar|Foi à praça concitar o povo.
+conclamar|v|Chamar todos em voz alta.|convocar|Vão conclamar os sócios.
+concludente|a|Que leva a uma conclusão segura.|decisivo|É uma prova concludente.
+concluir|v|Terminar ou deduzir.|finalizar|Falta concluir o último capítulo.
+conclusão|f|Fim ou dedução.|desfecho|Chegou a uma conclusão.
+concomitante|a|Que acontece ao mesmo tempo.|simultâneo|Os fatos foram concomitantes.
+concordância|f|Acordo; harmonia entre as palavras.|consenso|Corrigiu a concordância.
+concordar|v|Ter a mesma opinião.|assentir|Tenho que concordar.
+concordata|f|Acordo para uma empresa não falir.||A firma pediu concordata.
+concorrência|f|Disputa entre empresas ou pessoas.|competição|A concorrência é grande.
+concorrente|s|Quem disputa.|rival|Venceu o concorrente.
+concorrer|v|Disputar.|competir|Vai concorrer ao prêmio.
+concorrido|a|Muito procurado.|disputado|Foi um lançamento concorrido.
+concretizar|v|Tornar real.|realizar|Quer concretizar o sonho.
+concreto|a|Real, que se pode ver.|palpável|Preciso de um exemplo concreto.
+concubina|f|Mulher que vivia com um homem sem casar.|amásia|A história fala da concubina do rei.
+concurso|m|Prova ou disputa com prêmio.|certame|Passou no concurso.
+concussão|f|Choque forte no cérebro; cobrança ilegal.|abalo|A queda causou concussão.
+condado|m|Território de um conde ou divisão de país.||Vivia num condado inglês.
+conde|m|Título de nobreza.||O conde deu um baile.
+condecoração|f|Medalha de honra.|comenda|Recebeu uma condecoração.
+condecorar|v|Dar uma medalha.|agraciar|Vão condecorar o bombeiro.
+condenação|f|Sentença de culpado; reprovação.|pena|Recorreu da condenação.
+condenado|s|Quem recebeu pena.|réu|O condenado ouviu a sentença.
+condenável|a|Que merece reprovação.|reprovável|Foi um ato condenável.
+condensar|v|Resumir ou tornar mais denso.|resumir|Precisou condensar o texto.
+condescendência|f|Atitude de ceder por tolerância.|complacência|Ouviu com condescendência.
+condescendente|a|Que cede com facilidade ou ar de superior.|tolerante|Deu um sorriso condescendente.
+condessa|f|Mulher com título de conde.||A condessa abriu o salão.
+condição|f|Estado ou exigência.|requisito|Aceito com uma condição.
+condicionado|a|Que depende de algo.|dependente|O sim está condicionado ao prazo.
+condicional|a|Que depende de condição.||Ganhou liberdade condicional.
+condicionar|v|Fazer depender.|sujeitar|Não vá condicionar a ajuda a favores.
+côndilo|m|Saliência redonda na ponta de um osso.||Fraturou o côndilo.
+condimentar|v|Temperar.|temperar|Foi condimentar a carne.
+condimento|m|Tempero.|tempero|Usou um condimento forte.
+condizente|a|Que combina.|adequado|Teve uma atitude condizente.
+condomínio|m|Prédio ou conjunto com partes comuns.||Mora num condomínio.
+condor|m|Grande ave dos Andes.||O condor planava alto.
+condução|f|Ato de guiar; transporte.|transporte|Perdeu a condução.
+conduto|m|Canal por onde passa algo.|tubo|A água corre pelo conduto.
+condutor|s|Quem guia.|guia|O condutor do bonde apitou.
+conduzir|v|Guiar.|levar|Vai conduzir o grupo.
+cone|m|Sólido de base redonda e ponta.||Pôs um cone na pista.
+cônego|m|Padre ligado a uma catedral.||O cônego rezou a missa.
+conexão|f|Ligação.|vínculo|A internet perdeu a conexão.
+conexo|a|Ligado a outro.|ligado|São assuntos conexos.
+confecção|f|Fabricação, sobretudo de roupas.|fabrico|Trabalha numa confecção.
+confederação|f|União de estados ou entidades.|liga|Formaram uma confederação.
+confeitaria|f|Loja de doces.|doceria|Tomou chá na confeitaria.
+confeiteiro|s|Quem faz doces.|doceiro|O confeiteiro enfeitou a torta.
+confeito|m|Docinho miúdo.|bala|O bolo tem confeitos coloridos.
+conferência|f|Palestra ou reunião.|palestra|Deu uma conferência.
+confessionário|m|Cabine onde se ouve confissão.||O padre estava no confessionário.
+confessor|s|Padre que ouve confissões.||Procurou o confessor.
+confete|m|Rodelinhas de papel jogadas em festa.||Jogaram confete.
+confiança|f|Certeza de que se pode contar com alguém.|fé|Tenho confiança em você.
+confidencial|a|Secreto.|sigiloso|O relatório é confidencial.
+configuração|f|Forma ou ajuste.|disposição|Mudou a configuração.
+configurar|v|Dar forma ou ajustar.|ajustar|Precisa configurar o aparelho.
+confinado|a|Preso num espaço.|recluso|Ficou confinado no quarto.
+confirmação|f|Prova de que é certo.|comprovação|Aguarda a confirmação.
+confirmar|v|Garantir que é verdade.|ratificar|Pode confirmar a data?
+confisco|m|Apreensão oficial de bens.|apreensão|Houve confisco.
+confissão|f|Declaração do que se fez.|revelação|O livro é uma confissão.
+conflito|m|Briga ou choque de ideias.|desavença|A história tem um conflito forte.
+conflituoso|a|Cheio de brigas.|tenso|É uma relação conflituosa.
+confluência|f|Ponto onde rios ou coisas se juntam.|junção|A vila fica na confluência.
+confluir|v|Correr para o mesmo ponto.|convergir|Os rios vêm confluir aqui.
+conformado|a|Que aceita o que não muda.|resignado|Parecia conformado.
+conforme|d|De acordo com.|segundo|Fez conforme o pedido.
+conformidade|f|Acordo com uma regra.|harmonia|Agiu em conformidade.
+conformismo|m|Aceitação sem reagir.|passividade|Criticou o conformismo.
+confortável|a|Cômodo.|cômodo|A poltrona é confortável.
+conforto|m|Bem-estar; consolo.|aconchego|Gosta do conforto de casa.
+confranger|v|Apertar o coração.|afligir|A cena veio confranger a todos.
+confraria|f|Irmandade.|irmandade|Entrou na confraria dos leitores.
+confraternizar|v|Conviver como irmãos.|festejar|Saíram para confraternizar.
+confronto|m|Choque entre adversários.|embate|Houve um confronto.
+confusão|f|Desordem ou engano.|bagunça|Armou uma confusão.
+confuso|a|Sem clareza.|embaralhado|O enredo ficou confuso.
+congelador|m|Parte que congela na geladeira.|freezer|Guardou no congelador.
+congênere|a|Do mesmo tipo.|semelhante|Comparou obras congêneres.
+congênito|a|Que vem de nascença.|inato|Tem um problema congênito.
+congestão|f|Acúmulo de sangue ou mal-estar.||Teve uma congestão.
+congestionamento|m|Trânsito parado.|engarrafamento|Pegou congestionamento.
+conglomerado|m|Grupo de empresas ou coisas juntas.|conjunto|É dono de um conglomerado.
+congraçar|v|Fazer as pazes entre pessoas.|reconciliar|Tentou congraçar as famílias.
+congratulações|f|Parabéns.|felicitações|Recebeu congratulações.
+congratular|v|Dar parabéns.|felicitar|Quero congratular o vencedor.
+congregação|f|Grupo religioso.|irmandade|Entrou na congregação.
+congresso|m|Reunião grande; parlamento.|assembleia|Foi ao congresso de letras.
+congruente|a|Que combina e faz sentido.|coerente|A resposta é congruente.
+conhaque|m|Bebida forte feita de vinho.||Tomou um conhaque.
+conhecedor|a|Que entende de um assunto.|perito|É conhecedor de vinhos.
+conhecer|v|Saber quem é ou como é.|saber|Quero conhecer a cidade.
+conhecido|a|Que muitos sabem quem é.|famoso|É um autor conhecido.
+conhecimento|m|O que se sabe.|saber|Busca conhecimento.
+cônico|a|Em forma de cone.||O telhado é cônico.
+conífera|f|Árvore como o pinheiro.||A serra tem coníferas.
+conivência|f|Ato de fingir não ver o erro.|cumplicidade|Houve conivência do guarda.
+conjetura|f|Suposição.|hipótese|É só conjetura.
+conjeturar|v|Supor.|presumir|Pôs-se a conjeturar o final.
+conjugação|f|União; formas de um verbo.||Estudou a conjugação.
+conjugado|a|Ligado a outro.|unido|A sala é conjugada à cozinha.
+conjugar|v|Dizer as formas do verbo; unir.|unir|Vá conjugar o verbo.
+cônjuge|s|Marido ou esposa.|consorte|O cônjuge assinou.
+conjunção|f|União; palavra que liga orações.|junção|Foi uma conjunção de fatores.
+conjuntivite|f|Inflamação nos olhos.||Pegou conjuntivite.
+conjunto|m|Coisas reunidas.|grupo|É um belo conjunto de contos.
+conjuntura|f|Situação do momento.|cenário|A conjuntura mudou.
+conjura|f|Plano secreto contra o poder.|conspiração|Descobriram a conjura.
+conosco|d|Em nossa companhia.||Venha conosco.
+conotação|f|Sentido que a palavra sugere.|sugestão|O termo tem conotação ruim.
+conquanto|d|Embora.|embora|Saiu, conquanto chovesse.
+conquistador|s|Quem conquista.|vencedor|O conquistador tomou a cidade.
+consagração|f|Reconhecimento ou ato sagrado.|glória|O livro foi sua consagração.
+consciencioso|a|Que faz com cuidado e honestidade.|escrupuloso|É um tradutor consciencioso.
+consciente|a|Que sabe o que faz.|ciente|Está consciente do risco.
+consecução|f|Ato de conseguir.|obtenção|Lutou pela consecução do plano.
+consecutivo|a|Seguido.|sucessivo|Leu por dez dias consecutivos.
+conseguinte|a|Usa-se em "por conseguinte": portanto.|logo|Choveu; por conseguinte, ficamos.
+conseguir|v|Alcançar o que se quer.|obter|Vai conseguir terminar.
+conselheiro|s|Quem aconselha.|mentor|O velho era seu conselheiro.
+conselho|m|Opinião que orienta; grupo que decide.|sugestão|Ouviu o conselho da mãe.
+consenso|m|Acordo geral.|unanimidade|Não houve consenso.
+consentimento|m|Permissão.|autorização|Pediu consentimento.
+consequente|a|Que resulta; coerente.|lógico|Foi um passo consequente.
+conserto|m|Reparo.|reparo|O conserto saiu caro.
+conserva|f|Alimento guardado em líquido.||Fez pepino em conserva.
+conservação|f|Ato de manter em bom estado.|preservação|Cuida da conservação dos livros.
+conservador|a|Que prefere manter como está.|tradicional|É um leitor conservador.
+conservatório|m|Escola de música ou teatro.||Estudou no conservatório.
+considerar|v|Pensar bem; julgar.|ponderar|Vale considerar a ideia.
+considerável|a|Grande, digno de nota.|expressivo|Fez um esforço considerável.
+consignação|f|Venda em que se paga só o que vender.||Deixou os livros em consignação.
+consigo|d|Com si mesmo.||Levou o livro consigo.
+consistência|f|Firmeza.|solidez|A massa ganhou consistência.
+consistente|a|Firme, bem fundado.|sólido|O argumento é consistente.
+consistir|v|Ser formado por.|compor|O livro vem a consistir em cartas.
+consoada|f|Ceia da noite de Natal.|ceia|A família fez a consoada.
+consoante|f|Letra que não é vogal.||O B é uma consoante.
+consolação|f|Alívio da tristeza.|consolo|Ganhou o prêmio de consolação.
+consolidar|v|Tornar firme.|firmar|Quer consolidar o hábito.
+consonância|f|Harmonia.|acordo|Agiu em consonância.
+consórcio|m|Grupo que se junta para comprar ou fazer.|associação|Entrou num consórcio.
+conspirador|s|Quem conspira.|conjurado|Os conspiradores se reuniram.
+conspirar|v|Tramar em segredo.|tramar|Passaram a conspirar.
+constar|v|Estar registrado.|figurar|O nome deve constar na lista.
+constelação|f|Grupo de estrelas.||Viu a constelação de Órion.
+consternação|f|Tristeza e abalo.|abatimento|A notícia causou consternação.
+constipação|f|Resfriado ou prisão de ventre.|resfriado|Está com constipação.
+constituição|f|Lei maior de um país; composição.|carta|Leu a Constituição.
+constitucional|a|De acordo com a lei maior.||É um direito constitucional.
+constrangimento|m|Vergonha ou pressão.|embaraço|Sentiu constrangimento.
+constringir|v|Apertar.|comprimir|O nó pode constringir a garganta.
+construção|f|Obra ou modo de montar.|obra|A construção demorou.
+construir|v|Erguer, montar.|edificar|Quer construir uma estante.
+construtivo|a|Que ajuda a melhorar.|positivo|Fez uma crítica construtiva.
+construtor|s|Quem constrói.||O construtor entregou a casa.
+consubstanciar|v|Juntar numa só coisa; concretizar.|concretizar|A obra vem consubstanciar o ideal.
+consuetudinário|a|Baseado no costume.|habitual|É um direito consuetudinário.
+cônsul|m|Representante de um país numa cidade estrangeira.||Procurou o cônsul.
+consulado|m|Escritório do cônsul.||Foi ao consulado.
+consulta|f|Busca de informação ou atendimento.|parecer|Marcou uma consulta.
+consultar|v|Pedir opinião ou procurar informação.|pesquisar|Vou consultar o dicionário.
+consultor|s|Quem dá parecer.|assessor|Contratou um consultor.
+consultório|m|Sala de atendimento.||Esperou no consultório.
+consumação|f|Realização completa; gasto em bar.|realização|Pagou a consumação.
+consumado|a|Feito por completo; perfeito.|acabado|É um fato consumado.
+consumidor|s|Quem compra e usa.|cliente|O consumidor reclamou.
+consumismo|m|Vício de comprar.||Criticou o consumismo.
+consumo|m|Uso ou gasto.|gasto|Reduziu o consumo.
+conta|f|Cálculo; o que se deve.|cálculo|Pediu a conta.
+contabilidade|f|Controle das contas.|escrituração|Cuida da contabilidade.
+contabilista|s|Quem cuida das contas.|contador|Falou com a contabilista.
+contabilizar|v|Contar e registrar.|somar|Vai contabilizar as páginas.
+contacto|m|Toque ou comunicação.|contato|Perdemos o contacto.
+contador|s|Quem faz contas ou conta histórias.|narrador|O avô era um contador de causos.
+contagem|f|Ato de contar.|soma|Perdeu a contagem.
+contagiante|a|Que passa aos outros.|contagioso|Tem uma alegria contagiante.
+contagiar|v|Passar a outros.|contaminar|O riso vai contagiar todos.
+contagioso|a|Que pega.|infeccioso|É uma doença contagiosa.
+contaminação|f|Infecção ou poluição.|poluição|Houve contaminação da água.
+contar|v|Narrar ou somar.|narrar|Vou contar uma história.
+contatar|v|Entrar em contato.|procurar|Vai contatar a editora.
+contato|m|Toque ou comunicação.|ligação|Manteve contato.
+contemplação|f|Ato de olhar com calma.|admiração|Ficou em contemplação.
+contenção|f|Ato de segurar ou economizar.|controle|Há contenção de gastos.
+contender|v|Brigar, disputar.|disputar|Iam contender pela herança.
+contente|a|Alegre.|feliz|Fiquei contente.
+contento|m|Usa-se em "a contento": de modo satisfatório.||Fez tudo a contento.
+contentor|m|Grande caixa para carga ou lixo.|contêiner|O navio levava contentores.
+conter|v|Ter dentro; segurar.|refrear|Não pôde conter o riso.
+contestação|f|Ato de discordar.|objeção|Apresentou contestação.
+conteúdo|m|O que está dentro; assunto.|teor|Gostei do conteúdo.
+contexto|m|Situação em volta.|circunstância|Entenda o contexto.
+contigo|d|Com você.||Vou contigo.
+contiguidade|f|Proximidade imediata.|vizinhança|A contiguidade das casas ajudava.
+continência|f|Saudação militar; moderação.|saudação|Fez continência.
+continental|a|Do continente.||Provou o clima continental.
+continente|m|Grande extensão de terra.||Visitou outro continente.
+contingente|m|Grupo de soldados ou pessoas.|efetivo|Chegou um contingente.
+continuação|f|O que vem depois.|sequência|Quero ler a continuação.
+continuar|v|Seguir em frente.|prosseguir|Vou continuar a leitura.
+continuidade|f|Falta de interrupção.|sequência|Deu continuidade ao projeto.
+contínuo|a|Sem parar.|ininterrupto|Ouve um som contínuo.
+conto|m|História curta.|narrativa|Li um conto.
+contorção|f|Ato de torcer o corpo.|torção|O artista fez contorções.
+contorcionista|s|Quem torce o corpo como espetáculo.||A contorcionista entrou numa caixa.
+contorno|m|Linha que marca a forma.|silhueta|Desenhou o contorno.
+contra|d|Em oposição.||Votou contra.
+contrabaixo|m|Grande instrumento de cordas grave.|baixo|Toca contrabaixo.
+contrabalançar|v|Compensar.|equilibrar|O humor vem contrabalançar o drama.
+contrabandear|v|Passar mercadoria às escondidas.||Tentaram contrabandear joias.
+contrabandista|s|Quem faz contrabando.||O contrabandista fugiu de barco.
+contração|f|Encolhimento; junção de palavras.|encolhimento|Sentiu uma contração.
+contracenar|v|Atuar junto em cena.||Vai contracenar com a irmã.
+contradança|f|Antiga dança em grupo.|quadrilha|Dançaram a contradança.
+contradição|f|Ideias que se chocam.|incoerência|Há contradição no relato.
+contraditar|v|Contestar.|contradizer|Ninguém ousou contraditar.
+contraditório|a|Que se contradiz.|incoerente|Deu respostas contraditórias.
+contraente|s|Quem se casa ou assina contrato.||Os contraentes assinaram.
+contrafação|f|Falsificação.|imitação|Era uma contrafação.
+contraforte|m|Reforço de um muro; ramo de serra.|apoio|A catedral tem contrafortes.
+contraído|a|Encolhido, tenso.|retraído|Tinha o rosto contraído.
+contraindicação|f|Caso em que não se deve usar.||Leia a contraindicação.
+contralto|m|Voz feminina grave.||Canta como contralto.
+contramão|f|Sentido contrário ao permitido.||Entrou na contramão.
+contramestre|s|Ajudante do mestre no navio ou oficina.||O contramestre deu o apito.
+contrapartida|f|Algo dado em troca.|compensação|Exigiu uma contrapartida.
+contraponto|m|Ideia ou melodia que contrasta.|contraste|O humor faz contraponto à dor.
+contrapor|v|Opor.|confrontar|Quis contrapor outra ideia.
+contraproducente|a|Que dá o efeito contrário.|prejudicial|Insistir é contraproducente.
+contrário|a|Oposto.|inverso|Penso o contrário.
+contrassenso|m|Coisa sem lógica.|absurdo|Isso é um contrassenso.
+contrastar|v|Mostrar grande diferença.|destoar|O azul vem contrastar com o ouro.
+contratação|f|Ato de contratar.|admissão|Anunciaram a contratação.
+contratante|s|Quem contrata.||O contratante pagou.
+contratar|v|Acertar um serviço.|empregar|Vão contratar um revisor.
+contratempo|m|Imprevisto que atrapalha.|transtorno|Houve um contratempo.
+contrato|m|Acordo escrito.|acordo|Assinou o contrato.
+contratorpedeiro|m|Navio de guerra rápido.||O contratorpedeiro patrulhava.
+contravenção|f|Pequena infração da lei.|infração|Foi autuado por contravenção.
+contribuição|f|Ajuda dada.|colaboração|Fez sua contribuição.
+contribuinte|s|Quem paga impostos.||O contribuinte reclamou.
+contribuir|v|Ajudar para um fim.|colaborar|Quero contribuir.
+controlar|v|Ter domínio sobre.|dominar|Tente controlar a pressa.
+controle|m|Domínio ou fiscalização.|comando|Perdeu o controle.
+controverso|a|Que gera discussão.|polêmico|É um autor controverso.
+contubérnio|m|Convivência íntima.|convívio|Viviam em contubérnio.
+contudo|d|Porém.|porém|É longo; contudo, vale.
+conturbação|f|Agitação.|tumulto|Viveram dias de conturbação.
+contusão|f|Machucado sem corte.|pancada|Saiu com uma contusão.
+convalescença|f|Recuperação depois da doença.|restabelecimento|Leu muito na convalescença.
+convalescente|a|Que está se recuperando.||O convalescente tomou sol.
+convencido|a|Certo de algo; vaidoso.|presunçoso|É um rapaz convencido.
+convencional|a|Que segue o costume.|tradicional|A capa é convencional.
+conveniência|f|O que é vantajoso.|utilidade|Casou por conveniência.
+conveniente|a|Que convém.|oportuno|Volte na hora conveniente.
+convênio|m|Acordo entre instituições.|acordo|A escola fez um convênio.
+convento|m|Casa de religiosos.|mosteiro|A freira voltou ao convento.
+convergência|f|Encontro num ponto.|confluência|Há convergência de ideias.
+conversa|f|Troca de palavras.|bate-papo|Tiveram uma boa conversa.
+conversação|f|Conversa.|diálogo|Faz aula de conversação.
+conversão|f|Mudança de fé, moeda ou direção.|transformação|Fez a conversão.
+conversar|v|Trocar ideias falando.|falar|Vamos conversar sobre o livro.
+converso|s|Quem mudou de religião.|convertido|Era um converso.
+conversível|a|Que se transforma; carro sem capota.||Passeou num conversível.
+converter|v|Transformar.|mudar|Conseguiu converter o arquivo.
+convés|m|Piso do navio ao ar livre.||Leu no convés.
+convexo|a|Curvado para fora.||A lente é convexa.
+convidado|s|Quem foi chamado.||O convidado chegou cedo.
+convidar|v|Chamar para participar.|chamar|Vou convidar a turma.
+convidativo|a|Que atrai.|atraente|A rede parece convidativa.
+convincente|a|Que convence.|persuasivo|O argumento é convincente.
+convir|v|Ser adequado.|servir|Pode não convir sair agora.
+conviva|s|Quem participa de um banquete.|comensal|Os convivas brindaram.
+convivência|f|Vida em comum.|convívio|A convivência ensina.
+convocação|f|Chamado oficial.|chamamento|Saiu a convocação.
+convosco|d|Com vós.||A paz esteja convosco.
+convulsionar|v|Agitar fortemente.|abalar|A notícia pôde convulsionar o país.
+cooperação|f|Ação conjunta.|colaboração|Pediu cooperação.
+cooperar|v|Agir junto.|colaborar|Todos vão cooperar.
+cooperativa|f|Sociedade de trabalhadores que dividem ganhos.||Vende na cooperativa.
+coordenação|f|Organização das partes.|direção|Assumiu a coordenação.
+coordenada|f|Número que marca um lugar.||Anotou as coordenadas.
+coordenar|v|Organizar.|dirigir|Vai coordenar o clube.
+copa|f|Parte alta da árvore; torneio.|ramagem|O ninho fica na copa.
+cópia|f|Reprodução.|duplicata|Fez uma cópia.
+copiar|v|Reproduzir.|reproduzir|Vá copiar o trecho.
+copista|s|Quem copiava livros à mão.|escriba|O copista errou uma linha.
+copo|m|Vasilha para beber.||Encheu o copo.
+coque|m|Cabelo preso em bola.||Fez um coque.
+coqueiro|m|Palmeira que dá coco.||Deitou sob o coqueiro.
+coqueluche|f|Doença com tosse forte; moda passageira.|moda|O livro virou coqueluche.
+coquetel|m|Mistura de bebidas; festa.||Houve um coquetel.
+cor|f|Impressão que a luz causa nos olhos.|tom|Que cor bonita!
+corado|a|De faces vermelhas.|rubro|Ficou corado.
+coragem|f|Força diante do medo.|bravura|Teve coragem.
+coral|m|Grupo que canta; animal do mar.||Canta no coral.
+corante|m|Substância que dá cor.|tintura|Evita corantes.
+corar|v|Ficar vermelho.|enrubescer|Fez a moça corar.
+corça|f|Fêmea do veado.||A corça fugiu.
+corcova|f|Saliência nas costas.|giba|O camelo tem corcovas.
+corcovado|a|Encurvado.|curvado|Andava corcovado.
+corcovear|v|Dar pinotes.|pinotear|O cavalo pôs-se a corcovear.
+corcunda|s|Quem tem uma saliência nas costas.||O corcunda tocava os sinos.
+cordeiro|m|Filhote da ovelha.|anho|O cordeiro balia.
+cordel|m|Barbante; literatura popular em folhetos.|barbante|Comprou um folheto de cordel.
+cordialidade|f|Gentileza.|afabilidade|Tratou com cordialidade.
+cordoalha|f|Conjunto de cordas de um navio.||A cordoalha rangia.
+coreano|a|Da Coreia.||Leu um romance coreano.
+coreografia|f|Passos de uma dança.||Ensaiou a coreografia.
+corifeu|m|Chefe do coro; líder.|líder|Era o corifeu do movimento.
+corista|s|Quem canta ou dança em coro.||A corista entrou em cena.
+coriza|f|Nariz escorrendo.|defluxo|Está com coriza.
+córnea|f|Parte transparente do olho.||Fez transplante de córnea.
+córneo|a|Duro como chifre.||O bico é córneo.
+corneta|f|Instrumento de sopro.|clarim|Soou a corneta.
+corneteiro|s|Quem toca corneta.||O corneteiro deu o sinal.
+cornija|f|Enfeite saliente no alto de parede.||Pombos pousaram na cornija.
+coroa|f|Enfeite da cabeça dos reis.|diadema|O rei pôs a coroa.
+coroação|f|Cerimônia de pôr a coroa.||Assistiu à coroação.
+corola|f|Conjunto das pétalas.||A corola é amarela.
+coronel|m|Alto posto militar; chefe local.||O coronel mandava na vila.
+coronha|f|Cabo da espingarda.||Bateu com a coronha.
+corpanzil|m|Corpo muito grande.||Mal cabia o corpanzil na cadeira.
+corpo|m|Parte física de um ser.|físico|O corpo pede descanso.
+corporação|f|Associação ou instituição.|entidade|Entrou na corporação.
+corporal|a|Do corpo.|físico|Fez exercício corporal.
+corpóreo|a|Que tem corpo.|material|O fantasma não era corpóreo.
+corpulência|f|Tamanho grande do corpo.|robustez|A corpulência assustava.
+corpulento|a|De corpo grande.|robusto|Um homem corpulento entrou.
+corpúsculo|m|Corpo muito pequeno.|partícula|Via corpúsculos no ar.
+correção|f|Ato de consertar erros; honestidade.|emenda|Fez a correção.
+corre-corre|m|Pressa e confusão.|correria|Começou um corre-corre.
+corredeira|f|Trecho veloz de um rio.||A canoa passou a corredeira.
+corredio|a|Que corre com facilidade; liso.|liso|Tinha cabelo corredio.
+corredor|m|Passagem estreita; quem corre.|passagem|Esperou no corredor.
+córrego|m|Riacho.|ribeirão|Atravessou o córrego.
+correia|f|Tira de couro ou borracha.|tira|A correia arrebentou.
+correio|m|Serviço de cartas.|posta|Mandou pelo correio.
+correlação|f|Relação entre duas coisas.|ligação|Há correlação entre os dados.
+correligionário|s|Do mesmo partido ou crença.|partidário|Abraçou os correligionários.
+corrente|f|Elos presos; fluxo de água.|cadeia|Quebrou a corrente.
+correnteza|f|Força da água que corre.|corrente|A correnteza levou o chapéu.
+correntista|s|Quem tem conta em banco.||É correntista antigo.
+correr|v|Andar muito depressa.|disparar|Teve que correr.
+correria|f|Pressa.|afobação|Foi uma correria.
+correspondência|f|Troca de cartas; relação.|cartas|Publicaram a correspondência.
+correspondente|s|Jornalista de fora; quem troca cartas.||É correspondente em Paris.
+corresponder|v|Combinar; retribuir.|equivaler|O valor deve corresponder.
+correto|a|Certo.|exato|A data está correta.
+corretor|s|Quem corrige ou intermedeia vendas.|agente|Falou com o corretor.
+corrida|f|Ato de correr; competição.||Venceu a corrida.
+corrigir|v|Consertar erros.|emendar|Vou corrigir o texto.
+corrimão|m|Apoio da escada.||Segurou no corrimão.
+corrosão|f|Desgaste químico.|desgaste|O sal causa corrosão.
+corrosivo|a|Que corrói; muito crítico.|mordaz|Tem um humor corrosivo.
+corrupção|f|Ato desonesto por vantagem.|suborno|Denunciou a corrupção.
+corrupio|m|Brincadeira de girar.|rodopio|As meninas fizeram corrupio.
+corrupto|a|Desonesto.|venal|O juiz corrupto caiu.
+cortante|a|Que corta.|afiado|Soprava um vento cortante.
+cortar|v|Separar com lâmina.|talhar|Vá cortar o pão.
+corte|m|Talho feito por lâmina.|talho|Fez um corte no dedo.
+cortesã|f|Prostituta de luxo ou dama da corte.||O romance conta a vida de uma cortesã.
+cortesia|f|Gentileza.|delicadeza|Fez por cortesia.
+córtex|m|Camada de fora de um órgão.|casca|O córtex cerebral pensa.
+cortiça|f|Casca leve usada em rolhas.||A rolha é de cortiça.
+cortina|f|Pano que cobre janela ou palco.|reposteiro|Abriu a cortina.
+coruja|f|Ave noturna de olhos grandes.||A coruja piou.
+cós|m|Faixa da cintura de calça ou saia.||Apertou o cós.
+cosmético|m|Produto de beleza.||Vende cosméticos.
+cosmo|m|Universo.|universo|Sonha com o cosmo.
+cosmogonia|f|Mito sobre a origem do mundo.||Estudou a cosmogonia grega.
+cosmonauta|s|Astronauta russo.|astronauta|O cosmonauta flutuava.
+costa|f|Terra junto ao mar.|litoral|Navegou pela costa.
+costado|m|Lado do navio; as costas.|flanco|A onda bateu no costado.
+costas|f|Parte de trás do tronco.|dorso|Está com dor nas costas.
+costear|v|Navegar ou andar junto à beira.|beirar|O barco foi costear a ilha.
+costeiro|a|Da costa.|litorâneo|É uma vila costeira.
+costela|f|Osso curvo do tórax.||Quebrou uma costela.
+costeleta|f|Carne com osso; barba no lado do rosto.|suíça|Deixou costeletas.
+costumar|v|Ter o hábito.|soer|Vou costumar ler à noite.
+costume|m|Hábito.|uso|É um costume antigo.
+costumeiro|a|Habitual.|usual|Sentou no lugar costumeiro.
+costura|f|Ato de coser.||A costura abriu.
+costurar|v|Unir com linha.|coser|Sabe costurar.
+costureiro|s|Quem costura.|alfaiate|A costureira fez o vestido.
+cota|f|Parte que cabe a cada um.|quinhão|Pagou sua cota.
+cotação|f|Preço do dia; avaliação.|preço|Viu a cotação.
+cotar|v|Avaliar o preço.|avaliar|Mandou cotar o frete.
+cotejo|m|Comparação.|confronto|O cotejo revelou erros.
+cotilhão|m|Dança de salão antiga.||Dançaram o cotilhão.
+cotovelo|m|Junta do braço.||Apoiou o cotovelo.
+cotovia|f|Passarinho que canta voando.||A cotovia anunciou o dia.
+coturno|m|Bota militar alta.|bota|Engraxou o coturno.
+couro|m|Pele tratada de animal.||A capa é de couro.
+coutada|f|Terra reservada para caça.|reserva|Caçava na coutada do rei.
+couto|m|Refúgio.|abrigo|A mata era couto de fugitivos.
+couve|f|Verdura de folhas largas.||Refogou a couve.
+couve-flor|f|Verdura de cabeça branca.||Cozinhou couve-flor.
+cova|f|Buraco na terra; sepultura.|fossa|Abriu uma cova.
+côvado|m|Antiga medida do cotovelo à ponta do dedo.||A arca media muitos côvados.
+covardia|f|Falta de coragem.|medo|Agiu por covardia.
+coveiro|s|Quem abre sepulturas.||O coveiro falou com Hamlet.
+covil|m|Toca de fera; esconderijo.|toca|Entraram no covil dos ladrões.
+covinha|f|Furinho no rosto ao sorrir.||Tem covinhas.
+coxa|f|Parte da perna acima do joelho.||Machucou a coxa.
+coxilha|f|Colina baixa do Sul.|colina|O gaúcho cruzou a coxilha.
+coxim|m|Almofada.|almofada|Sentou num coxim.
+coxo|a|Que manca.|manco|O mendigo coxo passou.
+cozedura|f|Ato de cozer.|cozimento|A cozedura leva uma hora.
+cozer|v|Preparar ao fogo.|cozinhar|Vai cozer o feijão.
+cozido|m|Prato de carnes e legumes fervidos.||Comeu um cozido.
+cozimento|m|Ato de cozinhar.|cocção|O cozimento é lento.
+cozinha|f|Lugar de preparar comida.||Lê na cozinha.
+cozinhar|v|Preparar comida.|cozer|Adora cozinhar.
+cozinheiro|s|Quem cozinha.|chef|A cozinheira provou o molho.
+crânio|m|Ossos da cabeça.|caveira|O crânio protege o cérebro.
+crase|f|Fusão de dois "a", marcada por acento.||Errou a crase.
+cravejar|v|Enfeitar com pedras ou pregos.|incrustar|Mandou cravejar a coroa de rubis.
+cravina|f|Flor parecida com o cravo.||Plantou cravinas.
+cravo|m|Flor; prego; tempero.||Ganhou um cravo vermelho.
+creche|f|Lugar que cuida de crianças pequenas.||Deixou o filho na creche.
+credencial|f|Documento que dá acesso.|autorização|Mostrou a credencial.
+credenciar|v|Dar autorização.|habilitar|Vão credenciar os jornalistas.
+credibilidade|f|Qualidade de quem merece crédito.|confiança|Perdeu a credibilidade.
+creditar|v|Lançar a favor; atribuir.|atribuir|Vão creditar o valor.
+crédito|m|Confiança; dinheiro a receber.|fiado|Comprou a crédito.
+credo|m|Profissão de fé.|crença|Rezou o credo.
+credor|s|Quem tem a receber.||O credor bateu à porta.
+credulidade|f|Facilidade de acreditar.|ingenuidade|Abusaram da credulidade.
+cremação|f|Queima do corpo.||Pediu cremação.
+cremar|v|Queimar um corpo.|incinerar|Decidiram cremar.
+crematório|m|Lugar de cremar.||Foi ao crematório.
+creme|m|Substância grossa e macia.|pasta|Passou creme.
+cremoso|a|Macio como creme.||O doce é cremoso.
+crendice|f|Crença sem fundamento.|superstição|É crendice.
+crente|s|Quem tem fé.|fiel|Os crentes rezavam.
+crepe|m|Massa fina frita; tecido crespo.|panqueca|Pediu um crepe.
+crepuscular|a|Do entardecer.||Havia uma luz crepuscular.
+crer|v|Acreditar.|acreditar|Custa crer.
+crescer|v|Ficar maior.|aumentar|A planta vai crescer.
+crescimento|m|Aumento.|desenvolvimento|Acompanhou o crescimento.
+cretone|m|Tecido grosso estampado.||A colcha é de cretone.
+cria|f|Filhote.|filhote|A égua teve uma cria.
+criação|f|Ato de criar; animais criados.|invenção|O livro é uma bela criação.
+criado-mudo|m|Mesinha ao lado da cama.|mesa de cabeceira|Deixou o livro no criado-mudo.
+criador|s|Quem cria.|autor|É o criador da personagem.
+criança|f|Ser humano de pouca idade.|menino|A criança ouvia a história.
+criançada|f|Muitas crianças.|meninada|A criançada correu.
+criancice|f|Atitude de criança.|infantilidade|Deixe de criancice.
+criar|v|Dar existência; educar.|inventar|Quer criar um mundo.
+criatividade|f|Capacidade de inventar.|imaginação|Falta criatividade.
+criativo|a|Que inventa.|inventivo|É uma autora criativa.
+crime|m|Ato contra a lei.|delito|A trama gira em torno de um crime.
+criminal|a|Do crime.|penal|Atua na área criminal.
+criminalista|s|Advogado de crimes.||Contratou um criminalista.
+criminoso|s|Quem comete crime.|delinquente|O criminoso fugiu.
+crina|f|Pelo do pescoço do cavalo.||A crina voava.
+crioulo|a|Próprio de uma região; língua mista.||O cavalo crioulo é resistente.
+crisântemo|m|Flor de muitas pétalas.||Levou crisântemos.
+crise|f|Fase difícil.|apuro|Superou a crise.
+crisma|f|Sacramento que confirma o batismo.||Fez a crisma.
+crista|f|Enfeite de carne na cabeça do galo; topo da onda.|cimo|O galo ergueu a crista.
+cristal|m|Vidro fino ou mineral transparente.||A taça é de cristal.
+cristalizar|v|Virar cristal; fixar.|solidificar|O mel vai cristalizar.
+cristandade|f|Conjunto dos cristãos.||Falou a toda a cristandade.
+cristão|a|Seguidor de Cristo.||É de família cristã.
+cristianismo|m|Religião de Cristo.||Estudou o cristianismo.
+critério|m|Regra para julgar.|norma|Qual é o critério?
+criterioso|a|Que julga com cuidado.|sensato|Fez uma escolha criteriosa.
+crítica|f|Avaliação; censura.|análise|Li a crítica do filme.
+criticar|v|Avaliar ou censurar.|censurar|É fácil criticar.
+crítico|s|Quem avalia obras.||O crítico elogiou.
+crível|a|Em que se pode acreditar.|verossímil|A história é crível.
+crocante|a|Que estala ao morder.||O pão está crocante.
+crochê|m|Trabalho com agulha de gancho.||Faz crochê.
+crocitar|v|Fazer o som do corvo.|grasnar|O corvo pôs-se a crocitar.
+crocodilo|m|Grande réptil de rio.|jacaré|O crocodilo abriu a boca.
+cromado|a|Coberto de cromo, brilhante.||Tem rodas cromadas.
+cromático|a|Das cores.||Usa uma escala cromática.
+cromo|m|Metal brilhante; figurinha.|figurinha|Colecionava cromos.
+cromossomo|m|Parte da célula que guarda os genes.||O cromossomo leva os genes.
+crônico|a|Que dura muito.|persistente|Tem dor crônica.
+cronista|s|Quem escreve crônicas.||O cronista falou da chuva.
+cronologia|f|Ordem das datas.|sequência|Veja a cronologia.
+cronológico|a|Em ordem de tempo.||Segue a ordem cronológica.
+cronometrar|v|Medir o tempo.|medir|Vou cronometrar a leitura.
+cronômetro|m|Relógio que mede segundos.||Parou o cronômetro.
+croquete|m|Bolinho de carne frito.||Comeu um croquete.
+croqui|m|Desenho rápido.|esboço|Fez um croqui.
+crosta|f|Camada dura por cima.|casca|O pão tem crosta.
+cru|a|Não cozido; sem disfarce.|bruto|É um relato cru.
+crucificar|v|Pregar na cruz; criticar muito.|condenar|Não vá crucificar o autor.
+crucifixo|m|Imagem de Cristo na cruz.||Beijou o crucifixo.
+cruel|a|Que gosta de fazer sofrer.|desumano|O vilão é cruel.
+crupiê|s|Quem dirige o jogo no cassino.||O crupiê recolheu as fichas.
+crustáceo|m|Animal como o camarão.||O siri é um crustáceo.
+cruz|f|Duas hastes cruzadas.||Fez o sinal da cruz.
+cruzado|m|Soldado das Cruzadas.||O cruzado voltou.
+cruzador|m|Navio de guerra veloz.||O cruzador zarpou.
+cruzamento|m|Encontro de ruas; mistura de raças.|encruzilhada|Pare no cruzamento.
+cruzar|v|Atravessar.|atravessar|Vamos cruzar a ponte.
+cruzeiro|m|Viagem de navio; grande cruz.||Fez um cruzeiro.
+cruzeta|f|Cruz pequena; cabide.|cabide|Pendurou na cruzeta.
+cuba|f|Vasilha grande.|tina|A uva fermenta na cuba.
+cubano|a|De Cuba.||Leu um poeta cubano.
+cubismo|m|Estilo de pintura com formas geométricas.||Estuda o cubismo.
+cubo|m|Sólido de seis quadrados.||Um cubo de gelo.
+cuca|f|Cabeça; bolo com farofa doce.||Assou uma cuca de banana.
+cuco|m|Pássaro; relógio que canta.||O cuco saiu do relógio.
+cueiro|m|Pano que envolvia o bebê.|fralda|Enrolou no cueiro.
+cuíca|f|Instrumento que ronca no samba.||A cuíca roncou.
+cuidado|m|Atenção para evitar erro.|zelo|Tenha cuidado.
+cujo|a|Do qual, de quem.||O autor cujo livro li.
+culatra|f|Parte de trás do cano da arma.||O tiro saiu pela culatra.
+culinária|f|Arte de cozinhar.|gastronomia|Ama culinária.
+culminância|f|Ponto mais alto.|ápice|Atingiu a culminância.
+culminante|a|Mais alto ou decisivo.|máximo|Foi o ponto culminante.
+culpado|a|Que tem culpa.|responsável|Sentiu-se culpado.
+culpar|v|Atribuir culpa.|acusar|Não vá culpar o mordomo.
+cultivo|m|Ato de cultivar.|plantio|Vive do cultivo do café.
+culto|a|Que tem muito saber.|instruído|É uma mulher culta.
+cultura|f|Conjunto de saberes e costumes.|civilização|Ama a cultura popular.
+cultural|a|Da cultura.||Há um centro cultural.
+cumprimento|m|Saudação; ato de cumprir.|saudação|Acenou em cumprimento.
+cumprir|v|Fazer o que se deve.|executar|Vou cumprir a meta.
+cunha|f|Peça em ponta que firma ou racha.|calço|Pôs uma cunha na porta.
+cunhado|s|Irmão do marido ou da esposa.||O cunhado apareceu.
+cunhar|v|Fabricar moeda; criar palavra.|forjar|Coube a ele cunhar o termo.
+cunho|m|Marca, caráter.|feição|É um texto de cunho pessoal.
+cupido|m|Deus do amor, com arco e flecha.|amor|Bancou o cupido.
+cupim|m|Inseto que come madeira.|térmita|O cupim atacou a estante.
+cura|f|Recuperação da doença.|restabelecimento|Busca a cura.
+curar|v|Sarar.|sarar|O tempo vai curar.
+curativo|m|Proteção sobre a ferida.|bandagem|Fez um curativo.
+curável|a|Que tem cura.|sanável|A doença é curável.
+cúria|f|Administração da Igreja.||A cúria decidiu.
+curinga|m|Carta que vale por outra.||Guardou o curinga.
+curiosidade|f|Vontade de saber.|interesse|A curiosidade venceu.
+curral|m|Cercado para gado.|estábulo|Prendeu os bois no curral.
+currículo|m|Resumo de estudos e trabalhos.||Enviou o currículo.
+cursivo|a|De letra corrida à mão.||Escreve em cursivo.
+curso|m|Aulas sobre um tema; caminho.|percurso|O rio segue seu curso.
+cursor|m|Marca que mostra a posição na tela.||Moveu o cursor.
+curta-metragem|m|Filme curto.||Dirigiu um curta-metragem.
+curto|a|De pouco comprimento ou duração.|breve|O conto é curto.
+curtume|m|Lugar onde se trata couro.||O curtume cheirava forte.
+curumim|m|Menino indígena.|menino|O curumim pescava.
+curupira|m|Ser lendário de pés virados para trás.||O curupira protege a mata.
+curva|f|Linha que se dobra.|volta|Cuidado na curva.
+curvo|a|Arqueado.|arqueado|Tem o bico curvo.
+cuscuz|m|Prato de milho cozido no vapor.||Comeu cuscuz.
+cuspo|m|Saliva.|saliva|Limpou o cuspo.
+custa|f|Usa-se em "à custa de": com o esforço de.||Venceu à custa de suor.
+custar|v|Ter um preço; ser difícil.|valer|Vai custar caro.
+custo|m|Preço ou esforço.|despesa|O custo subiu.
+custódia|f|Guarda, proteção.|vigilância|Ficou sob custódia.
+cutâneo|a|Da pele.||Teve reação cutânea.
+cutícula|f|Pele fina na base da unha.||Tirou a cutícula.
+cutucar|v|Tocar de leve para chamar.|tocar|Veio cutucar meu ombro.
+czar|m|Imperador da antiga Rússia.|imperador|O czar abdicou.
+czarina|f|Imperatriz russa.||A czarina deu um baile.
+conato|a|Que nasceu junto; inato.|inato|Tinha um talento conato.
+conceituado|a|Que tem boa fama.|respeitado|É um crítico conceituado.
+conceituar|v|Definir uma ideia.|definir|Tentou conceituar o amor.
+conchavo|m|Acordo feito às escondidas.|conluio|Venceu por conchavo.
+condestável|m|Antigo chefe do exército real.||O condestável comandou a tropa.
+condigno|a|À altura do mérito.|merecido|Recebeu um prêmio condigno.
+condiscípulo|s|Colega de estudos.|colega|Reencontrou um condiscípulo.
+condolências|f|Palavras de pesar pela morte.|pêsames|Enviou condolências.
+condômino|s|Dono de parte de um condomínio.||Os condôminos se reuniram.
+conferencista|s|Quem faz conferência.|palestrante|O conferencista foi aplaudido.
+confidenciar|v|Contar em segredo.|segredar|Veio confidenciar o medo.
+confins|m|Lugares muito distantes.|extremos|Viajou aos confins do mundo.
+conformação|f|Forma; aceitação.|formato|A conformação do terreno ajuda.
+confutar|v|Provar que está errado.|refutar|Quis confutar a tese.
+congo|m|Dança popular de origem africana.|congada|Viu o congo na festa.
+consócio|s|Sócio junto com outro.|parceiro|Os consócios votaram.
+consolador|a|Que consola.|reconfortante|Disse palavras consoladoras.
+consorciar|v|Associar.|unir|Iam se consorciar.
+consumpção|f|Definhamento por doença.|definhamento|Morreu de consumpção.
+contanto|d|Usa-se em "contanto que": desde que.|desde|Vá, contanto que volte.
+contemplativo|a|Dado à reflexão.|pensativo|Tem um olhar contemplativo.
+conterrâneo|s|Da mesma terra.|patrício|Abraçou o conterrâneo.
+contextura|f|Modo como as partes se unem.|trama|Admirou a contextura do tecido.
+contra-atacar|v|Responder a um ataque.|revidar|O time soube contra-atacar.
+contracapa|f|Verso da capa do livro.||Leu a contracapa.
+contrafeito|a|Forçado, contra a vontade.|constrangido|Sorriu contrafeito.
+contragosto|m|Usa-se em "a contragosto": contra a vontade.||Aceitou a contragosto.
+contraofensiva|f|Ataque em resposta.|revide|Lançaram a contraofensiva.
+contraordem|f|Ordem que anula a anterior.||Veio uma contraordem.
+contrapeso|m|Peso que equilibra.|equilíbrio|O elevador usa contrapeso.
+contraproposta|f|Proposta em resposta.||Fez uma contraproposta.
+contraprova|f|Segunda prova para conferir.||Pediu a contraprova.
+contraveneno|m|Remédio contra veneno.|antídoto|Deram o contraveneno.
+coriscar|v|Relampejar.|faiscar|O céu começou a coriscar.
+corpete|m|Peça justa no tronco.|espartilho|Usava um corpete bordado.
+corretivo|m|Castigo ou líquido que apaga.|punição|Levou um corretivo.
+cortadeira|f|Ferramenta ou máquina de cortar.||Usou a cortadeira.
+cotização|f|Divisão de despesa.|rateio|Fizeram uma cotização.
+cotovelada|f|Golpe com o cotovelo.||Levou uma cotovelada.
+couraçado|m|Navio de guerra blindado.|encouraçado|O couraçado ancorou.
+craniano|a|Do crânio.||Sofreu trauma craniano.
+craveira|f|Medida padrão.|padrão|Mediu tudo pela mesma craveira.
+crediário|m|Compra a prazo.||Pagou no crediário.
+cremalheira|f|Barra dentada de engrenagem.||O trem sobe por cremalheira.
+criadagem|f|Conjunto de criados.|empregados|A criadagem se reuniu.
+criadouro|m|Lugar onde se criam animais ou insetos.|viveiro|A poça virou criadouro.
+críptico|a|Difícil de entender.|enigmático|Deixou um bilhete críptico.
+cristaleira|f|Armário de guardar cristais.||A cristaleira brilhava.
+cruzada|f|Guerra religiosa; campanha.|campanha|Iniciou uma cruzada pela leitura.
+cumulativo|a|Que se vai somando.|acumulado|O efeito é cumulativo.
+cupom|m|Papel que dá desconto ou sorteio.|vale|Usou um cupom.
+curato|m|Povoado cuidado por um padre.|paróquia|Morava num curato.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
