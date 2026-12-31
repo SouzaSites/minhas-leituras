@@ -20719,6 +20719,139 @@ simplismo|m|Visão simples demais.||Fugiu do simplismo.
 simplista|a|Simples demais.|redutor|É uma leitura simplista.
 sinaleiro|s|Quem faz sinais.||O sinaleiro ergueu a bandeira.
 singradura|f|Caminho do navio num dia.||Fez longa singradura.
+soalheiro|a|Cheio de sol.|ensolarado|É um quarto soalheiro.
+sobrecomum|a|De um só gênero para os dois sexos.||"Criança" é sobrecomum.
+sobrepeliz|f|Veste branca de padre.||Vestiu a sobrepeliz.
+socialista|a|Do socialismo.||É um autor socialista.
+sociólogo|s|Quem estuda a sociedade.||O sociólogo explicou.
+soçobro|m|Naufrágio; ruína.|naufrágio|O soçobro da empresa.
+sofismar|v|Enganar com falso argumento.|tergiversar|Começou a sofismar.
+sofisticação|f|Requinte.|refinamento|Tem sofisticação.
+sofrear|v|Conter o cavalo ou o impulso.|refrear|Não soube sofrear a raiva.
+sofrido|a|Cheio de sofrimento.|penoso|É um povo sofrido.
+solário|m|Lugar para tomar sol.|terraço|Leu no solário.
+solda|f|Liga que une metais.||Fez a solda.
+solecismo|m|Erro de sintaxe.||Cometeu um solecismo.
+soledade|f|Solidão.|ermo|Vivia em soledade.
+solha|f|Peixe achatado.|linguado|Fritou uma solha.
+solidarizar|v|Prestar apoio.|apoiar|Vão se solidarizar.
+solitária|f|Cela de isolamento; verme comprido.|tênia|Foi para a solitária.
+sombreado|a|Com sombra.|ensombrado|É um quintal sombreado.
+sombreiro|m|Chapéu de aba larga.|chapelão|Usava um sombreiro.
+somítico|a|Avarento.|sovina|Era um velho somítico.
+sonegação|f|Ocultação para não pagar.||Houve sonegação.
+sonetista|s|Autor de sonetos.||Foi grande sonetista.
+soquete|m|Meia curta; encaixe de lâmpada.||Calçou soquetes.
+sorgo|m|Cereal parecido com o milho.||Plantou sorgo.
+sorrelfa|f|Disfarce; "à sorrelfa": às escondidas.||Saiu à sorrelfa.
+sorridente|a|Que sorri.|risonho|Chegou sorridente.
+sortimento|m|Variedade de mercadorias.|estoque|Há bom sortimento.
+sorveteria|f|Loja de sorvete.||Foi à sorveteria.
+soviético|a|Da antiga União Soviética.||É um filme soviético.
+sua|d|Dele, dela, de você.||Sua carta chegou.
+suadouro|m|Suor forte; calor.||Passou um suadouro.
+suástica|f|Cruz gamada.||A suástica foi proibida.
+subaquático|a|Debaixo d'água.|submarino|É um mundo subaquático.
+subcutâneo|a|Debaixo da pele.||Tomou uma injeção subcutânea.
+súbdito|s|Súdito.|súdito|O súbdito jurou.
+subdivisão|f|Divisão de uma divisão.||Cada subdivisão tem título.
+subentendido|a|Que se entende sem dizer.|implícito|Ficou subentendido.
+subido|a|Alto, elevado.|elevado|É uma subida honra.
+subjetividade|f|Visão pessoal.||A subjetividade do narrador.
+subjetivismo|m|Predomínio do ponto de vista pessoal.||Critica o subjetivismo.
+subjuntivo|m|Modo verbal da dúvida e do desejo.|conjuntivo|"Que eu leia" é subjuntivo.
+sublimação|f|Elevação do impulso a algo nobre.||A arte como sublimação.
+sublimidade|f|Grandeza.|elevação|A sublimidade da cena.
+sublunar|a|Abaixo da Lua, terreno.|terreno|No mundo sublunar.
+submerso|a|Debaixo d'água.|afundado|É uma cidade submersa.
+submundo|m|Meio do crime.||O romance mostra o submundo.
+subnutrição|f|Falta de alimento.|desnutrição|Sofre de subnutrição.
+subordinado|a|Que depende de outro.|subalterno|É seu subordinado.
+subscrição|f|Assinatura; coleta.|assinatura|Abriu uma subscrição.
+subserviente|a|Servil.|bajulador|É um funcionário subserviente.
+subsidiário|a|Que auxilia.|complementar|É uma fonte subsidiária.
+substabelecer|v|Passar uma procuração.||O advogado vai substabelecer.
+substantivar|v|Usar como nome.||Podemos substantivar o verbo.
+subtítulo|m|Título menor.||Leia o subtítulo.
+subtração|f|Conta de tirar; furto.|diminuição|Fez a subtração.
+subvencionar|v|Ajudar com verba.|subsidiar|Vão subvencionar o teatro.
+subversivo|a|Que quer derrubar a ordem.|revolucionário|Era um livro subversivo.
+sucedâneo|m|Substituto.|substituto|É um sucedâneo do café.
+sucessivo|a|Um após outro.|consecutivo|Por dias sucessivos.
+súcia|f|Bando de gente ruim.|corja|Uma súcia de vadios.
+sucuri|f|Cobra enorme de rio.|anaconda|A sucuri boiava.
+sueco|a|Da Suécia.||Leu um autor sueco.
+suéter|m|Blusa de lã.|pulôver|Vestiu o suéter.
+suficiência|f|Quantidade que basta.||Tem em suficiência.
+suflê|m|Prato leve que cresce no forno.||Fez um suflê.
+sufragar|v|Apoiar com voto; rezar por.|votar|Vão sufragar o nome.
+suíça|f|Barba nas laterais do rosto.|costeleta|Usava suíças.
+suíço|a|Da Suíça.||Um relógio suíço.
+sujeira|f|Falta de limpeza.|imundície|Que sujeira!
+sulino|a|Do sul.|meridional|É um sotaque sulino.
+sultana|f|Esposa do sultão.||A sultana contava histórias.
+sumamente|d|Extremamente.|muito|Fiquei sumamente grato.
+sumariar|v|Resumir.|sintetizar|Vou sumariar o caso.
+sunga|f|Calção de banho.||Vestiu a sunga.
+suntuário|a|De luxo.||São gastos suntuários.
+superado|a|Ultrapassado.|obsoleto|É uma ideia superada.
+superávit|m|Sobra nas contas.|saldo|Houve superávit.
+superestimar|v|Dar valor demais.||Não convém superestimar o prêmio.
+superficial|a|Da superfície; raso.|raso|É uma análise superficial.
+superficialidade|f|Falta de profundidade.|leviandade|Criticou a superficialidade.
+superfície|f|Parte de fora.|face|A superfície do lago.
+superintendente|s|Quem dirige um serviço.|diretor|O superintendente assinou.
+supernumerário|a|Que passa do número.|excedente|É um funcionário supernumerário.
+superpor|v|Pôr por cima.|sobrepor|Vou superpor as imagens.
+superposição|f|Uma coisa sobre outra.|sobreposição|Há superposição de vozes.
+supervisão|f|Fiscalização.|controle|Sob supervisão.
+supetão|m|Usa-se em "de supetão": de repente.||Entrou de supetão.
+supimpa|a|Ótimo, na gíria antiga.|excelente|Foi um passeio supimpa.
+suplicante|a|Que implora.|implorante|Lançou um olhar suplicante.
+suportável|a|Que se aguenta.|tolerável|A dor é suportável.
+supressão|f|Retirada, corte.|eliminação|Houve supressão de cenas.
+surdir|v|Surgir, brotar.|emergir|A água vai surdir da pedra.
+surfar|v|Deslizar nas ondas.||Aprendeu a surfar.
+suscetibilidade|f|Melindre.|sensibilidade|Feriu suscetibilidades.
+suscetível|a|Que se ofende fácil; sujeito a.|melindroso|É suscetível a críticas.
+sustentáculo|m|O que sustenta.|amparo|É o sustentáculo da casa.
+sustentável|a|Que se pode manter.|defensável|É um argumento sustentável.
+sobrancear|v|Estar acima.|dominar|A torre parece sobrancear a vila.
+sobrecenho|m|Testa franzida; sobrancelha.|cenho|Franziu o sobrecenho.
+sobreloja|f|Andar acima da loja.||O escritório fica na sobreloja.
+socavão|m|Cavidade funda.|gruta|Escondeu-se no socavão.
+solfa|f|Música; repreensão.||Ouviu a mesma solfa.
+solteirão|s|Quem passou da idade sem casar.|celibatário|Era um solteirão.
+solvável|a|Que pode pagar.|solvente|É um devedor solvável.
+solvência|f|Capacidade de pagar.||Provou a solvência.
+somiticaria|f|Avareza.|sovinice|Que somiticaria!
+soneira|f|Sonolência.|moleza|Deu uma soneira.
+sopapo|m|Tapa forte.|bofetão|Levou um sopapo.
+suarento|a|Suado.|transpirado|Chegou suarento.
+subchefe|s|Quem vem abaixo do chefe.||O subchefe assinou.
+subdelegado|s|Auxiliar do delegado.||O subdelegado chegou.
+subdiácono|m|Grau abaixo do diácono.||Foi ordenado subdiácono.
+sublocar|v|Alugar a um terceiro.|subarrendar|Vai sublocar o quarto.
+subsecretário|s|Auxiliar do secretário.||O subsecretário falou.
+sucupira|f|Árvore de madeira dura.||Um banco de sucupira.
+sueste|m|Sudeste.|sudeste|Sopra o sueste.
+sufoco|m|Aperto, dificuldade.|apuro|Que sufoco!
+sugestionar|v|Influenciar a mente.|influenciar|Não se deixe sugestionar.
+sugestionável|a|Fácil de influenciar.|influenciável|É muito sugestionável.
+sulfuroso|a|Com enxofre.||São águas sulfurosas.
+suntuosidade|f|Luxo grandioso.|magnificência|A suntuosidade do salão.
+superável|a|Que se pode vencer.||É um obstáculo superável.
+superestrutura|f|Parte construída acima da base.||A superestrutura da ponte.
+supersensível|a|Sensível demais.|hipersensível|É supersensível.
+suplência|f|Posição de substituto.||Ficou na suplência.
+supracitado|a|Citado acima.|referido|O livro supracitado.
+supramundano|a|Acima do mundo.|celestial|Tinha beleza supramundana.
+surrão|m|Saco de couro.|alforje|Levava o surrão nas costas.
+suspeitoso|a|Desconfiado.|desconfiado|Lançou um olhar suspeitoso.
+suspensivo|a|Que suspende.||O recurso tem efeito suspensivo.
+sutache|f|Trancinha de enfeite.||Bordou com sutache.
+sutilizar|v|Refinar demais.|apurar|Gosta de sutilizar o argumento.
+suturar|v|Costurar ferida.|costurar|Vão suturar o corte.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
