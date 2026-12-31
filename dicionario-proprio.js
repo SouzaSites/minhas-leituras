@@ -18049,6 +18049,113 @@ horticultura|f|Cultivo de hortas e jardins.||Estuda horticultura.
 huguenote|s|Protestante francês antigo.||Os huguenotes fugiram.
 humorista|s|Quem faz humor.|comediante|A humorista lançou um livro.
 huno|s|Povo guerreiro antigo da Ásia.||Átila liderou os hunos.
+iaiá|f|Tratamento antigo para moça ou senhora.|sinhá|Chamava a moça de iaiá.
+ianque|a|Dos Estados Unidos.|estadunidense|Desconfiava dos modos ianques.
+íbis|f|Ave de bico longo e curvo.||A íbis era sagrada no Egito.
+iconografia|f|Conjunto de imagens de um tema.||Estudou a iconografia do santo.
+icterícia|f|Cor amarela na pele por doença.||O bebê teve icterícia.
+ictiologia|f|Estudo dos peixes.||Especializou-se em ictiologia.
+idealismo|m|Busca de ideais.||Perdeu o idealismo da juventude.
+idealista|a|Que segue ideais.|sonhador|É um jovem idealista.
+idealizador|s|Quem concebe um projeto.|criador|É a idealizadora do clube.
+identificação|f|Reconhecimento.|reconhecimento|Houve identificação com o herói.
+ideológico|a|De ideias políticas.||Há um embate ideológico.
+idiomático|a|Próprio de um idioma.||"Pagar o pato" é expressão idiomática.
+idiotia|f|Antigo termo para grave atraso mental.||O termo idiotia caiu em desuso.
+idiotismo|m|Expressão própria de uma língua.||Os idiotismos não se traduzem ao pé da letra.
+ido|a|Passado.|decorrido|Lembrou os tempos idos.
+idolatria|f|Adoração exagerada.|fanatismo|Há idolatria em torno dele.
+idoneidade|f|Qualidade de ser confiável.|probidade|Ninguém duvida da sua idoneidade.
+ignição|f|Partida do motor.||Ligou a ignição.
+ignominioso|a|Desonroso.|vergonhoso|Teve um fim ignominioso.
+ignorado|a|Desconhecido.|obscuro|Morreu ignorado.
+igrejinha|f|Igreja pequena; panelinha.|capela|Casaram numa igrejinha.
+igual|a|Sem diferença.|idêntico|Os dois são iguais.
+igualmente|d|Do mesmo modo.|também|Igualmente para você.
+iguana|f|Lagarto grande.||A iguana tomava sol.
+ilação|f|Conclusão tirada de indícios.|dedução|Não tire ilações apressadas.
+ilhoa|f|Mulher que nasceu em ilha.|insular|A ilhoa esperava o barco.
+ilhó|m|Furinho reforçado para passar cordão.||Passou o cadarço pelo ilhó.
+ilíaco|m|Osso da bacia.||Fraturou o ilíaco.
+iluminado|a|Com luz; inspirado.|aceso|A sala está iluminada.
+iluminismo|m|Movimento do século 18 que valorizava a razão.||Voltaire é do iluminismo.
+iluminista|a|Do iluminismo.||Leu um filósofo iluminista.
+ilusionismo|m|Arte de criar ilusões.|mágica|Fez um número de ilusionismo.
+ilustrado|a|Com desenhos; culto.|erudito|É uma edição ilustrada.
+ilustrador|s|Quem ilustra.|desenhista|A ilustradora fez a capa.
+ímã|m|Peça que atrai ferro.||Prendeu com um ímã.
+imaginativo|a|Criativo.|inventivo|É um autor imaginativo.
+imantar|v|Dar propriedade de ímã; atrair.|magnetizar|A voz parecia imantar a sala.
+imaterial|a|Sem matéria.|incorpóreo|É patrimônio imaterial.
+imaturidade|f|Falta de maturidade.|infantilidade|Mostrou imaturidade.
+imbecil|a|Muito tolo, em tom ofensivo.|idiota|O vilão o chamou de imbecil.
+imbecilidade|f|Grande tolice.|estupidez|Disse uma imbecilidade.
+imbricar|v|Sobrepor como telhas; entrelaçar.|entrelaçar|As duas tramas vão se imbricar.
+imediatismo|m|Pressa de resultados.||Critica o imediatismo.
+imensidade|f|Vastidão.|imensidão|Perdeu-se na imensidade.
+imerso|a|Mergulhado.|absorto|Estava imerso no livro.
+imigração|f|Entrada de estrangeiros para morar.||Estudou a imigração italiana.
+imigrar|v|Entrar num país para morar.||Decidiu imigrar.
+imiscuir|v|Intrometer-se.|intrometer|Não quis se imiscuir.
+imitador|s|Quem imita.|arremedador|O imitador fez rir.
+imobiliário|a|De imóveis.||Trabalha no ramo imobiliário.
+imobilidade|f|Falta de movimento.|inércia|Ficou em total imobilidade.
+imobilizar|v|Impedir de mover.|paralisar|Foi preciso imobilizar o braço.
+imodéstia|f|Falta de modéstia.|vaidade|Falo sem imodéstia.
+imoralidade|f|Falta de moral.|indecência|Denunciou a imoralidade.
+imorredouro|a|Que não morre.|eterno|Deixou um nome imorredouro.
+imortalidade|f|Vida sem fim.|eternidade|Buscava a imortalidade.
+imortalizar|v|Tornar eterno na memória.|eternizar|O poema vai imortalizar a amada.
+impactar|v|Causar forte efeito.|afetar|O livro vai impactar você.
+imparcialidade|f|Neutralidade.|isenção|Julgou com imparcialidade.
+impasse|m|Situação sem saída.|beco sem saída|Chegaram a um impasse.
+impassibilidade|f|Ausência de reação.|frieza|Ouviu com impassibilidade.
+impedido|a|Que não pode agir.|bloqueado|O trânsito está impedido.
+impensável|a|Que nem se imagina.|inconcebível|Seria impensável desistir.
+imperatriz|f|Mulher que governa um império.||A imperatriz visitou a vila.
+imperialismo|m|Domínio de um país sobre outros.||O ensaio critica o imperialismo.
+impertinência|f|Atrevimento.|insolência|Calou a impertinência.
+impessoal|a|Sem marca pessoal.|neutro|Escreveu em tom impessoal.
+implantação|f|Introdução, instalação.|instalação|Começou a implantação.
+implante|m|Peça colocada no corpo.||Fez um implante.
+implementar|v|Pôr em prática.|executar|Vão implementar a ideia.
+implicação|f|Consequência.|decorrência|Pense nas implicações.
+implicância|f|Antipatia sem motivo.|birra|Tem implicância com o final.
+implicante|a|Que vive implicando.|birrento|É um irmão implicante.
+implodir|v|Desabar para dentro.||Vão implodir o prédio.
+implume|a|Sem penas.||Achou um filhote implume.
+importação|f|Compra de fora do país.||A importação caiu.
+importante|a|De valor.|relevante|É um livro importante.
+impossibilidade|f|O que não pode ser.|inviabilidade|Reconheceu a impossibilidade.
+impossibilitar|v|Tornar impossível.|impedir|A chuva vai impossibilitar a ida.
+impotência|f|Falta de poder para agir.|fraqueza|Sentiu impotência.
+imprensar|v|Apertar contra algo.|espremer|A multidão veio imprensar o muro.
+impressionismo|m|Estilo de pintar a luz e o instante.||Monet é do impressionismo.
+impressionista|a|Do impressionismo.||Viu um quadro impressionista.
+impressor|s|Quem imprime.|tipógrafo|O impressor entregou as folhas.
+impressora|f|Máquina de imprimir.||A impressora travou.
+imprestável|a|Que não serve.|inútil|O guarda-chuva ficou imprestável.
+imprevidência|f|Falta de precaução.|descuido|Pagou pela imprevidência.
+improdutivo|a|Que não produz.|estéril|A terra é improdutiva.
+improvisação|f|Criação na hora.|improviso|Era boa em improvisação.
+impúbere|a|Que ainda não é adolescente.|menor|A lei protege o impúbere.
+imunidade|f|Proteção contra doença ou pena.|resistência|A imunidade caiu.
+imunizar|v|Tornar imune.|vacinar|Vão imunizar as crianças.
+ideação|f|Formação de ideias.|concepção|Passou pela fase de ideação.
+ilustrativo|a|Que serve de exemplo.||A imagem é ilustrativa.
+imaginoso|a|Cheio de fantasia.|fantasioso|Contou um caso imaginoso.
+imediações|f|Arredores.|cercanias|Mora nas imediações.
+impaludismo|m|Malária.|maleita|Sofreu de impaludismo.
+imperito|a|Sem perícia.|inábil|Era um condutor imperito.
+impetuosidade|f|Ardor impulsivo.|arrebatamento|Agiu com impetuosidade.
+implausível|a|Difícil de acreditar.|inverossímil|O enredo é implausível.
+imponência|f|Aspecto grandioso.|majestade|A imponência da catedral calou todos.
+impontual|a|Que se atrasa.|atrasado|É um sujeito impontual.
+importador|s|Quem importa.||O importador trouxe vinhos.
+impressionável|a|Que se abala fácil.|sensível|É muito impressionável.
+improbabilidade|f|Pouca chance.||Riu da improbabilidade.
+improducente|a|Que não dá resultado.|improdutivo|Foi uma reunião improducente.
+improrrogável|a|Que não se prorroga.|inadiável|O prazo é improrrogável.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
