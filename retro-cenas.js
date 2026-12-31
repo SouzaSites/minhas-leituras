@@ -311,19 +311,60 @@ function cenaGaleria(r) {
 
 const TIPOS_DE_MEMORIA = { citacao: 'Frase que você guardou', anotacao: 'Anotação sua', reflexao: 'Reflexão sua' };
 const memoriaEscolhida = () => retro.r.memorias.find(m => m.id === localStorage.getItem(CHAVE_CITACAO_ANO(retro.ano)));
-function miolodaMemoria() {
-  const r = retro.r, m = memoriaEscolhida(), l = m && livro(m.livro);
-  if (!m) return `<h2>Uma lembrança das suas leituras</h2><p class="retro-nota">Escolha um registro do seu diário, ou siga em frente. Nada sai daqui sem você mandar.</p>
-    <div class="retro-frases" data-sem-gesto>${r.memorias.slice(0, 30).map(x => `<button data-retro="citacao" data-v="${x.id}"><small>${TIPOS_DE_MEMORIA[x.tipo]}</small>${esc(x.texto.length > 140 ? x.texto.slice(0, 140) + '…' : x.texto)}</button>`).join('')}</div>`;
-  const tam = m.texto.length < 90 ? 'curta' : m.texto.length < 260 ? 'media' : 'longa';
-  return `<article class="mm-pagina ${tam}">
-      <header>${TIPOS_DE_MEMORIA[m.tipo]}</header>
-      <blockquote>${m.tipo === 'citacao' ? '“' : ''}${esc(m.texto)}${m.tipo === 'citacao' ? '”' : ''}</blockquote>
-      ${m.texto.length > 420 ? '<button class="mm-mais" data-retro="ler-tudo">Ler inteira</button>' : ''}
-      <footer>${l ? `<cite>${esc(l.titulo)}</cite>` : ''}<span>${esc([l?.autor || m.autor, m.pagina ? `página ${m.pagina}` : ''].filter(Boolean).join(', '))}</span></footer>
-    </article>
-    <div class="mm-acoes">${salvarCena('memoria')}<button class="retro-ligacao" data-retro="citacao" data-v="">Escolher outra</button></div>`;
+/* Uma lembrança por vez: desliza-se para o lado, e a luz da cena segue a capa do livro. */
+const lembrancaAtual = () => retro.r.memorias[Math.min(retro.lem, retro.r.memorias.length - 1)];
+function cartaDaLembranca(m) {
+  const l = livro(m.livro), n = m.texto.length, tam = n < 90 ? 'curta' : n < 220 ? 'media' : 'longa';
+  const sub = [l?.autor || m.autor, m.pagina ? `página ${m.pagina}` : ''].filter(Boolean).join(' · ');
+  return `<article class="lem-carta ${tam} ${m.tipo}">
+    <span class="lem-tipo">${TIPOS_DE_MEMORIA[m.tipo]}</span>
+    <blockquote>${esc(m.texto)}</blockquote>
+    ${n > 320 ? '<button class="lem-mais" data-retro="ler-tudo">Ler inteira</button>' : ''}
+    ${l || sub ? `<footer>${l ? capaR(l, 'lem-capa').replace('loading="lazy" ', '') : ''}<div>${l ? `<cite>${esc(l.titulo)}</cite>` : ''}<span>${esc(sub)}</span></div></footer>` : ''}
+  </article>`;
 }
+function rodapeDaLembranca() {
+  const total = retro.r.memorias.length, i = Math.min(retro.lem, total - 1), m = lembrancaAtual(), escolhida = memoriaEscolhida()?.id === m.id;
+  return `${total > 1 ? `<div class="lem-posicao">
+      <button data-retro="lem-passo" data-v="-1" aria-label="Lembrança anterior" ${i ? '' : 'disabled'}>${Ph('caret-left')}</button>
+      <span>${i + 1} de ${total}</span>
+      <button data-retro="lem-passo" data-v="1" aria-label="Próxima lembrança" ${i < total - 1 ? '' : 'disabled'}>${Ph('caret-right')}</button></div>` : ''}
+    ${escolhida ? `<button class="lem-selo" data-retro="citacao" data-v="" aria-label="Desfazer a escolha">${Ph('sparkle-cheio')} Sua lembrança de ${retro.ano} <small>desfazer</small></button>
+      <div class="lem-acoes">${salvarCena('memoria')}<button class="retro-ligacao" data-retro="avancar">Continuar</button></div>`
+    : `<div class="lem-acoes"><button class="lem-escolher" data-retro="citacao" data-v="${m.id}">Escolher esta lembrança</button><button class="retro-ligacao" data-retro="avancar">Pular</button></div>`}
+    <p class="lem-privado">Só você vê. Nada é compartilhado sozinho.</p>`;
+}
+function iluminarLembranca() {
+  const luz = document.querySelector('#retro .retro-luz.f-memoria'), m = lembrancaAtual();
+  if (!luz || !m) return;
+  const l = livro(m.livro), aura = document.createElement('i'), velhas = [...luz.querySelectorAll('.lem-aura')];
+  aura.className = 'lem-aura';
+  aura.style.setProperty('--capa', l ? Estante.corGenero(l.genero) : '#7a58f0');
+  if (l) corDaCapa(l).then(c => { if (c) aura.style.setProperty('--capa', c); });
+  luz.append(aura);
+  setTimeout(() => velhas.forEach(x => x.remove()), 1200);
+}
+function mostrarLembranca(passo) {
+  const palco = document.querySelector('#retro .lem-palco');
+  const novo = Math.min(retro.r.memorias.length - 1, Math.max(0, retro.lem + passo));
+  if (!palco) return;
+  const velha = palco.querySelector('.lem-carta:not(.saindo)');
+  if (novo === retro.lem) { if (velha) velha.style.transform = velha.style.opacity = ''; return; }
+  retro.lem = novo;
+  palco.querySelectorAll('.saindo').forEach(x => x.remove());
+  palco.insertAdjacentHTML('beforeend', cartaDaLembranca(lembrancaAtual()));
+  const nova = palco.lastElementChild;
+  if (retro.calmo) velha.remove();
+  else {
+    const s = Math.sign(passo), curva = { duration: 750, easing: 'cubic-bezier(.22,.8,.24,1)' };
+    velha.classList.add('saindo');
+    velha.animate([{ transform: velha.style.transform || 'none', opacity: velha.style.opacity || 1 }, { transform: `translateX(${-70 * s}%) scale(.82) rotateY(${28 * s}deg)`, opacity: 0 }], { ...curva, fill: 'forwards' }).onfinish = () => velha.remove();
+    nova.animate([{ transform: `translateX(${60 * s}%) scale(1.12) rotateY(${-22 * s}deg)`, opacity: 0 }, { transform: 'none', opacity: 1 }], curva);
+  }
+  trocarMiolo('lem-rodape', rodapeDaLembranca());
+  iluminarLembranca();
+}
+
 /* As palavras descobertas no ano. Com menos de três não há o que contar. */
 function cenaPalavras(r) {
   const v = Vocab.doAno(dados, r.ano), n = v.descobertas.length;
@@ -339,7 +380,12 @@ function cenaPalavras(r) {
 
 function cenaMemoria(r) {
   if (!r.memorias.length) return null;
-  return { id: 'memoria', arte: 'memoria', html: `<div class="mm" id="mm">${miolodaMemoria()}</div>` };
+  const escolhida = r.memorias.findIndex(m => m.id === localStorage.getItem(CHAVE_CITACAO_ANO(retro.ano)));
+  if (retro.lem < 0) retro.lem = Math.max(0, escolhida);
+  return { id: 'memoria', arte: 'memoria', html: `<div class="lem">
+    <h2>Uma lembrança das suas leituras</h2>
+    <div class="lem-palco" aria-live="polite">${cartaDaLembranca(lembrancaAtual())}</div>
+    <div id="lem-rodape">${rodapeDaLembranca()}</div></div>` };
 }
 
 function cenaMedalhas(r) {
@@ -503,8 +549,9 @@ const ACOES_DA_CENA = {
     setTimeout(() => { if (da.isConnected) abrir(); }, 1250);
   },
   'do-ano'(v) { localStorage.setItem(CHAVE_DO_ANO(retro.ano), v); refazerTela(); },
-  'ler-tudo'(v, b, caixa) { caixa.querySelector('.mm-pagina').classList.add('inteira'); b.remove(); },
-  citacao(v) { v ? localStorage.setItem(CHAVE_CITACAO_ANO(retro.ano), v) : localStorage.removeItem(CHAVE_CITACAO_ANO(retro.ano)); trocarMiolo('mm', miolodaMemoria()); },
+  'ler-tudo'(v, b) { b.closest('.lem-carta').classList.add('inteira'); b.remove(); },
+  'lem-passo'(v) { mostrarLembranca(+v); },
+  citacao(v) { v ? localStorage.setItem(CHAVE_CITACAO_ANO(retro.ano), v) : localStorage.removeItem(CHAVE_CITACAO_ANO(retro.ano)); trocarMiolo('lem-rodape', rodapeDaLembranca()); },
   titulo(v) { guardarPoster({ titulo: v }); trocarMiolo('pe', miolodoPerfil()); },
 };
 

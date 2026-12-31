@@ -125,7 +125,7 @@ window.roteiroRetro = async () => {
   ir('galeria'); qa('.ga .retro-livro')[0].click();
   r.exemplar = !!q('.retro-exemplar') && /Sessões no ano/.test(q('.retro-exemplar').innerText);
   clicar('[data-retro=voltar-do-livro]'); r.fechouExemplar = !q('.retro-exemplar') && janela().open;
-  ir('memoria'); clicar('.retro-frases button'); r.memoria = /Frase de teste/.test(q('.mm-pagina').textContent);
+  ir('memoria'); clicar('.lem-escolher'); r.memoria = /Frase de teste/.test(q('.lem-carta').textContent) && !!q('.lem-selo');
   ir('perfil'); const opcoes = qa('.retro-opcoes button'); opcoes.at(-1).click();
   r.trocaTitulo = q('.retro-titulo').textContent === opcoes.at(-1).textContent;
   ir('constelacao'); r.estrelas = Constelacao.montar(dados.sessoes, retro.r.ano).estrelas.length === retro.r.dias && !!q('canvas.ceu');

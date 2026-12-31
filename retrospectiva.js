@@ -81,6 +81,28 @@ function janelaRetro() {
     if (dy < 0 && t.noFim) andarRetro(1);
     else if (dy > 0 && t.noTopo) andarRetro(-1);
   }, { passive: true });
+  // deslizar uma lembrança para o lado: a carta acompanha o dedo
+  let lem = null;
+  d.addEventListener('pointerdown', e => {
+    const carta = e.isPrimary && e.target.closest('.lem-palco') && d.querySelector('.lem-carta:not(.saindo)');
+    lem = carta ? { x: e.clientX, y: e.clientY, carta, id: e.pointerId } : null;
+  });
+  d.addEventListener('pointermove', e => {
+    if (lem?.id !== e.pointerId) return;
+    const dx = e.clientX - lem.x;
+    if (Math.abs(dx) < Math.abs(e.clientY - lem.y)) return;
+    lem.carta.style.transform = `translateX(${dx * .8}px) rotateY(${-dx / 22}deg)`;
+    lem.carta.style.opacity = Math.max(.35, 1 - Math.abs(dx) / 420);
+  });
+  const soltarLembranca = e => {
+    if (lem?.id !== e.pointerId) return;
+    const dx = e.type === 'pointercancel' ? 0 : e.clientX - lem.x, carta = lem.carta;
+    lem = null;
+    if (Math.abs(dx) > 50) mostrarLembranca(dx < 0 ? 1 : -1);
+    if (!carta.classList.contains('saindo')) carta.style.transform = carta.style.opacity = '';
+  };
+  d.addEventListener('pointerup', soltarLembranca);
+  d.addEventListener('pointercancel', soltarLembranca);
   // puxar a aba do envelope
   let puxando = null;
   d.addEventListener('pointerdown', e => { puxando = e.target.closest('.en-aba') ? e.clientY : null; });
@@ -94,7 +116,7 @@ function janelaRetro() {
 /* A luz com a cor da capa, sobre a viagem, na cena do livro do ano. O resto do fundo é a viagem (retro-viagem.js). */
 function trocarLuz(d, t) {
   d.querySelectorAll('.retro-luz').forEach(x => x.remove());
-  if (!t.capaCor && t.id !== 'top5' && t.id !== 'horario') return;
+  if (!t.capaCor && !['top5', 'horario', 'memoria'].includes(t.id)) return;
   const luz = document.createElement('div');
   luz.className = `retro-luz f-${t.id} ${t.ceu ? 'ceu-' + t.ceu : ''}`;
   luz.setAttribute('aria-hidden', 'true');
@@ -103,6 +125,7 @@ function trocarLuz(d, t) {
     corDaCapa(t.capaCor).then(c => { if (c) luz.style.setProperty('--capa', c); });
   }
   d.insertBefore(luz, d.querySelector('.retro-topo'));
+  if (t.id === 'memoria') iluminarLembranca();
 }
 
 /* Enquanto a câmera viaja, o texto espera; ao chegar, ele entra e os números começam a contar. */
@@ -178,7 +201,7 @@ function andarRetro(passo) {
   mostrarRetro(true, passo);
 }
 
-const estadoDasCenas = () => ({ quiz: { i: -1, acertos: 0, escolha: null }, env: { fase: 'fechado', pos: 0 }, selo: false, medalhaSoou: false });
+const estadoDasCenas = () => ({ quiz: { i: -1, acertos: 0, escolha: null }, env: { fase: 'fechado', pos: 0 }, selo: false, medalhaSoou: false, lem: -1 });
 
 /* As contas são refeitas a cada abertura: sessões editadas ou apagadas já entram. */
 function abrirRetro(ano = anoRetro) {
@@ -220,7 +243,7 @@ document.addEventListener('click', e => {
   if (!b) {
     // tocar no lado direito avança, no esquerdo volta; só o que responde ao toque segura a página
     // ([data-sem-gesto] vale para o arrasto: a constelação ocupa quase a tela e prendia a viagem)
-    if (e.target.closest('#retro') && !retro.poster && !e.target.closest('button, a, input, select, textarea, label, .retro-exemplar, .ca-livro, .retro-topo'))
+    if (e.target.closest('#retro') && !retro.poster && !e.target.closest('button, a, input, select, textarea, label, .retro-exemplar, .ca-livro, .retro-topo, .lem'))
       andarRetro(e.clientX < innerWidth / 2 ? -1 : 1);
     return;
   }

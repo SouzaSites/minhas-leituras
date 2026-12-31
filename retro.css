@@ -244,12 +244,46 @@ dialog#retro[open]{display:flex;flex-direction:column}
 .ga .retro-livro{animation:r-organiza 1.3s cubic-bezier(.45,0,.2,1) var(--a) backwards}
 @keyframes r-organiza{0%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--g)) scale(1.35)}45%{opacity:1}}
 
-/* ---------- memória ---------- */
-.mm{width:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
-
-.retro-frases{display:flex;flex-direction:column;gap:8px;width:100%;max-height:44vh;overflow-y:auto}
-.retro-frases button{padding:12px 14px;text-align:left;border-radius:var(--radius-m);border:1px solid var(--color-border);background:#101b36e6;color:var(--color-text);font:italic 14px/1.45 var(--font-editorial)}
-.retro-frases small{display:block;margin-bottom:4px;font:700 10px var(--font-ui,inherit);letter-spacing:.14em;text-transform:uppercase;color:var(--color-primary)}
+/* ---------- memória: uma lembrança por vez, solta no espaço ---------- */
+.lem{width:100%;display:flex;flex-direction:column;align-items:center;gap:14px}
+#retro .retro-tela .lem h2{font:600 clamp(22px,6.4vw,27px)/1.15 var(--font-titulo);color:#e9e4ff}
+.lem-palco{width:100%;display:grid;align-items:center;min-height:min(50vh,430px);perspective:900px;touch-action:pan-y;cursor:grab}
+.lem-carta{grid-area:1/1;display:flex;flex-direction:column;align-items:center;gap:16px;min-width:0;transition:opacity .25s}
+.lem-tipo{display:flex;align-items:center;gap:10px;font:700 10px var(--font-ui);letter-spacing:.22em;text-transform:uppercase;color:#ffd97a}
+.lem-tipo::before,.lem-tipo::after{content:'';width:34px;height:1px;background:linear-gradient(90deg,#0000,#ffd97a)}
+.lem-tipo::after{transform:scaleX(-1)}
+.lem-carta blockquote{margin:0;max-width:340px;font:italic 400 23px/1.5 var(--font-editorial);color:#fffaf0;white-space:pre-line;overflow-wrap:anywhere;text-wrap:pretty;text-shadow:0 2px 6px #000d,0 0 30px #000b}
+.lem-carta.citacao blockquote::before{content:'“';display:block;height:34px;font:400 76px/1 var(--font-editorial);font-style:normal;color:#ffd97a;text-shadow:0 0 24px #f5bd3299}
+.lem-carta.curta blockquote{font-size:30px;line-height:1.42}
+.lem-carta.longa blockquote{font-size:18px;line-height:1.65;max-height:30vh;overflow:hidden}
+.lem-carta.longa:has(.lem-mais) blockquote{-webkit-mask-image:linear-gradient(#000 68%,#0000);mask-image:linear-gradient(#000 68%,#0000)}
+.lem-carta.longa.inteira blockquote{max-height:none;-webkit-mask-image:none!important;mask-image:none!important}
+#retro .lem-mais{min-height:36px;margin-top:-10px;font:700 13px var(--font-ui);color:#ffe29a;text-decoration:underline}
+.lem-carta footer{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:4px}
+.lem-carta footer>div{display:flex;flex-direction:column;gap:2px}
+.lem-carta .rc.lem-capa{width:min(19vw,11vh,84px);border-radius:4px 7px 7px 4px;transform:rotateY(-14deg);box-shadow:-3px 0 0 #ffffff38,0 14px 30px #000c,0 0 34px color-mix(in srgb,var(--cor) 60%,transparent)}
+.lem-carta cite{font:700 16px var(--font-editorial);font-style:normal;color:#fff}
+.lem-carta footer span{font-size:13px;color:#c3cbe6}
+#lem-rodape{display:flex;flex-direction:column;align-items:center;gap:10px}
+.lem-posicao{display:flex;align-items:center;gap:8px;font:700 12px var(--font-ui);letter-spacing:.12em;color:#c9d1ee}
+.lem-posicao span{min-width:62px}
+#retro .lem-posicao button{display:grid;place-content:center;width:40px;height:40px;border-radius:50%;color:#dfe4ff}
+#retro .lem-posicao button:disabled{opacity:.25}
+.lem-posicao svg{width:18px;height:18px}
+.lem-acoes{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap}
+#retro .lem-escolher{min-height:48px;padding:0 22px;border-radius:999px;border:1px solid #ffe6a8;background:linear-gradient(135deg,#ffe29a,#f2b52e);color:#1b1402;font:800 14px var(--font-ui);box-shadow:0 0 28px #f5bd3255}
+#retro .lem-selo{display:flex;align-items:center;gap:8px;min-height:40px;padding:0 4px;font:700 14px var(--font-ui);color:#ffe29a}
+.lem-selo svg{width:18px;height:18px}
+.lem-selo small{font-size:12px;color:#aab3d6;text-decoration:underline}
+.lem-privado{margin:0;font-size:11px;color:#9aa3c8}
+.retro-luz.f-memoria::before{content:'';position:absolute;inset:-8%;background:url(arte/nebulosa-veu.webp) center/cover;opacity:.55;mix-blend-mode:screen;animation:lem-deriva 36s ease-in-out infinite alternate}
+.retro-luz.f-memoria::after{content:'';position:absolute;inset:0;background:radial-gradient(75% 40% at 12% 18%,#3f6bff40,transparent 70%),radial-gradient(80% 45% at 92% 72%,#9a4dff4d,transparent 70%),radial-gradient(60% 22% at 50% 96%,#f5bd3226,transparent 70%),radial-gradient(90% 55% at 50% 46%,#03061599,transparent 80%)}
+.lem-aura{position:absolute;inset:0;background:radial-gradient(62% 30% at 50% 66%,color-mix(in srgb,var(--capa,#7a58f0) 52%,transparent),transparent 72%),radial-gradient(70% 34% at 50% 34%,color-mix(in srgb,var(--capa,#7a58f0) 22%,transparent),transparent 75%);animation:lem-acende 1.1s ease}
+@keyframes lem-acende{from{opacity:0}}
+@keyframes lem-deriva{to{transform:translate3d(3%,-3%,0) scale(1.08)}}
+#retro.pausado .retro-luz.f-memoria::before{animation-play-state:paused}
+#retro.calmo .retro-luz.f-memoria::before,#retro.calmo .lem-aura{animation:none}
+@media (max-height:700px){.lem{gap:6px}.lem-palco{min-height:0}.lem-carta{gap:9px}.lem-carta blockquote{font-size:19px}.lem-carta.curta blockquote{font-size:23px}.lem-carta.longa blockquote{font-size:15px;max-height:24vh}.lem-carta .rc.lem-capa{width:46px}.lem-carta footer{flex-direction:row;text-align:left}.lem-carta.citacao blockquote::before{height:24px;font-size:54px}.lem-privado{display:none}}
 
 /* ---------- medalhas ---------- */
 .md-principal{animation:r-medalha .5s cubic-bezier(.2,.8,.2,1) backwards;filter:drop-shadow(0 18px 30px #000c) drop-shadow(0 0 40px #f5bd3260)}
@@ -435,21 +469,6 @@ dialog#retro[open]{display:flex;flex-direction:column}
 #retro .qz-verso .ri{width:30px;height:30px}
 .pe-simbolo{width:min(38vw,140px);fill:none;stroke:#ffd566;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
 
-/* frase guardada: uma página de livro */
-.mm-pagina{position:relative;width:100%;max-width:370px;display:flex;flex-direction:column;gap:18px;padding:22px 30px 24px 34px;text-align:left;border-radius:3px 10px 10px 3px;color:#2b2430;
-  background:linear-gradient(90deg,#00000038,#0000000f 4%,#0000 11%),radial-gradient(120% 70% at 70% 0,#fffaf0,#f1e7d0 70%,#e6d9bb);box-shadow:0 24px 50px #000b,6px 6px 0 -2px #cdbf9e;animation:r-sobe .8s ease backwards}
-#retro .mm-pagina :is(header,blockquote,footer,cite,span){text-shadow:none}
-.mm-pagina header{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#8a7648;padding-bottom:10px;border-bottom:1px solid #8a764840}
-.mm-pagina blockquote{margin:0;font:400 21px/1.55 var(--font-editorial);white-space:pre-line;overflow-wrap:anywhere;hyphens:auto}
-.mm-pagina.curta blockquote{font-size:27px;line-height:1.45;padding:14px 0}
-.mm-pagina.longa blockquote{font-size:17px;line-height:1.65;max-height:36vh;overflow:hidden}
-.mm-pagina.longa:has(.mm-mais) blockquote{-webkit-mask-image:linear-gradient(#000 70%,#0000);mask-image:linear-gradient(#000 70%,#0000)}
-.mm-pagina.inteira blockquote{max-height:none;-webkit-mask-image:none!important;mask-image:none!important}
-#retro .mm-mais{align-self:flex-start;min-height:40px;margin-top:-10px;font-size:13px;font-weight:700;color:#7a5a12;text-decoration:underline}
-.mm-pagina footer{display:flex;flex-direction:column;gap:2px;padding-top:12px;border-top:1px solid #8a764840;font-size:13px;color:#6a5f70}
-.mm-pagina cite{font:700 15px var(--font-editorial);font-style:normal;color:#2b2430}
-.mm-acoes{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
-
 /* final: os números sem caixas */
 .fi-numeros{list-style:none;margin:6px 0;padding:10px 0;display:flex;width:100%;border-top:1px solid #e7c77b55;border-bottom:1px solid #e7c77b55}
 .fi-numeros li{flex:1;min-width:0;display:flex;flex-direction:column;padding:0 2px;font-size:11px;line-height:1.3;color:#c0cade;animation:r-sobe .5s ease var(--a) backwards}
@@ -463,7 +482,7 @@ dialog#retro[open]{display:flex;flex-direction:column}
 
 .retro-editor canvas{max-height:64vh;border-radius:12px}
 
-@media (max-height:700px){.lv{width:min(44vw,28vh)}.co-capa{width:min(28vw,18vh)}.di-ceu{max-width:310px}.of-total .retro-conta{font-size:76px}.mm-pagina.curta blockquote{font-size:22px}}
+@media (max-height:700px){.lv{width:min(44vw,28vh)}.co-capa{width:min(28vw,18vh)}.di-ceu{max-width:310px}.of-total .retro-conta{font-size:76px}}
 
 /* no editor o céu fica ao fundo, sem brigar com a prévia */
 #retro.no-poster .retro-palco{background:#03050fd9}
