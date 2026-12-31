@@ -19324,6 +19324,141 @@ noitinha|f|Começo da noite.|anoitecer|Chegou à noitinha.
 nortada|f|Vento norte frio.||Soprava a nortada.
 notarial|a|De tabelião.||Fez ato notarial.
 noticioso|a|De notícias.|informativo|É um boletim noticioso.
+obcecar|v|Cegar a razão com uma ideia fixa.|obsedar|A vingança vai obcecar o herói.
+obesidade|f|Excesso de gordura no corpo.||Trata a obesidade.
+objetividade|f|Qualidade de ir aos fatos.|imparcialidade|Escreve com objetividade.
+oboé|m|Instrumento de sopro de som doce.||Toca oboé.
+óbolo|m|Pequena esmola; antiga moeda.|esmola|Deu seu óbolo.
+obra-prima|f|A melhor obra.|primor|É uma obra-prima.
+obscenidade|f|Coisa indecente.|indecência|Cortaram as obscenidades.
+obscurantismo|m|Recusa do saber.||Combateu o obscurantismo.
+obsedar|v|Perseguir como ideia fixa.|obcecar|A imagem vai obsedar o pintor.
+obstante|d|Usa-se em "não obstante": apesar disso.|contudo|Não obstante, saiu.
+obstetra|s|Médico de partos.||A obstetra chegou.
+obstetrícia|f|Medicina do parto.||Estuda obstetrícia.
+obstinar|v|Teimar.|insistir|Vai se obstinar no erro.
+obstrução|f|Entupimento, bloqueio.|bloqueio|Há obstrução no cano.
+obtenção|f|Ato de conseguir.|aquisição|Comemorou a obtenção do diploma.
+obturação|f|Fechamento de cárie.||Fez uma obturação.
+obumbrar|v|Escurecer, encobrir.|nublar|Nada vem obumbrar sua glória.
+obviamente|d|Claramente.|evidentemente|Obviamente, aceitei.
+oca|f|Casa indígena.|maloca|Dormiu na oca.
+ocarina|f|Instrumento de sopro oval.||Tocou ocarina.
+ocelo|m|Olho simples de inseto; mancha redonda.||A asa tem ocelos.
+oclusão|f|Fechamento.|obstrução|Houve oclusão da veia.
+octaedro|m|Sólido de oito faces.||Desenhou um octaedro.
+octógono|m|Figura de oito lados.||A torre é um octógono.
+octossílabo|m|Verso de oito sílabas.||Usou octossílabos.
+ocultação|f|Ato de esconder.|encobrimento|Houve ocultação de provas.
+ocultismo|m|Crença em forças secretas.|esoterismo|Interessou-se por ocultismo.
+ocupado|a|Sem tempo livre; tomado.|atarefado|Estou ocupado.
+ofendido|a|Magoado.|melindrado|Saiu ofendido.
+ofertório|m|Momento da missa das ofertas.||Cantaram no ofertório.
+oficializar|v|Tornar oficial.|formalizar|Vão oficializar o acordo.
+oitocentista|a|Do século 19.||É um romance oitocentista.
+olá|d|Saudação.|oi|Olá, tudo bem?
+oleoduto|m|Tubulação de petróleo.||Romperam o oleoduto.
+olhada|f|Vista rápida.|espiada|Dê uma olhada.
+olheiro|m|Quem procura talentos ou vigia.|observador|Um olheiro viu o jogador.
+oligarca|s|Membro de oligarquia.||Os oligarcas reagiram.
+olimpíada|f|Jogos mundiais; competição.||Venceu a olimpíada de leitura.
+olímpico|a|Das Olimpíadas; altivo.|soberano|Ouviu com desprezo olímpico.
+olival|m|Plantação de oliveiras.||Passeou no olival.
+oncologia|f|Medicina do câncer.||Trabalha na oncologia.
+ondulante|a|Que faz ondas.|sinuoso|Tinha um andar ondulante.
+onerar|v|Sobrecarregar.|gravar|Não quero onerar ninguém.
+onipotência|f|Poder sem limite.||Acreditava na própria onipotência.
+onipresença|f|Presença em toda parte.|ubiquidade|A onipresença do celular.
+onisciência|f|Saber tudo.||O narrador tem onisciência.
+onívoro|a|Que come de tudo.||O porco é onívoro.
+ontologia|f|Filosofia do ser.||O ensaio é de ontologia.
+opacidade|f|Falta de transparência.||A opacidade do vidro.
+opalino|a|Leitoso e irisado.|leitoso|Via um céu opalino.
+operacional|a|Pronto para funcionar.|funcional|O sistema está operacional.
+operador|s|Quem opera máquina.||A operadora atendeu.
+operante|a|Que age.|atuante|É um grupo operante.
+operístico|a|De ópera.||Fez um gesto operístico.
+opimo|a|Farto, fértil.|abundante|Teve colheita opima.
+opiniático|a|Teimoso nas opiniões.|obstinado|É um velho opiniático.
+oportunamente|d|No momento certo.||Falaremos oportunamente.
+oposicionista|a|Da oposição.|contrário|É um jornal oposicionista.
+oprimido|a|Que sofre opressão.|subjugado|Defende os oprimidos.
+óptica|f|Estudo da luz; loja de óculos.||Foi à óptica.
+orangotango|m|Grande macaco ruivo.||O orangotango subiu.
+orate|m|Louco.|doido|Falava como um orate.
+orbitar|v|Girar em órbita.|gravitar|O satélite vai orbitar.
+orca|f|Grande golfinho preto e branco.||A orca saltou.
+ordálio|m|Antiga prova para julgar, pelo fogo ou água.|ordália|Passou pelo ordálio.
+ordenha|f|Ato de tirar leite.||Fez a ordenha.
+ordinal|a|Que indica ordem.||"Primeiro" é numeral ordinal.
+orégano|m|Erva de tempero.||Pôs orégano na pizza.
+orelhão|m|Telefone público.||Ligou do orelhão.
+orfeão|m|Grupo de canto.|coro|Cantou no orfeão.
+organdi|m|Tecido fino e engomado.||O vestido é de organdi.
+organista|s|Quem toca órgão.||O organista ensaiava.
+organizador|s|Quem organiza.|coordenador|A organizadora da antologia.
+organograma|m|Desenho dos cargos.||Fez um organograma.
+origami|m|Dobradura de papel.||Fez um origami.
+orixá|m|Divindade das religiões afro-brasileiras.||O orixá é celebrado.
+orlar|v|Contornar a borda.|debruar|Árvores vêm orlar o rio.
+ornamentação|f|Enfeite.|decoração|A ornamentação é de Natal.
+ornamental|a|De enfeite.|decorativo|É uma planta ornamental.
+ornear|v|Fazer o som do burro.|zurrar|O jumento começou a ornear.
+ornitorrinco|m|Mamífero com bico que põe ovos.||O ornitorrinco nada.
+orografia|f|Relevo montanhoso.||Descreveu a orografia.
+orquestrar|v|Arranjar para orquestra; organizar.|coordenar|Soube orquestrar o plano.
+ortodoxia|f|Apego à doutrina.||Rompeu com a ortodoxia.
+ortográfico|a|Da escrita correta.||Há um novo acordo ortográfico.
+ortopedia|f|Medicina de ossos e juntas.||Passou na ortopedia.
+ortopedista|s|Médico de ossos.||O ortopedista engessou.
+oscilação|f|Vai e vem.|variação|Há oscilação de preço.
+oscilante|a|Que balança ou varia.|variável|Era uma luz oscilante.
+ossificar|v|Virar osso; endurecer.|endurecer|Ideias podem se ossificar.
+ossuário|m|Depósito de ossos.|ossário|Visitou o ossuário.
+ostentoso|a|Luxuoso.|pomposo|Deu uma festa ostentosa.
+osteoporose|f|Ossos enfraquecidos.||Previne a osteoporose.
+ótica|f|Ponto de vista; estudo da luz.|perspectiva|Na ótica do narrador.
+otimizar|v|Melhorar o rendimento.|aprimorar|Vão otimizar o processo.
+otite|f|Inflamação no ouvido.||Teve otite.
+otomano|a|Do antigo império turco.|turco|Leu sobre o império otomano.
+ouriçar|v|Arrepiar; agitar.|eriçar|O susto fez o gato se ouriçar.
+ouropel|m|Falso brilho.||Tudo era ouropel.
+outorga|f|Concessão.|permissão|Recebeu a outorga.
+outrossim|d|Além disso.|também|Outrossim, cabe lembrar.
+ouvidor|m|Antigo juiz; quem ouve queixas.||Reclamou ao ouvidor.
+oval|a|Em forma de ovo.|ovalado|A mesa é oval.
+ovário|m|Órgão que produz óvulos.||O exame viu o ovário.
+ovíparo|a|Que nasce de ovo.||A galinha é ovípara.
+óvulo|m|Célula que pode gerar um ser.||O óvulo foi fecundado.
+oxalá|d|Tomara.|tomara|Oxalá dê certo.
+oxidação|f|Ação do ar sobre o metal.|ferrugem|A oxidação escureceu a prata.
+oxidar|v|Enferrujar.|enferrujar|O ferro vai oxidar.
+oxigenar|v|Dar oxigênio; renovar.|arejar|Convém oxigenar as ideias.
+oxímoro|m|União de palavras opostas.||"Silêncio eloquente" é um oxímoro.
+oxítono|a|Com a força na última sílaba.||"Café" é oxítono.
+obturador|m|Peça que abre e fecha na câmera.||O obturador estalou.
+oficiante|s|Quem celebra o culto.|celebrante|O oficiante abençoou.
+ofuscante|a|Que cega de tão forte.|deslumbrante|Há um brilho ofuscante.
+ogival|a|Em forma de ogiva.||É uma janela ogival.
+oleaginoso|a|Que dá óleo.||É uma planta oleaginosa.
+olência|f|Perfume.|fragrância|Sentiu a olência das flores.
+olfativo|a|Do olfato.||Guarda uma memória olfativa.
+olheiras|f|Manchas escuras sob os olhos.||Acordou com olheiras.
+oloroso|a|Cheiroso.|perfumado|Colheu ervas olorosas.
+ondeado|a|Em forma de ondas.|ondulado|Tem cabelo ondeado.
+ondina|f|Ninfa das ondas.|náiade|A ondina cantava.
+ontológico|a|Do ser em si.|existencial|É uma dúvida ontológica.
+opilação|f|Antigo nome do amarelão.|obstrução|O Jeca tinha opilação.
+opoente|s|Adversário.|antagonista|O opoente desistiu.
+oportunismo|m|Aproveitar tudo sem escrúpulo.||Acusou-o de oportunismo.
+oracular|a|De oráculo, misterioso.|enigmático|Falou em tom oracular.
+oralidade|f|Marca da fala.||O conto tem oralidade.
+orbital|a|Da órbita.||É uma estação orbital.
+ossatura|f|Estrutura de ossos ou de base.|estrutura|A ossatura do romance.
+ostensório|m|Peça que expõe a hóstia.|custódia|O padre ergueu o ostensório.
+ovalado|a|Quase oval.|oval|Tem rosto ovalado.
+óvni|m|Objeto voador não identificado.|disco voador|Jurou ter visto um óvni.
+ovular|a|Do óvulo.||Falou do ciclo ovular.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
