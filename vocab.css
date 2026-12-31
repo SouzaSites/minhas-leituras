@@ -7,7 +7,6 @@
 .voc-sentidos{display:flex;flex-direction:column;gap:6px}
 #folha .voc-sentidos button{display:flex;flex-direction:column;gap:2px;width:100%;padding:10px 12px;text-align:left;border-radius:var(--radius-m);border:1px solid var(--color-border);background:var(--color-surface);color:var(--color-text);font-size:15px;line-height:1.45}
 #folha .voc-sentidos button[aria-pressed=true]{border-color:var(--color-primary);box-shadow:inset 3px 0 0 var(--color-primary)}
-.voc-classe{display:block;font-size:12px;font-style:italic;color:#aeb8cc}
 .voc-def{margin:2px 0 0;font-size:17px;line-height:1.5;overflow-wrap:anywhere}
 .voc-extra{margin:8px 0 0;font-size:14px;line-height:1.45;color:#c6cede;overflow-wrap:anywhere}
 .voc-extra b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#8d99b3}
@@ -104,7 +103,6 @@
 #folha .d-form.voc-form .voc-achado{gap:12px;margin:22px 0 10px}
 #folha .d-form.voc-form h3{font-size:38px;text-shadow:0 0 26px #ffd76a55}
 #folha .d-form.voc-form h3::after{content:'';display:block;width:120px;height:1px;margin-top:10px;background:linear-gradient(90deg,#ffd76a,transparent)}
-.voc-form #voc-escolhido .voc-classe,.voc-form .voc-sentido .voc-classe{display:inline-block;margin-bottom:8px;padding:3px 12px;border-radius:20px;border:1px solid #b79cff55;color:#d7ccff;font-style:normal;font-size:12px;letter-spacing:.06em}
 .voc-form .voc-def{font:400 19px/1.65 var(--font-editorial)}
 .voc-form .voc-extra{margin-top:18px;font-size:15.5px;line-height:1.6}
 .voc-form .voc-extra b{margin-bottom:4px;color:#ffd76a}

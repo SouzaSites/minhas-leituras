@@ -38,8 +38,7 @@ function folhaPalavra({ palavra = '', livroId, pagina, pos, frase = '', rid, edi
     <div id="voc-resultado" aria-live="polite"></div>
     <details id="voc-meu" ${editar || p?.definicao || !palavra ? 'open' : ''}><summary>${editar ? 'Significado' : 'Escrever o significado com minhas palavras'}</summary>
       <textarea id="voc-definicao" rows="3" maxlength="800" aria-label="Significado" placeholder="Consulte, ou escreva aqui">${esc(v.definicao)}</textarea></details>
-    ${editar ? `<label>Classe gramatical<input id="voc-classe" maxlength="40" value="${esc(v.classe)}"></label>
-      <label>Sinônimos<input id="voc-sinonimos" maxlength="200" value="${esc((v.sinonimos || []).join(', '))}"></label>
+    ${editar ? `<label>Sinônimos<input id="voc-sinonimos" maxlength="200" value="${esc((v.sinonimos || []).join(', '))}"></label>
       <label>Exemplo<textarea id="voc-exemplo" rows="2" maxlength="300">${esc(v.exemplo)}</textarea></label>
       ${p.ocorrencias.map((o, i) => `<fieldset class="voc-oc"><legend>${esc(livro(o.livro)?.titulo || 'Sem livro')}</legend>
         ${o.onde ? `<p class="fraco">${esc(o.onde)}</p>` : `<label>Página<input data-oc="${i}" data-campo="pagina" inputmode="numeric" maxlength="5" value="${esc(o.pagina)}"></label>`}
@@ -69,7 +68,7 @@ function campoDoLugar(livroId, pagina) {
 const mostrarResultado = html => { const el = document.getElementById('voc-resultado'); if (el) el.innerHTML = html; };
 
 function cartaoDoSentido(s) {
-  return `<article class="voc-sentido">${s.classe ? `<small class="voc-classe">${esc(s.classe)}</small>` : ''}
+  return `<article class="voc-sentido">
     <p class="voc-def">${esc(s.definicao)}</p>
     ${s.sinonimos?.length ? `<p class="voc-extra"><b>Sinônimos</b>${esc(s.sinonimos.join(', '))}</p>` : ''}
     ${s.exemplo ? `<p class="voc-extra"><b>Exemplo</b><i>${esc(s.exemplo)}</i></p>` : ''}
@@ -90,7 +89,7 @@ function escolherSentido(i) {
   if (!el) return;
   const nota = i === 0 && form.combina && form.lista.length > 1 ? 'Parece ser o sentido da sua frase. Confira.'
     : form.lista.length > 1 && i === 0 ? 'Primeiro sentido do dicionário. Pode não ser o do seu trecho.' : '';
-  el.innerHTML = `${s.classe ? `<small class="voc-classe">${esc(s.classe)}</small>` : ''}<p class="voc-def">${esc(s.definicao)}</p>
+  el.innerHTML = `<p class="voc-def">${esc(s.definicao)}</p>
     ${nota ? `<p class="voc-nota">${nota}</p>` : ''}
     ${sinonimos.length ? `<p class="voc-extra"><b>Sinônimos</b>${esc(sinonimos.join(', '))}</p>` : ''}
     ${s.exemplo ? `<p class="voc-extra"><b>Exemplo</b><i>${esc(s.exemplo)}</i></p>` : ''}
@@ -98,14 +97,12 @@ function escolherSentido(i) {
   document.querySelectorAll('#voc-resultado [data-voc=sentido]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.v === i));
 }
 
-/* Os outros sentidos, recolhidos, com a classe escrita uma vez por grupo. */
+/* Os outros sentidos, recolhidos. */
 function outrosSentidos() {
   const lista = form.lista;
   if (lista.length < 2) return '';
-  const classes = [...new Set(lista.map(s => s.classe))];
   return `<details class="voc-outros"><summary>Ver outros sentidos (${lista.length - 1})</summary><div class="voc-sentidos">
-    ${classes.map(c => `${c && classes.length > 1 ? `<small class="voc-classe">${esc(c)}</small>` : ''}${lista.map((s, i) => s.classe !== c ? ''
-      : `<button type="button" data-voc="sentido" data-v="${i}" aria-pressed="false"><span>${esc(s.definicao)}</span></button>`).join('')}`).join('')}
+    ${lista.map((s, i) => `<button type="button" data-voc="sentido" data-v="${i}" aria-pressed="false"><span>${esc(s.definicao)}</span></button>`).join('')}
   </div></details>`;
 }
 
@@ -162,7 +159,7 @@ function salvarPalavra() {
     fonte: daFonte ? e.fonte || { nome: 'Escrito por você' } : { nome: 'Escrito por você' } } : {};
   if (form.editar) {
     const p = Vocab.lista(dados).find(x => x.id === form.rid);
-    Object.assign(p, { definicao, classe: val('voc-classe'), exemplo: val('voc-exemplo'),
+    Object.assign(p, { definicao, exemplo: val('voc-exemplo'),
       sinonimos: val('voc-sinonimos').split(',').map(s => s.trim()).filter(Boolean),
       fonte: daFonte ? p.fonte : definicao ? { nome: 'Escrito por você' } : undefined, modificado: Date.now() });
     document.querySelectorAll('#voc-form [data-oc]').forEach(c => { p.ocorrencias[+c.dataset.oc][c.dataset.campo] = c.value.trim(); });
@@ -278,7 +275,7 @@ function mostrarCartao() {
     <div class="voc-cartao">
       <button class="voc-face voc-frente" data-voc="virar" aria-label="${esc(p.palavra)}. Tocar para ver o significado"><strong>${esc(p.palavra)}</strong><small>Toque para ver o significado</small></button>
       <div class="voc-face voc-verso" inert><strong>${esc(p.palavra)}</strong>
-        ${p.classe ? `<small class="voc-classe">${esc(p.classe)}</small>` : ''}<p class="voc-def">${esc(p.definicao)}</p>
+        <p class="voc-def">${esc(p.definicao)}</p>
         ${p.exemplo ? `<p class="voc-extra"><b>Exemplo</b><i>${esc(p.exemplo)}</i></p>` : ''}
         ${contexto ? `<p class="voc-extra"><b>Onde você encontrou</b><i>${esc(contexto)}</i></p>` : ''}</div>
     </div>

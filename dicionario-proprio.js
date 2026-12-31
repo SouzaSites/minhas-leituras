@@ -1520,6 +1520,643 @@ lúrido|a|Muito pálido, amarelado.|lívido|A luz lúrida dava-lhe ar de doente.
 lusco-fusco|m|A hora em que o dia vira noite.|crepúsculo|No lusco-fusco, os morcegos saíam.
 lustro|m|Brilho; período de cinco anos.|brilho|Deu lustro aos sapatos.
 luzidio|a|Que brilha, polido.|reluzente|O cavalo tinha o pelo luzidio.
+abafado|a|Sem ar fresco, ou com o som fraco e tampado.|sufocante|O quarto estava tão abafado que abrimos todas as janelas.
+abalar|v|Balançar com força ou mexer muito com os sentimentos de alguém.|comover|A notícia abalou a família, que ficou dias sem conseguir falar de outra coisa.
+abarrotado|a|Cheio demais, sem espaço para mais nada.|lotado|O ônibus estava abarrotado e não coube mais ninguém.
+abastado|a|Que tem muito dinheiro e vive com conforto.|rico|Filho de uma família abastada, nunca precisou se preocupar com contas.
+abater|v|Derrubar, ou deixar alguém sem forças e triste.|desanimar|A doença o abateu tanto que ele mal saía da cama.
+aberto|a|Que não está fechado; que aceita ideias novas com facilidade.|receptivo|Era um pai aberto, com quem os filhos conversavam sobre tudo.
+abismar|v|Deixar muito espantado.|assombrar|O tamanho da cachoeira abismou os visitantes.
+abnegado|a|Que abre mão do que é seu para cuidar dos outros.|desprendido|A enfermeira abnegada ficou três noites sem ir para casa.
+abonar|v|Perdoar uma falta ou garantir que alguém merece confiança.|justificar|O chefe abonou o atraso quando viu o atestado.
+abordar|v|Aproximar-se de alguém para falar, ou tratar de um assunto.|tratar|O livro aborda a solidão sem ficar triste demais.
+aborrecido|a|Irritado, ou que causa tédio.|chateado|Ficou aborrecido porque ninguém lembrou do seu aniversário.
+abrigar|v|Dar proteção ou um lugar para ficar.|acolher|A marquise abrigou os dois da chuva.
+abrupto|a|Que acontece de repente, sem aviso.|repentino|A conversa teve um fim abrupto quando ele se levantou e saiu.
+absurdo|a|Que não faz sentido nenhum.|disparatado|Cobrar aquele preço por um copo de água era absurdo.
+abundância|f|Grande quantidade, mais do que o necessário.|fartura|Na época da colheita havia frutas em abundância.
+acalentar|v|Ninar; guardar um sonho com carinho por muito tempo.|nutrir|Acalentou durante anos o sonho de conhecer o mar.
+acanhado|a|Tímido, sem jeito diante das pessoas.|envergonhado|O menino, acanhado, escondeu-se atrás da mãe quando viu a visita.
+acaso|m|Aquilo que acontece sem ninguém planejar.|sorte|Encontraram-se por acaso na fila da padaria.
+acenar|v|Fazer um sinal com a mão ou com a cabeça.||Acenou da janela até o carro dobrar a esquina.
+acentuar|v|Deixar mais forte ou mais visível.|realçar|A luz de lado acentuava as rugas do seu rosto.
+acerto|m|Decisão correta; ou um acordo sobre algo.|êxito|Mudar de cidade foi um acerto: ali ele voltou a ser feliz.
+acervo|m|Conjunto de obras ou peças guardadas num lugar.|coleção|A biblioteca tem um acervo de dez mil livros.
+acirrado|a|Muito disputado.|renhido|A final foi tão acirrada que só se decidiu no último segundo.
+aclarar|v|Deixar mais claro ou mais fácil de entender.|esclarecer|Uma pergunta a mais aclarou toda a confusão.
+acolhida|f|O modo como alguém é recebido.|recepção|A acolhida foi tão calorosa que ela se sentiu em casa.
+acomodar|v|Arrumar no lugar certo, com conforto.|instalar|Acomodou as visitas no sofá e foi fazer o café.
+acuado|a|Sem saída, pressionado.|encurralado|Acuado pelas perguntas, acabou contando a verdade.
+acudir|v|Ir ajudar depressa.|socorrer|Os vizinhos acudiram quando ouviram os gritos.
+acumular|v|Ir juntando aos poucos.|amontoar|A poeira se acumulava sobre os móveis da casa fechada.
+adequado|a|Que serve bem para a situação.|apropriado|Sandálias não são o calçado adequado para subir a montanha.
+adivinhar|v|Descobrir algo sem ter certeza, só pela intuição.|pressentir|Pelo sorriso dela, adivinhei que a notícia era boa.
+admirável|a|Que merece respeito e elogio.|louvável|Sua paciência com os alunos era admirável.
+adormecer|v|Começar a dormir.||Adormeceu com o livro aberto sobre o peito.
+adverso|a|Contrário, que atrapalha.|desfavorável|Mesmo em condições adversas, o alpinista seguiu em frente.
+afastado|a|Que fica longe.|distante|Morava num sítio afastado, onde o carteiro só ia uma vez por semana.
+afeição|f|Carinho que se sente por alguém.|afeto|Com o tempo, criou afeição pelo cachorro que dizia não querer.
+afetado|a|Sem naturalidade, cheio de pose.|pedante|Falava de um jeito afetado, como se estivesse num palco.
+afiado|a|Que corta bem; que fala ou pensa com rapidez.|cortante|Tinha a língua afiada e respostas prontas para tudo.
+afligir|v|Causar sofrimento ou preocupação.|atormentar|A demora do filho afligia a mãe, que não saía da janela.
+afrontar|v|Desafiar ou ofender de frente.|insultar|O rapaz afrontou o patrão diante de todos.
+agarrado|a|Muito apegado.|apegado|A menina é agarrada à avó e não quer dormir sem ela.
+agoniado|a|Muito aflito, sem conseguir ficar quieto.|angustiado|Andava agoniado pela sala esperando o telefone tocar.
+agraciado|a|Que recebeu um prêmio ou favor.|premiado|Foi agraciado com uma bolsa de estudos.
+agradecido|a|Que reconhece o bem que recebeu.|grato|Agradecido, fez um bolo para o vizinho que o ajudara.
+agregar|v|Juntar, reunir numa coisa só.|reunir|A festa agregava parentes que não se viam havia anos.
+aguardar|v|Esperar.||Aguardou no portão até a última luz se apagar.
+aguçado|a|Muito sensível ou esperto, como um sentido ou a mente.|apurado|Tinha o ouvido tão aguçado que percebia passos no andar de baixo.
+ajeitar|v|Arrumar de leve.|arrumar|Ajeitou o cabelo antes de abrir a porta.
+alarmar|v|Assustar, deixar em estado de alerta.|sobressaltar|O cheiro de gás alarmou o prédio inteiro.
+alçar|v|Levantar, erguer.|elevar|A ave alçou voo quando o cão se aproximou.
+aldeia|f|Povoado bem pequeno.|vilarejo|Na aldeia, todo mundo se conhecia pelo nome.
+alheio|a|Que pertence a outro, ou que não presta atenção.|distraído|Alheio à discussão, o gato dormia no sofá.
+aliviar|v|Diminuir um peso, uma dor ou uma preocupação.|abrandar|Contar o segredo aliviou o seu coração.
+alquimia|f|Antiga busca de transformar metais em ouro; transformação que parece mágica.||Na cozinha, fazia uma alquimia que transformava sobras em banquete.
+altruísta|a|Que pensa no bem dos outros antes do próprio.|generoso|O gesto altruísta do desconhecido salvou a criança.
+amanhecer|v|Começar o dia, clarear.|alvorecer|Quando amanheceu, a geada cobria o campo.
+amargo|a|De sabor forte e desagradável; cheio de mágoa.|azedo|Guardou da separação um sentimento amargo.
+amargurado|a|Cheio de tristeza e ressentimento.|ressentido|Ficou amargurado depois que os amigos sumiram.
+amparar|v|Segurar para não cair; dar apoio.|apoiar|Amparou o velho na descida da escada.
+amplo|a|Grande, com muito espaço.|vasto|A sala era ampla, com janelas do chão ao teto.
+ancorar|v|Prender o barco com a âncora.|fundear|Ancoraram na baía para passar a noite.
+anônimo|a|Que não diz quem é.|desconhecido|Recebeu uma carta anônima e passou a desconfiar de todos.
+ansiar|v|Querer muito e esperar com aflição.|almejar|Depois de meses no mar, ansiava por terra firme.
+antever|v|Imaginar o que vai acontecer antes que aconteça.|prever|Antevendo a chuva, recolheu a roupa do varal.
+apagado|a|Sem brilho, sem vida; que não chama atenção.|discreto|Era uma moça apagada até começar a cantar.
+apego|m|Ligação forte com alguém ou algo.|afeição|Tinha tanto apego ao velho casaco que não o jogava fora.
+apelar|v|Pedir ajuda com insistência; recorrer a algo.|suplicar|Apelou à bondade do juiz para rever o filho.
+apreço|m|Estima, consideração.|admiração|Mostrou seu apreço pelo professor com uma carta.
+apreensivo|a|Preocupado com o que pode acontecer.|receoso|A mãe ficou apreensiva quando o céu escureceu e o filho não voltava.
+aprimorar|v|Melhorar o que já é bom.|aperfeiçoar|Treinava todos os dias para aprimorar o desenho.
+apurar|v|Investigar para descobrir a verdade; melhorar.|averiguar|A polícia vai apurar quem deixou a porta aberta.
+arbitrário|a|Decidido pela vontade de alguém, sem regra nem justiça.|despótico|Proibir os alunos de rir foi uma ordem arbitrária.
+árido|a|Muito seco, onde quase nada cresce; sem graça.|ressequido|Atravessaram uma região árida, sem uma sombra sequer.
+armadilha|f|Recurso para prender ou enganar.|cilada|O elogio era uma armadilha para que ele baixasse a guarda.
+arrancar|v|Tirar com força.|extrair|Arrancou o mato que sufocava as flores.
+arrastar|v|Puxar pelo chão; demorar muito a passar.|puxar|A tarde se arrastava, e o relógio parecia parado.
+arrebatar|v|Levar de repente; encantar profundamente.|extasiar|A voz da cantora arrebatou a plateia.
+arredio|a|Que foge do contato com os outros.|esquivo|O gato arredio só se aproximava quando tinha fome.
+arremessar|v|Jogar com força.|atirar|Arremessou a pedra o mais longe que pôde.
+arruinar|v|Destruir, deixar sem nada.|estragar|A geada arruinou a safra inteira.
+asco|m|Nojo forte.|repugnância|Sentiu asco ao ver a comida coberta de moscas.
+assombrado|a|Que se diz habitado por fantasmas; muito espantado.|pasmado|Ninguém passava à noite em frente à casa assombrada.
+assumir|v|Aceitar como sua uma responsabilidade ou culpa.|admitir|Assumiu o erro antes que culpassem o colega.
+atalho|m|Caminho mais curto.||Pegaram um atalho pelo pasto e chegaram antes.
+atento|a|Que presta atenção.|vigilante|Atento a cada ruído, o vigia não pregou os olhos.
+atiçar|v|Aumentar o fogo ou provocar um sentimento.|instigar|O segredo atiçou a curiosidade de todos.
+atormentar|v|Fazer sofrer sem descanso.|afligir|A dúvida o atormentava dia e noite.
+atrair|v|Chamar para perto; despertar interesse.|cativar|O cheiro do pão atraía os fregueses para a padaria.
+atravessar|v|Passar de um lado ao outro.|cruzar|Atravessou o rio numa canoa furada.
+atribulado|a|Cheio de problemas e correria.|agitado|Teve uma semana atribulada, entre o hospital e o trabalho.
+audacioso|a|Que tem coragem de arriscar muito.|ousado|O plano audacioso era fugir pela porta da frente.
+austeridade|f|Modo de viver sem luxo; rigor nos gastos.|sobriedade|Criou os filhos com austeridade: nada se desperdiçava.
+autêntico|a|Verdadeiro, que não é cópia nem fingimento.|genuíno|O perito confirmou que o quadro era autêntico.
+avarento|a|Que não gosta de gastar nem de repartir.|sovina|O avarento contava as moedas todas as noites.
+avistar|v|Ver ao longe.|divisar|Do alto do morro avistaram a fumaça da fogueira.
+azedo|a|De sabor ácido; mal-humorado.|ácido|Acordou azedo e respondeu mal a todo mundo.
+bagatela|f|Coisa de pouco valor.|ninharia|Vendeu o relógio do avô por uma bagatela.
+baixar|v|Levar para baixo; diminuir.|reduzir|Baixou a voz para que as crianças não ouvissem.
+balançar|v|Mover de um lado para o outro.|oscilar|O vento fazia o lampião balançar na varanda.
+banir|v|Expulsar ou proibir de vez.|exilar|O rei baniu o conselheiro que o traíra.
+barulhento|a|Que faz muito barulho.|ruidoso|A rua barulhenta não o deixava estudar.
+bastar|v|Ser suficiente.|chegar|Para ser feliz naquela tarde, bastava o cheiro da chuva.
+beirar|v|Ficar na margem ou quase chegar a algo.|margear|Sua teimosia beirava a loucura.
+belo|a|Muito bonito.|formoso|Do terraço, a vista era bela ao entardecer.
+bendizer|v|Falar bem de algo, agradecer por ele.|abençoar|Bendisse a chuva que salvou a plantação.
+benevolência|f|Boa vontade, disposição para perdoar.|bondade|O professor olhou o erro com benevolência.
+bravio|a|Selvagem, não domado.|selvagem|O mar bravio jogava as ondas sobre o cais.
+breve|a|Que dura pouco.|curto|Fez uma breve visita e logo se despediu.
+brilhante|a|Que brilha; muito inteligente.|genial|Teve uma ideia brilhante para resolver o problema.
+brotar|v|Nascer, surgir.|germinar|Depois da chuva, o capim brotou verde.
+brutal|a|Muito violento e cruel.|feroz|O golpe brutal o deixou sem sentidos.
+bucho|m|Estômago de animal; na fala popular, barriga.|pança|Encheu o bucho de pamonha até não poder mais.
+burlar|v|Enganar para escapar de uma regra.|fraudar|Tentou burlar a fila fingindo que mancava.
+cabimento|m|Razão de ser, propósito.|sentido|Não tem cabimento sair de casa sem avisar.
+cadavérico|a|Com aparência de morto, muito pálido e magro.|macilento|Saiu da doença com o rosto cadavérico.
+calado|a|Que não está falando.|quieto|Ficou calado o jantar inteiro.
+caloroso|a|Cheio de afeto e entusiasmo.|afetuoso|Recebeu um abraço caloroso ao voltar.
+camuflar|v|Esconder disfarçando para parecer outra coisa.|disfarçar|Camuflava o medo com piadas.
+cansaço|m|Falta de forças depois de muito esforço.|fadiga|O cansaço era tanto que dormiu de sapatos.
+cansativo|a|Que deixa cansado.|exaustivo|A viagem de doze horas foi cansativa.
+capaz|a|Que consegue fazer algo.|apto|Ele é capaz de consertar qualquer relógio.
+caprichar|v|Fazer com muito cuidado.|esmerar-se|Caprichou na letra porque a carta era para a namorada.
+carinhoso|a|Que demonstra afeto.|afetuoso|Era carinhoso com os netos e ríspido com o resto do mundo.
+carrancudo|a|De cara fechada.|sisudo|O porteiro carrancudo nunca respondia ao bom-dia.
+cativante|a|Que conquista a atenção e o carinho.|encantador|Tinha um sorriso cativante, difícil de esquecer.
+cativar|v|Conquistar o carinho ou a atenção de alguém.|encantar|A história cativou as crianças do começo ao fim.
+cativeiro|m|Estado de quem está preso ou escravizado.|prisão|O pássaro nascido em cativeiro não sabia voar longe.
+cauda|f|Rabo de um animal; parte que se arrasta atrás.|rabo|O vestido tinha uma cauda que varria o chão.
+cedo|d|Antes da hora esperada ou no começo do dia.||Levantou cedo para ver o sol nascer.
+cegar|v|Tirar a visão; impedir de ver a verdade.|ofuscar|A paixão o cegou para os defeitos dela.
+censurar|v|Criticar ou proibir o que se pode dizer.|reprovar|O pai censurou a falta de respeito à mesa.
+certeiro|a|Que acerta em cheio.|preciso|Fez um comentário certeiro que calou a sala.
+chamuscar|v|Queimar de leve a superfície.|tostar|A vela chamuscou a ponta da carta.
+choroso|a|Com jeito de quem chora ou vai chorar.|lacrimoso|Pediu desculpas com a voz chorosa.
+ciente|a|Que sabe de algo.|informado|Partiu ciente de que talvez não voltasse.
+cilada|f|Armadilha preparada para alguém.|emboscada|O convite era uma cilada dos inimigos.
+ciúme|m|Medo de perder o afeto de alguém para outro.|zelos|Sentia ciúme quando o amigo ria com os outros.
+clarear|v|Ficar ou tornar claro.|iluminar|O céu clareou depois do temporal.
+clemente|a|Que perdoa com facilidade.|indulgente|O rei clemente poupou a vida do rebelde.
+coagir|v|Obrigar alguém pela força ou ameaça.|forçar|Foi coagido a assinar sob a mira de uma arma.
+cochichar|v|Falar baixinho no ouvido.|sussurrar|As duas cochichavam e riam no fundo da sala.
+cogitação|f|Pensamento demorado sobre algo.|reflexão|Perdido em cogitações, passou do ponto.
+colher|v|Apanhar frutos ou flores; obter um resultado.|apanhar|Colheu o que plantou: ninguém quis ajudá-lo.
+comover|v|Tocar os sentimentos de alguém.|emocionar|O choro do velho comoveu os passageiros.
+compartilhar|v|Dividir algo com alguém.|repartir|Compartilharam o guarda-chuva até a estação.
+compaixão|f|Sentimento de quem sente a dor do outro e quer ajudar.|piedade|Olhou o ladrão ferido com compaixão.
+comparecer|v|Ir a um lugar onde era esperado.|apresentar-se|Metade dos convidados não compareceu.
+complexo|a|Difícil, com muitas partes ligadas.|complicado|Era uma história complexa, com três famílias e um segredo.
+compreensivo|a|Que entende e aceita os outros.|tolerante|A professora foi compreensiva com o atraso.
+comum|a|Que acontece muito; sem nada de especial.|corriqueiro|Era um dia comum até o telefone tocar.
+conceber|v|Imaginar ou criar; ficar grávida.|imaginar|Não conseguia conceber a vida longe do mar.
+conciliar|v|Fazer coisas diferentes conviverem bem.|harmonizar|Tentava conciliar o emprego com os estudos.
+condenar|v|Declarar culpado; reprovar.|censurar|Todos condenaram a crueldade com o animal.
+confidência|f|Segredo contado a alguém de confiança.|segredo|Trocaram confidências até de madrugada.
+confiante|a|Que acredita que vai dar certo.|seguro|Entrou confiante na sala de prova.
+confortar|v|Dar consolo e ânimo.|consolar|As palavras do amigo o confortaram no velório.
+confrontar|v|Colocar frente a frente; encarar.|enfrentar|Decidiu confrontar o irmão sobre o dinheiro sumido.
+congelar|v|Virar gelo; ficar parado de medo ou frio.|gelar|Congelou ao ouvir passos no corredor vazio.
+conjugal|a|Relativo ao casamento.|matrimonial|A rotina conjugal tinha perdido o encanto.
+conquistar|v|Obter com esforço ou ganhar o afeto.|alcançar|Conquistou a confiança da equipe aos poucos.
+consagrado|a|Reconhecido e respeitado; dedicado ao que é sagrado.|célebre|O autor consagrado ainda tremia antes de publicar.
+consciência|f|Percepção do que se faz e do que é certo ou errado.||Não dormia com a consciência pesada.
+consentir|v|Permitir, dar licença.|autorizar|O pai consentiu na viagem depois de muita insistência.
+consequência|f|O que vem como resultado de algo.|efeito|A mentira teve consequências que ele não esperava.
+consolar|v|Aliviar a tristeza de alguém.|confortar|Consolou a irmã com um abraço demorado.
+consolo|m|Aquilo que alivia a dor.|conforto|Seu único consolo era a música.
+conspiração|f|Plano secreto contra alguém.|trama|Descobriu a conspiração para derrubar o diretor.
+constância|f|Qualidade do que se mantém firme.|persistência|Com constância, aprendeu a tocar em um ano.
+constante|a|Que não para ou se repete sempre.|contínuo|O barulho constante da goteira o irritava.
+constrangido|a|Sem graça, pouco à vontade.|embaraçado|Ficou constrangido quando o chamaram pelo nome errado.
+contemplar|v|Olhar demoradamente, com admiração.|admirar|Contemplou o mar até escurecer.
+contemporâneo|a|Da mesma época, ou de agora.|atual|O romance, escrito há um século, parece contemporâneo.
+contentar|v|Deixar satisfeito.|satisfazer|Contentava-se com um café e um bom livro.
+contorcer|v|Torcer o corpo, em geral de dor.|retorcer|Contorceu-se de dor no chão.
+contornar|v|Dar a volta; resolver sem enfrentar de frente.|rodear|Contornou o problema mudando de assunto.
+contrariar|v|Ir contra o que alguém quer ou pensa.|opor-se|Casou-se contrariando a família.
+contrariedade|f|Aborrecimento por algo que não saiu como se queria.|dissabor|Recebeu a contrariedade com um suspiro.
+convencer|v|Fazer alguém acreditar ou aceitar.|persuadir|Convenceu o amigo a tentar mais uma vez.
+convicção|f|Certeza firme sobre algo.|certeza|Falava com a convicção de quem viu com os próprios olhos.
+convite|m|Chamado para participar de algo.||Guardou o convite de casamento dentro do livro.
+corajoso|a|Que enfrenta o medo.|valente|A menina corajosa entrou no porão escuro.
+cordial|a|Gentil e afetuoso no trato.|amável|Trocaram um aperto de mão cordial.
+corromper|v|Estragar o caráter de alguém, muitas vezes com dinheiro.|subornar|O poder o corrompeu aos poucos.
+cortejar|v|Tentar conquistar o amor de alguém.|galantear|Passou o verão cortejando a filha do padeiro.
+cortês|a|Educado e atencioso.|polido|Foi cortês até com quem o ofendeu.
+cósmico|a|Relativo ao universo.|universal|Diante das estrelas sentiu uma solidão cósmica.
+cravar|v|Enfiar com força; fixar o olhar.|fincar|Cravou os olhos no estranho sem piscar.
+crença|f|Aquilo em que se acredita.|fé|Tinha a crença de que sonhos avisam o futuro.
+crepitante|a|Que estala, como o fogo.||Sentaram diante da lareira crepitante.
+criatura|f|Ser vivo, pessoa ou ser imaginado.|ser|Uma criatura de olhos amarelos saiu do mato.
+crueldade|f|Prazer ou indiferença em fazer sofrer.|maldade|A crueldade do castigo revoltou os vizinhos.
+cuidadoso|a|Que faz as coisas com atenção.|zeloso|Cuidadoso, embrulhou cada copo em jornal.
+cúmplice|a|Que participa junto de algo, em geral escondido.||Trocaram um olhar cúmplice por cima da mesa.
+cume|m|O ponto mais alto de um monte.|topo|Do cume via-se o vale inteiro.
+cumprimentar|v|Saudar alguém.|saudar|Cumprimentou cada convidado na porta.
+curvar|v|Dobrar; inclinar o corpo.|inclinar|O peso dos anos lhe curvou as costas.
+custoso|a|Difícil ou caro.|penoso|Foi custoso admitir que estava errado.
+dádiva|f|Presente, algo recebido sem pedir.|oferta|A chuva na seca foi uma dádiva.
+dano|m|Prejuízo ou estrago.|avaria|A enchente causou danos a todas as casas.
+declinar|v|Recusar com educação; diminuir.|recusar|Declinou o convite alegando cansaço.
+decidido|a|Firme no que quer.|resoluto|Saiu decidido a não voltar atrás.
+decifrar|v|Descobrir o sentido de algo difícil.|desvendar|Levou a noite para decifrar a carta borrada.
+declarar|v|Dizer com clareza e firmeza.|afirmar|Declarou seu amor no meio da praça.
+decorrer|v|Passar o tempo; resultar de algo.|transcorrer|Decorreram dez anos até se verem de novo.
+dedicar|v|Oferecer com carinho; empregar o tempo em algo.|consagrar|Dedicou o livro à mãe.
+deduzir|v|Concluir a partir de pistas.|inferir|Pelo barro nas botas, deduziu onde ele estivera.
+definitivo|a|Que não vai mais mudar.|final|A despedida parecia definitiva.
+deformar|v|Mudar a forma, estragando.|distorcer|O calor deformou os discos.
+degradar|v|Piorar muito, rebaixar.|deteriorar|O abandono degradou o velho teatro.
+deixar|v|Largar, permitir ou abandonar.|largar|Deixou a cidade sem olhar para trás.
+delicado|a|Frágil, ou gentil e cuidadoso.|sutil|Era um assunto delicado, que pedia cuidado nas palavras.
+delirar|v|Falar e ver coisas sem sentido, por febre ou emoção.|desvairar|Com quarenta graus de febre, delirava e chamava pelo pai.
+delírio|m|Ideias ou visões sem sentido; entusiasmo exagerado.|alucinação|A plateia foi ao delírio quando ele voltou ao palco.
+demasiado|a|Mais do que o necessário.|excessivo|Tinha um zelo demasiado pelas suas coisas.
+demolir|v|Derrubar uma construção ou uma ideia.|destruir|Demoliram a casa onde ele nascera.
+demonstrar|v|Mostrar de forma clara.|evidenciar|Nunca demonstrava o que sentia.
+denunciar|v|Contar às autoridades; revelar sem querer.|delatar|O tremor nas mãos denunciava o nervosismo.
+deparar|v|Encontrar de repente.|topar|Ao abrir a porta, deparou com um cachorro desconhecido.
+depressa|d|Com rapidez.|rapidamente|Comeu depressa para não perder a sessão.
+deprimido|a|Muito abatido e sem vontade.|abatido|Desde a mudança, andava deprimido.
+deriva|f|Sem direção, levado pela água ou pelo acaso.||Depois da demissão, sentiu-se à deriva.
+derramar|v|Deixar cair um líquido.|entornar|Derramou café na única camisa limpa.
+derreter|v|Passar de sólido a líquido; comover-se.|fundir|Derreteu-se todo quando viu a neta.
+derrubar|v|Fazer cair.|abater|A ventania derrubou a velha mangueira.
+desabafar|v|Falar o que está pesando.|confessar|Precisava desabafar com alguém.
+desabrochar|v|Abrir-se como uma flor; começar a mostrar o que é.|florescer|Aos quinze anos, desabrochou seu talento para a música.
+desafiar|v|Chamar para uma disputa; não obedecer.|provocar|Desafiou o primo para uma corrida.
+desafio|m|Algo difícil que se tem de vencer.|prova|Ler mil páginas era um desafio que o animava.
+desajeitado|a|Que faz as coisas sem habilidade.|atrapalhado|Desajeitado, pisou no pé da noiva na dança.
+desamparado|a|Sem ajuda nem proteção.|abandonado|O filhote desamparado miava na chuva.
+desanimar|v|Perder a vontade.|esmorecer|A terceira recusa quase o fez desanimar.
+desaparecer|v|Deixar de ser visto ou de existir.|sumir|O navio desapareceu na neblina.
+desapontar|v|Frustrar a expectativa de alguém.|decepcionar|Não queria desapontar o pai.
+desatento|a|Que não presta atenção.|distraído|Desatento, saiu com um sapato de cada cor.
+desavença|f|Briga, desacordo.|conflito|Uma desavença antiga separava as duas famílias.
+descabido|a|Sem cabimento.|despropositado|Fazer piada no velório foi descabido.
+descarado|a|Sem vergonha nenhuma.|atrevido|O descarado ainda pediu o troco.
+descaso|m|Falta de cuidado ou interesse.|indiferença|O descaso com a praça deixou o mato tomar conta.
+descender|v|Vir de uma família ou antepassado.|provir|Dizia descender de um navegador.
+descobrir|v|Encontrar o que estava escondido ou não se sabia.|achar|Descobriu cartas antigas no sótão.
+desconfiado|a|Que não confia facilmente.|cismado|Desconfiado, contou o troco duas vezes.
+desconforto|m|Falta de conforto ou de tranquilidade.|incômodo|A pergunta causou um desconforto geral.
+descontente|a|Insatisfeito.|contrariado|Os moradores, descontentes, foram à prefeitura.
+descrença|f|Falta de fé ou de confiança.|ceticismo|Olhou o remédio milagroso com descrença.
+descuido|m|Falta de cuidado.|desatenção|Por um descuido, o leite ferveu e sujou o fogão.
+desdenhar|v|Tratar como coisa sem valor.|menosprezar|Desdenhava do que não podia ter.
+desejar|v|Querer muito.|almejar|Desejava apenas uma noite de sono.
+desembaraçado|a|Que age com facilidade, sem timidez.|despachado|A menina desembaraçada falou com o prefeito sem medo.
+desembocar|v|Terminar em, sair em um lugar.|desaguar|A ruela desemboca na praça da igreja.
+desempenho|m|O modo como alguém faz algo.|atuação|Seu desempenho na peça surpreendeu.
+desenvolto|a|Que se move ou fala com naturalidade.|desembaraçado|Desenvolto, puxava conversa com qualquer um.
+desesperar|v|Perder a esperança; ficar muito aflito.|afligir-se|Desesperou-se ao ver que perdera o último trem.
+desfecho|m|Como algo termina.|final|Ninguém esperava aquele desfecho.
+desfrutar|v|Aproveitar com prazer.|gozar|Desfrutou o silêncio da casa vazia.
+desgastar|v|Gastar aos poucos.|corroer|Anos de brigas desgastaram o casamento.
+desgosto|m|Tristeza profunda por uma decepção.|pesar|Morreu, diziam, de desgosto.
+desgraça|f|Acontecimento muito ruim.|infortúnio|Em um ano, caiu sobre eles uma desgraça atrás da outra.
+desistir|v|Deixar de tentar.|renunciar|Quase desistiu, mas faltavam poucas páginas.
+desleal|a|Que trai a confiança.|infiel|Foi desleal com o sócio que o ajudara.
+desleixado|a|Sem capricho.|relaxado|Andava desleixado, de barba por fazer.
+deslocado|a|Fora do lugar; sem se sentir parte.|estranho|Na festa dos ricos, sentia-se deslocado.
+deslumbrante|a|Que encanta pela beleza.|esplêndido|A noiva estava deslumbrante.
+deslumbrar|v|Encantar a ponto de ofuscar.|maravilhar|As luzes da capital deslumbraram o rapaz do interior.
+desmaiar|v|Perder os sentidos.|desfalecer|Desmaiou de calor no meio da fila.
+desmentir|v|Mostrar que algo dito é falso.|negar|Os documentos desmentiram a sua versão.
+despedaçar|v|Quebrar em pedaços.|estraçalhar|A queda despedaçou o vaso da avó.
+despedida|f|O momento de dizer adeus.|adeus|A despedida na estação foi curta para não chorarem.
+despertar|v|Acordar; fazer surgir um sentimento.|acordar|O livro despertou nele a vontade de viajar.
+desprezar|v|Não dar valor, tratar como inferior.|menosprezar|Desprezava quem mentia.
+desprezo|m|Falta total de consideração.|desdém|Olhou o traidor com desprezo.
+destemido|a|Sem medo.|intrépido|O destemido marinheiro saiu no temporal.
+destino|m|O que vai acontecer com alguém; o lugar para onde se vai.|sina|Acreditava que o destino os juntara de novo.
+destoante|a|Que não combina com o resto.|discordante|A risada foi uma nota destoante no velório.
+desvendar|v|Descobrir um segredo.|revelar|A neta desvendou o mistério da caixa trancada.
+desviar|v|Mudar de direção.|afastar|Desviou os olhos para não ser reconhecido.
+deter|v|Parar ou prender.|impedir|Nada o detinha quando queria algo.
+detestar|v|Odiar.|abominar|Detestava acordar cedo aos domingos.
+devagar|d|Com lentidão.|lentamente|Abriu a porta devagar para não acordar ninguém.
+devastar|v|Destruir completamente.|arrasar|O fogo devastou a serra.
+devoção|f|Amor e dedicação profundos.|fervor|Cuidava do jardim com devoção.
+devorar|v|Comer depressa; ler ou consumir com grande vontade.|engolir|Devorou o romance em duas noites.
+dilema|m|Escolha difícil entre duas saídas.|impasse|Vivia o dilema de ficar com a família ou aceitar o emprego longe.
+diminuto|a|Muito pequeno.|minúsculo|Morava num quarto diminuto, onde mal cabia a cama.
+discreto|a|Que não chama atenção nem espalha o que sabe.|reservado|Fez um gesto discreto para avisar que era hora de ir.
+disfarçar|v|Esconder para que não percebam.|dissimular|Sorriu para disfarçar a tristeza.
+disparate|m|Coisa sem sentido.|absurdo|Disse um disparate que fez todos se entreolharem.
+disperso|a|Espalhado; sem concentração.|espalhado|Os papéis estavam dispersos pelo chão.
+dispor|v|Arrumar numa ordem; ter à disposição.|organizar|Dispôs as fotos sobre a mesa em ordem de data.
+distinguir|v|Perceber a diferença.|diferenciar|No escuro, não distinguia o amigo do estranho.
+distração|f|Falta de atenção; passatempo.|desatenção|Por distração, guardou as chaves na geladeira.
+divagação|f|Desvio do assunto com pensamentos soltos.|digressão|Suas divagações duraram o caminho todo.
+divergir|v|Ter opinião diferente; seguir outro rumo.|discordar|Os irmãos divergiam sobre quase tudo.
+divulgar|v|Tornar conhecido.|propagar|Divulgaram a notícia antes da hora.
+dócil|a|Fácil de lidar, obediente.|manso|O cavalo era dócil até com crianças.
+dolorido|a|Que dói; magoado.|sentido|Falou do passado com voz dolorida.
+dominar|v|Ter o controle; conhecer muito bem.|controlar|Dominou a raiva e saiu sem responder.
+duradouro|a|Que dura muito.|permanente|Construíram uma amizade duradoura.
+duvidoso|a|Que gera dúvida ou suspeita.|incerto|Comprou o relógio de um sujeito de fama duvidosa.
+eco|m|Som que se repete ao bater numa superfície.||Gritou e ouviu o eco responder no vale.
+ecoar|v|Repetir-se como um eco.|ressoar|Seus passos ecoavam na igreja vazia.
+edificar|v|Construir.|erguer|Edificaram uma capela no alto do morro.
+efeito|m|Resultado de uma causa.|consequência|O chá teve efeito calmante.
+eficaz|a|Que funciona.|eficiente|Foi um remédio eficaz contra a tosse.
+efusão|f|Demonstração intensa de sentimento.|expansão|Abraçaram-se com efusão no reencontro.
+elegante|a|Fino e de bom gosto.|distinto|Usava um terno elegante, mas velho.
+elogiar|v|Falar bem de alguém ou de algo.|louvar|Elogiou o bolo três vezes para agradar.
+embaraçar|v|Atrapalhar ou deixar sem graça.|constranger|A pergunta o embaraçou diante dos colegas.
+embalar|v|Balançar para acalmar.|ninar|A mãe embalava o bebê cantando baixinho.
+embevecer|v|Encantar profundamente.|extasiar|A paisagem embevecia os viajantes.
+embriagar|v|Deixar bêbado ou fora de si de prazer.|inebriar|O sucesso o embriagou.
+emoção|f|Sentimento forte.|comoção|Com a emoção, não conseguiu ler o discurso.
+empenhar|v|Dar como garantia; dedicar-se muito.|esforçar-se|Empenhou-se em consertar o que quebrara.
+empreitada|f|Tarefa grande e trabalhosa.|empreendimento|Reformar a casa sozinho foi uma empreitada.
+encalhar|v|Ficar preso no fundo; parar sem avançar.|emperrar|O projeto encalhou por falta de dinheiro.
+encantar|v|Causar grande admiração.|fascinar|A vila encantou os visitantes.
+encarar|v|Olhar de frente; enfrentar.|fitar|Encarou o medo e subiu ao palco.
+encarregar|v|Dar a alguém uma tarefa.|incumbir|Encarregaram o mais novo de buscar lenha.
+encobrir|v|Esconder.|ocultar|A neblina encobria o topo da serra.
+encolher|v|Diminuir; recolher o corpo.|contrair|Encolheu-se de frio no banco da praça.
+encontro|m|Momento em que pessoas se veem.|reunião|Marcaram um encontro na porta do cinema.
+encorajar|v|Dar coragem.|animar|A professora o encorajou a continuar escrevendo.
+encruzilhada|f|Lugar onde caminhos se cruzam; momento de decisão.|cruzamento|Aos quarenta, viu-se numa encruzilhada.
+endurecer|v|Ficar duro; perder a sensibilidade.|enrijecer|A vida no mar lhe endureceu o coração.
+enfeitiçar|v|Lançar feitiço; encantar muito.|seduzir|O som da flauta enfeitiçava quem passava.
+enfrentar|v|Encarar uma dificuldade ou adversário.|confrontar|Enfrentou a doença com coragem.
+enfurecer|v|Deixar furioso.|irritar|A injustiça o enfurecia.
+enganar|v|Fazer alguém acreditar no que não é verdade.|iludir|A calmaria enganou os marinheiros.
+engolir|v|Passar para o estômago; suportar calado.|tragar|Engoliu o orgulho e pediu ajuda.
+enigma|m|Algo difícil de entender.|mistério|O sorriso dela era um enigma.
+enlouquecer|v|Perder o juízo.|endoidecer|O silêncio da cela quase o enlouqueceu.
+enorme|a|Muito grande.|imenso|Uma sombra enorme cobriu a parede.
+enraivecer|v|Ficar com raiva.|enfurecer|A zombaria o enraiveceu.
+entardecer|m|O fim da tarde.|crepúsculo|No entardecer, a praça se enchia de gente.
+enterrar|v|Pôr debaixo da terra; esquecer.|sepultar|Enterrou o passado e começou outra vida.
+entrelaçar|v|Juntar cruzando um no outro.|enlaçar|Entrelaçaram os dedos sem dizer nada.
+entregar|v|Passar algo a alguém; dedicar-se por inteiro.|ceder|Entregou-se à leitura e esqueceu o mundo.
+entristecer|v|Ficar triste.|abater|A casa vazia o entristeceu.
+entusiasmo|m|Grande animação.|ânimo|Contava o plano com entusiasmo de criança.
+envelhecer|v|Ficar velho.||Envelheceu depressa depois que a mulher partiu.
+envergonhar|v|Causar vergonha.|constranger|A mentira o envergonhou diante do filho.
+envolver|v|Cobrir em volta; meter alguém em algo.|cercar|A neblina envolvia as casas.
+erguer|v|Levantar.|alçar|Ergueu os olhos do livro quando a porta bateu.
+errar|v|Cometer um engano; andar sem rumo.|vagar|Errou pelas ruas até o amanhecer.
+esbarrar|v|Bater de leve sem querer; encontrar um obstáculo.|chocar|Esbarrou num velho conhecido na esquina.
+escancarar|v|Abrir completamente.|abrir|Escancarou as janelas para o sol entrar.
+escarlate|a|De um vermelho muito vivo.|rubro|Usava um manto escarlate.
+esclarecer|v|Explicar para tirar a dúvida.|elucidar|A carta esclareceu por que ele partira.
+escolher|v|Decidir por um entre vários.|eleger|Escolheu o caminho mais longo para pensar.
+escuridão|f|Falta de luz.|trevas|Tateou na escuridão até achar o fósforo.
+esforço|m|Força que se faz para conseguir algo.|empenho|Com esforço, levantou a tampa do baú.
+esfriar|v|Ficar frio; perder o entusiasmo.|arrefecer|A amizade esfriou com a distância.
+esgotar|v|Acabar por completo; cansar muito.|exaurir|A paciência dele se esgotou.
+esmagar|v|Apertar até destruir; vencer de modo arrasador.|triturar|Sentiu o peso da culpa esmagar o peito.
+espanto|m|Surpresa grande.|assombro|Para espanto de todos, ele riu.
+esperança|f|Confiança de que algo bom vai acontecer.|expectativa|Ainda tinha esperança de encontrar o cão.
+esperto|a|Que entende e age rápido.|sagaz|O menino esperto achou o esconderijo.
+espiar|v|Olhar escondido.|espreitar|Espiou pela fechadura.
+esplendor|m|Brilho ou beleza muito grandes.|fulgor|O palácio já não tinha o esplendor de antes.
+esquecer|v|Não lembrar.|olvidar|Esqueceu o nome, mas não o rosto.
+esquisito|a|Estranho.|esdrúxulo|Fez um barulho esquisito durante a noite.
+estabelecer|v|Fixar, criar algo que passa a valer.|instituir|A avó estabeleceu que domingo era dia de almoço juntos.
+estagnar|v|Parar de avançar.|paralisar|A conversa estagnou num silêncio incômodo.
+estampar|v|Imprimir; mostrar claramente.|exibir|Seu rosto estampava a alegria.
+estarrecer|v|Deixar muito assustado ou chocado.|aterrorizar|O relato estarreceu a cidade.
+estender|v|Esticar, alongar ou oferecer.|esticar|Estendeu a mão ao antigo rival.
+estimar|v|Ter carinho e respeito; calcular por alto.|apreciar|Estimava o velho professor como a um pai.
+estimular|v|Dar impulso, incentivar.|incitar|O prêmio o estimulou a escrever mais.
+estranhar|v|Achar diferente do normal.|surpreender-se|Estranhou o silêncio das crianças.
+estreito|a|Com pouca largura.|apertado|Seguiam por um corredor estreito.
+estremecer|v|Tremer de repente.|tremer|O trovão fez a casa estremecer.
+estrondoso|a|Que faz muito barulho; muito grande.|retumbante|Ouviu-se um aplauso estrondoso.
+eterno|a|Que não tem fim.|perpétuo|A espera parecia eterna.
+evidente|a|Que se vê sem precisar de explicação.|claro|Era evidente que ele não tinha dormido.
+evitar|v|Fugir de algo, não deixar acontecer.|esquivar-se|Evitava passar pela rua onde ela morava.
+exagerar|v|Fazer ou contar mais do que é.|aumentar|O pescador exagerava o tamanho do peixe.
+exaltado|a|Muito agitado ou irritado.|inflamado|Falava exaltado, batendo na mesa.
+examinar|v|Olhar com atenção.|inspecionar|Examinou a carta contra a luz.
+exausto|a|Sem nenhuma força.|esgotado|Chegou exausto e caiu na cama vestido.
+excêntrico|a|Fora do comum no jeito de ser.|extravagante|O excêntrico morador criava patos na sala.
+excessivo|a|Demais.|exagerado|O calor excessivo murchou as plantas.
+exibir|v|Mostrar.|ostentar|Exibia a medalha a quem quisesse ver.
+exigente|a|Que cobra muito.|rigoroso|Era um leitor exigente, que largava livro ruim.
+exilar|v|Obrigar a sair do país.|desterrar|Exilaram o poeta por causa de um verso.
+experiente|a|Que já fez muito algo e por isso sabe.|versado|O marinheiro experiente leu as nuvens e mandou voltar.
+extraordinário|a|Muito fora do comum.|notável|Tinha uma memória extraordinária.
+extravagante|a|Exagerado e fora do padrão.|excêntrico|Usava um chapéu extravagante com penas.
+fabuloso|a|Que parece de fábula, enorme ou maravilhoso.|fantástico|Falava de um tesouro fabuloso escondido na serra.
+façanha|f|Feito difícil e admirável.|proeza|Atravessar o rio a nado foi uma façanha.
+facilitar|v|Tornar fácil.|simplificar|A escada nova facilitou a vida da avó.
+faísca|f|Fagulha que salta do fogo.|centelha|Uma faísca bastou para incendiar o palheiro.
+falecer|v|Morrer.|expirar|Faleceu dormindo, aos noventa anos.
+fardo|m|Carga pesada; algo difícil de suportar.|peso|O segredo tornou-se um fardo.
+farto|a|Abundante; cansado de algo.|cansado|Estava farto de promessas.
+fascinar|v|Atrair de modo irresistível.|encantar|O mar o fascinava desde pequeno.
+fatigado|a|Cansado.|exausto|Fatigado da marcha, sentou-se numa pedra.
+fecundar|v|Tornar fértil; dar origem.|fertilizar|A leitura fecundava sua imaginação.
+feitiço|m|Ato de magia para mudar o que acontece.|encantamento|Dizia que o amor era efeito de um feitiço.
+feroz|a|Muito bravo e violento.|selvagem|Um cão feroz guardava o portão.
+fértil|a|Que produz muito.|fecundo|Tinha uma imaginação fértil.
+festejar|v|Comemorar.|celebrar|Festejaram a volta com vinho e música.
+fiel|a|Que não trai nem abandona.|leal|O cão fiel esperou o dono na porta.
+figurar|v|Fazer parte; imaginar.|constar|Seu nome figurava na lista dos aprovados.
+findo|a|Que acabou.|terminado|Findo o verão, voltaram para a cidade.
+fingir|v|Fazer parecer o que não é.|simular|Fingiu que dormia para não se despedir.
+firme|a|Que não se move nem muda.|estável|Disse não com voz firme.
+fitar|v|Olhar fixamente.|encarar|Fitou o horizonte sem dizer palavra.
+fixar|v|Prender ou olhar sem desviar.|cravar|Fixou na memória cada detalhe da sala.
+florescer|v|Dar flores; prosperar.|vicejar|A cidade floresceu com a chegada do trem.
+fluente|a|Que corre ou fala com facilidade.|fluido|Era fluente em três línguas.
+fome|f|Vontade ou necessidade de comer.|apetite|Depois da caminhada, a fome apertou.
+fortalecer|v|Tornar mais forte.|reforçar|A dificuldade fortaleceu a amizade.
+fortuna|f|Muito dinheiro; sorte.|riqueza|Teve a fortuna de encontrar bons amigos.
+fracassar|v|Não conseguir.|malograr|Fracassou duas vezes antes de acertar.
+frágil|a|Que quebra ou adoece facilmente.|delicado|A velha carta estava frágil como asa de borboleta.
+franco|a|Que diz o que pensa.|sincero|Para ser franco, não gostei do final.
+franzir|v|Enrugar a testa ou o tecido.|enrugar|Franziu a testa ao ouvir o preço.
+fraqueza|f|Falta de força; ponto fraco.|debilidade|Sua fraqueza era o doce de leite.
+frescor|m|Sensação de coisa fresca e nova.|viço|Gostava do frescor da manhã.
+fúnebre|a|Relativo à morte e ao enterro.|lúgubre|A marcha fúnebre ecoava pela rua.
+furioso|a|Com muita raiva.|enfurecido|Saiu furioso, batendo a porta.
+furtar|v|Tirar escondido o que é de outro.|subtrair|Furtaram a carteira dele no bonde.
+galope|m|A corrida mais rápida do cavalo.||Partiu a galope para avisar a vila.
+gemido|m|Som baixo de dor ou queixa.|lamento|Um gemido vinha do quarto ao lado.
+generoso|a|Que dá sem economizar.|liberal|Foi generoso na gorjeta.
+genial|a|De inteligência rara.|brilhante|Teve a ideia genial de usar o lençol como vela.
+gentil|a|Atencioso e delicado.|amável|O rapaz gentil cedeu o assento.
+germe|m|Começo de alguma coisa.|semente|Ali nasceu o germe da revolta.
+gesto|m|Movimento do corpo ou atitude.|aceno|Foi um gesto simples que ela nunca esqueceu.
+glorioso|a|Cheio de glória.|memorável|Lembrava os dias gloriosos do time.
+golpe|m|Pancada; ataque súbito ou trapaça.|pancada|A notícia foi um golpe duro.
+gozar|v|Aproveitar; também zombar.|desfrutar|Gozava de boa saúde aos oitenta.
+gracioso|a|Que tem graça e leveza.|encantador|A menina fez uma reverência graciosa.
+grandioso|a|Que impressiona pelo tamanho ou valor.|imponente|O pôr do sol foi grandioso.
+gratidão|f|Sentimento de quem agradece.|reconhecimento|Olhou o médico com gratidão.
+grosseiro|a|Sem educação ou mal-acabado.|rude|Deu uma resposta grosseira e se arrependeu.
+habitar|v|Morar.|residir|Habitavam uma cabana na beira do lago.
+hábito|m|Costume; roupa de religioso.|costume|Tinha o hábito de ler antes de dormir.
+hálito|m|O ar que sai da boca.|bafo|No frio, o hálito virava fumaça.
+harmonia|f|Acordo e equilíbrio entre as partes.|concórdia|A casa vivia em harmonia até a herança.
+herdar|v|Receber de quem morreu ou dos pais.||Herdou do avô o relógio e a teimosia.
+hesitação|f|Demora por dúvida.|indecisão|Depois de um instante de hesitação, abriu a carta.
+honrar|v|Respeitar e cumprir o que prometeu.|cumprir|Honrou a palavra mesmo perdendo dinheiro.
+horizonte|m|A linha onde o céu parece tocar a terra.||Um navio surgiu no horizonte.
+humilde|a|Simples, sem orgulho.|modesto|Era um homem humilde, que não falava dos próprios feitos.
+humilhar|v|Rebaixar alguém.|envergonhar|O patrão o humilhou na frente dos colegas.
+idêntico|a|Exatamente igual.|igual|Os gêmeos eram idênticos.
+ignorar|v|Não saber ou fingir não perceber.|desconhecer|Ignorou o cumprimento e seguiu em frente.
+iluminar|v|Encher de luz.|clarear|Um sorriso iluminou o seu rosto.
+ilusão|f|Engano dos sentidos ou da esperança.|miragem|Vivia na ilusão de que ela voltaria.
+imaginar|v|Criar na mente.|conceber|Imaginava o mar antes de conhecê-lo.
+imenso|a|Muito grande.|vasto|O céu parecia imenso no campo.
+impaciente|a|Que não consegue esperar.|ansioso|Batia o pé, impaciente, na fila.
+impedir|v|Não deixar acontecer.|obstar|A chuva impediu a viagem.
+implicar|v|Provocar; ter como consequência.|acarretar|Aceitar o cargo implicava mudar de cidade.
+impor|v|Obrigar a aceitar.|obrigar|Impôs silêncio com um só olhar.
+impressionar|v|Causar forte impressão.|comover|A calma dele impressionou o juiz.
+impulso|m|Vontade súbita que leva a agir.|ímpeto|Comprou a passagem por impulso.
+inacreditável|a|Difícil de acreditar.|incrível|Contou uma história inacreditável.
+inalcançável|a|Que não se pode alcançar.|inatingível|A estrela parecia um sonho inalcançável.
+incerteza|f|Falta de certeza.|dúvida|A incerteza era pior que a má notícia.
+incomodar|v|Perturbar.|importunar|A luz do corredor o incomodava.
+incompreensível|a|Que não se entende.|ininteligível|Murmurou algo incompreensível dormindo.
+inconsolável|a|Que nada consola.|desolado|A viúva chorava inconsolável.
+incrédulo|a|Que não acredita.|cético|Olhou incrédulo para o bilhete premiado.
+indiferença|f|Falta de interesse ou sentimento.|apatia|A indiferença dela doía mais que o ódio.
+indiferente|a|Que não se importa.|alheio|Ficou indiferente aos elogios.
+indignado|a|Revoltado com uma injustiça.|revoltado|Saiu indignado com o preço da passagem.
+indiscreto|a|Que se mete no que não é seu ou conta o que não devia.|intrometido|A pergunta indiscreta calou a mesa.
+indispensável|a|Que não pode faltar.|essencial|O casaco era indispensável naquela serra.
+indomável|a|Que não se deixa dominar.|bravio|Tinha um espírito indomável.
+inesperado|a|Que ninguém esperava.|imprevisto|A visita inesperada atrapalhou o jantar.
+inesquecível|a|Que não se esquece.|memorável|Foi um verão inesquecível.
+infeliz|a|Que não é feliz; que deu errado.|desditoso|Fez um comentário infeliz sobre o falecido.
+inferno|m|Lugar de castigo; situação insuportável.||A casa virou um inferno com a reforma.
+infinito|a|Sem fim.|ilimitado|Tinha uma paciência infinita com as crianças.
+ingênuo|a|Que acredita sem malícia.|cândido|Ingênuo, emprestou dinheiro a um desconhecido.
+ingrato|a|Que não reconhece o bem recebido.|mal-agradecido|O filho ingrato nunca escreveu.
+inimigo|m|Quem quer o mal de outro.|adversário|Fez do vizinho um inimigo por causa de um muro.
+inocente|a|Sem culpa; sem maldade.|puro|Provou que era inocente.
+inquieto|a|Que não sossega.|agitado|Passou a noite inquieto, sem posição na cama.
+insatisfeito|a|Que não está contente.|descontente|Vivia insatisfeito com o que tinha.
+insistir|v|Repetir o pedido ou a tentativa.|teimar|Insistiu até que o deixaram entrar.
+inspirar|v|Puxar o ar; despertar ideias.|motivar|O pôr do sol o inspirou a pintar.
+instante|m|Um momento muito curto.|momento|Por um instante, achou que era o pai.
+intenso|a|Muito forte.|vivo|Sentiu uma alegria intensa.
+interrogar|v|Fazer perguntas com insistência.|inquirir|Interrogaram o rapaz por três horas.
+intimidade|f|Proximidade e confiança entre pessoas.|familiaridade|Tinham intimidade para ficar em silêncio juntos.
+intriga|f|Fofoca que causa briga; trama de uma história.|enredo|A intriga dos parentes separou o casal.
+intrigar|v|Despertar curiosidade.|instigar|Aquele bilhete sem nome o intrigava.
+inundação|f|Água que cobre tudo.|enchente|A inundação levou os móveis.
+invadir|v|Entrar à força.|assaltar|A tristeza o invadiu sem aviso.
+inveja|f|Mal-estar pelo que o outro tem.|cobiça|Olhou com inveja a casa do irmão.
+invejar|v|Querer o que é do outro.|cobiçar|Invejava quem dormia sem preocupações.
+invisível|a|Que não se pode ver.||Parecia haver um muro invisível entre os dois.
+ironia|f|Dizer o contrário do que se pensa para criticar ou brincar.|sarcasmo|"Que pontualidade!", disse com ironia a quem chegou duas horas depois.
+irreparável|a|Que não tem conserto.|irremediável|A morte do poeta foi uma perda irreparável.
+irrequieto|a|Que não para quieto.|travesso|O menino irrequieto subia em tudo.
+irritar|v|Deixar nervoso ou bravo.|enervar|O tique-taque do relógio o irritava.
+isolar|v|Separar dos outros.|apartar|Isolou-se no sítio para escrever.
+jornada|f|Caminhada ou viagem longa; dia de trabalho.|percurso|A jornada até a vila durou três dias.
+jurar|v|Prometer com firmeza.|prometer|Jurou que nunca mais voltaria ali.
+justo|a|Que age com justiça; apertado.|íntegro|O velho juiz era conhecido por ser justo.
+lamentar|v|Sentir pesar.|deplorar|Lamentou não ter dito adeus.
+lamento|m|Queixa ou choro de tristeza.|gemido|O vento parecia um lamento.
+largar|v|Soltar, abandonar.|soltar|Largou o emprego para viajar.
+lástima|f|Coisa que dá pena.|pesar|É uma lástima que o teatro tenha fechado.
+lastimar|v|Lamentar.|deplorar|Lastimava a juventude perdida.
+leal|a|Que não trai.|fiel|Foi leal ao amigo até o fim.
+legado|m|O que se deixa para quem vem depois.|herança|Deixou como legado mil cartas.
+lembrança|f|Algo que fica na memória.|recordação|O cheiro de café trazia lembranças da avó.
+lento|a|Devagar.|vagaroso|O relógio parecia lento naquela espera.
+leveza|f|Qualidade do que é leve.|suavidade|Contava desgraças com leveza.
+libertar|v|Deixar livre.|soltar|Perdoar o libertou de um peso antigo.
+loucura|f|Falta de juízo; coisa sem sentido.|insensatez|Sair no temporal foi uma loucura.
+luminoso|a|Que dá luz.|brilhante|Era uma manhã luminosa.
+luto|m|Tristeza e tempo de sofrimento pela morte de alguém.|pesar|Vestiu preto durante um ano de luto.
+madrugada|f|As horas antes de amanhecer.||Leu até de madrugada.
+magnífico|a|Muito bonito ou grandioso.|esplêndido|A vista era magnífica.
+mágoa|f|Tristeza que fica depois de uma ofensa.|ressentimento|Guardou mágoa do irmão por anos.
+maldade|f|Vontade de fazer o mal.|perversidade|Havia maldade no seu riso.
+maldizer|v|Falar mal ou rogar praga.|praguejar|Maldisse o dia em que saiu de casa.
+maltrapilho|a|Vestido com trapos.|esfarrapado|Um menino maltrapilho pedia pão.
+manso|a|Calmo, sem agressividade.|dócil|O rio corria manso.
+maravilha|f|Coisa que causa grande admiração.|prodígio|Para o menino, o circo era uma maravilha.
+marcante|a|Que deixa lembrança forte.|memorável|Foi um professor marcante.
+medonho|a|Que mete medo.|horrendo|Ouviu-se um grito medonho.
+meditar|v|Pensar com calma e profundidade.|refletir|Sentava à beira do rio para meditar.
+meigo|a|Doce e carinhoso.|terno|Tinha um olhar meigo.
+melancolia|f|Tristeza calma e demorada, sem motivo claro.|nostalgia|A chuva lhe trazia uma melancolia boa.
+melodia|f|Sequência de sons agradável.|canção|Assobiava uma melodia antiga.
+menosprezar|v|Dar menos valor do que merece.|subestimar|Não menospreze quem fala pouco.
+mentira|f|O que se diz sabendo que não é verdade.|falsidade|Uma mentira puxou outra até ninguém saber a verdade.
+mergulhar|v|Entrar na água; dedicar-se por inteiro.|imergir|Mergulhou no livro e não ouviu chamarem.
+mesquinhez|f|Falta de generosidade.|avareza|A mesquinhez do tio virou piada na família.
+minucioso|a|Que cuida de cada detalhe.|detalhado|Fez um exame minucioso do bilhete.
+miragem|f|Imagem falsa que se vê no calor; ilusão.|ilusão|A água no deserto era só miragem.
+miserável|a|Muito pobre; digno de pena ou desprezo.|infeliz|Vivia num barraco miserável.
+mistério|m|O que não se consegue explicar.|enigma|O sumiço do colar continua um mistério.
+moderado|a|Sem exageros.|comedido|Bebia com moderado prazer.
+modesto|a|Simples, sem luxo nem vaidade.|humilde|Morava numa casa modesta.
+moribundo|a|Que está morrendo.|agonizante|O moribundo pediu um copo de água.
+murmúrio|m|Som baixo e contínuo.|sussurro|Ouvia o murmúrio do riacho.
+nitidez|f|Clareza do que se vê ou entende.|clareza|Lembrava com nitidez o rosto da mãe.
+nobre|a|De família ilustre; de caráter elevado.|digno|Teve o gesto nobre de dividir o prêmio.
+nostalgia|f|Saudade do que passou.|saudade|A foto da escola lhe deu nostalgia.
+obstinação|f|Teimosia firme.|pertinácia|Com obstinação, reconstruiu a casa.
+ocultar|v|Esconder.|encobrir|Ocultou a carta no fundo da gaveta.
+ofegante|a|Respirando com dificuldade.|arfante|Chegou ofegante depois de subir a ladeira.
+ofuscar|v|Atrapalhar a visão com luz; brilhar mais que outro.|deslumbrar|O sol ofuscou o motorista.
+opressão|f|Domínio cruel; sensação de aperto.|tirania|Cresceu sob a opressão de um pai severo.
+opulência|f|Riqueza exibida.|fartura|A opulência do salão o deixou sem jeito.
+ousadia|f|Coragem de fazer o que outros não fariam.|audácia|Teve a ousadia de interromper o rei.
+pacato|a|Calmo, sem agitação.|sossegado|Era uma cidade pacata.
+pálpebra|f|A pele que cobre o olho.||Suas pálpebras pesavam de sono.
+paciência|f|Capacidade de esperar sem se irritar.|resignação|Teve paciência de ouvir a mesma história dez vezes.
+pasmo|m|Espanto grande.|assombro|Ficou parado, num pasmo sem fim.
+pavor|m|Medo muito forte.|terror|Tinha pavor de trovão.
+penoso|a|Que causa sofrimento ou exige muito.|árduo|Foi penoso deixar a casa.
+penumbra|f|Luz fraca, meio escuro.|meia-luz|Conversavam na penumbra da sala.
+percorrer|v|Passar por um lugar do começo ao fim.|atravessar|Percorreu o corredor olhando cada retrato.
+perplexo|a|Sem saber o que pensar.|atônito|Ficou perplexo com a resposta.
+perseverar|v|Continuar apesar das dificuldades.|persistir|Perseverou até aprender a ler.
+persistir|v|Continuar, não parar.|insistir|A febre persistiu por três dias.
+persuadir|v|Convencer.|convencer|Persuadiu o pai a vender o carro.
+perturbar|v|Tirar o sossego.|inquietar|A pergunta o perturbou a noite toda.
+perverso|a|Que tem prazer no mal.|malvado|O sorriso perverso do vilão gelava o sangue.
+pesar|m|Tristeza, mágoa.|desgosto|Com pesar, comunicaram a morte do mestre.
+piedade|f|Pena que leva a ajudar ou perdoar.|compaixão|Teve piedade do inimigo ferido.
+pranto|m|Choro forte.|choro|Caiu em pranto ao ler a carta.
+prantear|v|Chorar a perda de alguém.|lamentar|A cidade pranteou o seu poeta.
+precaução|f|Cuidado tomado antes.|cautela|Por precaução, levou um casaco.
+prodigioso|a|Extraordinário, quase inacreditável.|assombroso|O menino tinha uma memória prodigiosa.
+profundo|a|Muito fundo; intenso.|intenso|Caiu num sono profundo.
+proeza|f|Ato de coragem ou habilidade.|façanha|Contava suas proezas de juventude.
+prudente|a|Que age com cuidado.|sensato|Foi prudente esperar o rio baixar.
+queixume|m|Queixa repetida.|lamúria|Cansou-se dos queixumes do vizinho.
+radiante|a|Que irradia alegria ou luz.|exultante|A noiva estava radiante.
+rancoroso|a|Que guarda raiva por muito tempo.|vingativo|Era rancoroso e lembrava cada ofensa.
+recear|v|Ter medo de que algo aconteça.|temer|Receava acordar o pai.
+receio|m|Medo de que algo dê errado.|temor|Falou com receio de ser mal compreendido.
+recordar|v|Lembrar.|relembrar|Recordava o riso do irmão.
+recuar|v|Andar para trás; desistir de avançar.|retroceder|Recuou quando viu o cachorro.
+refletir|v|Pensar com calma; devolver a imagem.|ponderar|Refletiu antes de responder.
+refúgio|m|Lugar seguro para se abrigar.|abrigo|A biblioteca era o seu refúgio.
+regressar|v|Voltar.|retornar|Regressou à vila depois de vinte anos.
+rememorar|v|Trazer de volta à memória.|recordar|Passaram a noite rememorando a infância.
+remoer|v|Pensar sem parar no mesmo assunto.|ruminar|Ficou remoendo a discussão.
+remorso|m|Dor por ter feito algo errado.|arrependimento|O remorso não o deixava dormir.
+renúncia|f|Abrir mão de algo por vontade própria.|abdicação|A renúncia ao cargo surpreendeu a todos.
+repouso|m|Descanso.|sossego|O médico recomendou repouso.
+resguardar|v|Proteger.|preservar|Resguardou a carta da chuva.
+resmungar|v|Reclamar baixinho.|murmurar|Saiu resmungando que ninguém o ouvia.
+ressentimento|m|Mágoa que não passa.|rancor|Falava do ex-sócio com ressentimento.
+revelar|v|Mostrar o que estava escondido.|desvendar|Revelou o segredo no leito de morte.
+reverência|f|Profundo respeito; inclinação do corpo.|veneração|Folheava o livro antigo com reverência.
+rigor|m|Severidade ou exatidão.|severidade|O inverno chegou com rigor.
+rumor|m|Notícia que corre sem confirmação; som baixo.|boato|Corria o rumor de que o dono fugira.
+sagrado|a|Que merece respeito religioso ou especial.|santo|O almoço de domingo era sagrado.
+saudoso|a|Que sente ou deixa saudade.|nostálgico|Falava do saudoso avô com carinho.
+sereno|a|Calmo.|tranquilo|Encarou a notícia com o rosto sereno.
+severo|a|Rígido, exigente.|austero|O olhar severo do pai bastava.
+silencioso|a|Sem barulho.|quieto|A casa estava estranhamente silenciosa.
+sobressalto|m|Susto repentino.|alarme|Acordou em sobressalto com a buzina.
+solidão|f|Estar só ou sentir-se só.|isolamento|A solidão pesava mais à noite.
+solitário|a|Que vive ou está só.|só|Um farol solitário vigiava a costa.
+sombrio|a|Escuro; triste e ameaçador.|lúgubre|Tinha um ar sombrio.
+sorrateiro|a|Que age escondido, sem ser notado.|furtivo|O gato, sorrateiro, roubou o peixe.
+sossego|m|Calma, paz.|tranquilidade|Só queria um pouco de sossego.
+suave|a|Delicado, sem força.|brando|Uma brisa suave movia a cortina.
+submisso|a|Que obedece sem reclamar.|obediente|Cansou de ser submisso ao irmão.
+suplicar|v|Pedir com muita insistência e humildade.|implorar|Suplicou que não o deixassem ali.
+surpreender|v|Pegar de surpresa.|espantar|A neve surpreendeu a cidade.
+suspirar|v|Soltar o ar devagar por tristeza, alívio ou desejo.||Suspirou aliviado ao ver o filho.
+sussurrar|v|Falar bem baixinho.|cochichar|Sussurrou o segredo no ouvido da amiga.
+temer|v|Ter medo.|recear|Temia o que podia encontrar no porão.
+temor|m|Medo.|receio|Olhava o mar com temor e respeito.
+ternura|f|Carinho delicado.|meiguice|Acariciou o rosto da filha com ternura.
+tormento|m|Sofrimento grande e contínuo.|suplício|A espera pelo resultado foi um tormento.
+travesso|a|Que faz travessuras.|traquinas|O menino travesso escondeu os sapatos do tio.
+tristonho|a|Com ar triste.|melancólico|Ficou tristonho na janela vendo a chuva.
+turvo|a|Sem transparência; confuso.|opaco|A água do rio ficou turva depois da chuva.
+ultraje|m|Ofensa muito grave.|afronta|Considerou um ultraje ser chamado de ladrão.
+vagar|v|Andar sem rumo.|perambular|Vagou pela cidade a noite inteira.
+vaidade|f|Orgulho exagerado da própria imagem.|presunção|Por vaidade, não usava os óculos.
+valente|a|Corajoso.|bravo|A valente senhora espantou o ladrão com a vassoura.
+vasto|a|Muito extenso.|amplo|Diante deles se abria um vasto campo.
+velar|v|Passar a noite cuidando; cobrir.|vigiar|Velou o sono do filho doente.
+veneração|f|Respeito e admiração muito profundos.|reverência|Falava do mestre com veneração.
+vertigem|f|Tontura, sensação de que tudo gira.|tontura|Olhou para baixo e sentiu vertigem.
+vestígio|m|Sinal que sobra de algo que passou.|rastro|Não restou vestígio da antiga casa.
+vigília|f|Tempo sem dormir, de guarda ou oração.|insônia|Depois de duas noites de vigília, caiu no sono.
+vigoroso|a|Cheio de força.|robusto|Deu um aperto de mão vigoroso.
+vingança|f|Fazer mal a quem fez mal.|desforra|Passou anos planejando a vingança.
+vislumbre|m|Visão rápida ou incompleta.|relance|Teve um vislumbre do rosto na janela.
+voragem|f|Redemoinho que engole; o que consome tudo.|abismo|Foi tragado pela voragem das dívidas.
+zombar|v|Fazer pouco de alguém.|caçoar|Zombavam do seu jeito de falar.
+zombaria|f|Ato de ridicularizar.|troça|Ouviu as zombarias de cabeça baixa.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
