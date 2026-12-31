@@ -17205,6 +17205,457 @@ executante|s|Quem executa uma obra ou música.|intérprete|O executante afinou.
 expansivo|a|Comunicativo.|efusivo|É uma pessoa expansiva.
 exuberância|f|Abundância, vigor.|fartura|Admirou a exuberância da mata.
 ex-voto|m|Objeto oferecido por uma graça.||A igreja guarda ex-votos.
+fã|s|Admirador entusiasmado.|admirador|Sou fã desse autor.
+fábrica|f|Lugar onde se produz em série.|indústria|Trabalha numa fábrica de papel.
+fabricação|f|Ato de fabricar.|produção|A fabricação é artesanal.
+fabricante|s|Quem fabrica.|produtor|O fabricante deu garantia.
+fabulação|f|Invenção de histórias.|invenção|Tem grande poder de fabulação.
+facada|f|Golpe de faca.|punhalada|Levou uma facada.
+faccioso|a|Que toma partido sem justiça.|parcial|Foi um relato faccioso.
+faceta|f|Lado, aspecto.|aspecto|Mostrou outra faceta.
+facetado|a|Talhado em várias faces.|lapidado|O cristal é facetado.
+facial|a|Do rosto.||Fez uma massagem facial.
+facilidade|f|Falta de dificuldade; jeito.|desenvoltura|Aprende com facilidade.
+fac-símile|m|Cópia exata.|reprodução|Comprou o fac-símile do manuscrito.
+factível|a|Que se pode fazer.|viável|É um plano factível.
+facto|m|Fato.|fato|É um facto conhecido.
+factótum|m|Quem faz de tudo.|faz-tudo|Era o factótum da casa.
+factual|a|Baseado em fatos.|real|É um relato factual.
+faculdade|f|Escola superior; capacidade.|aptidão|Entrou na faculdade.
+facultar|v|Permitir, conceder.|permitir|Vão facultar o acesso.
+facultativo|a|Opcional.|opcional|A presença é facultativa.
+fada|f|Ser mágico das histórias.||A fada deu três dons.
+fadário|m|Destino penoso.|sina|Cumpriu seu fadário.
+fadista|s|Quem canta fado.||A fadista emocionou.
+fagote|m|Instrumento de sopro grave.||Toca fagote.
+faiança|f|Louça de barro esmaltado.||O prato é de faiança.
+faisão|m|Ave de penas coloridas.||Serviram faisão.
+faiscar|v|Soltar faíscas ou brilhar.|cintilar|Os olhos pareciam faiscar.
+fajuto|a|Falso ou ruim.|ordinário|Era um relógio fajuto.
+falacioso|a|Enganoso.|ilusório|É um argumento falacioso.
+falado|a|Muito comentado.|famoso|É o livro mais falado do ano.
+falador|a|Que fala muito.|tagarela|É um vizinho falador.
+falante|a|Que fala muito.|loquaz|Acordou falante.
+falecimento|m|Morte.|óbito|Soube do falecimento.
+falho|a|Com defeito ou incompleto.|imperfeito|É um argumento falho.
+falido|a|Que faliu.|quebrado|Era um comerciante falido.
+falir|v|Quebrar um negócio.|quebrar|A firma vai falir.
+falível|a|Que pode errar.||Todo juiz é falível.
+falsete|m|Voz aguda forçada.||Cantou em falsete.
+falsificação|f|Cópia fraudulenta.|adulteração|O quadro é uma falsificação.
+falsificador|s|Quem imita para enganar.|falsário|O falsificador assinava bem.
+falsificar|v|Imitar para enganar.|adulterar|Tentou falsificar a assinatura.
+famigerado|a|De má fama.|mal-afamado|É o famigerado bandido.
+familiar|a|Da família; conhecido.|íntimo|O rosto me é familiar.
+familiaridade|f|Intimidade, conhecimento.|intimidade|Tratava com familiaridade.
+familiarizar|v|Acostumar-se.|habituar|Vai se familiarizar com o estilo.
+fanatismo|m|Paixão cega.|sectarismo|O fanatismo cega.
+fandango|m|Dança popular animada.||Dançaram fandango.
+faneca|f|Pedaço pequeno.|bocado|Comeu uma faneca de pão.
+fanfarronice|f|Gabolice.|bravata|Ninguém ligou para a fanfarronice.
+fanho|a|Que fala pelo nariz.|fanhoso|O menino é fanho.
+faniquito|m|Ataque de nervos.|chilique|Teve um faniquito.
+fantasmagórico|a|Que parece assombração.|espectral|Havia uma luz fantasmagórica.
+fantástico|a|Imaginário; extraordinário.|fabuloso|É um conto fantástico.
+farda|f|Uniforme militar.|uniforme|Vestiu a farda.
+faringe|f|Canal no fundo da boca.||A faringe está inflamada.
+faringite|f|Inflamação na garganta.||Está com faringite.
+fariseu|m|Antigo grupo judaico; hipócrita.|hipócrita|Chamou-o de fariseu.
+farmacêutico|s|Quem prepara e vende remédios.|boticário|A farmacêutica explicou a dose.
+farmácia|f|Loja de remédios.|drogaria|Foi à farmácia.
+farmacologia|f|Estudo dos remédios.||Estuda farmacologia.
+farnel|m|Comida levada em viagem.|merenda|Preparou o farnel.
+faro|m|Olfato; intuição.|olfato|O cão tem bom faro.
+faroeste|m|Filme ou livro do oeste americano.||Adora um faroeste.
+farofa|f|Farinha torrada com temperos.||Fez farofa de ovo.
+faroleiro|s|Quem cuida do farol; contador de vantagem.||O faroleiro morava na torre.
+farpela|f|Roupa.|traje|Vestiu a melhor farpela.
+farrear|v|Divertir-se na noite.|festejar|Saíram para farrear.
+farripas|f|Cabelos ralos.|fiapos|Restavam-lhe poucas farripas.
+farroupilha|a|Da Revolução Farroupilha, no Sul.||O romance se passa na guerra farroupilha.
+farta|f|Usa-se em "à farta": com abundância.||Comeu à farta.
+fascinação|f|Encantamento.|fascínio|Olhou com fascinação.
+fascinante|a|Que encanta muito.|deslumbrante|É uma história fascinante.
+fascismo|m|Regime autoritário e violento.||O livro denuncia o fascismo.
+fascista|a|Do fascismo.||Combateu o regime fascista.
+fatalismo|m|Crença de que tudo está marcado.||Havia fatalismo na fala.
+fatiar|v|Cortar em fatias.||Vá fatiar o pão.
+fatiota|f|Roupa, traje.|indumentária|Pôs uma fatiota nova.
+faturamento|m|Total das vendas.|receita|O faturamento subiu.
+faturar|v|Ganhar com vendas.|lucrar|Vão faturar bastante.
+fauno|m|Ser mítico com pernas de bode.|sátiro|O fauno tocava flauta.
+faustoso|a|Luxuoso.|pomposo|Deu um banquete faustoso.
+fautor|s|Quem provoca ou favorece.|causador|Foi o fautor da discórdia.
+favela|f|Conjunto de moradias populares.|comunidade|Nasceu numa favela.
+favor|m|Ajuda, gentileza.|obséquio|Pode me fazer um favor?
+favorável|a|A favor.|propício|O vento é favorável.
+favorecido|a|Beneficiado.|privilegiado|Sentiu-se favorecido.
+favoritismo|m|Proteção injusta.|parcialidade|Houve favoritismo.
+favorito|a|Preferido.|predileto|É meu autor favorito.
+faxineiro|s|Quem faz faxina.||A faxineira chegou.
+faz-tudo|s|Quem faz vários serviços.|factótum|Era o faz-tudo do bairro.
+fazendeiro|s|Dono de fazenda.||O fazendeiro criava gado.
+fazer|v|Criar, realizar.|realizar|Vou fazer um bolo.
+fé|f|Crença firme.|crença|Tem fé.
+fealdade|f|Feiura.|feiura|A fealdade do monstro assustava.
+febre|f|Temperatura alta do corpo.||Está com febre.
+fecal|a|Das fezes.||Fez exame fecal.
+fechado|a|Que não está aberto; reservado.|cerrado|A porta está fechada.
+fechadura|f|Peça que tranca com chave.|fecho|A fechadura emperrou.
+fechamento|m|Ato de fechar.|encerramento|Anunciaram o fechamento.
+fechar|v|Cerrar.|cerrar|Vou fechar o livro.
+fecho|m|Peça que fecha; remate.|arremate|O fecho do poema é forte.
+fécula|f|Amido em pó.|amido|Usou fécula de batata.
+fecundação|f|União que gera um novo ser.||Estudou a fecundação.
+feder|v|Cheirar mal.||O lixo começou a feder.
+federação|f|União de estados ou grupos.|confederação|A federação decidiu.
+federal|a|Do governo central.||Estuda numa universidade federal.
+fedorento|a|Que cheira mal.|fétido|O pântano é fedorento.
+feijão|m|Grão básico da comida brasileira.||Cozinhou feijão.
+feijoada|f|Prato de feijão com carnes.||Sábado tem feijoada.
+feio|a|Sem beleza.|horrível|O monstro é feio.
+feirante|s|Quem vende na feira.||O feirante gritava o preço.
+feita|f|Usa-se em "de uma feita": certa vez.||De uma feita, ele sumiu.
+feiticeiro|s|Quem faz feitiços.|bruxo|A feiticeira morava na mata.
+feitiçaria|f|Prática de feitiços.|bruxaria|Foi acusado de feitiçaria.
+feitoria|f|Posto comercial em terra distante.||Os portugueses ergueram feitorias.
+feldspato|m|Mineral comum nas rochas.||O granito tem feldspato.
+felicitação|f|Parabéns.|cumprimento|Recebeu felicitações.
+felicitar|v|Dar parabéns.|congratular|Quero felicitar a autora.
+feliz|a|Alegre, satisfeito.|contente|Está feliz.
+felizardo|s|Pessoa de sorte.|sortudo|O felizardo ganhou o sorteio.
+felpa|f|Pelo de tecido.|penugem|A toalha tem felpa.
+feltro|m|Tecido prensado de lã.||O chapéu é de feltro.
+fêmea|f|Animal do sexo feminino.||A fêmea cuida dos filhotes.
+fementido|a|Falso, traidor.|pérfido|Xingou o fementido.
+feminil|a|Próprio de mulher.|feminino|Tinha graça feminil.
+feminino|a|De mulher.||É a equipe feminina.
+feminismo|m|Movimento por direitos iguais das mulheres.||O ensaio trata do feminismo.
+feminista|a|Que defende o feminismo.||É uma escritora feminista.
+fêmur|m|Osso da coxa.||Quebrou o fêmur.
+fenomenal|a|Extraordinário.|espantoso|Teve uma memória fenomenal.
+fera|f|Animal feroz.|bicho|A fera rugiu.
+feriado|m|Dia sem trabalho.||Leu no feriado.
+férias|f|Período de descanso.|recesso|Saiu de férias.
+ferido|a|Machucado.|lesionado|Saiu ferido.
+ferimento|m|Lesão.|lesão|O ferimento é leve.
+ferir|v|Machucar.|lesar|Não quero ferir ninguém.
+fermentação|f|Transformação por micro-organismos.||A fermentação faz o pão crescer.
+ferradura|f|Ferro pregado no casco.||Pendurou uma ferradura na porta.
+ferro|m|Metal duro.||O portão é de ferro.
+ferroada|f|Picada de ferrão.|picada|Levou uma ferroada.
+ferrovia|f|Estrada de ferro.||A ferrovia cortava o vale.
+ferroviário|a|De trem.||Visitou um museu ferroviário.
+ferrugento|a|Com ferrugem.|oxidado|Achou uma chave ferrugenta.
+fertilidade|f|Capacidade de produzir.|fecundidade|Elogiou a fertilidade do solo.
+fertilizante|m|Produto que aduba.|adubo|Usou fertilizante.
+fertilizar|v|Tornar fértil.|adubar|O rio vem fertilizar as margens.
+férula|f|Palmatória; vara de castigo.|palmatória|Temia a férula do mestre.
+fervente|a|Que ferve.|escaldante|Jogou água fervente.
+fervoroso|a|Ardoroso.|ardente|É um fervoroso defensor.
+fervura|f|Ato de ferver.|ebulição|Baixe o fogo na fervura.
+festança|f|Grande festa.|folia|Foi uma festança.
+festeiro|a|Que gosta de festa.|folião|É muito festeiro.
+festejo|m|Festa pública.|celebração|Começaram os festejos.
+festival|m|Série de apresentações.|mostra|Há um festival de cinema.
+festividade|f|Festa solene.|solenidade|Participou das festividades.
+fetal|a|Do feto.||Dormiu em posição fetal.
+fetiche|m|Objeto a que se atribui poder.|amuleto|O crítico fala em fetiche.
+feto|m|Ser antes de nascer; samambaia.|embrião|O exame mostrou o feto.
+feudal|a|Do feudalismo.||Estudou o mundo feudal.
+feudalismo|m|Sistema de senhores e servos da Idade Média.||O tema é o feudalismo.
+fevereiro|m|Segundo mês do ano.||Volta em fevereiro.
+fezes|f|Excrementos.|dejetos|Fez exame de fezes.
+fiação|f|Ato de fiar; conjunto de fios.||Trocou a fiação.
+fiacre|m|Antiga carruagem de aluguel.|coche|Tomou um fiacre em Paris.
+fiambre|m|Carne cozida servida fria.|presunto|Serviu fiambre.
+fibroso|a|Cheio de fibras.||A manga é fibrosa.
+ficar|v|Permanecer.|permanecer|Vou ficar em casa.
+ficcional|a|Inventado.|fictício|É um relato ficcional.
+ficha|f|Cartão de anotações; peça de jogo.|cartão|Fez uma ficha do livro.
+fichário|m|Móvel ou pasta de fichas.|arquivo|Consultou o fichário.
+fidúcia|f|Confiança, atrevimento.|confiança|Que fidúcia!
+fiduciário|a|Baseado em confiança.||Assinou um contrato fiduciário.
+figa|f|Amuleto em forma de mão fechada.|amuleto|Usava uma figa no pescoço.
+figo|m|Fruto da figueira.||Comeu um figo.
+figueira|f|Árvore do figo.||Sentou sob a figueira.
+figura|f|Forma, imagem ou pessoa.|imagem|O livro tem figuras.
+figurado|a|Em sentido não literal.|metafórico|Falou em sentido figurado.
+figurante|s|Ator sem fala.||Foi figurante no filme.
+figurativo|a|Que representa seres e coisas.||É um pintor figurativo.
+figurinista|s|Quem cria figurinos.||A figurinista desenhou os vestidos.
+fila|f|Uma pessoa atrás da outra.|fileira|Entrou na fila.
+filamento|m|Fio muito fino.|fibra|O filamento da lâmpada queimou.
+filantropia|f|Amor à humanidade; caridade.|caridade|Dedicou-se à filantropia.
+filantrópico|a|De caridade.|beneficente|É uma obra filantrópica.
+filarmônica|f|Orquestra.|orquestra|A filarmônica tocou.
+filatelia|f|Coleção de selos.||Pratica a filatelia.
+filé|m|Corte macio de carne ou peixe.||Grelhou um filé.
+fileira|f|Série em linha.|ala|Sentou na primeira fileira.
+filho|s|Descendente direto.|descendente|A filha lê muito.
+filhote|m|Animal novo.|cria|O filhote dormia.
+filiação|f|Relação com os pais; vínculo.|parentesco|Informe a filiação.
+filiar|v|Associar-se.|associar|Quis se filiar ao clube.
+filisteu|a|Grosseiro, sem gosto pela cultura.|inculto|Chamou o crítico de filisteu.
+filmagem|f|Ato de filmar.|gravação|A filmagem começou.
+filmar|v|Gravar imagens.|gravar|Vão filmar o romance.
+filologia|f|Estudo das línguas por textos.||Estuda filologia.
+filólogo|s|Quem estuda filologia.||O filólogo datou o manuscrito.
+filosofar|v|Refletir profundamente.|meditar|Gosta de filosofar.
+filosofia|f|Reflexão sobre a vida e o saber.||Lê filosofia.
+filosófico|a|Da filosofia.||É um romance filosófico.
+filósofo|s|Quem pensa sobre a vida e o saber.|pensador|O filósofo perguntou.
+fim|m|Término; objetivo.|final|Chegou ao fim.
+final|a|Último.|derradeiro|É o capítulo final.
+finalista|s|Quem chega à final.||A autora foi finalista.
+finalizar|v|Terminar.|concluir|Vou finalizar o texto.
+finanças|f|Dinheiro e sua administração.||Cuida das finanças.
+financeiro|a|Do dinheiro.|monetário|Pediu apoio financeiro.
+financiamento|m|Dinheiro emprestado para um fim.|empréstimo|Conseguiu financiamento.
+financiar|v|Fornecer o dinheiro.|custear|Vão financiar a edição.
+financista|s|Entendido em finanças.||O financista opinou.
+finlandês|a|Da Finlândia.||Leu um autor finlandês.
+fino|a|Delgado; elegante.|delgado|O papel é fino.
+fiorde|m|Braço de mar entre montanhas.||Navegou num fiorde.
+firma|f|Empresa; assinatura.|empresa|Reconheceu a firma.
+fiscalização|f|Vigilância do cumprimento.|inspeção|Houve fiscalização.
+fiscalizar|v|Vigiar, conferir.|inspecionar|Vão fiscalizar a obra.
+fisco|m|Órgão que cobra impostos.|fazenda|Deve ao fisco.
+fisga|f|Arpão de pontas para pescar.|arpão|Pegou o peixe com a fisga.
+física|f|Ciência da matéria e da energia.||Estuda física.
+fisiologia|f|Estudo das funções do corpo.||Estudou fisiologia.
+fisiológico|a|Do funcionamento do corpo.|orgânico|É uma reação fisiológica.
+fisioterapia|f|Tratamento com exercícios.||Faz fisioterapia.
+fístula|f|Canal anormal no corpo.||Operou uma fístula.
+fixação|f|Ideia fixa; ato de prender.|obsessão|Tem fixação por mapas.
+flã|m|Pudim leve.|pudim|Fez um flã.
+flacidez|f|Falta de firmeza.|frouxidão|Notou a flacidez dos músculos.
+flagrar|v|Surpreender no ato.|surpreender|Conseguiram flagrar o ladrão.
+flambar|v|Passar pelo fogo com álcool.||Vai flambar a sobremesa.
+flamejar|v|Lançar chamas; tremular.|arder|A bandeira começou a flamejar.
+flamengo|a|De Flandres.||Admirou a pintura flamenga.
+flamingo|m|Ave rosada de pernas longas.||O flamingo dorme numa perna só.
+flanquear|v|Ir pelo lado.|ladear|Foram flanquear o inimigo.
+flatulência|f|Excesso de gases.||O feijão dá flatulência.
+flerte|m|Paquera.|namorico|Foi só um flerte.
+fleumático|a|Muito calmo.|impassível|É um homem fleumático.
+flexão|f|Ato de dobrar; variação da palavra.|curvatura|Fez dez flexões.
+flexibilidade|f|Facilidade de dobrar ou adaptar.|maleabilidade|Precisa de flexibilidade.
+flexionar|v|Dobrar; variar a palavra.|dobrar|Vá flexionar o joelho.
+flibusteiro|m|Pirata.|corsário|Os flibusteiros atacaram.
+floração|f|Época de florir.|florescência|É a floração do ipê.
+floral|a|De flores.||Usava um vestido floral.
+florear|v|Enfeitar demais.|adornar|Não precisa florear.
+florescente|a|Que prospera.|próspero|É um comércio florescente.
+florestal|a|Da floresta.||É um guarda florestal.
+florilégio|m|Coleção de textos escolhidos.|antologia|Organizou um florilégio.
+florir|v|Cobrir-se de flores.|florescer|O jardim começa a florir.
+florista|s|Quem vende flores.||A florista montou o buquê.
+fluidez|f|Facilidade de correr.|leveza|O texto tem fluidez.
+fluminense|a|Do estado do Rio de Janeiro.||É um autor fluminense.
+flúor|m|Substância que protege os dentes.||A pasta tem flúor.
+fluorescente|a|Que emite luz própria quando iluminado.||A lâmpada é fluorescente.
+flutuação|f|Variação; ato de boiar.|oscilação|Há flutuação de preços.
+fobia|f|Medo exagerado.|pavor|Tem fobia de altura.
+focalizar|v|Pôr em foco.|enfocar|O autor vai focalizar a mãe.
+focar|v|Concentrar.|concentrar|Precisa focar.
+focinheira|f|Peça que cobre o focinho.|açaimo|O cão usa focinheira.
+fofocar|v|Fazer fofoca.|mexericar|Ficaram a fofocar.
+fofoqueiro|a|Que faz fofoca.|mexeriqueiro|O vizinho é fofoqueiro.
+fogareiro|m|Pequeno fogão portátil.||Esquentou água no fogareiro.
+folclórico|a|Do folclore.||Dançou uma dança folclórica.
+folgança|f|Divertimento.|folguedo|Foi um dia de folgança.
+folgazão|a|Brincalhão, alegre.|jovial|Era um velho folgazão.
+folha|f|Parte verde da planta; página.|página|Virou a folha.
+folheado|a|Coberto de fina camada; massa em folhas.||O anel é folheado a ouro.
+folhinha|f|Calendário de parede.|calendário|Arrancou a folha da folhinha.
+folículo|m|Pequena bolsa onde nasce o pelo.||O folículo inflamou.
+fomento|m|Incentivo.|estímulo|Há fomento à cultura.
+fonação|f|Produção da voz.||As cordas cuidam da fonação.
+fonador|a|Que produz a voz.||Estudou o aparelho fonador.
+fone|m|Peça de ouvir; telefone.||Pôs o fone.
+fonema|m|Som da língua.||"Casa" tem quatro fonemas.
+fonética|f|Estudo dos sons da fala.||Estudou fonética.
+fonógrafo|m|Antigo aparelho de tocar discos.|gramofone|O fonógrafo tocava uma valsa.
+fonoaudiólogo|s|Quem cuida da fala e audição.||Consultou o fonoaudiólogo.
+fora|d|Do lado de fora.|exteriormente|Está lá fora.
+forcado|m|Garfo grande de lavoura.||Juntou o feno com o forcado.
+forçar|v|Obrigar.|obrigar|Não quero forçar ninguém.
+fórceps|m|Instrumento de puxar no parto.||Nasceu a fórceps.
+forense|a|Do fórum, da justiça.|judicial|Usou linguagem forense.
+forja|f|Oficina de ferreiro.|fornalha|A forja ardia.
+formação|f|Modo como se formou; estudo.|constituição|Tem formação em Letras.
+formado|a|Constituído; diplomado.|diplomado|É formado em Direito.
+formalidade|f|Procedimento exigido.|praxe|É mera formalidade.
+formalismo|m|Apego excessivo à forma.||Criticou o formalismo.
+formalizar|v|Tornar oficial.|oficializar|Vão formalizar o contrato.
+formão|m|Ferramenta de cortar madeira.|cinzel|Talhou com o formão.
+formatar|v|Organizar o formato.||Vou formatar o texto.
+formato|m|Feitio e tamanho.|feitio|O formato é de bolso.
+formiga|f|Inseto que vive em colônia.||A formiga levava uma folha.
+formigamento|m|Sensação de picadinhas.|dormência|Sentiu formigamento na mão.
+formol|m|Líquido que conserva.||O vidro tem formol.
+formular|v|Expor com clareza.|enunciar|Vou formular a pergunta.
+formulário|m|Papel com campos a preencher.|ficha|Preencheu o formulário.
+fornada|f|Porção assada de uma vez.||Saiu uma fornada de pão.
+fornecedor|s|Quem fornece.|abastecedor|O fornecedor atrasou.
+fornecimento|m|Abastecimento.|provisão|Cortaram o fornecimento.
+fornido|a|Robusto, bem provido.|corpulento|Era um rapaz fornido.
+forrado|a|Com forro.|revestido|O casaco é forrado.
+forragear|v|Buscar alimento para o gado.||Saíram a forragear.
+forragem|f|Alimento do gado.|pasto|Guardou a forragem.
+forró|m|Baile e música nordestina.||Dançou forró.
+fortificação|f|Obra de defesa.|baluarte|A fortificação é antiga.
+fórum|m|Sede da justiça; debate.|tribunal|O advogado foi ao fórum.
+fosfato|m|Sal usado em adubos.||O solo pede fosfato.
+fosforescente|a|Que brilha no escuro.|luminescente|O relógio é fosforescente.
+fossilizar|v|Virar fóssil; parar no tempo.|petrificar|Ideias podem se fossilizar.
+foto|f|Fotografia.|retrato|Tirou uma foto.
+fotocópia|f|Cópia tirada em máquina.|xerox|Fez fotocópia.
+fotografar|v|Registrar imagem.|retratar|Vou fotografar a estante.
+fotografia|f|Imagem registrada por câmera.|retrato|Guardou a fotografia.
+fotográfico|a|De fotografia.||Tem memória fotográfica.
+fotógrafo|s|Quem fotografa.|retratista|A fotógrafa esperou a luz.
+fóton|m|Partícula de luz.||O fóton atravessa o vácuo.
+fotossíntese|f|Processo das plantas que usa a luz.||A folha faz fotossíntese.
+fraca|f|Galinha-d'angola.||A fraca cantou no quintal.
+fração|f|Parte de um todo.|parcela|Em uma fração de segundo.
+fracassado|a|Que não teve êxito.|malogrado|Foi um plano fracassado.
+fracasso|m|Insucesso.|malogro|O fracasso ensina.
+fracionar|v|Dividir em partes.|repartir|Vá fracionar a leitura.
+fraco|a|Sem força.|débil|Sentiu-se fraco.
+fragilidade|f|Fraqueza.|debilidade|Mostrou sua fragilidade.
+fragilizar|v|Enfraquecer.|debilitar|A doença o veio fragilizar.
+fragmentar|v|Quebrar em pedaços.|despedaçar|Vai fragmentar a narrativa.
+frágua|f|Forja de ferreiro.|forja|O ferro saiu da frágua.
+francês|a|Da França.||Lê em francês.
+franciscano|a|De São Francisco; muito pobre.||Vivia numa pobreza franciscana.
+francófono|a|Que fala francês.||É um país francófono.
+frangalho|m|Trapo.|farrapo|A capa virou frangalho.
+frango|m|Ave nova; gol bobo.||Assou um frango.
+franquia|f|Licença de usar uma marca; isenção.|concessão|Abriu uma franquia.
+fraseado|m|Modo de construir frases ou melodia.|dicção|Tem um fraseado elegante.
+fraseologia|f|Modo próprio de dizer.|linguajar|Usa a fraseologia dos juristas.
+fraternizar|v|Unir-se como irmãos.|confraternizar|Os rivais vieram fraternizar.
+fratricida|a|De quem mata o irmão.||Foi uma guerra fratricida.
+fratura|f|Quebra de um osso.|rompimento|Sofreu uma fratura.
+fraturar|v|Quebrar.|partir|Pode fraturar o braço.
+freada|f|Ato de brecar.|brecada|Deu uma freada.
+frear|v|Parar ou reduzir.|brecar|Precisa frear na curva.
+frequentar|v|Ir muitas vezes.|visitar|Passou a frequentar o sebo.
+fresa|f|Peça que corta metal ou madeira girando.||A fresa fez o sulco.
+frialdade|f|Frio; indiferença.|frieza|Recebeu-o com frialdade.
+friável|a|Que se esfarela fácil.|quebradiço|A rocha é friável.
+fricassé|m|Prato de carne desfiada com molho.||Fez fricassé de frango.
+frigideira|f|Panela rasa de fritar.||Fritou o ovo na frigideira.
+frigorífico|m|Câmara ou fábrica de conservar carne.||Trabalha num frigorífico.
+frincha|f|Fresta.|fenda|A luz passava pela frincha.
+frisa|f|Camarote junto à plateia; faixa enfeitada.||Assistiu da frisa.
+fritada|f|Comida frita, como omelete.|omelete|Fez uma fritada.
+frito|a|Passado na gordura.||Comeu peixe frito.
+fritura|f|Comida frita.||Evita fritura.
+frocado|a|Enfeitado de flocos de seda.||Usava um robe frocado.
+frontal|a|De frente.|direto|Foi um ataque frontal.
+frontão|m|Parte triangular no alto da fachada.||O templo tem um frontão.
+frontaria|f|Fachada principal.|fachada|A frontaria é de pedra.
+fronteiriço|a|Da fronteira.|limítrofe|É uma cidade fronteiriça.
+fronteiro|a|Que fica em frente.|defronte|Morava na casa fronteira.
+frontispício|m|Página de rosto ou frente do edifício.|fachada|O título está no frontispício.
+fru-fru|m|Ruído de seda; enfeite.||Ouviu o fru-fru do vestido.
+fruta|f|Fruto comestível.||Lavou a fruta.
+fruticultura|f|Cultivo de frutas.||Vive da fruticultura.
+frutificar|v|Dar frutos ou resultado.|render|O esforço vai frutificar.
+frutuoso|a|Proveitoso.|profícuo|Teve um ano frutuoso.
+fubeca|f|Surra ou repreensão.|sova|Levou uma fubeca.
+fuça|f|Focinho; cara, em tom grosseiro.|focinho|O porco meteu a fuça no balde.
+fuçar|v|Remexer, bisbilhotar.|xeretar|Gosta de fuçar em sebos.
+fueiro|m|Estaca que segura a carga no carro de bois.||Prendeu a lenha nos fueiros.
+fúcsia|f|Flor pendente; cor rosa forte.||Usava um lenço fúcsia.
+fugida|f|Saída rápida.|escapada|Deu uma fugida ao sebo.
+fuinha|f|Animal pequeno; pessoa bisbilhoteira.||A fuinha atacou o galinheiro.
+fumante|s|Quem fuma.||Deixou de ser fumante.
+fumeiro|m|Lugar de defumar.||A linguiça ficou no fumeiro.
+funcional|a|Prático.|útil|É um móvel funcional.
+funcionamento|m|Modo como opera.|operação|Explicou o funcionamento.
+funcionário|s|Quem trabalha numa instituição.|empregado|A funcionária ajudou.
+fundamentar|v|Dar base.|embasar|Vá fundamentar a tese.
+fundição|f|Lugar de fundir metal.||Trabalha numa fundição.
+fundura|f|Profundidade.|profundidade|Mediu a fundura.
+fungada|f|Aspiração ruidosa pelo nariz.||Deu uma fungada.
+fungicida|m|Produto contra fungos.||Usou fungicida.
+funicular|m|Trenzinho puxado por cabos.||Subiu de funicular.
+funileiro|s|Quem trabalha com lata.|latoeiro|O funileiro soldou a bacia.
+furado|a|Com furo.|perfurado|O balde está furado.
+furdunço|m|Confusão, festa barulhenta.|bagunça|Armaram um furdunço.
+fúria|f|Raiva violenta.|ira|Saiu em fúria.
+fusa|f|Figura musical muito curta.||Tocou uma fusa.
+fuselagem|f|Corpo do avião.||A fuselagem brilhava.
+fustão|m|Tecido de algodão em relevo.||Vestia um colete de fustão.
+futevôlei|m|Vôlei jogado com os pés.||Joga futevôlei na praia.
+futricar|v|Fazer intrigas; remexer.|mexericar|Pare de futricar.
+futurismo|m|Movimento artístico que exaltava a máquina.||Estudou o futurismo.
+futurista|a|Que lembra o futuro.||A capa é futurista.
+fuxicar|v|Fofocar.|mexericar|Saiu a fuxicar.
+fuxico|m|Fofoca; flor de retalho.|mexerico|A colcha é de fuxico.
+fuzarca|f|Farra, bagunça.|folia|Caíram na fuzarca.
+fuzilamento|m|Execução a tiros.||O conto narra um fuzilamento.
+fuzileiro|m|Soldado de infantaria.||É fuzileiro naval.
+fuzuê|m|Confusão barulhenta.|furdunço|Foi um fuzuê.
+fabulista|s|Quem escreve fábulas.||Esopo foi um fabulista.
+facão|m|Faca grande.||Abriu a mata com o facão.
+faceirice|f|Vaidade graciosa.|garridice|Arrumou-se com faceirice.
+fanatizar|v|Tornar fanático.||Queriam fanatizar o povo.
+fantasioso|a|Inventado, sonhador.|imaginoso|É um relato fantasioso.
+farândola|f|Dança em fila; bando.|roda|Uma farândola passou cantando.
+fardado|a|De farda.|uniformizado|Um homem fardado bateu.
+fardar|v|Vestir farda.|uniformizar|Foi se fardar.
+farfalhada|f|Ruído de folhas.|rumor|Ouviu a farfalhada do canavial.
+farináceo|a|Que parece ou tem farinha.||Evita alimentos farináceos.
+farolete|m|Farol pequeno.||O carro está sem farolete.
+farpado|a|Com pontas.||Pulou o arame farpado.
+farrista|a|Que gosta de farra.|boêmio|Era muito farrista.
+fatalista|a|Que se entrega ao destino.||É um herói fatalista.
+fatuidade|f|Vaidade oca.|presunção|Falava com fatuidade.
+fauces|f|Garganta das feras.|goela|O leão abriu as fauces.
+faxinar|v|Limpar a fundo.||Passou o dia a faxinar.
+fecundidade|f|Capacidade de gerar muito.|fertilidade|Admira a fecundidade do autor.
+feitura|f|Modo ou ato de fazer.|confecção|A feitura do livro levou um ano.
+ferrabrás|m|Valentão.|fanfarrão|Fazia pose de ferrabrás.
+ferrete|m|Ferro de marcar; marca de desonra.|estigma|Levava o ferrete da culpa.
+fiada|f|Fileira.|fileira|Ergueu uma fiada de tijolos.
+fiandeiro|s|Quem fia.||A fiandeira movia a roca.
+ficcionista|s|Quem escreve ficção.|romancista|É um grande ficcionista.
+filosofal|a|Usa-se em "pedra filosofal": que viraria tudo em ouro.||Buscava a pedra filosofal.
+fisionomista|s|Quem guarda bem os rostos.||Não sou fisionomista.
+flamante|a|Vistoso, brilhante.|reluzente|Usava uma capa flamante.
+flechada|f|Golpe de flecha.||Levou uma flechada.
+flechar|v|Atirar flecha.|assetear|O cupido veio flechar o rapaz.
+floreira|f|Vaso de flores.||Regou a floreira.
+florente|a|Próspero.|florescente|Era uma vila florente.
+focal|a|Do foco.|central|É o ponto focal.
+foguista|s|Quem alimenta a fornalha.||O foguista jogava carvão.
+folhetinesco|a|Cheio de reviravoltas.|melodramático|É um enredo folhetinesco.
+folhetinista|s|Quem escreve folhetins.||O folhetinista prendia o leitor.
+folhudo|a|Cheio de folhas.|frondoso|Sentou sob um pé folhudo.
+foliáceo|a|Em forma de folha.||A planta tem caule foliáceo.
+fólio|m|Folha de livro grande; livro nesse formato.|folha|Consultou um fólio antigo.
+fona|a|Pão-duro.|sovina|Era um tio fona.
+fôrma|f|Vasilha que dá formato.|molde|Untou a fôrma.
+formicida|m|Veneno contra formigas.||Espalhou formicida.
+fórmico|a|De certo ácido das formigas.||O ácido fórmico irrita.
+formosear|v|Embelezar.|aformosear|As flores vêm formosear o altar.
+fragmentário|a|Em pedaços.|incompleto|É um texto fragmentário.
+franco-atirador|m|Atirador isolado; quem age sozinho.||Age como franco-atirador.
+frangir|v|Franzir.|enrugar|Viu o homem frangir a testa.
+frasquinho|m|Frasco pequeno.||Guardou um frasquinho.
+frequentador|s|Quem vai sempre.|habitué|É frequentador da biblioteca.
+frustrante|a|Que decepciona.|decepcionante|O final é frustrante.
+fugacidade|f|Qualidade do que passa depressa.|brevidade|O poema fala da fugacidade.
+fumaceira|f|Muita fumaça.||A queimada fez uma fumaceira.
+fundente|m|Que ajuda a fundir.||Usou um fundente.
+furador|m|Instrumento de furar.||Usou o furador de papel.
+furgão|m|Caminhonete fechada.||O furgão fez a entrega.
+futrica|f|Intriga, fofoca.|mexerico|Vive de futricas.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
