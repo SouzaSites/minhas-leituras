@@ -21157,6 +21157,82 @@ tucum|m|Palmeira de fibra forte.||Anel de tucum.
 tufar|v|Inchar, encher.|inflar|O vento vai tufar a vela.
 tumular|a|De túmulo.|sepulcral|Silêncio tumular.
 tutear|v|Tratar por "tu".||Começaram a se tutear.
+uai|d|Exprime espanto, em Minas.|ué|Uai, já acabou?
+ubá|f|Canoa feita de um só tronco.|canoa|Desceu o rio numa ubá.
+ubaense|a|De Ubá.||É um escritor ubaense.
+ué|d|Exprime surpresa.|uai|Ué, você aqui?
+ufa|d|Exprime alívio ou cansaço.||Ufa, terminei!
+ufanista|a|Que exalta o país sem medida.|patrioteiro|É um hino ufanista.
+ugandense|a|De Uganda.||Um romance ugandense.
+uirapuru|m|Pássaro de canto famoso.||O uirapuru cantou.
+ulmeiro|m|Árvore grande, o olmo.|olmo|Sentou sob o ulmeiro.
+ulteriormente|d|Mais tarde.|posteriormente|Ulteriormente mudou de ideia.
+ultimação|f|Acabamento.|conclusão|A ultimação da obra.
+ultimamente|d|Nos últimos tempos.|recentemente|Tenho lido muito ultimamente.
+ultrajante|a|Muito ofensivo.|afrontoso|É uma acusação ultrajante.
+ultraleve|m|Avião muito leve.||Voou de ultraleve.
+ultramarino|a|De além-mar; azul intenso.||O Conselho Ultramarino.
+ultrapassagem|f|Passar à frente.||Fez uma ultrapassagem.
+ultrassom|m|Som que o ouvido não capta; exame.||Fez um ultrassom.
+ultrassonografia|f|Exame por ultrassom.||Marcou a ultrassonografia.
+ultravioleta|a|Luz invisível além do violeta.||Raios ultravioleta.
+umbanda|f|Religião afro-brasileira.||Estudou a umbanda.
+umbela|f|Flores em forma de guarda-sol.||O funcho tem umbela.
+umbigada|f|Passo de dança com toque de barrigas.||A umbigada do samba.
+umbilical|a|Do umbigo.||O cordão umbilical.
+umbu|m|Fruta do sertão.|imbu|Fez suco de umbu.
+umbuzeiro|m|Árvore do umbu.||O umbuzeiro do sertão.
+umbuzada|f|Doce de umbu com leite.||Tomou umbuzada.
+undécimo|a|Décimo primeiro.||O undécimo canto.
+ungulado|a|Com cascos.||O boi é um ungulado.
+unhar|v|Arranhar.|arranhar|O gato quis unhar o sofá.
+unicamente|d|Só.|somente|Li unicamente o final.
+unicameral|a|Com uma só câmara.||Um parlamento unicameral.
+unicelular|a|De uma só célula.||A ameba é unicelular.
+unicidade|f|Ser único.|singularidade|A unicidade de cada voz.
+unificação|f|Tornar um só.|união|A unificação da Itália.
+universalizar|v|Estender a todos.|generalizar|Querem universalizar a leitura.
+universitário|a|Da universidade.|acadêmico|É um estudante universitário.
+untura|f|Unguento, fricção.|unguento|Aplicou uma untura.
+upa|d|Voz para levantar ou animar.||Upa, criança!
+urânio|m|Metal radioativo.||Extraem urânio.
+urbanista|s|Quem planeja cidades.||A urbanista desenhou a praça.
+urbanização|f|Criação de ruas e serviços.||A urbanização do bairro.
+urca|f|Antigo navio de carga.||A urca atracou.
+ureter|m|Canal do rim à bexiga.||A pedra parou no ureter.
+urinar|v|Expelir urina.||Precisou urinar.
+urinol|m|Penico.|penico|Guardava o urinol.
+urologista|s|Médico das vias urinárias.||Consultou o urologista.
+ursada|f|Traição de amigo.|deslealdade|Fez uma ursada.
+urticante|a|Que provoca ardor.||Uma planta urticante.
+urutu|f|Cobra venenosa.||A urutu deu o bote.
+uruguaio|a|Do Uruguai.||Leu um autor uruguaio.
+urupema|f|Peneira de palha.|peneira|Peneirou na urupema.
+urupê|m|Cogumelo de madeira podre.|orelha-de-pau|Urupês, de Lobato.
+usável|a|Que se pode usar.|utilizável|O casaco é usável.
+usuário|s|Quem usa.|utilizador|O usuário reclamou.
+usucapião|m|Posse por uso prolongado.||Ganhou por usucapião.
+uterino|a|Do útero; irmão só por mãe.||São irmãos uterinos.
+utilização|f|Uso.|emprego|A utilização do espaço.
+uvaia|f|Fruta amarela azedinha.||Fez geleia de uvaia.
+uxoricídio|m|Assassinato da esposa.||O romance trata de um uxoricídio.
+uapé|m|Planta aquática, vitória-régia.|aguapé|O lago cheio de uapés.
+udu|m|Ave de cauda comprida.||Ouviu o canto do udu.
+uiara|f|Sereia dos rios, nas lendas.|iara|O canto da uiara.
+ulano|m|Antigo soldado de cavalaria com lança.||Os ulanos avançaram.
+ulna|f|Osso do antebraço.|cúbito|Fraturou a ulna.
+ultramoderno|a|Muito moderno.|avançadíssimo|É um prédio ultramoderno.
+ultrarrealista|a|Mais realista que o real.||Uma pintura ultrarrealista.
+ultrassensível|a|Sensível demais.|hipersensível|Um microfone ultrassensível.
+unha-de-fome|a|Avarento.|sovina|É um unha-de-fome.
+unicolor|a|De uma só cor.|monocromático|Um tecido unicolor.
+unilíngue|a|Numa só língua.||Um dicionário unilíngue.
+urano|m|Sétimo planeta do Sol.||Urano é azulado.
+urdideira|f|Peça de preparar os fios do tear.||Girou a urdideira.
+urente|a|Que queima.|ardente|Um sol urente.
+ursino|a|De urso.||Um andar ursino.
+urucu|m|Semente que tinge de vermelho.|colorau|Pintou-se com urucu.
+usineiro|s|Dono de usina.||O usineiro vendeu a safra.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
