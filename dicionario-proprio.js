@@ -3159,6 +3159,628 @@ esvair|v|Escoar até acabar.|dissipar|Sentiu as forças se esvaírem.
 esvaziar|v|Deixar vazio.|despejar|Esvaziou as gavetas antes de partir.
 esverdeado|a|De cor quase verde.||A água tinha um tom esverdeado.
 esvoaçar|v|Voar de leve; agitar-se ao vento.|adejar|A cortina esvoaçava na janela.
+fabricar|v|Produzir algo, em geral em quantidade.|produzir|A oficina fabricava cadeiras.
+faca|f|Instrumento de lâmina para cortar.||Cortou o queijo com uma faca pequena.
+faceiro|a|Alegre e enfeitado, satisfeito consigo.|garboso|Saiu faceiro com o chapéu novo.
+face|f|O rosto; um dos lados de algo.|rosto|A lágrima correu pela face.
+facho|m|Feixe de luz; tocha.|tocha|O facho da lanterna achou o gato.
+fácil|a|Que se faz sem dificuldade.|simples|A receita era fácil.
+facúndia|f|Facilidade para falar bem.|eloquência|O advogado impressionava pela facúndia.
+fadado|a|Destinado de antemão.|predestinado|O plano estava fadado ao fracasso.
+fadar|v|Determinar o destino.|destinar|Parecia que o céu o fadara a viajar.
+fadiga|f|Cansaço grande.|canseira|A fadiga fechava seus olhos.
+fado|m|Destino; canção portuguesa triste.|sina|Aceitou o seu fado sem reclamar.
+fagueiro|a|Agradável, meigo.|afagador|Guardava fagueiras lembranças da infância.
+fagulha|f|Faísca que salta.|centelha|Uma fagulha caiu no tapete.
+faia|f|Árvore de madeira clara e copa larga.||Descansou à sombra de uma faia.
+faixa|f|Tira de pano ou de outra coisa; trecho.|tira|Amarrou uma faixa na cintura.
+fala|f|Ato ou jeito de falar.|linguagem|Sua fala era mansa e pausada.
+falange|f|Cada osso dos dedos; tropa compacta.|batalhão|Quebrou a falange do indicador.
+falar|v|Dizer palavras, expressar-se.|dizer|Quase não falava à mesa.
+falatório|m|Conversa de muitos; boatos.|burburinho|A visita causou um falatório.
+falaz|a|Que engana.|enganoso|Deixou-se levar por promessas falazes.
+falcão|m|Ave de rapina de voo veloz.||O falcão mergulhou sobre a presa.
+falcatrua|f|Trapaça.|fraude|Descobriram as falcatruas do tesoureiro.
+falecido|a|Que morreu.|morto|Falava do falecido marido com carinho.
+falência|f|Quebra de um negócio.|bancarrota|A loja pediu falência.
+falésia|f|Paredão rochoso à beira-mar.|penhasco|As ondas batiam na falésia.
+falha|f|Defeito ou erro.|erro|Uma falha no plano os denunciou.
+falhar|v|Não funcionar ou não acertar.|fracassar|A memória lhe falhou.
+falsário|m|Quem falsifica documentos ou dinheiro.|falsificador|O falsário imitava qualquer assinatura.
+falsear|v|Alterar a verdade; pisar em falso.|deturpar|O jornal falseou os fatos.
+falsidade|f|Falta de verdade ou de sinceridade.|hipocrisia|Percebeu a falsidade do sorriso.
+falso|a|Que não é verdadeiro.|fingido|A nota era falsa.
+falta|f|Ausência ou erro.|carência|Sentia falta do irmão.
+faltar|v|Não estar presente; não haver.||Faltava uma página no livro.
+faltoso|a|Que falta aos deveres.|ausente|O aluno faltoso perdeu a prova.
+fama|f|Reputação; ser muito conhecido.|renome|Tinha fama de bom contador de casos.
+famélico|a|Morto de fome.|faminto|Um gato famélico miava à porta.
+família|f|Grupo de parentes ou de quem vive como tal.|lar|A família se reunia aos domingos.
+faminto|a|Com muita fome.|esfomeado|Chegou faminto da estrada.
+famoso|a|Muito conhecido.|célebre|O autor ficou famoso com um só livro.
+fanal|m|Farol; o que guia.|farol|A fé era o seu fanal.
+fanfarra|f|Banda de instrumentos de sopro e tambores.|banda|A fanfarra abriu o desfile.
+fanhoso|a|Que fala pelo nariz.||Gripado, ficou fanhoso.
+fantasia|f|Imaginação; roupa de disfarce.|imaginação|Vivia num mundo de fantasia.
+fantasma|m|Suposta aparição de um morto.|assombração|Dizia ter visto um fantasma na escada.
+fantasiar|v|Imaginar; vestir disfarce.|devanear|Fantasiava uma vida à beira-mar.
+fantoche|m|Boneco movido pela mão; pessoa manipulada.|marionete|O ministro era um fantoche do banqueiro.
+faraó|m|Rei do antigo Egito.||A tumba do faraó guardava tesouros.
+farejar|v|Cheirar procurando; pressentir.|cheirar|O cão farejava o rastro.
+farelo|m|Resto moído de cereal ou pão.|migalha|Os pardais catavam farelos.
+farinha|f|Pó obtido de grãos ou raízes.||Misturou a farinha com os ovos.
+farisaico|a|Que finge virtude.|hipócrita|Tinha uma piedade farisaica.
+farol|m|Torre com luz que guia navios.||O farol piscava na ponta do cabo.
+farpa|f|Lasca fina e pontuda; frase ferina.|lasca|Entrou uma farpa no dedo.
+farra|f|Diversão barulhenta.|folia|Passaram a noite na farra.
+farrapo|m|Pano velho e rasgado.|trapo|Vestia farrapos.
+farsa|f|Peça cômica; fingimento.|embuste|A doença era uma farsa.
+fartar|v|Saciar; cansar de tanto.|saciar|Comeu até se fartar.
+fartum|m|Cheiro forte e desagradável.|fedor|Do chiqueiro vinha um fartum.
+fartura|f|Abundância.|abundância|Havia fartura na mesa.
+fascículo|m|Cada parte de uma obra publicada aos poucos.|caderno|Comprava a enciclopédia em fascículos.
+fascínio|m|Atração muito forte.|encanto|Sentia fascínio pelas estrelas.
+fase|f|Cada etapa de algo que muda.|etapa|Era apenas uma fase difícil.
+fasto|m|Luxo e pompa.|pompa|Os fastos da corte acabaram.
+fatalidade|f|Desgraça que parecia inevitável.|infortúnio|Chamaram o acidente de fatalidade.
+fatia|f|Pedaço fino cortado de algo.|talhada|Comeu uma fatia de bolo.
+fatigante|a|Que cansa muito.|cansativo|Foi uma marcha fatigante.
+fato|m|O que de fato aconteceu.|acontecimento|O fato é que ninguém voltou.
+fator|m|Aquilo que contribui para um resultado.|causa|O clima foi um fator decisivo.
+fatura|f|Conta do que se comprou.|nota|Conferiu a fatura do mês.
+fauna|f|Os animais de uma região.||A fauna do pantanal é rica.
+fava|f|Vagem ou semente parecida com feijão.||Plantou favas no quintal.
+favo|m|Placa de cera onde as abelhas guardam o mel.||O mel escorria do favo.
+favorecer|v|Ajudar, beneficiar.|beneficiar|O vento favorecia o barco.
+faxina|f|Limpeza geral.|limpeza|Fez faxina no quarto.
+fazenda|f|Grande propriedade rural; tecido.|sítio|Passavam as férias na fazenda.
+febril|a|Com febre; muito agitado.|agitado|Trabalhava com pressa febril.
+fedelho|m|Menino, em tom de pouco caso.|pirralho|Não ia obedecer a um fedelho.
+fedor|m|Mau cheiro.|catinga|O fedor do lixo invadiu a casa.
+feição|f|Os traços do rosto; jeito.|fisionomia|Tinha as feições do pai.
+feira|f|Mercado ao ar livre.|mercado|Comprava frutas na feira.
+feitio|m|Forma ou jeito de ser.|índole|Não era do seu feitio mentir.
+feito|m|Ação notável.|façanha|Seus feitos viraram cantiga.
+feitor|m|Quem vigiava os trabalhadores numa fazenda.|capataz|O feitor gritava desde cedo.
+feiura|f|Qualidade do que é feio.||Riam da feiura do boneco.
+feixe|m|Conjunto de coisas compridas amarradas; raios juntos.|molho|Carregava um feixe de lenha.
+felicidade|f|Estado de grande alegria e satisfação.|ventura|Não escondia a felicidade.
+felino|a|Próprio dos gatos.||Movia-se com graça felina.
+felpudo|a|Coberto de pelos macios.|peludo|Enrolou-se numa toalha felpuda.
+fender|v|Abrir rachando.|rachar|O raio fendeu o tronco.
+fenecimento|m|O ato de murchar ou acabar.|fim|O outono anunciava o fenecimento das flores.
+feno|m|Capim seco para os animais.||Dormiu sobre o feno.
+fenômeno|m|Acontecimento que se observa; algo raro.|prodígio|O arco-íris é um belo fenômeno.
+féria|f|Dinheiro ganho no dia.|ganho|Contou a féria no fim da tarde.
+ferida|f|Machucado; mágoa.|chaga|Lavou a ferida com água limpa.
+fermentar|v|Sofrer a ação do fermento; ir crescendo.|levedar|A massa fermentou durante a noite.
+fermento|m|O que faz a massa crescer.|levedura|Esqueceu o fermento no pão.
+ferocidade|f|Violência de fera.|fúria|Atacou com ferocidade.
+ferragem|f|Peças de ferro.||A ferragem da porta rangia.
+ferramenta|f|Instrumento para um trabalho.|utensílio|Guardou as ferramentas no galpão.
+ferrão|m|Ponta que alguns insetos usam para picar.|aguilhão|A abelha deixou o ferrão.
+ferrar|v|Pôr ferradura; marcar com ferro.||Levou o cavalo para ferrar.
+ferrenho|a|Obstinado, inflexível.|intransigente|Era um defensor ferrenho da leitura.
+ferrolho|m|Tranca de metal que corre na porta.|trinco|Puxou o ferrolho.
+ferrugem|f|Camada avermelhada que se forma no ferro.||A ferrugem tomou o portão.
+ferver|v|Borbulhar pelo calor.|borbulhar|A água começou a ferver.
+fervilhar|v|Estar cheio de movimento.|pulular|A praça fervilhava de gente.
+festa|f|Reunião para comemorar.|comemoração|Fizeram uma festa para a avó.
+festivo|a|Alegre, de festa.|alegre|A rua tinha um ar festivo.
+feudo|m|Terra concedida a um nobre; domínio de alguém.|domínio|Tratava a repartição como seu feudo.
+fiado|d|A crédito, para pagar depois.||Comprou fiado na venda.
+fiador|m|Quem garante a dívida de outro.|avalista|O tio foi seu fiador.
+fiança|f|Garantia dada em dinheiro.|caução|Pagou a fiança e saiu.
+fiapo|m|Fio solto e curto.||Tirou um fiapo do casaco.
+fiar|v|Transformar em fio; confiar.|tecer|A avó fiava a lã perto do fogo.
+fiasco|m|Fracasso vergonhoso.|vexame|O jantar foi um fiasco.
+fibra|f|Filamento; força de caráter.|têmpera|Era uma mulher de fibra.
+ficção|f|História inventada.|invenção|Preferia ficção a biografias.
+fichar|v|Registrar em fichas.|registrar|Fichou todos os livros da estante.
+fictício|a|Inventado.|imaginário|A cidade do romance é fictícia.
+fidelidade|f|Qualidade de quem é fiel.|lealdade|Seguiu o amigo com fidelidade.
+fieira|f|Fileira de coisas enfiadas.|enfiada|Trouxe uma fieira de peixes.
+fígado|m|Órgão que ajuda a digestão e limpa o sangue.||O remédio fazia mal ao fígado.
+figurino|m|Modelo de roupa; traje de um espetáculo.|traje|O figurino da peça era de época.
+filão|m|Veio de minério; fonte de lucro.|veio|Acharam um filão de ouro.
+filete|m|Fio fino de algo.|fio|Um filete de água descia da pedra.
+filial|a|Próprio de filho.||Tinha um amor filial pelo mestre.
+filme|m|Obra de cinema; camada fina.|película|O filme era melhor que o livro.
+filtrar|v|Passar por um filtro, selecionar.|coar|Filtrou a água antes de beber.
+filtro|m|Peça que separa impurezas.|coador|Trocou o filtro do café.
+fímbria|f|Franja ou borda.|orla|Beijou a fímbria do manto.
+finado|a|Que morreu.|falecido|O relógio era do finado pai.
+finalidade|f|Objetivo.|propósito|Qual a finalidade dessa carta?
+finar|v|Acabar, morrer.|expirar|Foi se finando de saudade.
+finca|f|Apoio, ato de firmar.|apoio|Fez finca no chão com o pé.
+fincar|v|Enterrar ou cravar com firmeza.|cravar|Fincou a bandeira no topo.
+fineza|f|Delicadeza; favor gentil.|gentileza|Faça a fineza de se sentar.
+fingido|a|Falso, que finge.|falso|Deu um choro fingido.
+fingimento|m|Ato de fingir.|simulação|Não suportava fingimento.
+finito|a|Que tem fim.|limitado|A paciência dele era finita.
+finura|f|Delicadeza; esperteza.|sutileza|Respondeu com finura.
+fio|m|Linha fina e comprida.|linha|Puxou o fio e desfez a barra.
+firmar|v|Tornar firme; assinar.|selar|Firmaram um acordo.
+firmeza|f|Segurança, constância.|solidez|Respondeu com firmeza.
+fiscal|m|Quem verifica se as regras são cumpridas.|inspetor|O fiscal examinou a mercadoria.
+fisgada|f|Dor aguda e rápida.|pontada|Sentiu uma fisgada nas costas.
+fisgar|v|Prender com anzol; apanhar.|pescar|Fisgou um peixe grande.
+físico|a|Do corpo ou da matéria.|corporal|O cansaço era físico.
+fisionomia|f|O conjunto dos traços do rosto.|semblante|Sua fisionomia se fechou.
+fissura|f|Fenda fina; vontade exagerada.|rachadura|A parede tinha uma fissura.
+fita|f|Tira estreita.|tira|Marcou a página com uma fita.
+fito|m|Objetivo, mira.|propósito|Saiu com o fito de achar o irmão.
+fivela|f|Peça que prende cinto ou tira.||A fivela do cinto brilhava.
+fixo|a|Que não se move ou não muda.|imóvel|Tinha os olhos fixos na porta.
+flácido|a|Mole, sem firmeza.|frouxo|Os braços caíam flácidos.
+flagelar|v|Açoitar; atormentar.|açoitar|A seca flagelava o sertão.
+flamejante|a|Que arde ou brilha como chama.|ardente|O céu flamejante anunciava a noite.
+flâmula|f|Bandeira estreita e pontuda.|galhardete|As flâmulas tremulavam no mastro.
+flanco|m|O lado de um corpo ou de uma tropa.|lado|Atacaram pelo flanco.
+flanela|f|Tecido macio e quente.||Vestia uma camisa de flanela.
+flauta|f|Instrumento de sopro em forma de tubo.||Tocava flauta ao entardecer.
+flautista|s|Quem toca flauta.||O flautista encantou a rua.
+flecha|f|Haste com ponta atirada por um arco.|seta|A flecha acertou o alvo.
+flertar|v|Trocar olhares e gracejos amorosos.|paquerar|Flertavam na fila do cinema.
+flexível|a|Que se dobra sem quebrar; adaptável.|maleável|O professor era flexível com os prazos.
+floco|m|Pedaço leve e pequeno.||Caíam flocos de neve.
+flor|f|A parte colorida da planta.||Colheu uma flor do campo.
+flora|f|As plantas de uma região.||Estudava a flora da serra.
+floreado|a|Cheio de enfeites.|rebuscado|Escrevia num estilo floreado.
+floreio|m|Enfeite na fala ou nos gestos.|adorno|Contou sem floreios.
+floresta|f|Mata grande e fechada.|selva|Perderam-se na floresta.
+florete|m|Espada fina usada em esgrima.||Cruzaram os floretes.
+florido|a|Cheio de flores.|enflorado|O pátio estava florido.
+florim|m|Antiga moeda de ouro ou prata.||Pagou dois florins pelo mapa.
+flotilha|f|Pequena frota.|esquadrilha|Uma flotilha de canoas subiu o rio.
+flutuante|a|Que boia; que varia.|instável|Havia uma casa flutuante no rio.
+flutuar|v|Boiar na água ou no ar.|boiar|Uma folha flutuava no lago.
+fluvial|a|De rio.||Seguiram por via fluvial.
+fluxo|m|Movimento contínuo.|corrente|O fluxo de gente não parava.
+foca|f|Animal marinho de nadadeiras.||A foca dormia sobre a pedra.
+focinho|m|Parte da frente da cabeça de um animal.||O cão encostou o focinho na mão dele.
+foco|m|Ponto central da atenção.|centro|Perdeu o foco da conversa.
+fofo|a|Macio; meigo.|macio|O travesseiro era fofo.
+fofoca|f|Conversa sobre a vida alheia.|mexerico|A fofoca correu a vila.
+fogão|m|Aparelho ou estrutura para cozinhar.||A panela estava no fogão a lenha.
+fogo|m|O que arde com luz e calor.|chama|Acendeu o fogo para o jantar.
+fogoso|a|Cheio de ardor e energia.|impetuoso|Montava um cavalo fogoso.
+fogueira|f|Lenha queimando ao ar livre.||Contaram casos em volta da fogueira.
+foguete|m|Artefato que sobe impulsionado; rojão.|rojão|O foguete riscou o céu.
+folclore|m|Tradições e lendas de um povo.|tradição|O saci é do nosso folclore.
+fole|m|Peça que sopra ar para avivar o fogo.||O ferreiro apertava o fole.
+fôlego|m|Capacidade de respirar; ânimo.|alento|Parou para tomar fôlego.
+folga|f|Descanso; espaço sobrando.|descanso|No dia de folga, só leu.
+folgado|a|Largo; que abusa dos outros.|largo|A roupa ficou folgada.
+folgar|v|Descansar; alegrar-se.|descansar|Folgo em vê-lo com saúde.
+folguedo|m|Brincadeira, divertimento.|brincadeira|Os folguedos da infância ficaram longe.
+folhagem|f|O conjunto das folhas.|ramagem|O ninho sumia na folhagem.
+folhear|v|Passar as páginas.|manusear|Folheava o álbum devagar.
+folhetim|m|Romance publicado aos capítulos no jornal.|novela|A cidade acompanhava o folhetim.
+folheto|m|Impresso de poucas páginas.|panfleto|Distribuíam folhetos na praça.
+folia|f|Festa animada.|farra|A folia durou três dias.
+folião|m|Quem brinca no carnaval.|brincante|Os foliões tomaram a rua.
+fomentar|v|Estimular o desenvolvimento.|incentivar|A feira fomentava o comércio.
+fonte|f|Lugar de onde brota água; origem.|nascente|Bebeu água da fonte.
+forca|f|Armação para enforcar.|patíbulo|O réu escapou da forca.
+força|f|Capacidade de agir ou resistir.|vigor|Empurrou com toda a força.
+forçado|a|Que não é natural ou é obrigado.|artificial|Deu um sorriso forçado.
+forçoso|a|Necessário, inevitável.|inevitável|Era forçoso partir.
+forma|f|O contorno ou o modo de algo.|formato|A nuvem tinha a forma de um barco.
+formal|a|Cerimonioso, que segue as regras.|cerimonioso|Fez um convite formal.
+formar|v|Dar forma, constituir ou educar.|constituir|As árvores formavam um túnel.
+formatura|f|Conclusão de um curso.|colação|A família foi à formatura.
+formigueiro|m|Casa das formigas; multidão.||A praça parecia um formigueiro.
+formoso|a|Belo.|bonito|Era uma manhã formosa.
+formosura|f|Beleza.|beleza|Cantava a formosura da amada.
+fórmula|f|Modo fixo de fazer ou dizer.|receita|Não existe fórmula para a felicidade.
+fornalha|f|Forno grande; lugar muito quente.|forno|O quarto era uma fornalha.
+fornecer|v|Dar o que é preciso.|abastecer|A horta fornecia verduras à casa.
+forno|m|Câmara quente para assar.||Tirou o pão do forno.
+foro|m|Lugar da justiça; direito.|tribunal|O caso foi levado ao foro.
+forquilha|f|Haste que se divide em duas pontas.||Fez um estilingue com uma forquilha.
+forrar|v|Cobrir por dentro ou por fora.|revestir|Forrou a mesa com uma toalha.
+forro|m|Revestimento interno; teto.|revestimento|A carta estava no forro do casaco.
+fortaleza|f|Construção de defesa; força de ânimo.|forte|A fortaleza vigiava a baía.
+forte|a|Que tem força.|robusto|Era um homem forte.
+fortificar|v|Tornar mais forte.|reforçar|Fortificaram as muralhas.
+fósforo|m|Palito que acende ao ser riscado.||Riscou um fósforo no escuro.
+fossa|f|Cova funda; tristeza.|cova|Andava na fossa depois do fim do namoro.
+fóssil|m|Resto antigo de ser vivo preservado na rocha.||Achou um fóssil de peixe.
+fosso|m|Vala em volta de um castelo.|vala|A ponte cruzava o fosso.
+foz|f|Lugar onde o rio deságua.|desembocadura|A vila ficava na foz do rio.
+frade|m|Religioso de um convento.|monge|O frade cuidava da horta.
+fragata|f|Navio de guerra veloz.||A fragata ancorou no porto.
+fragmento|m|Pedaço de algo.|parte|Restou um fragmento da carta.
+fragrante|a|Que cheira bem.|perfumado|Trouxe rosas fragrantes.
+fralda|f|Pano de bebê; a base de um monte.|sopé|A aldeia ficava nas fraldas da serra.
+framboesa|f|Fruta pequena e vermelha.||Fez geleia de framboesa.
+franja|f|Cabelo sobre a testa; fios na borda.|fímbria|A franja caía sobre os olhos.
+franqueza|f|Sinceridade.|sinceridade|Falou com franqueza.
+franzino|a|De corpo fraco e magro.|mirrado|Era um menino franzino.
+fraquejar|v|Perder a força ou o ânimo.|vacilar|Sentiu as pernas fraquejarem.
+frasco|m|Pequeno vidro com tampa.|vidro|Guardava perfume num frasco azul.
+frase|f|Conjunto de palavras com sentido.|sentença|Grifou a última frase.
+fraternal|a|Próprio de irmãos.|fraterno|Recebeu um abraço fraternal.
+fraternidade|f|União entre as pessoas, como de irmãos.|irmandade|Pregava a fraternidade.
+fraude|f|Engano para tirar vantagem.|falcatrua|Houve fraude no concurso.
+fraudulento|a|Feito com fraude.|desonesto|Era um negócio fraudulento.
+freguesia|f|A clientela; povoado.|clientela|A venda perdeu a freguesia.
+frei|m|Título dado a um frade.|frade|Frei Bento ensinava as crianças.
+freio|m|O que faz parar ou controla.|breque|O cavalo mordia o freio.
+freira|f|Religiosa de um convento.|monja|A freira abriu o portão.
+freixo|m|Árvore de madeira resistente.||O arco era feito de freixo.
+frente|f|A parte dianteira.|dianteira|Sentou na frente.
+frequência|f|Repetição de algo no tempo.|assiduidade|Ia lá com frequência.
+frequente|a|Que acontece muitas vezes.|constante|As chuvas eram frequentes.
+fresco|a|Um pouco frio; recente.|novo|Comprou pão fresco.
+frescura|f|Sensação fresca; exigência boba.|frescor|Buscava a frescura da sombra.
+fresta|f|Abertura estreita.|fenda|Espiou pela fresta da porta.
+fretar|v|Alugar um veículo para uso próprio.|alugar|Fretaram um barco.
+frete|m|Preço do transporte.|carreto|O frete saiu caro.
+fria|f|Situação difícil, na fala informal.|enrascada|Entrou numa fria ao prometer o que não tinha.
+friagem|f|Ar frio.|frio|Feche a janela por causa da friagem.
+fricção|f|Ato de esfregar; atrito.|atrito|Aqueceu as mãos com fricção.
+friccionar|v|Esfregar.|esfregar|Friccionou o braço dormente.
+frieira|f|Irritação da pele entre os dedos.||A umidade lhe trouxe frieira.
+frieza|f|Falta de calor ou de afeto.|indiferença|Recebeu-o com frieza.
+frigir|v|Fritar.|fritar|O toucinho frigia na panela.
+frígido|a|Muito frio.|gélido|Soprava um vento frígido.
+frio|a|Sem calor.|gelado|A noite estava fria.
+friorento|a|Que sente muito frio.||O friorento dormia de meias.
+frisar|v|Destacar; ondular o cabelo.|enfatizar|Frisou que não voltaria.
+friso|m|Faixa decorativa.|moldura|A parede tinha um friso de flores.
+fritar|v|Cozinhar em gordura quente.|frigir|Fritou os peixes.
+frivolidade|f|Coisa fútil.|futilidade|Gastava o tempo em frivolidades.
+fronde|f|A copa de uma árvore.|copa|O sol filtrava pela fronde.
+fronha|f|Capa do travesseiro.||Trocou as fronhas.
+fronte|f|Testa; a parte da frente.|testa|Beijou a fronte do avô.
+fronteira|f|Limite entre territórios.|divisa|Cruzaram a fronteira a pé.
+frota|f|Conjunto de navios ou veículos.|esquadra|A frota de pesca voltou.
+frouxo|a|Não apertado; sem energia.|folgado|O nó estava frouxo.
+frugalidade|f|Moderação, sobretudo ao comer.|sobriedade|Vivia com frugalidade.
+fruição|f|Ato de aproveitar.|gozo|Entregou-se à fruição da música.
+frustrar|v|Impedir o que se esperava.|decepcionar|A chuva frustrou o passeio.
+frustração|f|Sentimento de não conseguir o que queria.|decepção|Rasgou a folha de frustração.
+frutífero|a|Que dá fruto ou resultado.|proveitoso|Tiveram uma conversa frutífera.
+fruto|m|O que a planta produz; resultado.|produto|O livro é fruto de anos de trabalho.
+fubá|m|Farinha de milho fina.||Fez um bolo de fubá.
+fuga|f|Ato de fugir.|escapada|A fuga se deu de madrugada.
+fugidio|a|Que escapa; passageiro.|esquivo|Guardou um olhar fugidio.
+fugir|v|Escapar depressa.|escapar|O cavalo fugiu do pasto.
+fugitivo|m|Quem está fugindo.|foragido|Esconderam o fugitivo no porão.
+fulano|m|Pessoa de quem não se diz o nome.|sujeito|Um fulano perguntou por você.
+fulgente|a|Que brilha.|reluzente|Viu uma estrela fulgente.
+fulgir|v|Brilhar.|resplandecer|O ouro fulgia na vitrine.
+fulgurante|a|Que brilha como relâmpago.|cintilante|Fez uma carreira fulgurante.
+fulgurar|v|Relampejar, brilhar.|cintilar|Os raios fulguravam ao longe.
+fuligem|f|Pó preto deixado pela fumaça.|picumã|A chaminé estava cheia de fuligem.
+fulminar|v|Matar ou abater de repente.|aniquilar|Fulminou o rival com o olhar.
+fulo|a|Muito irritado.|furioso|Ficou fulo com a demora.
+fumaça|f|Vapor escuro que sai do que queima.|fumo|A fumaça subia da chaminé.
+fumar|v|Aspirar a fumaça do tabaco.|pitar|Deixou de fumar.
+fumegar|v|Soltar fumaça ou vapor.||A sopa fumegava no prato.
+fumo|m|Tabaco; fumaça.|tabaco|O velho picava fumo na varanda.
+função|f|Papel ou utilidade de algo.|papel|Qual a função dessa alavanca?
+funcionar|v|Cumprir o seu papel.|operar|O relógio voltou a funcionar.
+funda|f|Arma de atirar pedras.|estilingue|Davi usou uma funda.
+fundação|f|Ato de criar; base.|criação|Contou a fundação da cidade.
+fundador|m|Quem criou algo.|criador|O fundador do jornal era poeta.
+fundamental|a|Que serve de base; essencial.|essencial|A leitura foi fundamental em sua vida.
+fundamento|m|Base de uma ideia ou construção.|alicerce|A acusação não tinha fundamento.
+fundar|v|Criar, estabelecer.|instituir|Fundaram um clube de leitura.
+fundear|v|Ancorar.|ancorar|O navio fundeou na enseada.
+fundir|v|Derreter; unir numa coisa só.|derreter|Fundiram as moedas de prata.
+fundo|a|De grande profundidade.|profundo|O poço era fundo.
+funeral|m|Cerimônia de um morto.|enterro|O funeral foi simples.
+funerário|a|Relativo a enterro.|fúnebre|Acharam uma urna funerária.
+fungar|v|Puxar o ar ruidosamente pelo nariz.||Fungava para não chorar.
+fungo|m|Ser como o mofo e o cogumelo.||O fungo atacou as folhas.
+funil|m|Cone para passar líquido em boca estreita.||Encheu a garrafa com um funil.
+furacão|m|Vento violentíssimo em redemoinho.|ciclone|Entrou em casa como um furacão.
+furão|m|Animal pequeno e esguio; pessoa que se mete em tudo.||O furão entrou na toca.
+furar|v|Abrir um buraco.|perfurar|O prego furou a sola.
+furibundo|a|Muito furioso.|irado|Saiu furibundo da reunião.
+furna|f|Caverna.|gruta|Abrigaram-se numa furna.
+furo|m|Buraco; notícia dada antes dos outros.|buraco|O balde tinha um furo.
+furta-cor|a|De cor que muda conforme a luz.|cambiante|A asa tinha um brilho furta-cor.
+furto|m|Ato de tirar escondido o alheio.|roubo|Denunciou o furto do cavalo.
+furúnculo|m|Inchaço dolorido com pus na pele.|tumor|Um furúnculo no pescoço o incomodava.
+fusão|f|União ou derretimento.|união|O estilo é uma fusão de prosa e poesia.
+fusco|a|Escuro, pardo.|pardo|A tarde caía fusca.
+fusível|m|Peça que corta a energia em caso de excesso.||Queimou o fusível.
+fuso|m|Peça em que se enrola o fio ao fiar.||A princesa furou o dedo no fuso.
+futebol|m|Jogo de bola com os pés entre dois times.||Os meninos jogavam futebol no terreno.
+futilidade|f|Coisa sem importância.|frivolidade|Cansou-se de tanta futilidade.
+futuro|m|O tempo que ainda virá.|porvir|Sonhava com o futuro.
+fuzil|m|Arma de fogo de cano longo.|espingarda|O soldado apoiou o fuzil.
+fuzilar|v|Matar a tiros; lançar faíscas.|cintilar|Seus olhos fuzilavam de raiva.
+gabinete|m|Sala de trabalho.|escritório|O doutor o recebeu no gabinete.
+gado|m|Bois e vacas criados.|rebanho|O gado voltava do pasto.
+gafanhoto|m|Inseto saltador que devora plantas.||Os gafanhotos arrasaram a lavoura.
+gafe|f|Deslize que deixa sem graça.|mancada|Cometeu uma gafe no jantar.
+gaguejar|v|Falar repetindo sons.|tartamudear|Gaguejou ao pedir desculpas.
+gaiola|f|Prisão de grades para aves.|viveiro|Abriu a porta da gaiola.
+gaita|f|Pequeno instrumento de sopro.|harmônica|Tocava gaita na varanda.
+gaivota|f|Ave do mar.||As gaivotas seguiam o barco.
+gala|f|Traje ou festa de luxo.|pompa|Vestiu-se de gala.
+galã|m|Homem bonito que faz papel de apaixonado.|mocinho|O galã da novela era tímido.
+galanteio|m|Elogio para agradar ou conquistar.|cortejo|Ela riu do galanteio.
+galão|m|Fita de enfeite em uniforme; recipiente grande.|divisa|O capitão ostentava os galões.
+galáxia|f|Enorme conjunto de estrelas.||Nossa galáxia é a Via Láctea.
+galeão|m|Grande navio antigo de velas.|nau|O galeão carregava ouro.
+galera|f|Antigo navio a remos; turma.|turma|A galera se reuniu na praça.
+galeria|f|Corredor ou salão de exposição; passagem subterrânea.|corredor|A galeria exibia retratos antigos.
+galgar|v|Subir com esforço.|escalar|Galgou os degraus de dois em dois.
+galgo|m|Cão magro e muito veloz.||O galgo disparou atrás da lebre.
+galhardo|a|Elegante e valente.|garboso|O galhardo cavaleiro saudou a multidão.
+galho|m|Braço de uma árvore.|ramo|O pássaro pousou no galho.
+galhofa|f|Zombaria alegre.|troça|Levou o aviso na galhofa.
+galicismo|m|Palavra ou jeito de falar tomado do francês.|francesismo|O purista implicava com galicismos.
+galinha|f|Ave doméstica que põe ovos.||A galinha ciscava no terreiro.
+galo|m|Macho da galinha; inchaço na cabeça.||O galo cantou de madrugada.
+galocha|f|Sapato de borracha usado sobre o outro.||Calçou as galochas na chuva.
+gama|f|Conjunto variado em sequência.|série|Havia uma gama de opções.
+gamela|f|Vasilha rasa de madeira.|bacia|Lavou o arroz numa gamela.
+gamo|m|Animal parecido com o veado.|veado|Um gamo cruzou a trilha.
+gana|f|Vontade forte.|ímpeto|Teve ganas de gritar.
+ganância|f|Vontade excessiva de ganhar.|cobiça|A ganância o cegou.
+ganancioso|a|Que quer ganhar sempre mais.|cobiçoso|O sócio ganancioso quis tudo.
+gancho|m|Peça curva para pendurar ou prender.||Pendurou o casaco no gancho.
+gandaia|f|Vida de farra.|folia|Largou o trabalho e caiu na gandaia.
+ganhar|v|Obter, vencer.|conquistar|Ganhou um livro de presente.
+ganho|m|Lucro ou benefício.|proveito|Os ganhos mal davam para o aluguel.
+ganido|m|Choro agudo de cão.|uivo|Ouviu um ganido no quintal.
+ganir|v|Soltar ganidos.|uivar|O cãozinho gania de fome.
+ganso|m|Ave maior que o pato, barulhenta.||O ganso correu atrás do carteiro.
+garagem|f|Lugar para guardar veículos.||A bicicleta ficou na garagem.
+garanhão|m|Cavalo reprodutor.||O garanhão relinchou no pasto.
+garantia|f|Aquilo que assegura algo.|segurança|Deu a palavra como garantia.
+garantir|v|Assegurar.|afiançar|Garantiu que chegaria cedo.
+garatuja|f|Rabisco mal feito.|rabisco|A criança encheu a folha de garatujas.
+garboso|a|Elegante e altivo.|galhardo|O garboso soldado marchava na frente.
+garça|f|Ave de pernas e pescoço longos.||Uma garça pescava no brejo.
+garçom|m|Quem serve em bar ou restaurante.||O garçom trouxe o café.
+gardênia|f|Flor branca muito perfumada.||Usava uma gardênia na lapela.
+garfo|m|Talher de dentes.||Deixou o garfo cair.
+gargalhada|f|Risada alta.|risada|Soltou uma gargalhada.
+gargalo|m|Parte estreita da garrafa; ponto de aperto.|boca|Bebeu direto no gargalo.
+garganta|f|Parte interna do pescoço; desfiladeiro.|goela|Sentiu um nó na garganta.
+gargarejo|m|Ato de agitar líquido na garganta.||Fez gargarejo com água e sal.
+gárgula|f|Figura de pedra por onde escoa a água do telhado.||As gárgulas espiavam do alto da catedral.
+garimpo|m|Lugar onde se buscam ouro e pedras.|lavra|Deixou a família pelo garimpo.
+garimpeiro|m|Quem busca ouro e pedras preciosas.||O garimpeiro peneirava o cascalho.
+garoa|f|Chuva muito fina.|chuvisco|Caminhou sob a garoa.
+garoto|m|Menino.|guri|O garoto vendia jornais.
+garra|f|Unha curva de animal; força de vontade.|determinação|Lutou com garra.
+garrafa|f|Recipiente de gargalo estreito.|frasco|Abriu uma garrafa de vinho.
+garrote|m|Boi novo; instrumento de aperto.|torniquete|Fez um garrote para parar o sangue.
+garrucha|f|Pistola antiga.|pistola|Tirou a garrucha da cintura.
+garupa|f|A parte de trás do cavalo ou da moto.||Levou o menino na garupa.
+gás|m|Matéria sem forma, como o ar.||O gás escapava do cano.
+gasto|a|Usado, desgastado.|surrado|Calçava sapatos gastos.
+gastar|v|Consumir dinheiro, tempo ou uso.|despender|Gastou as economias em livros.
+gatilho|m|Peça que dispara a arma; o que provoca algo.|estopim|O cheiro foi o gatilho da lembrança.
+gato|m|Animal doméstico que mia.|bichano|O gato dormia sobre o livro.
+gatuno|m|Ladrão.|larápio|O gatuno pulou o muro.
+gaudério|m|Homem sem paradeiro, andarilho do sul.|andarilho|Um gaudério pediu pouso.
+gaveta|f|Caixa que corre dentro de um móvel.||Achou a chave na gaveta.
+gavião|m|Ave de rapina.||O gavião rondava o galinheiro.
+gaze|f|Tecido leve e ralo.||Cobriu o corte com gaze.
+gazela|f|Animal ágil e esguio das savanas.|antílope|Saltava como uma gazela.
+geada|f|Orvalho congelado sobre o chão.||A geada queimou a plantação.
+gear|v|Cair geada.||Geou a noite inteira.
+gelado|a|Muito frio.|gélido|Tinha as mãos geladas.
+gelar|v|Tornar ou ficar gelado.|congelar|O susto lhe gelou o sangue.
+geleia|f|Doce cremoso de fruta.||Passou geleia no pão.
+geleira|f|Grande massa de gelo.|glaciar|A geleira descia a montanha.
+gelo|m|Água sólida.||O lago virou gelo.
+gema|f|A parte amarela do ovo; pedra preciosa.|joia|O cofre guardava gemas raras.
+gemer|v|Soltar sons de dor.|lamentar|O doente gemia baixinho.
+gêmeo|a|Nascido no mesmo parto.||Tinha um irmão gêmeo.
+genealogia|f|O estudo dos antepassados.|linhagem|Traçou a genealogia da família.
+general|m|O posto mais alto do exército.||O general deu a ordem.
+generalizar|v|Estender a todos o que vale para alguns.||Não se deve generalizar.
+gênero|m|Tipo, classe.|espécie|Gostava do gênero policial.
+generosidade|f|Disposição de dar.|liberalidade|Agradeceu a generosidade do vizinho.
+gênese|f|Origem.|começo|Contou a gênese do projeto.
+gengiva|f|Carne que envolve a base dos dentes.||A gengiva sangrava.
+gênio|m|Pessoa de talento raro; temperamento.|prodígio|A avó tinha um gênio forte.
+genitor|m|Pai.|pai|O genitor assinou a licença.
+genro|m|O marido da filha.||O sogro confiava no genro.
+gente|f|As pessoas.|povo|Havia muita gente na feira.
+gentalha|f|Gente vulgar, em tom de desprezo.|ralé|O barão chamava o povo de gentalha.
+gentileza|f|Atitude delicada.|cortesia|Fez a gentileza de abrir a porta.
+geometria|f|Estudo das formas e medidas.||Gostava das aulas de geometria.
+geração|f|Pessoas nascidas na mesma época; ato de produzir.||A receita passou de geração em geração.
+gerador|m|Aparelho que produz energia.||O gerador parou.
+geral|a|Que vale para todos.|comum|Foi uma surpresa geral.
+gerânio|m|Flor comum em vasos.||Regava os gerânios da janela.
+gerar|v|Dar origem.|produzir|A notícia gerou espanto.
+gerência|f|Administração.|direção|Assumiu a gerência da loja.
+gerir|v|Administrar.|gerenciar|Geria a fazenda sozinha.
+germano|a|Irmão de pai e mãe; alemão.|irmão|Eram primos como se fossem germanos.
+germinar|v|Brotar uma semente; começar a crescer.|brotar|A ideia germinou devagar.
+gesso|m|Pó branco que endurece com água.||Engessou o braço com gesso.
+gesta|f|Feito heroico; narrativa de heróis.|epopeia|Os poetas cantavam as gestas dos reis.
+gestação|f|Gravidez; preparo demorado.|gravidez|O livro teve uma gestação de dez anos.
+gestante|f|Mulher grávida.|grávida|Cedeu o lugar à gestante.
+gestão|f|Administração.|governo|A nova gestão reformou a escola.
+gesticular|v|Mover as mãos ao falar.|acenar|Gesticulava muito quando contava casos.
+giba|f|Corcova.|corcunda|O camelo tem uma giba.
+gibão|m|Antigo casaco curto; vestimenta de couro do vaqueiro.||O vaqueiro vestiu o gibão.
+gigante|m|Ser enorme.|colosso|O gigante da lenda dormia na montanha.
+gigantesco|a|Enorme.|colossal|Uma onda gigantesca cobriu o cais.
+gim|m|Bebida alcoólica transparente.||Pediu um gim no balcão.
+gincana|f|Competição de tarefas divertidas.||A escola fez uma gincana.
+ginásio|m|Salão de esportes.||O baile foi no ginásio.
+gingar|v|Balançar o corpo ao andar.|bambolear|Andava gingando pela calçada.
+ginja|f|Fruta parecida com a cereja, mais ácida.||Fez licor de ginja.
+girafa|f|Animal de pescoço muito longo.||A girafa alcançava as folhas altas.
+girar|v|Rodar.|rodar|Girou a maçaneta.
+girassol|m|Flor grande e amarela que se volta para o sol.||O campo de girassóis brilhava.
+giratório|a|Que gira.|rotativo|Sentou numa cadeira giratória.
+gíria|f|Linguagem informal de um grupo.|jargão|Não entendia a gíria dos jovens.
+girino|m|Filhote de sapo ou rã.||Viu girinos na poça.
+giro|m|Volta.|rotação|Deu um giro pela cidade.
+giz|m|Bastão branco para escrever na lousa.||O professor quebrou o giz.
+glabro|a|Sem barba ou pelos.|imberbe|Tinha o rosto glabro.
+glacê|m|Cobertura de açúcar para doces.||O bolo tinha glacê branco.
+gladiador|m|Lutador das arenas romanas.||O gladiador ergueu a espada.
+glândula|f|Órgão que produz substâncias no corpo.||A saliva vem de uma glândula.
+glauco|a|De cor verde-azulada.|esverdeado|Fitava o mar glauco.
+glicínia|f|Trepadeira de cachos roxos.||A glicínia cobria o muro.
+global|a|Do mundo todo; inteiro.|mundial|O problema é global.
+globo|m|Esfera; o mundo.|esfera|Girou o globo na estante.
+glória|f|Fama e honra por grandes feitos.|honra|Sonhava com a glória.
+gloriar|v|Orgulhar-se muito.|vangloriar|Gloriava-se dos antepassados.
+glorificar|v|Dar glória, exaltar.|exaltar|O poema glorificava os heróis.
+glosar|v|Comentar um texto; censurar.|comentar|O mestre glosava cada verso.
+glossário|m|Lista de palavras com explicação.|vocabulário|O livro trazia um glossário.
+gnomo|m|Anão das lendas que vive na floresta.|duende|Contou a história de um gnomo.
+goela|f|Garganta.|garganta|O lobo abriu a goela.
+goiaba|f|Fruta de polpa rosada ou branca.||Colheu goiabas no quintal.
+gola|f|Parte da roupa em volta do pescoço.|colarinho|Ergueu a gola do casaco.
+gole|m|Porção bebida de uma vez.|trago|Tomou um gole de café.
+goleiro|m|Jogador que defende o gol.|arqueiro|O goleiro pegou o pênalti.
+golfada|f|Jato que sai de uma vez.|jorro|Uma golfada de ar frio entrou.
+golfar|v|Sair em jatos.|jorrar|A fonte golfava água.
+golfinho|m|Animal marinho inteligente e saltador.|boto|Golfinhos acompanhavam o navio.
+golfo|m|Grande entrada do mar na terra.|baía|Navegaram pelo golfo.
+golpear|v|Dar golpes.|bater|Golpeou a porta com o punho.
+goma|f|Substância pegajosa; cola.|cola|Engomava o colarinho com goma.
+gomo|m|Cada divisão de uma fruta como a laranja.||Comeu um gomo de tangerina.
+gôndola|f|Barco comprido de Veneza.||Passearam de gôndola.
+gongo|m|Disco de metal que se bate para sinalizar.||O gongo anunciou o jantar.
+gonzo|m|Dobradiça.|dobradiça|A porta rangia nos gonzos.
+gordo|a|Que tem muita gordura no corpo.|corpulento|O gato gordo mal cabia na cadeira.
+gordura|f|Substância oleosa de animais e plantas.|banha|A panela estava cheia de gordura.
+gorjear|v|Cantar como os pássaros.|chilrear|O sabiá gorjeava cedo.
+gorjeta|f|Dinheiro extra por um serviço.|propina|Deu gorjeta ao carregador.
+gorro|m|Touca que se ajusta à cabeça.|touca|Puxou o gorro sobre as orelhas.
+gosma|f|Líquido grosso e pegajoso.|muco|A lesma deixou uma gosma no chão.
+gostar|v|Ter prazer ou afeto.|apreciar|Gostava de ler na chuva.
+gosto|m|Sabor; preferência.|sabor|O café tinha um gosto amargo.
+gostoso|a|Saboroso, agradável.|saboroso|Fez um bolo gostoso.
+gota|f|Pingo de líquido; doença das juntas.|pingo|Uma gota caiu na página.
+goteira|f|Pingo que passa pelo telhado.||A goteira enchia o balde.
+gotejar|v|Cair em gotas.|pingar|A torneira gotejava.
+gótico|a|Estilo antigo de arcos pontudos; sombrio.||Visitaram uma igreja gótica.
+governanta|f|Mulher que administra uma casa.|preceptora|A governanta guardava as chaves.
+governar|v|Dirigir um país ou barco.|comandar|Governou com mão firme.
+governo|m|Quem dirige um país; direção.|administração|O governo mudou a lei.
+gozação|f|Zombaria.|caçoada|Aguentou a gozação dos amigos.
+gozo|m|Prazer intenso.|deleite|Leu com gozo cada página.
+gracejo|m|Dito engraçado.|chiste|Ninguém riu do gracejo.
+graciosidade|f|Leveza e encanto.|graça|Dançava com graciosidade.
+graçola|f|Piada de mau gosto.|gracinha|Fez uma graçola na hora errada.
+gradação|f|Passagem aos poucos de um grau a outro.|escala|O céu tinha uma gradação de azuis.
+grade|f|Armação de barras.|gradil|Olhava pela grade da janela.
+grado|m|Vontade, na expressão de bom ou mau grado.|vontade|De bom grado aceitou o convite.
+graduar|v|Dividir em graus; diplomar.|diplomar|Graduou-se em letras.
+grafar|v|Escrever uma palavra.|escrever|Grafou o nome com dois eles.
+grafia|f|Modo de escrever uma palavra.|escrita|Essa é a grafia antiga.
+grafite|f|Mineral escuro do lápis; pintura em muro.||A ponta de grafite quebrou.
+grainha|f|Semente de uva e de outras frutas.|semente|Cuspiu as grainhas.
+gralha|f|Ave barulhenta; erro de impressão.|erro|O livro saiu cheio de gralhas.
+gralhar|v|Fazer o som da gralha; tagarelar.|tagarelar|Os corvos gralhavam no telhado.
+grama|f|Capim rasteiro de jardim.|relva|Deitou na grama.
+gramado|m|Terreno coberto de grama.|relvado|As crianças correram no gramado.
+gramática|f|As regras de uma língua.||Consultou a gramática.
+gramofone|m|Antigo toca-discos com corneta.|vitrola|O gramofone tocava uma valsa.
+grampo|m|Peça que prende cabelos ou papéis.|presilha|Tirou os grampos do cabelo.
+granada|f|Bomba de mão; pedra preciosa vermelha.||Usava um anel de granada.
+grandeza|f|Tamanho; nobreza de alma.|magnitude|Perdoou com grandeza.
+grandiloquente|a|Que fala de modo pomposo.|empolado|Fez um discurso grandiloquente.
+granel|m|Usado em "a granel": solto, sem embalagem.||Comprava feijão a granel.
+granito|m|Rocha muito dura.|pedra|A estátua era de granito.
+granizo|m|Chuva de pedras de gelo.|saraiva|O granizo quebrou as telhas.
+granja|f|Pequena propriedade de criação.|chácara|Criava aves numa granja.
+granjear|v|Conquistar pelo esforço.|angariar|Granjeou a simpatia de todos.
+grão|m|Semente de cereal; partícula.|semente|Não sobrou um grão de arroz.
+gratificar|v|Recompensar; dar satisfação.|recompensar|Gratificou quem achou o cão.
+gratificação|f|Recompensa.|prêmio|Recebeu uma gratificação.
+grátis|d|Sem pagar.|gratuitamente|O ingresso saiu grátis.
+grato|a|Que agradece.|agradecido|Sou grato pela ajuda.
+gratuito|a|De graça; sem motivo.|infundado|Foi uma ofensa gratuita.
+grau|m|Medida de intensidade ou posição numa escala.|nível|A água ferve a cem graus.
+graúdo|a|Grande; pessoa importante.|importante|Só os graúdos foram convidados.
+gravação|f|Registro de som, imagem ou desenho.|registro|Ouviu a gravação da voz do pai.
+gravame|m|Ofensa ou peso.|ônus|O imposto era um gravame.
+gravar|v|Entalhar; registrar; guardar na memória.|fixar|Gravou o nome dela na memória.
+gravata|f|Tira de pano no pescoço.||Ajeitou a gravata.
+graveto|m|Galho pequeno e seco.|cavaco|Juntou gravetos para o fogo.
+gravidade|f|Força que puxa para a terra; seriedade.|seriedade|Falou com gravidade.
+grávida|a|Que espera um bebê.|gestante|A irmã estava grávida.
+gravidez|f|Período em que se espera um bebê.|gestação|A gravidez correu bem.
+gravura|f|Imagem impressa.|estampa|O livro tinha gravuras antigas.
+graxa|f|Pasta de lubrificar ou lustrar.||Passou graxa nas botas.
+gregário|a|Que vive ou gosta de viver em grupo.|sociável|O homem é um animal gregário.
+grelha|f|Grade para assar.||Pôs o peixe na grelha.
+grelhar|v|Assar na grelha.|assar|Grelhou a carne na brasa.
+grêmio|m|Associação.|clube|Entrou para o grêmio literário.
+grés|m|Tipo de cerâmica ou rocha de areia.|arenito|A jarra era de grés.
+greta|f|Rachadura.|fenda|A seca abriu gretas no chão.
+gretar|v|Rachar.|fender|O frio gretou os lábios.
+greve|f|Parada de trabalho para exigir algo.|paralisação|Os operários entraram em greve.
+grevista|s|Quem faz greve.||Os grevistas ocuparam a praça.
+grifar|v|Sublinhar para destacar.|sublinhar|Grifou a frase mais bonita.
+grifo|m|Sublinhado; animal de lenda, parte águia e parte leão.|destaque|O grifo guardava o tesouro.
+grilo|m|Inseto que canta à noite; preocupação.||O grilo não o deixou dormir.
+grinalda|f|Coroa de flores.|coroa|A noiva usava grinalda.
+gringo|m|Estrangeiro, na fala popular.|estrangeiro|Um gringo pediu informação.
+gripe|f|Doença com febre, tosse e coriza.|resfriado|A gripe o prendeu na cama.
+gritar|v|Falar muito alto.|bradar|Gritou por socorro.
+gritaria|f|Muitos gritos juntos.|algazarra|A gritaria acordou a rua.
+grito|m|Som muito alto da voz.|brado|Soltou um grito de susto.
+groselha|f|Fruta pequena e ácida; xarope dessa cor.||Tomou um refresco de groselha.
+grosseria|f|Falta de educação.|indelicadeza|Pediu desculpas pela grosseria.
+grosso|a|De grande espessura; sem educação.|espesso|Era um livro grosso.
+grossura|f|Espessura; grosseria.|espessura|A grossura do tronco impressionava.
+grota|f|Vale fundo e estreito.|barranco|A nascente ficava numa grota.
+grou|m|Ave grande de pernas longas.||Os grous voavam em fila.
+grua|f|Guindaste.|guindaste|A grua ergueu a viga.
+grudar|v|Colar.|colar|O papel grudou nos dedos.
+grude|m|Cola caseira; sujeira pegajosa.|cola|Colou a pipa com grude.
+grumete|m|Aprendiz de marinheiro.|marujo|O grumete lavava o convés.
+grumo|m|Pequeno caroço num líquido ou massa.|caroço|Mexeu o mingau para não criar grumos.
+grunhido|m|Som do porco; resmungo.|resmungo|Respondeu com um grunhido.
+grunhir|v|Fazer o som do porco; resmungar.|resmungar|O porco grunhia no chiqueiro.
+grupo|m|Conjunto de pessoas ou coisas.|turma|Um grupo esperava o trem.
+gruta|f|Caverna.|caverna|Entraram na gruta com tochas.
+guarda|s|Quem vigia e protege.|vigia|O guarda fechou o portão.
+guardanapo|m|Pano ou papel para limpar a boca.||Dobrou o guardanapo.
+guardar|v|Pôr em lugar seguro; conservar.|conservar|Guardou a foto no livro.
+guarita|f|Cabine do vigia.|atalaia|O porteiro cochilava na guarita.
+guarnecer|v|Prover do necessário; enfeitar.|ornar|Guarneceu o prato com folhas.
+guarnição|f|Tropa que defende um lugar; acompanhamento ou enfeite.|tropa|A guarnição do forte era pequena.
+guaxinim|m|Animal de máscara escura no rosto.||Um guaxinim revirou o lixo.
+gude|m|Bolinha de vidro e o jogo com ela.||Os meninos jogavam gude.
+guelra|f|Órgão com que o peixe respira.|brânquia|O peixe abria as guelras.
+guerra|f|Conflito armado; luta.|conflito|A guerra separou a família.
+guerreiro|m|Quem luta.|combatente|O velho guerreiro pendurou a espada.
+guerrilha|f|Luta de pequenos grupos com ataques de surpresa.||Fugiu para as montanhas com a guerrilha.
+gueto|m|Bairro onde um grupo é isolado.||Nasceu num gueto pobre.
+guia|s|Quem mostra o caminho.|condutor|O guia conhecia cada trilha.
+guiar|v|Conduzir.|orientar|As estrelas o guiaram.
+guichê|m|Pequena janela de atendimento.|balcão|Comprou a passagem no guichê.
+guidão|m|Barra de direção da bicicleta.||Segurou firme o guidão.
+guilhotina|f|Máquina de decapitar; lâmina de cortar papel.||A guilhotina ficava na praça.
+guinada|f|Mudança brusca de rumo.|virada|A vida deu uma guinada.
+guinar|v|Mudar de direção de repente.|desviar|O barco guinou para a esquerda.
+guinchar|v|Soltar sons agudos; puxar com guincho.|chiar|Os freios guincharam.
+guincho|m|Som agudo; máquina de puxar.|chiado|Soltou um guincho de susto.
+guindar|v|Erguer; elevar a um posto.|alçar|A fama o guindou ao cargo.
+guindaste|m|Máquina de erguer pesos.|grua|O guindaste descarregava o navio.
+guisado|m|Prato de carne cozida com molho.|ensopado|O cheiro do guisado enchia a casa.
+guitarra|f|Instrumento de cordas.||Tocou a guitarra baixinho.
+guizo|m|Esfera com bolinha que faz barulho.|chocalho|O gato tinha um guizo no pescoço.
+gula|f|Vontade exagerada de comer.|glutonaria|Comeu o doce por pura gula.
+gulodice|f|Guloseima; vício de comer.|guloseima|Escondia as gulodices na gaveta.
+guloseima|f|Doce ou petisco saboroso.|iguaria|A avó trazia guloseimas.
+guloso|a|Que come com gula.|glutão|O menino guloso lambeu a panela.
+guri|m|Menino.|garoto|O guri soltava pipa.
+gutural|a|Som que vem do fundo da garganta.|rouco|Soltou um grito gutural.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
