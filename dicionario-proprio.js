@@ -6871,6 +6871,706 @@ pina|f|Peça curva da roda de carroça.||Trocou uma pina da roda.
 pirueta|f|Giro sobre um pé.|rodopio|A bailarina fez piruetas.
 pitar|v|Fumar.|fumar|Pitava na varanda.
 pitonisa|f|Mulher que fazia profecias.|profetisa|A pitonisa falou em enigmas.
+placa|f|Chapa com inscrição.|letreiro|Leu a placa da rua.
+placar|m|Quadro que mostra os pontos.|marcador|Olhou o placar.
+placidez|f|Calma.|serenidade|Invejava sua placidez.
+plaga|f|Região, país distante.|região|Vagou por plagas remotas.
+plagiar|v|Copiar e dizer que é seu.|copiar|Plagiou o poema.
+plágio|m|Cópia apresentada como própria.|cópia|Foi acusado de plágio.
+plaina|f|Ferramenta de alisar madeira.||Passou a plaina na tábua.
+plana|f|Categoria.|classe|Era um artista de primeira plana.
+planalto|m|Planície em lugar alto.|chapada|A cidade fica no planalto.
+planar|v|Voar sem bater asas.|pairar|A águia planava.
+planear|v|Planejar.|projetar|Planeou a fuga.
+planejar|v|Preparar um plano.|projetar|Planejou a viagem.
+planeta|m|Astro que gira em volta de uma estrela.|astro|Marte é um planeta.
+planície|f|Terreno plano e extenso.|campina|O gado pastava na planície.
+plano|a|Liso, sem altos.|raso|Era um terreno plano.
+planta|f|Ser vegetal; sola do pé; desenho de uma casa.|vegetal|Regou as plantas.
+plantação|f|Terreno plantado.|lavoura|A plantação de café floriu.
+plantão|m|Turno de serviço.|turno|O médico estava de plantão.
+plantar|v|Pôr na terra para crescer.|semear|Plantou uma árvore.
+plantio|m|Ato de plantar.|cultivo|Era época de plantio.
+planura|f|Planície.|planície|A planura não tinha fim.
+plaqueta|f|Placa pequena.||A porta tinha uma plaqueta.
+plasma|m|Parte líquida do sangue.||Precisou de plasma.
+plasmar|v|Dar forma.|moldar|A guerra plasmou seu caráter.
+plástico|a|Que se molda; das artes visuais.|moldável|Estudou artes plásticas.
+plataforma|f|Superfície elevada; lugar de embarque.|estrado|Esperou na plataforma.
+plateia|f|O público; parte baixa do teatro.|público|A plateia riu.
+platina|f|Metal precioso esbranquiçado.||O anel era de platina.
+platônico|a|Que fica só na ideia, sem contato.|ideal|Era um amor platônico.
+plausível|a|Que pode ser verdade.|aceitável|Deu uma desculpa plausível.
+plebe|f|O povo pobre.|povo|A plebe se revoltou.
+plebeu|a|Que não é nobre.|popular|Amava um rapaz plebeu.
+plebiscito|m|Votação em que o povo decide uma questão.|consulta|Houve um plebiscito.
+pleitear|v|Lutar por um direito; pedir.|reivindicar|Pleiteou o cargo.
+pleito|m|Disputa; eleição.|disputa|O pleito foi apertado.
+plenário|m|Assembleia com todos os membros.|assembleia|O plenário aprovou.
+plenilúnio|m|Lua cheia.|lua cheia|Saíram sob o plenilúnio.
+plenipotenciário|m|Enviado com plenos poderes.|embaixador|Chegou o plenipotenciário.
+plenitude|f|Estado do que está completo.|totalidade|Viveu a alegria em plenitude.
+pleno|a|Cheio, completo.|completo|Tinha plena confiança.
+pleonasmo|m|Repetição desnecessária de uma ideia.|redundância|"Subir para cima" é pleonasmo.
+pletora|f|Excesso.|abundância|Havia uma pletora de detalhes.
+plinto|m|Base de uma coluna.|base|A estátua repousa num plinto.
+plissado|a|Cheio de pregas.|pregueado|Usava saia plissada.
+pluma|f|Pena macia.|pena|Era leve como uma pluma.
+plumagem|f|As penas de uma ave.|penas|A plumagem brilhava.
+plural|a|De mais de um.||"Livros" está no plural.
+pluralidade|f|Variedade, multiplicidade.|diversidade|Há pluralidade de opiniões.
+plutocracia|f|Governo dos ricos.||Criticava a plutocracia.
+pluvial|a|Da chuva.||Recolhia a água pluvial.
+pneu|m|Borracha da roda.||O pneu furou.
+pneumático|a|Cheio de ar ou movido a ar.||Usavam um bote pneumático.
+pneumonia|f|Inflamação dos pulmões.||Pegou uma pneumonia.
+pó|m|Partículas finas e secas.|poeira|Limpou o pó dos livros.
+pobre|a|Que tem pouco; que dá pena.|necessitado|Vinha de família pobre.
+pobreza|f|Falta de recursos.|penúria|Conheceu a pobreza.
+poça|f|Água parada no chão.|charco|Pisou numa poça.
+pocilga|f|Chiqueiro; lugar imundo.|chiqueiro|O quarto era uma pocilga.
+poço|m|Buraco fundo com água.|cisterna|Tirou água do poço.
+poda|f|Corte de galhos.||Fez a poda das roseiras.
+podadeira|f|Tesoura ou faca de podar.||Afiou a podadeira.
+podar|v|Cortar galhos; limitar.|aparar|Podou a videira.
+poder|v|Ter a possibilidade de.|conseguir|Não podia dormir.
+poderio|m|Grande poder.|força|Temiam o poderio do reino.
+poderoso|a|Que tem muito poder.|forte|Era um senhor poderoso.
+pódio|m|Estrado dos vencedores.||Subiu ao pódio.
+podre|a|Estragado.|deteriorado|A fruta estava podre.
+podridão|f|Estado do que apodreceu; corrupção.|corrupção|O cheiro de podridão era forte.
+poeira|f|Pó solto.|pó|A estrada levantava poeira.
+poeirento|a|Cheio de poeira.|empoeirado|Abriu um baú poeirento.
+poejo|m|Erva de cheiro forte.||Fez chá de poejo.
+poema|m|Obra em versos.|poesia|Decorou o poema.
+poesia|f|Arte de escrever em versos; encanto.|lírica|Lia poesia à noite.
+poeta|m|Quem faz poesia.|vate|O poeta riscava versos.
+poético|a|De poesia; cheio de beleza.|lírico|Era uma prosa poética.
+poetisa|f|Mulher que faz poesia.|poeta|A poetisa leu sua obra.
+pois|s|Porque; então.||Saiu, pois já era tarde.
+poial|m|Banco de pedra junto à porta.|banco|Sentou no poial.
+poisar|v|Pousar.|pousar|A ave poisou no galho.
+polaina|f|Peça que cobre a perna sobre o sapato.||Calçava polainas.
+polar|a|Dos polos; muito frio.|gelado|Fazia um frio polar.
+polca|f|Dança animada em par.||Dançaram uma polca.
+poldro|m|Cavalo novo.|potro|O poldro corria ao lado da mãe.
+polegada|f|Medida de uns dois centímetros e meio.||A tábua tinha uma polegada.
+polegar|m|O dedo mais grosso da mão.||Marcou a página com o polegar.
+poleiro|m|Vara onde a ave descansa.||O galo subiu no poleiro.
+polêmica|f|Discussão acesa.|controvérsia|O livro causou polêmica.
+pólen|m|Pó amarelo das flores.||A abelha leva o pólen.
+polia|f|Roda por onde passa a corda.|roldana|A polia rangia.
+polícia|f|Força que mantém a ordem.||Chamaram a polícia.
+policiar|v|Vigiar.|controlar|Policiava as próprias palavras.
+polido|a|Lustroso; educado.|cortês|Era um rapaz polido.
+poligamia|f|Casamento com mais de uma pessoa.||O texto fala de poligamia.
+poliglota|a|Que fala várias línguas.||O tradutor era poliglota.
+polígono|m|Figura de vários lados.||Desenhou um polígono.
+polimento|m|Ato de dar brilho; refinamento.|lustro|Deu polimento à prata.
+polir|v|Dar brilho; aperfeiçoar.|lustrar|Poliu o verso até o fim.
+política|f|Arte de governar.||Não falava de política.
+político|a|Da vida pública.||Era um discurso político.
+polo|m|Cada ponta do eixo da Terra; extremo.|extremo|Os irmãos eram polos opostos.
+polpa|f|A parte carnuda da fruta.|carne|A polpa era doce.
+poltrão|a|Covarde.|medroso|O poltrão se escondeu.
+poltrona|f|Cadeira macia com braços.|cadeirão|Lia na poltrona.
+poluir|v|Sujar o ambiente.|contaminar|A fábrica poluiu o rio.
+polvilhar|v|Espalhar pó por cima.|salpicar|Polvilhou canela no doce.
+polvilho|m|Farinha fina de mandioca.||Fez biscoito de polvilho.
+polvo|m|Animal do mar de oito braços.||O polvo soltou tinta.
+pólvora|f|Pó que explode.||Sentiu cheiro de pólvora.
+polvorosa|f|Grande agitação.|alvoroço|A casa estava em polvorosa.
+pomada|f|Remédio pastoso para a pele.|unguento|Passou pomada.
+pomar|m|Terreno com árvores de fruta.||Colheu laranjas no pomar.
+pomba|f|Ave comum, símbolo da paz.||Soltaram uma pomba.
+pombal|m|Casa dos pombos.||Subiu ao pombal.
+pomo|m|Fruto; motivo de briga.|fruto|A herança foi o pomo da discórdia.
+pompa|f|Luxo solene.|aparato|Casaram com pompa.
+pomposo|a|Cheio de pompa; exagerado.|empolado|Fez um discurso pomposo.
+ponche|m|Bebida de frutas com álcool.||Serviram ponche.
+poncho|m|Capa com abertura para a cabeça.|capa|Vestiu o poncho.
+ponderação|f|Bom senso, reflexão.|prudência|Respondeu com ponderação.
+ponderado|a|Que pensa antes de agir.|prudente|Era um homem ponderado.
+ponderar|v|Pensar bem; argumentar.|refletir|Ponderou os riscos.
+ponta|f|Extremidade.|extremidade|A ponta do lápis quebrou.
+pontada|f|Dor aguda e rápida.|fisgada|Sentiu uma pontada.
+pontapé|m|Chute.|chute|Deu um pontapé na porta.
+pontaria|f|Habilidade de acertar.|mira|Tinha boa pontaria.
+ponte|f|Construção que liga duas margens.||Cruzou a ponte.
+ponteiro|m|Agulha do relógio.|agulha|O ponteiro não andava.
+pontiagudo|a|De ponta fina.|agudo|Usou uma pedra pontiaguda.
+pontífice|m|O papa.|papa|O pontífice acenou.
+ponto|m|Sinal pequeno; lugar; assunto.|sinal|Chegaram ao ponto marcado.
+pontual|a|Que chega na hora.|exato|Era sempre pontual.
+pontualidade|f|Cumprimento do horário.|exatidão|Prezava a pontualidade.
+pontuar|v|Pôr pontuação; marcar.||Pontuou a frase.
+pontudo|a|Que tem ponta.|afiado|Usava um chapéu pontudo.
+popa|f|A parte de trás do navio.||Sentou na popa.
+população|f|Conjunto de habitantes.|povo|A população cresceu.
+popular|a|Do povo; conhecido.|conhecido|Era uma canção popular.
+popularidade|f|Fama entre muitos.|notoriedade|O autor ganhou popularidade.
+populoso|a|Com muita gente.|povoado|Era um bairro populoso.
+por|s|Palavra que indica causa, meio ou lugar.||Passou por aqui.
+pôr|v|Colocar.|colocar|Pôs o livro na mesa.
+porão|m|Parte de baixo da casa ou do navio.|subsolo|Guardava baús no porão.
+porca|f|Fêmea do porco; peça do parafuso.||Apertou a porca.
+porção|f|Parte, quantidade.|parcela|Serviu uma porção de arroz.
+porcaria|f|Sujeira; coisa ruim.|imundície|Que porcaria de caneta!
+porcelana|f|Louça fina.|louça|A xícara era de porcelana.
+porco|m|Animal de criação de focinho redondo.|suíno|O porco fuçava a lama.
+porejar|v|Sair pelos poros, em gotas.|transudar|O suor porejava na testa.
+porém|s|Mas.|contudo|Quis ficar, porém partiu.
+pormenor|m|Detalhe.|minúcia|Contou os pormenores.
+pormenorizar|v|Contar em detalhes.|detalhar|Pormenorizou a cena.
+poro|m|Furinho da pele.||O calor abre os poros.
+poroso|a|Cheio de furinhos.|esponjoso|A pedra é porosa.
+porquanto|s|Porque.|porque|Calou-se, porquanto nada sabia.
+porque|s|Pela razão de que.||Ficou porque chovia.
+porquê|m|O motivo.|razão|Queria saber o porquê.
+porrete|m|Pau grosso de bater.|cacete|O guarda trazia um porrete.
+porta|f|Abertura de entrada.||Bateu à porta.
+portada|f|Porta grande enfeitada; página de rosto.|portal|A portada era de pedra.
+portador|m|Quem leva algo.|mensageiro|O portador entregou a carta.
+portal|m|Porta grande.|pórtico|Cruzaram o portal.
+portanto|s|Por isso.|logo|Choveu, portanto ficou.
+portão|m|Porta grande de fora.||Abriu o portão.
+portar|v|Carregar; comportar-se.|levar|Portou-se com dignidade.
+portaria|f|Entrada de um prédio; ordem oficial.||Deixou o pacote na portaria.
+portátil|a|Que se pode levar.|móvel|Comprou uma máquina portátil.
+porte|m|Tamanho; postura.|estatura|Era um cão de grande porte.
+porteiro|m|Quem guarda a porta.||O porteiro dormia.
+portento|m|Coisa ou pessoa extraordinária.|prodígio|O menino era um portento.
+portentoso|a|Extraordinário.|prodigioso|Tinha uma memória portentosa.
+porto|m|Lugar onde os navios atracam.|ancoradouro|O navio chegou ao porto.
+porventura|d|Por acaso.|acaso|Porventura conhece este livro?
+porvir|m|O futuro.|futuro|Sonhava com o porvir.
+posar|v|Ficar em posição para retrato.||Posou para o pintor.
+pose|f|Posição estudada.|postura|Fez pose de sábio.
+pós|s|Depois de.|depois|Falou da vida pós guerra.
+posfácio|m|Texto no fim do livro.|epílogo|Leu o posfácio.
+posição|f|Lugar ou atitude.|colocação|Mudou de posição na cama.
+positivo|a|Certo, favorável.|afirmativo|Recebeu resposta positiva.
+posologia|f|Modo de tomar um remédio.|dosagem|Leu a posologia.
+posse|f|Ato de ter; início num cargo.|domínio|Tomou posse da herança.
+possante|a|Muito forte.|potente|O boi era possante.
+possessão|f|Domínio; terra dominada.|domínio|A ilha era uma possessão.
+possessivo|a|Que quer tudo para si.|ciumento|Era um pai possessivo.
+possesso|a|Furioso.|enfurecido|Ficou possesso.
+possibilidade|f|O que pode acontecer.|chance|Havia uma possibilidade.
+possibilitar|v|Tornar possível.|permitir|A bolsa possibilitou o estudo.
+possível|a|Que pode ser.|viável|Fez o possível.
+possuir|v|Ter.|deter|Possuía mil livros.
+posta|f|Fatia de peixe.|fatia|Fritou duas postas.
+postal|m|Cartão enviado pelo correio.|cartão|Mandou um postal.
+postar|v|Colocar; pôr no correio.|colocar|Postou-se à janela.
+poste|m|Coluna de madeira ou concreto.||Encostou no poste.
+postergar|v|Adiar.|adiar|Postergou a decisão.
+posteridade|f|As gerações futuras.|futuro|Escrevia para a posteridade.
+posterior|a|Que vem depois.|seguinte|É uma edição posterior.
+postiço|a|Falso, colocado.|artificial|Usava barba postiça.
+postigo|m|Janelinha numa porta.|janelinha|Espiou pelo postigo.
+posto|m|Lugar de serviço; cargo.|cargo|Não deixou o posto.
+postular|v|Pedir com insistência.|requerer|Postulou a vaga.
+póstumo|a|Depois da morte.||Teve fama póstuma.
+postura|f|Posição do corpo; atitude.|porte|Corrigiu a postura.
+potável|a|Que se pode beber.|bebível|A água era potável.
+pote|m|Vaso para guardar.|jarro|Encheu o pote de mel.
+potência|f|Força; país poderoso.|poder|O motor tem potência.
+potentado|m|Homem muito poderoso.|magnata|Um potentado governava a região.
+potente|a|Forte.|possante|Tinha uma voz potente.
+potestade|f|Poder; divindade.|poder|Invocou as potestades do céu.
+potro|m|Cavalo novo.|poldro|O potro relinchou.
+pouca-vergonha|f|Falta de decência.|descaramento|Que pouca-vergonha!
+pouco|d|Em pequena quantidade.||Dormiu pouco.
+poupança|f|Dinheiro guardado.|economia|Gastou a poupança.
+poupar|v|Economizar; livrar de.|economizar|Poupou-lhe o desgosto.
+pousada|f|Hospedaria.|estalagem|Dormiram numa pousada.
+pousar|v|Descer e parar; pôr de leve.|assentar|O pássaro pousou.
+pouso|m|Lugar de descanso; aterrissagem.|abrigo|Pediu pouso por uma noite.
+povaréu|m|Multidão.|multidão|O povaréu encheu a praça.
+povo|m|Gente de um lugar.|população|O povo saiu às ruas.
+povoação|f|Pequeno povoado.|aldeia|A povoação ficava no vale.
+povoado|m|Lugarejo.|vila|Chegaram a um povoado.
+povoar|v|Encher de moradores.|habitar|Fantasmas povoavam seus sonhos.
+praça|f|Espaço aberto na cidade.|largo|Sentou na praça.
+prado|m|Campo de erva.|campina|As flores cobriam o prado.
+praga|f|Maldição; peste que ataca plantas.|maldição|Rogou uma praga.
+praguejar|v|Dizer pragas.|amaldiçoar|Praguejou contra a chuva.
+praia|f|Beira do mar com areia.||Caminhou na praia.
+prancha|f|Tábua larga.|tábua|Atravessou sobre uma prancha.
+prata|f|Metal branco e brilhante.||A colher era de prata.
+prataria|f|Objetos de prata.|baixela|Limpou a prataria.
+prateado|a|Da cor da prata.|argênteo|O luar era prateado.
+prateleira|f|Tábua onde se põem coisas.|estante|Tirou o livro da prateleira.
+prática|f|Ato de fazer; experiência.|experiência|Falta-lhe prática.
+praticante|s|Quem pratica.||Era praticante de judô.
+praticar|v|Fazer, exercitar.|exercer|Praticava a leitura diária.
+praticável|a|Que se pode fazer.|viável|O plano não era praticável.
+prático|a|Útil, objetivo.|funcional|Deu uma solução prática.
+prato|m|Vasilha rasa de comer; comida.|iguaria|Lavou os pratos.
+praxe|f|Costume.|hábito|Como é de praxe, chegou cedo.
+prazenteiro|a|Alegre.|jovial|Recebeu-os com ar prazenteiro.
+prazer|m|Sensação boa.|deleite|Lia por prazer.
+prazo|m|Tempo marcado.|termo|O prazo venceu.
+preamar|f|Maré cheia.|maré alta|Partiram na preamar.
+preâmbulo|m|Introdução.|prólogo|Fez um longo preâmbulo.
+precário|a|Frágil, incerto.|instável|Vivia em situação precária.
+precatar|v|Acautelar.|prevenir|Precatou-se contra o frio.
+precaver|v|Prevenir.|prevenir|Precaveu-se contra ladrões.
+prece|f|Oração.|reza|Fez uma prece.
+precedência|f|Direito de vir antes.|primazia|Os idosos têm precedência.
+precedente|m|Fato anterior que serve de exemplo.|antecedente|Era um caso sem precedentes.
+preceder|v|Vir antes.|anteceder|O silêncio precedeu o grito.
+preceito|m|Regra.|norma|Seguia os preceitos da casa.
+preceptor|m|Professor particular.|mestre|O preceptor ensinava latim.
+precioso|a|De grande valor.|valioso|O tempo é precioso.
+preciosismo|m|Exagero de requinte no falar.|afetação|Escrevia sem preciosismos.
+precipício|m|Buraco fundo e íngreme.|abismo|Parou diante do precipício.
+precipitação|f|Pressa sem pensar; chuva.|afobação|Agiu com precipitação.
+precipitado|a|Feito às pressas.|apressado|Foi uma decisão precipitada.
+precipitar|v|Jogar de cima; apressar.|arremessar|Precipitou-se escada abaixo.
+precípuo|a|Principal.|essencial|Era seu dever precípuo.
+precisão|f|Exatidão; necessidade.|exatidão|Descreveu com precisão.
+precisar|v|Ter necessidade.|necessitar|Precisava dormir.
+preciso|a|Exato; necessário.|exato|Deu a hora precisa.
+preclaro|a|Ilustre.|notável|Falou o preclaro orador.
+preço|m|Quanto custa.|valor|Perguntou o preço.
+precoce|a|Antes do tempo.|prematuro|Era uma criança precoce.
+preconceber|v|Formar ideia antes de conhecer.|presumir|Não preconcebeu nada.
+preconceito|m|Julgamento feito sem conhecer.|prevenção|O livro combate o preconceito.
+preconizar|v|Recomendar, defender.|aconselhar|Preconizava a leitura em voz alta.
+precursor|m|Quem vem antes e abre caminho.|pioneiro|Foi o precursor do gênero.
+predador|m|Animal que caça outro.|caçador|O lobo é um predador.
+predecessor|m|Quem veio antes num cargo.|antecessor|Elogiou o predecessor.
+predestinar|v|Destinar de antemão.|fadar|Parecia predestinado à fama.
+predicado|m|Qualidade.|virtude|Tinha muitos predicados.
+predição|f|Previsão.|profecia|A predição se cumpriu.
+predileção|f|Preferência.|preferência|Tinha predileção por contos.
+prédio|m|Edifício.|edifício|Morava num prédio antigo.
+predizer|v|Anunciar o futuro.|prever|A cigana predisse a viagem.
+predominar|v|Ser o mais forte ou numeroso.|prevalecer|Predominava o azul.
+predomínio|m|Domínio, superioridade.|supremacia|Havia predomínio do medo.
+preeminente|a|Superior, de destaque.|eminente|Ocupava lugar preeminente.
+preencher|v|Encher um espaço.|completar|Preencheu a ficha.
+prefácio|m|Texto antes do livro começar.|prólogo|Leu o prefácio.
+prefeito|m|Quem governa a cidade.||O prefeito discursou.
+prefeitura|f|Sede do governo da cidade.||Foi à prefeitura.
+preferência|f|Gosto maior por algo.|predileção|Tem preferência por romances.
+preferir|v|Gostar mais.|optar|Preferia a noite.
+prefigurar|v|Anunciar de antemão.|prenunciar|O sonho prefigurava o fim.
+prefixo|m|Parte que vem antes na palavra.||Em "desfazer", "des" é prefixo.
+prega|f|Dobra de tecido.|dobra|A saia tinha pregas.
+pregador|m|Quem faz sermões; prendedor.|orador|O pregador ergueu a voz.
+pregão|m|Anúncio em voz alta.|proclamação|Ouvia o pregão do vendedor.
+pregar|v|Fixar com prego; fazer sermão.|fixar|Pregou o quadro na parede.
+prego|m|Haste de metal de ponta.||Bateu o prego.
+pregoeiro|m|Quem anuncia em voz alta.|arauto|O pregoeiro leu o edital.
+pregresso|a|Que aconteceu antes.|anterior|Investigaram sua vida pregressa.
+preguiça|f|Falta de vontade de agir; bicho lento.|indolência|Teve preguiça de levantar.
+preguiçoso|a|Que evita esforço.|indolente|O gato preguiçoso bocejou.
+preia-mar|f|Maré alta.|preamar|Esperaram a preia-mar.
+preito|m|Homenagem.|tributo|Rendeu preito ao mestre.
+prejudicar|v|Causar dano.|lesar|A chuva prejudicou a colheita.
+prejudicial|a|Que faz mal.|nocivo|O excesso é prejudicial.
+prejuízo|m|Dano, perda.|dano|Teve um grande prejuízo.
+prelado|m|Autoridade da Igreja.|bispo|O prelado presidiu a missa.
+preleção|f|Lição, palestra.|conferência|Ouviu a preleção.
+preliminar|a|Que vem antes do principal.|inicial|Fez um estudo preliminar.
+prelo|m|Máquina de imprimir.|prensa|O livro está no prelo.
+prelúdio|m|O que anuncia algo; introdução musical.|introdução|O vento foi o prelúdio da chuva.
+prematuro|a|Antes do tempo.|precoce|Teve um fim prematuro.
+premeditar|v|Planejar antes.|tramar|Premeditou o crime.
+premente|a|Urgente.|urgente|Tinha uma necessidade premente.
+premer|v|Apertar.|pressionar|Premeu o botão.
+premiar|v|Dar prêmio.|galardoar|Premiaram o conto.
+prêmio|m|Recompensa.|galardão|Ganhou um prêmio.
+premissa|f|Ponto de partida de um raciocínio.|pressuposto|A premissa estava errada.
+premonição|f|Sensação de que algo vai acontecer.|pressentimento|Teve uma premonição.
+premunir|v|Prevenir.|acautelar|Premuniu-se contra surpresas.
+prenda|f|Presente; talento.|dom|Era moça de muitas prendas.
+prender|v|Segurar, pôr na cadeia.|capturar|Prendeu o cabelo.
+prenhe|a|Grávida; cheio.|repleto|Era um silêncio prenhe de sentido.
+prensa|f|Máquina que aperta ou imprime.|prelo|A prensa parou.
+prenunciar|v|Anunciar o que vem.|pressagiar|As nuvens prenunciavam chuva.
+prenúncio|m|Sinal do que vem.|presságio|Era o prenúncio do inverno.
+preocupação|f|Pensamento que inquieta.|inquietação|A doença dava preocupação.
+preocupar|v|Inquietar.|afligir|Não queria preocupar a mãe.
+preparar|v|Aprontar.|aprontar|Preparou o chá.
+preparativo|m|Arranjo antes de algo.|preparação|Começaram os preparativos.
+preparo|m|Conhecimento ou preparação.|capacitação|Faltava-lhe preparo.
+preponderância|f|Maior peso ou força.|predomínio|Havia preponderância de jovens.
+preponderar|v|Ter mais peso.|prevalecer|Preponderou o bom senso.
+preposto|m|Representante.|substituto|Mandou um preposto.
+prepotência|f|Abuso de poder.|arrogância|Irritou-se com a prepotência.
+prepotente|a|Que abusa do poder.|arrogante|O chefe era prepotente.
+prerrogativa|f|Direito especial.|privilégio|Era prerrogativa do rei.
+presa|f|Animal caçado; dente comprido.|caça|A raposa levava a presa.
+presbítero|m|Padre ou ancião de uma igreja.|sacerdote|O presbítero leu o salmo.
+presbitério|m|Lugar do altar; casa do padre.||Subiu ao presbitério.
+presciência|f|Saber o futuro.|previsão|Falava com ar de presciência.
+prescindir|v|Passar sem.|dispensar|Não prescindia dos óculos.
+prescrever|v|Receitar, ordenar; perder a validade.|receitar|O médico prescreveu repouso.
+prescrição|f|Receita ou ordem.|receita|Seguiu a prescrição.
+presença|f|Estar num lugar.|comparecimento|Sua presença acalmava.
+presenciar|v|Ver acontecer.|testemunhar|Presenciou a briga.
+presente|m|O tempo de agora; o que se dá.|dádiva|Deu um livro de presente.
+presentear|v|Dar presente.|brindar|Presenteou a amiga.
+presentemente|d|Agora.|atualmente|Presentemente mora no sul.
+preservar|v|Proteger, conservar.|conservar|Preservou as cartas.
+presidência|f|Cargo de presidente.|chefia|Assumiu a presidência.
+presidente|s|Quem dirige um país ou grupo.|dirigente|A presidente abriu a sessão.
+presidiário|m|Quem está preso.|detento|O presidiário escrevia.
+presídio|m|Prisão.|penitenciária|Fugiu do presídio.
+presidir|v|Dirigir uma reunião.|comandar|Presidiu o encontro.
+presilha|f|Peça que prende.|prendedor|Usava uma presilha no cabelo.
+preso|a|Sem liberdade.|encarcerado|Ficou preso um ano.
+pressa|f|Urgência.|afobação|Saiu com pressa.
+presságio|m|Sinal do futuro.|agouro|Viu nisso um mau presságio.
+pressagiar|v|Anunciar o futuro.|prenunciar|O corvo pressagiava desgraça.
+pressão|f|Força que aperta.|compressão|Trabalhava sob pressão.
+pressentimento|m|Sensação do que vai vir.|palpite|Teve um mau pressentimento.
+pressentir|v|Sentir antes.|adivinhar|Pressentiu o perigo.
+pressionar|v|Apertar; forçar.|coagir|Pressionaram-no a assinar.
+pressupor|v|Supor de antemão.|presumir|Isso pressupõe confiança.
+prestação|f|Parcela.|parcela|Pagou a prestação.
+prestar|v|Dar; ser útil.|servir|Não prestava atenção.
+prestes|a|Quase a, pronto.|próximo|Estava prestes a chorar.
+presteza|f|Rapidez.|agilidade|Atendeu com presteza.
+prestidigitação|f|Mágica com as mãos.|ilusionismo|Fez números de prestidigitação.
+prestígio|m|Respeito e fama.|renome|Perdeu o prestígio.
+préstimo|m|Utilidade, ajuda.|serventia|Ofereceu seus préstimos.
+préstito|m|Cortejo.|procissão|O préstito seguiu lento.
+presumido|a|Vaidoso.|convencido|Era um moço presumido.
+presumir|v|Supor.|supor|Presumo que já saiu.
+presunção|f|Suposição; vaidade.|pretensão|Falou sem presunção.
+presunçoso|a|Convencido.|arrogante|Era um autor presunçoso.
+presunto|m|Carne de porco curada.||Comeu pão com presunto.
+pretender|v|Querer, ter a intenção.|tencionar|Pretendia viajar.
+pretensão|f|Desejo; vaidade.|ambição|Tinha pretensões literárias.
+pretensioso|a|Que se acha mais do que é.|presunçoso|Achou o título pretensioso.
+preterir|v|Deixar de lado.|desprezar|Foi preterido na promoção.
+pretérito|a|Passado.|passado|Lembrou tempos pretéritos.
+pretextar|v|Dar como desculpa.|alegar|Pretextou dor de cabeça.
+pretexto|m|Desculpa.|desculpa|Buscou um pretexto para sair.
+preto|a|Da cor do carvão.|negro|Usava um vestido preto.
+pretor|m|Antigo magistrado romano.|magistrado|O pretor julgou o caso.
+prevalecer|v|Vencer, predominar.|predominar|Prevaleceu a verdade.
+prevaricar|v|Faltar ao dever.|corromper-se|O fiscal prevaricou.
+prevenção|f|Cuidado para evitar; antipatia prévia.|precaução|Tinha prevenção contra ele.
+prevenir|v|Evitar antes; avisar.|precaver|Preveniu o amigo.
+prever|v|Ver antes o que virá.|antever|Previu a tempestade.
+previdência|f|Cuidado com o futuro.|prudência|Guardou por previdência.
+prévio|a|Anterior.|antecipado|Pediu aviso prévio.
+previsão|f|O que se espera que ocorra.|prognóstico|A previsão era de chuva.
+prezado|a|Querido, estimado.|caro|Escreveu: "Prezado amigo".
+prezar|v|Dar valor.|estimar|Prezava a liberdade.
+prima|f|Filha do tio; corda mais fina.||A prima chegou.
+primar|v|Destacar-se.|distinguir-se|Primava pela clareza.
+primário|a|Do começo; simples.|elementar|Era um erro primário.
+primavera|f|Estação das flores.||As rosas abriram na primavera.
+primaz|a|Primeiro em importância.|principal|Era o bispo primaz.
+primazia|f|O primeiro lugar.|prioridade|Deram-lhe a primazia.
+primeiro|a|Que vem antes de todos.|inicial|Leu o primeiro capítulo.
+primevo|a|Dos primeiros tempos.|primitivo|Falava da floresta primeva.
+primitivo|a|Dos primeiros tempos; rústico.|rudimentar|Usavam um método primitivo.
+primo|m|Filho do tio.||Brincava com o primo.
+primogênito|a|Primeiro filho.|mais velho|O primogênito herdou a casa.
+primor|m|Perfeição.|esmero|O bordado era um primor.
+primordial|a|Essencial; do começo.|fundamental|A leitura é primordial.
+primoroso|a|Muito bem-feito.|esmerado|Fez um trabalho primoroso.
+princesa|f|Filha de rei.||A princesa fugiu.
+principado|m|Território de um príncipe.||Visitou o pequeno principado.
+principal|a|O mais importante.|essencial|Qual é a ideia principal?
+príncipe|m|Filho de rei.|infante|O príncipe herdou o trono.
+principesco|a|Digno de príncipe.|luxuoso|Teve recepção principesca.
+principiante|s|Quem está começando.|novato|É um principiante no xadrez.
+principiar|v|Começar.|iniciar|Principiou a chover.
+princípio|m|Começo; regra de vida.|início|No princípio foi difícil.
+prior|m|Superior de um convento.||O prior tocou o sino.
+prioridade|f|O que vem primeiro.|preferência|A saúde é prioridade.
+prisão|f|Cadeia; ato de prender.|cárcere|Passou um ano na prisão.
+prisco|a|Antigo.|vetusto|Evocava priscas eras.
+prisioneiro|m|Quem está preso.|cativo|O prisioneiro contava os dias.
+prisma|m|Vidro que separa as cores; ponto de vista.|ângulo|Viu por outro prisma.
+privação|f|Falta do necessário.|carência|Sofreu privações.
+privada|f|Vaso sanitário.|latrina|Limpou a privada.
+privado|a|Particular.|particular|É um jardim privado.
+privança|f|Intimidade com alguém poderoso.|intimidade|Gozava da privança do rei.
+privar|v|Tirar de alguém; conviver.|despojar|Privaram-no da liberdade.
+privativo|a|Só de alguém.|exclusivo|A sala é privativa.
+privilegiar|v|Dar vantagem.|favorecer|Privilegiava o filho mais novo.
+privilégio|m|Vantagem especial.|regalia|Foi um privilégio ouvi-lo.
+pró|d|A favor.|favor|Pesou os prós e os contras.
+proa|f|A frente do navio.|dianteira|Ficou na proa.
+probabilidade|f|Chance.|possibilidade|Há pouca probabilidade.
+probidade|f|Honestidade.|retidão|Era conhecido pela probidade.
+problema|m|Questão difícil.|dificuldade|Resolveu o problema.
+problemático|a|Que traz problema.|complicado|Era um caso problemático.
+probo|a|Honesto.|íntegro|Era um juiz probo.
+procedência|f|Origem; razão de ser.|origem|Não sabia a procedência da carta.
+procedente|a|Que vem de; que tem fundamento.|fundado|A queixa era procedente.
+proceder|v|Agir; vir de.|agir|Procedeu com cuidado.
+procedimento|m|Modo de agir.|conduta|Estranhou o procedimento.
+procela|f|Tempestade no mar.|tormenta|A procela virou o barco.
+proceloso|a|Tempestuoso.|tormentoso|Navegavam mares procelosos.
+processar|v|Levar à justiça; tratar dados.|acionar|Processou o sócio.
+processo|m|Ação na justiça; modo de fazer.|método|O processo foi lento.
+procissão|f|Desfile religioso.|préstito|A procissão passou.
+proclamar|v|Anunciar solenemente.|declarar|Proclamaram o novo rei.
+procrastinar|v|Deixar para depois.|adiar|Procrastinava a resposta.
+procriar|v|Ter filhos.|reproduzir|Os animais procriam na primavera.
+procura|f|Busca.|busca|Saiu à procura do gato.
+procuração|f|Documento que dá poder a outro.|mandato|Assinou uma procuração.
+procurador|m|Quem representa outro.|representante|Nomeou um procurador.
+procurar|v|Buscar.|buscar|Procurou o livro.
+prodigalidade|f|Gasto excessivo; generosidade.|esbanjamento|Gastou com prodigalidade.
+produção|f|Ato de fazer; obra.|fabricação|A produção aumentou.
+produtivo|a|Que rende.|fértil|Foi um dia produtivo.
+produto|m|O que se produz; resultado.|resultado|O livro é produto de anos.
+produzir|v|Fazer, gerar.|gerar|A terra produz frutos.
+proeminente|a|Saliente; ilustre.|saliente|Tinha queixo proeminente.
+proêmio|m|Introdução.|preâmbulo|Leu o proêmio.
+profanar|v|Desrespeitar o sagrado.|violar|Profanaram o túmulo.
+profano|a|Não religioso; leigo.|mundano|Ouvia música profana.
+profecia|f|Anúncio do futuro.|predição|A profecia falava de um rei.
+proferir|v|Dizer em voz alta.|pronunciar|Não proferiu palavra.
+professar|v|Seguir uma fé ou profissão.|seguir|Professava o budismo.
+professo|a|Que fez votos religiosos.||Era um frade professo.
+professor|m|Quem ensina.|mestre|O professor leu em voz alta.
+profeta|m|Quem anuncia o futuro.|vidente|O profeta avisou o povo.
+profetizar|v|Anunciar o futuro.|predizer|Profetizou a queda.
+proficiente|a|Muito capaz.|competente|Era proficiente em inglês.
+profilaxia|f|Prevenção de doenças.|prevenção|Fez a profilaxia da raiva.
+profissão|f|Trabalho que se exerce.|ofício|Qual é sua profissão?
+profissional|a|Da profissão; feito com competência.||Deu um parecer profissional.
+profundeza|f|Fundo, abismo.|abismo|Sumiu nas profundezas.
+profundidade|f|Distância até o fundo; seriedade.|fundura|Analisou com profundidade.
+profusão|f|Grande quantidade.|abundância|Havia flores em profusão.
+progênie|f|Descendentes.|descendência|Falou da sua progênie.
+progenitor|m|Pai ou antepassado.|genitor|Honrava seus progenitores.
+prognóstico|m|Previsão.|previsão|O prognóstico era bom.
+programa|m|Plano; atração.|plano|Fez o programa do dia.
+progredir|v|Avançar.|avançar|O doente progrediu.
+progressão|f|Avanço em etapas.|sequência|Havia progressão no enredo.
+progresso|m|Avanço.|adiantamento|Fez grandes progressos.
+proibição|f|Ordem de não fazer.|veto|Veio a proibição.
+proibir|v|Não permitir.|vedar|Proibiram o livro.
+projetar|v|Planejar; lançar imagem.|planejar|Projetou uma casa.
+projétil|m|Objeto lançado por arma.|bala|O projétil passou perto.
+projeto|m|Plano.|plano|Tinha um projeto de livro.
+prol|m|Usado em "em prol de": a favor.|favor|Lutou em prol dos pobres.
+prole|f|Os filhos.|descendência|Criou uma numerosa prole.
+proletário|m|Trabalhador pobre.|operário|O romance fala dos proletários.
+prolífico|a|Que produz muito.|fecundo|Era um autor prolífico.
+prólogo|m|Introdução de uma obra.|prefácio|O prólogo revela o segredo.
+prolongar|v|Fazer durar mais.|estender|Prolongou a visita.
+promanar|v|Vir de.|provir|A calma promanava dele.
+promessa|f|Palavra de que se fará.|juramento|Cumpriu a promessa.
+prometer|v|Dar a palavra.|jurar|Prometeu voltar.
+promíscuo|a|Misturado sem ordem ou regra.|misturado|Viviam num ajuntamento promíscuo.
+promissor|a|Que promete ser bom.|esperançoso|Era um jovem promissor.
+promoção|f|Subida de cargo; preço baixo.|ascensão|Recebeu uma promoção.
+promontório|m|Ponta alta de terra no mar.|cabo|O farol fica no promontório.
+promotor|m|Quem acusa em nome do povo; organizador.|acusador|O promotor pediu a pena.
+promover|v|Fazer subir; organizar.|fomentar|Promoveu um sarau.
+promulgar|v|Publicar uma lei.|decretar|Promulgaram a lei.
+pronome|m|Palavra que substitui o nome.||"Ele" é um pronome.
+prontidão|f|Estado de alerta; rapidez.|presteza|Respondeu com prontidão.
+pronto|a|Preparado; rápido.|preparado|O jantar está pronto.
+pronunciar|v|Dizer.|proferir|Pronunciou o nome devagar.
+pronúncia|f|Modo de dizer as palavras.|dicção|Corrigiu a pronúncia.
+propagação|f|Ato de espalhar.|difusão|Impediram a propagação do fogo.
+propaganda|f|Divulgação para convencer.|publicidade|Fez propaganda do livro.
+propagar|v|Espalhar.|difundir|O boato se propagou.
+propelir|v|Empurrar para a frente.|impelir|O vento propelia o barco.
+propender|v|Tender para.|inclinar-se|Propendia a perdoar.
+propensão|f|Tendência.|inclinação|Tinha propensão à tristeza.
+propenso|a|Inclinado a.|predisposto|Era propenso a resfriados.
+propiciar|v|Favorecer.|proporcionar|O silêncio propicia a leitura.
+propina|f|Suborno; gorjeta.|suborno|Recusou a propina.
+propor|v|Sugerir.|sugerir|Propôs um acordo.
+proporção|f|Relação de tamanho.|medida|Não tinha noção da proporção.
+proporcional|a|Na mesma medida.|correspondente|O prêmio foi proporcional.
+proporcionar|v|Dar, oferecer.|propiciar|A viagem proporcionou alegria.
+proposição|f|Proposta; afirmação.|enunciado|Discutiram a proposição.
+propositado|a|De propósito.|intencional|Foi um erro propositado.
+propósito|m|Intenção.|intuito|Fez de propósito.
+proposta|f|O que se propõe.|oferta|Aceitou a proposta.
+propriamente|d|De fato, exatamente.|exatamente|Não é propriamente um romance.
+propriedade|f|Posse; característica.|posse|Visitou a propriedade.
+proprietário|m|Dono.|dono|O proprietário cobrou o aluguel.
+próprio|a|Que é da pessoa mesma.|particular|Tinha casa própria.
+propugnar|v|Defender uma ideia.|pugnar|Propugnava a reforma.
+propulsão|f|Força que empurra.|impulso|O foguete usa propulsão.
+prorrogar|v|Adiar o fim.|estender|Prorrogaram o prazo.
+prorromper|v|Explodir de repente.|irromper|Prorrompeu em soluços.
+prosa|f|Texto sem versos; conversa.|conversa|Gostava de uma boa prosa.
+proscênio|m|A frente do palco.|boca de cena|O ator avançou ao proscênio.
+proscrever|v|Banir.|exilar|Proscreveram o autor.
+prosear|v|Conversar.|papear|Proseavam na varanda.
+prosélito|m|Novo seguidor.|adepto|Buscava prosélitos.
+prosódia|f|Modo certo de acentuar ao falar.|pronúncia|Estudou a prosódia.
+prosopopeia|f|Dar fala ou ação a coisas; fala enfeitada.|personificação|"O vento sussurrou" é prosopopeia.
+prospecto|m|Folheto de propaganda.|folheto|Leu o prospecto.
+prosperar|v|Melhorar de vida.|progredir|O negócio prosperou.
+próspero|a|Bem-sucedido.|florescente|Era um mercador próspero.
+prosseguir|v|Continuar.|continuar|Prosseguiu a leitura.
+prostíbulo|m|Casa de prostituição.|bordel|O romance descreve um prostíbulo.
+prostituta|f|Mulher que faz sexo por dinheiro.|meretriz|A personagem é uma prostituta.
+prostração|f|Grande abatimento.|abatimento|Caiu em prostração.
+prostrar|v|Derrubar, abater.|derrubar|A febre o prostrou.
+protagonista|s|Personagem principal.||A protagonista é uma órfã.
+proteção|f|Amparo, defesa.|amparo|Pediu proteção.
+protecionismo|m|Proteção ao produto do próprio país.||Criticava o protecionismo.
+proteger|v|Defender.|amparar|Protegeu o irmão.
+protelar|v|Adiar.|postergar|Protelou a viagem.
+protestar|v|Reclamar.|reclamar|Protestou contra a multa.
+protesto|m|Reclamação pública.|reclamação|Houve protestos.
+protetor|m|Quem protege.|defensor|Era o protetor dos órfãos.
+protocolo|m|Regras formais; registro.|etiqueta|Quebrou o protocolo.
+protótipo|m|Primeiro modelo.|modelo|Era o protótipo do herói.
+protuberância|f|Saliência.|saliência|Tinha uma protuberância na testa.
+prova|f|O que demonstra; exame.|evidência|Não havia prova.
+provação|f|Sofrimento que testa.|tribulação|Passou por duras provações.
+provar|v|Demonstrar; experimentar.|demonstrar|Provou o doce.
+provável|a|Que deve acontecer.|possível|É provável que chova.
+provecto|a|Avançado em idade ou saber.|idoso|Era um homem de idade provecta.
+provedor|m|Quem sustenta ou fornece.|fornecedor|Era o provedor da família.
+proveito|m|Vantagem.|benefício|Tirou proveito da lição.
+proveitoso|a|Útil.|vantajoso|Foi uma visita proveitosa.
+proveniente|a|Que vem de.|oriundo|É um vento proveniente do sul.
+prover|v|Fornecer; cuidar.|abastecer|Provia a casa de tudo.
+proverbial|a|Muito conhecido.|famoso|Sua paciência era proverbial.
+provérbio|m|Dito popular.|ditado|Citou um provérbio.
+proveta|f|Tubo de laboratório.||Encheu a proveta.
+providência|f|Medida tomada; cuidado divino.|medida|Tomou providências.
+providencial|a|Que vem na hora certa.|oportuno|Foi uma chuva providencial.
+providenciar|v|Arranjar.|arranjar|Providenciou o jantar.
+provido|a|Abastecido.|equipado|Era uma despensa bem provida.
+província|f|Região; o interior.|interior|Veio da província.
+provinciano|a|Do interior; de visão estreita.|caipira|Tinha gostos provincianos.
+provir|v|Vir de.|derivar|O nome provém do latim.
+provisão|f|Mantimento guardado.|mantimento|Levaram provisões.
+provisório|a|Por algum tempo.|temporário|Era uma solução provisória.
+provocação|f|Ato de provocar.|desafio|Não aceitou a provocação.
+provocante|a|Que provoca.|desafiador|Lançou um olhar provocante.
+provocar|v|Causar; irritar de propósito.|causar|A piada provocou risos.
+proximidade|f|Vizinhança.|vizinhança|Vivia nas proximidades.
+próximo|a|Perto; seguinte.|vizinho|Desceu na próxima parada.
+prudência|f|Cuidado para evitar erros.|cautela|Agiu com prudência.
+prumo|m|Fio com peso para ver se está reto.||A parede estava fora de prumo.
+pruir|v|Coçar.|comichar|A ferida pruía.
+prurido|m|Coceira; desejo forte.|comichão|Sentiu um prurido.
+pseudônimo|m|Nome falso de um autor.|alcunha|Publicou sob pseudônimo.
+psicologia|f|Estudo da mente.||Estudava psicologia.
+psicológico|a|Da mente.|mental|É um suspense psicológico.
+psicólogo|m|Quem estuda e cuida da mente.||Consultou um psicólogo.
+psicose|f|Doença mental grave.|loucura|O filme trata de uma psicose.
+psiquiatra|s|Médico das doenças da mente.||O psiquiatra ouviu o relato.
+puberdade|f|Passagem da infância à adolescência.|adolescência|Entrou na puberdade.
+púbere|a|Que entrou na puberdade.|adolescente|Era um jovem púbere.
+publicação|f|Ato de publicar; obra publicada.|edição|Aguardava a publicação.
+publicano|m|Antigo cobrador de impostos.|cobrador|O texto fala de um publicano.
+publicar|v|Tornar público; editar.|editar|Publicou o primeiro livro.
+publicidade|f|Divulgação.|propaganda|Trabalhava com publicidade.
+público|a|De todos.|coletivo|Lia num banco público.
+pudico|a|Envergonhado, recatado.|recatado|Era uma moça pudica.
+pudim|m|Doce cremoso assado.||Fez pudim.
+pudor|m|Vergonha, recato.|recato|Falou sem pudor.
+puericultura|f|Cuidado com as crianças.||Leu sobre puericultura.
+pugilista|s|Lutador de boxe.|boxeador|O pugilista caiu.
+pugnar|v|Lutar por algo.|batalhar|Pugnou pela justiça.
+puído|a|Gasto pelo uso.|surrado|Usava um casaco puído.
+puir|v|Gastar o tecido.|desgastar|O tempo puiu as mangas.
+pujança|f|Força, vigor.|vigor|Admirou a pujança da mata.
+pular|v|Saltar.|saltar|Pulou a cerca.
+pulcro|a|Belo.|formoso|Era um rosto pulcro.
+pulga|f|Inseto que pula e pica.||O cão tinha pulgas.
+pulha|a|Canalha.|patife|Era um pulha.
+pulmão|m|Órgão da respiração.||Encheu os pulmões de ar.
+pulo|m|Salto.|salto|Deu um pulo de susto.
+pulôver|m|Blusa de malha.|suéter|Vestiu o pulôver.
+púlpito|m|Lugar de onde se prega.|tribuna|O padre subiu ao púlpito.
+pulsação|f|Batida do coração.|batimento|Mediu a pulsação.
+pulsar|v|Bater, latejar.|palpitar|O sangue pulsava.
+pulseira|f|Enfeite do pulso.|bracelete|Usava uma pulseira.
+pulso|m|Junta da mão; firmeza.|munheca|Segurou-lhe o pulso.
+pulular|v|Surgir em grande número.|fervilhar|Pululavam boatos.
+pulverizar|v|Reduzir a pó; borrifar.|esmigalhar|Pulverizou o adversário.
+puma|m|Onça parda.|suçuarana|O puma observava.
+pungir|v|Ferir, afligir.|afligir|O remorso o pungia.
+punhado|m|O que cabe na mão.|mancheia|Jogou um punhado de sal.
+punhal|m|Faca curta de ponta.|adaga|O punhal brilhou.
+punhalada|f|Golpe de punhal; traição.|facada|A notícia foi uma punhalada.
+punho|m|Mão fechada; fim da manga.|pulso|Cerrou os punhos.
+punição|f|Castigo.|castigo|Recebeu a punição.
+punir|v|Castigar.|castigar|Puniram o culpado.
+pupila|f|A menina dos olhos; protegida.|menina dos olhos|A pupila se dilatou.
+pupilo|m|Aluno protegido.|discípulo|Era o pupilo do maestro.
+purê|m|Comida amassada e cremosa.||Fez purê de batata.
+pureza|f|Qualidade do que é puro.|limpidez|Admirava a pureza da água.
+purga|f|Remédio que limpa o intestino.|laxante|Tomou uma purga.
+purgante|a|Que faz evacuar; muito chato.|enfadonho|A palestra foi purgante.
+purgar|v|Limpar; pagar uma culpa.|expiar|Purgava seus erros.
+purgatório|m|Lugar de purificação; grande sofrimento.|expiação|A espera foi um purgatório.
+purificar|v|Tornar puro.|depurar|O filtro purifica a água.
+purismo|m|Exagero em manter a língua pura.||Seu purismo irritava.
+puritano|a|Muito rígido nos costumes.|austero|Era uma família puritana.
+puro|a|Sem mistura; sem malícia.|límpido|Respirou o ar puro.
+púrpura|f|Cor vermelho-arroxeada.|carmim|O rei vestia púrpura.
+purpúreo|a|Da cor púrpura.|arroxeado|O céu ficou purpúreo.
+purulento|a|Com pus.|infeccionado|A ferida estava purulenta.
+pus|m|Líquido amarelado de ferida infeccionada.||Saiu pus do corte.
+pústula|f|Pequena bolha com pus.|furúnculo|Tinha pústulas na pele.
+puxão|m|Ato brusco de puxar.|safanão|Levou um puxão de orelha.
+puxar|v|Trazer para si.|arrastar|Puxou a cadeira.
+planger|v|Soar com tristeza.|lamentar|Os sinos plangiam.
+plátano|m|Árvore de folhas largas.||Os plátanos perdiam as folhas.
+plectro|m|Palheta de tocar lira; inspiração.|palheta|Feriu a lira com o plectro.
+pleura|f|Membrana que envolve os pulmões.||Teve inflamação da pleura.
+poção|f|Bebida de remédio ou magia.|beberagem|A bruxa preparou uma poção.
+polemista|s|Quem gosta de polêmica.||Era um polemista temido.
+policromo|a|De muitas cores.|multicolorido|Admirou o vitral policromo.
+ponderável|a|Que merece consideração.|considerável|Havia razões ponderáveis.
+pontal|m|Ponta de terra que entra no mar.|cabo|O farol fica no pontal.
+pontificar|v|Falar como dono da verdade.|doutrinar|Pontificava sobre tudo.
+pontilhar|v|Marcar com pontos.|salpicar|Estrelas pontilhavam o céu.
+postremo|a|Último.|derradeiro|Foi seu postremo desejo.
+pouquidade|f|Pequena quantidade; pequenez.|escassez|Lamentava a pouquidade dos recursos.
+praceta|f|Praça pequena.|largo|A casa dava para uma praceta.
+prancheta|f|Tábua de desenhar.||Debruçou-se na prancheta.
+predileto|a|Preferido.|favorito|Era seu autor predileto.
+predispor|v|Preparar o ânimo.|inclinar|A música predispunha ao sono.
+prejulgar|v|Julgar antes da hora.|presumir|Não quis prejulgar.
+premir|v|Apertar, comprimir.|apertar|Premiu a mão dele.
+prendado|a|Cheio de habilidades.|habilidoso|Era um jovem prendado.
+prensar|v|Apertar forte.|comprimir|Prensou a flor no livro.
+pressagioso|a|Que anuncia algo.|agourento|Ouviu um pio pressagioso.
+pressuroso|a|Apressado e solícito.|diligente|Veio pressuroso ajudar.
+prestadio|a|Que gosta de servir.|prestativo|Era um vizinho prestadio.
+prestativo|a|Pronto a ajudar.|solícito|Era muito prestativo.
+prestigiar|v|Dar valor com apoio.|apoiar|Foi prestigiar o amigo.
+pretendente|s|Quem deseja algo ou alguém.|candidato|Surgiu um pretendente.
+pretenso|a|Suposto.|suposto|O pretenso herdeiro sumiu.
+previdente|a|Que pensa no futuro.|precavido|Era um pai previdente.
+primícias|f|Primeiros frutos.|estreia|Ofereceu as primícias da colheita.
+primórdios|m|Os começos.|origens|Falou dos primórdios da imprensa.
+proclive|a|Inclinado a.|propenso|Era proclive à melancolia.
+prodigalizar|v|Dar com fartura.|esbanjar|Prodigalizava elogios.
+profuso|a|Abundante.|copioso|Fez profusos agradecimentos.
+prontificar-se|v|Oferecer-se.|voluntariar-se|Prontificou-se a ajudar.
+propínquo|a|Próximo.|vizinho|Falou do fim propínquo.
+prosador|m|Quem escreve em prosa.|escritor|Era melhor prosador que poeta.
+prosápia|f|Orgulho de família; vaidade.|bazófia|Falava com muita prosápia.
+prosperidade|f|Riqueza, bom momento.|fartura|Desejou prosperidade.
+protervo|a|Insolente.|atrevido|Deu um riso protervo.
+proveniência|f|Origem.|procedência|Desconhecia a proveniência.
+pudendo|a|Que causa vergonha mostrar.|íntimo|O termo se refere às partes pudendas.
+pudera|s|Expressão: não é de admirar.||Dormiu o dia todo; pudera!
+puerilidade|f|Atitude de criança.|infantilidade|Riu da própria puerilidade.
+pugilato|m|Luta a socos.|boxe|A discussão virou pugilato.
+pugnaz|a|Briguento, combativo.|combativo|Era um crítico pugnaz.
+puxada|f|Ato de puxar.|puxão|Deu uma puxada na corda.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
