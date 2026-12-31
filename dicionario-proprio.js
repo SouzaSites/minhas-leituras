@@ -16125,6 +16125,470 @@ desventurado|a|Infeliz.|desditoso|O desventurado rei chorou.
 detração|f|Difamação.|maledicência|Vivia de detração.
 devotado|a|Muito dedicado.|dedicado|É um leitor devotado.
 devotar|v|Dedicar com fervor.|consagrar|Quis devotar a vida à arte.
+ébano|m|Madeira escura e muito dura.||A estátua é de ébano.
+echarpe|f|Faixa de tecido leve para o pescoço.|cachecol|Usava uma echarpe de seda.
+eclesiástico|a|Da Igreja.|clerical|Seguiu a carreira eclesiástica.
+eclético|a|Que gosta de estilos variados.|variado|Tem um gosto eclético.
+eclipsar|v|Encobrir, ofuscar.|ofuscar|O filho veio a eclipsar o pai.
+écloga|f|Poema sobre a vida no campo.|bucólica|Leu uma écloga antiga.
+eclosão|f|Surgimento repentino.|irrupção|A eclosão da revolta assustou.
+eclusa|f|Comporta que permite ao barco subir ou descer o rio.|comporta|O barco passou pela eclusa.
+ecologia|f|Estudo da relação dos seres com o ambiente.||Estuda ecologia.
+ecológico|a|Que respeita a natureza.|sustentável|É um produto ecológico.
+econômico|a|Que gasta pouco.|parco|É um carro econômico.
+economista|s|Quem estuda a economia.||O economista explicou a alta.
+economizar|v|Gastar menos.|poupar|Precisa economizar.
+ecossistema|m|Seres vivos e o ambiente em que vivem.||O mangue é um ecossistema.
+eczema|m|Inflamação da pele que coça.||Trata um eczema.
+edema|m|Inchaço por líquido.|inchaço|Teve um edema no pé.
+éden|m|Paraíso.|paraíso|O vale era um éden.
+edição|f|Cada publicação de um livro.|tiragem|Achou a primeira edição.
+edificação|f|Construção.|prédio|É uma edificação antiga.
+edifício|m|Prédio grande.|prédio|Mora num edifício alto.
+edital|m|Aviso oficial com regras.|aviso|Saiu o edital do concurso.
+editar|v|Preparar um texto para publicar.|publicar|Vão editar o livro.
+editor|s|Quem prepara e publica livros.|publicador|O editor aceitou o original.
+editora|f|Empresa que publica livros.||Qual é a editora?
+editorial|m|Texto com a opinião do jornal.||Leu o editorial.
+edredom|m|Coberta grossa e macia.|cobertor|Dormiu sob o edredom.
+educação|f|Ensino e boas maneiras.|instrução|Teve boa educação.
+educado|a|De boas maneiras.|polido|É um menino educado.
+educador|s|Quem educa.|professor|Era um grande educador.
+educandário|m|Escola.|colégio|Estudou num educandário religioso.
+educar|v|Ensinar e formar.|instruir|É preciso educar o olhar.
+educativo|a|Que ensina.|instrutivo|É um jogo educativo.
+efebo|m|Rapaz jovem, na Grécia antiga.|moço|A estátua retrata um efebo.
+efervescência|f|Agitação; borbulhas.|agitação|Viveu a efervescência da época.
+efetuar|v|Fazer, realizar.|realizar|Vou efetuar o pagamento.
+eficácia|f|Capacidade de dar resultado.|eficiência|A eficácia é comprovada.
+eficiência|f|Fazer bem com pouco gasto.|rendimento|Trabalha com eficiência.
+eficiente|a|Que rende bem.|produtivo|É um método eficiente.
+efluente|m|Líquido que sai de esgoto ou fábrica.||Tratam os efluentes.
+egípcio|a|Do Egito.||Admira a arte egípcia.
+égloga|f|Poema pastoril.|écloga|Declamou uma égloga.
+egocêntrico|a|Que só pensa em si.|egoísta|O narrador é egocêntrico.
+egoísmo|m|Amor exagerado a si mesmo.||Agiu por egoísmo.
+égua|f|Fêmea do cavalo.||A égua pariu um potro.
+eira|f|Terreiro onde se secam os grãos.|terreiro|Espalhou o milho na eira.
+eis|d|Aqui está.||Eis o livro que procurava.
+eito|m|Trabalho pesado na roça.|lida|Trabalhava no eito.
+eivar|v|Manchar, contaminar.|macular|O erro vem eivar a obra.
+ela|a|A pessoa de quem se fala, feminino.||Ela chegou cedo.
+elaboração|f|Preparo com cuidado.|feitura|A elaboração levou meses.
+elaborado|a|Feito com cuidado.|apurado|É um texto elaborado.
+elasticidade|f|Capacidade de esticar e voltar.|flexibilidade|A borracha tem elasticidade.
+ele|a|A pessoa de quem se fala.||Ele leu tudo.
+eldorado|m|Lugar imaginário cheio de riquezas.|paraíso|Buscava o eldorado.
+elefante|m|O maior animal terrestre, de tromba.||O elefante tem boa memória.
+elefantíase|f|Doença que faz inchar muito um membro.||A doença causa elefantíase.
+elegância|f|Bom gosto e distinção.|requinte|Veste-se com elegância.
+eleger|v|Escolher por voto.|escolher|Vão eleger o presidente.
+elegível|a|Que pode ser eleito ou escolhido.||Ela é elegível.
+eleição|f|Escolha por votos.|pleito|A eleição é em outubro.
+eleito|a|Escolhido.|selecionado|O livro eleito foi este.
+eleitor|s|Quem vota.|votante|O eleitor escolheu.
+eleitorado|m|Conjunto de eleitores.||O eleitorado está dividido.
+elementar|a|Muito simples, básico.|básico|É uma questão elementar.
+elemento|m|Parte de um todo.|componente|O mistério é um elemento forte.
+elenco|m|Grupo de atores; lista.|lista|O elenco é excelente.
+eletivo|a|Que se escolhe.|opcional|Cursa uma matéria eletiva.
+eletricidade|f|Energia que acende e move aparelhos.||Faltou eletricidade.
+eletricista|s|Quem trabalha com instalações elétricas.||Chamou o eletricista.
+elétrico|a|Que usa eletricidade; agitado.||Tem um violão elétrico.
+eletrificar|v|Instalar energia elétrica.||Vão eletrificar a vila.
+eletrizante|a|Muito empolgante.|emocionante|Foi um final eletrizante.
+eletrizar|v|Carregar de eletricidade; empolgar.|empolgar|O discurso veio eletrizar a praça.
+eletrocutar|v|Matar por choque.||O fio solto pode eletrocutar.
+elétrodo|m|Ponta por onde passa a corrente.||Prendeu o elétrodo.
+eletrodoméstico|m|Aparelho elétrico de casa.||Comprou um eletrodoméstico.
+elétron|m|Partícula de carga negativa do átomo.||O elétron gira no átomo.
+eletrônica|f|Estudo e fabricação de circuitos.||Entende de eletrônica.
+eletrônico|a|Que funciona com circuitos.|digital|Lê livro eletrônico.
+elevação|f|Subida; parte alta.|altitude|A casa fica numa elevação.
+elevado|a|Alto ou nobre.|alto|Tem um preço elevado.
+elevador|m|Cabine que sobe e desce em prédios.||O elevador parou.
+elfo|m|Ser mágico das lendas do norte.||O elfo vivia na floresta.
+eliminação|f|Retirada, exclusão.|supressão|Saiu na primeira eliminação.
+eliminatória|f|Fase que tira os perdedores.||Passou pela eliminatória.
+elíptico|a|Em forma de elipse; que omite.|oval|Faz um caminho elíptico.
+elisão|f|Supressão de uma vogal ou parte.|supressão|No verso há uma elisão.
+elixir|m|Bebida com supostos poderes.|poção|Buscava o elixir da juventude.
+elo|m|Cada aro de uma corrente; ligação.|vínculo|O livro é um elo entre nós.
+elocução|f|Modo de falar.|dicção|Tem boa elocução.
+elogioso|a|Que elogia.|lisonjeiro|Fez um comentário elogioso.
+eloquência|f|Arte de falar bem e convencer.|oratória|Falou com eloquência.
+elucidativo|a|Que esclarece.|explicativo|É um exemplo elucidativo.
+elucubrar|v|Pensar longamente.|meditar|Passou a noite a elucubrar.
+elucubração|f|Pensamento demorado.|reflexão|Perdeu-se em elucubrações.
+em|d|Dentro de, sobre.||Mora em casa.
+ema|f|Grande ave que não voa.||A ema correu no campo.
+emaciado|a|Muito magro.|macilento|Tinha o rosto emaciado.
+emagrecer|v|Perder peso.|afinar|Não quer emagrecer demais.
+emagrecimento|m|Perda de peso.||Notou o emagrecimento.
+emanação|f|Aquilo que se desprende.|eflúvio|Sentiu a emanação do perfume.
+emancipação|f|Libertação.|independência|Lutou pela emancipação.
+emaranhar|v|Embaraçar, misturar.|enredar|A linha veio a se emaranhar.
+embaçado|a|Sem nitidez.|turvo|O vidro está embaçado.
+embaixador|s|Representante máximo de um país.||O embaixador chegou.
+embaixo|d|Na parte de baixo.|abaixo|O livro está embaixo da cama.
+embalagem|f|Invólucro de um produto.|invólucro|Guardou a embalagem.
+embalo|m|Impulso, ritmo.|impulso|Pegou o embalo da leitura.
+embalsamar|v|Preparar um corpo para não se estragar.||Mandaram embalsamar o faraó.
+embaraçoso|a|Que constrange.|constrangedor|Foi um momento embaraçoso.
+embaralhar|v|Misturar.|misturar|Vá embaralhar as cartas.
+embarcação|f|Barco ou navio.|barco|A embarcação partiu.
+embarcadouro|m|Lugar de embarcar.|cais|Esperou no embarcadouro.
+embarque|m|Entrada num veículo.||O embarque começou.
+embasamento|m|Base, fundamento.|alicerce|Falta embasamento.
+embasar|v|Dar base.|fundamentar|Vá embasar o argumento.
+embasbacar|v|Deixar pasmo.|espantar|O truque veio embasbacar a plateia.
+embatucar|v|Ficar sem resposta.|emudecer|A pergunta o fez embatucar.
+embebedar|v|Deixar bêbado.|embriagar|Não quis se embebedar.
+embevecimento|m|Encanto profundo.|êxtase|Olhou com embevecimento.
+embicar|v|Ir na direção de; esbarrar.|dirigir|O barco foi embicar na praia.
+embirrar|v|Teimar ou implicar.|implicar|Passou a embirrar com o vizinho.
+emblemático|a|Que serve de símbolo.|simbólico|É um caso emblemático.
+êmbolo|m|Peça que se move dentro de um cilindro.|pistão|O êmbolo da seringa travou.
+embolorar|v|Criar mofo.|mofar|O pão vai embolorar.
+embolsar|v|Guardar para si.|receber|Conseguiu embolsar o prêmio.
+embora|d|Ainda que.|conquanto|Saiu, embora chovesse.
+emborcar|v|Virar de boca para baixo.|virar|Foi emborcar o copo.
+embornal|m|Saco levado a tiracolo.|bornal|Pôs o pão no embornal.
+emboscar|v|Esconder-se para atacar.|atocaiar|Foram se emboscar na mata.
+embotado|a|Sem corte ou sem sensibilidade.|cego|A faca está embotada.
+embranquecer|v|Ficar branco.|alvejar|O cabelo começou a embranquecer.
+embravecer|v|Ficar furioso.|enfurecer|O mar veio a embravecer.
+embreagem|f|Peça que liga o motor às marchas.||Pisou na embreagem.
+embriagado|a|Bêbado ou extasiado.|ébrio|Saiu embriagado de alegria.
+embriaguez|f|Estado de quem bebeu demais.|bebedeira|Falou na embriaguez.
+embrião|m|Ser no começo do desenvolvimento.|germe|O conto foi o embrião do romance.
+embrionário|a|No começo.|incipiente|O projeto está em fase embrionária.
+embromar|v|Enrolar, enganar.|tapear|Não tente me embromar.
+embrulhar|v|Envolver em papel.|empacotar|Vou embrulhar o presente.
+embrutecer|v|Tornar rude.|insensibilizar|A guerra pode embrutecer.
+emburrado|a|De cara fechada.|amuado|Ficou emburrado.
+emburrar|v|Fechar a cara.|amuar|O menino veio a emburrar.
+embusteiro|a|Que engana.|trapaceiro|O embusteiro fugiu.
+embutido|a|Encaixado dentro de algo.|encaixado|É um armário embutido.
+embutir|v|Encaixar dentro.|encaixar|Mandou embutir a estante.
+emendar|v|Corrigir ou unir.|corrigir|Vai emendar o erro.
+ementa|f|Resumo de um assunto; em Portugal, cardápio.|resumo|Leu a ementa do curso.
+emergência|f|Situação urgente.|urgência|Saiu por uma emergência.
+emergente|a|Que está surgindo.||É um autor emergente.
+emigração|f|Saída do país para morar em outro.||A emigração cresceu.
+emigrante|s|Quem sai do país.||Os emigrantes partiram.
+eminência|f|Elevação; título de cardeal.|altura|Sua Eminência chegou.
+emir|m|Chefe ou príncipe árabe.||O emir recebeu a visita.
+emirado|m|Território de um emir.||Visitou um emirado.
+emissão|f|Ato de soltar ou publicar.||Houve emissão de fumaça.
+emissor|s|Quem emite a mensagem.|remetente|O emissor assina.
+emissora|f|Estação de rádio ou TV.||A emissora transmitiu o jogo.
+emitir|v|Soltar ou publicar.|lançar|A vela parece emitir calor.
+emocional|a|Das emoções.|afetivo|Fez uma ligação emocional.
+emocionante|a|Que mexe com os sentimentos.|comovente|O final é emocionante.
+emocionar|v|Causar emoção.|comover|Vai emocionar você.
+emoliente|a|Que amacia.||Usou um creme emoliente.
+emolumento|m|Pagamento por um serviço.|taxa|Pagou os emolumentos.
+emotivo|a|Que se emociona fácil.|sensível|É muito emotivo.
+empachar|v|Encher demais o estômago.|empanturrar|A feijoada pode empachar.
+empacotar|v|Fazer pacote.|embrulhar|Foi empacotar os livros.
+empada|f|Salgado assado recheado.||Comeu uma empada.
+empadão|m|Torta salgada grande.||Fez um empadão de frango.
+empanado|a|Coberto de farinha e frito.||Pediu peixe empanado.
+empanturrar|v|Comer demais.|fartar|Não vá se empanturrar.
+emparelhar|v|Pôr lado a lado.|igualar|Os barcos vão emparelhar.
+empatar|v|Terminar sem vencedor.|igualar|O time vai empatar.
+empate|m|Resultado sem vencedor.||O jogo acabou em empate.
+empatia|f|Capacidade de se pôr no lugar do outro.||A leitura ensina empatia.
+empertigar|v|Endireitar-se com orgulho.|aprumar|Tratou de se empertigar.
+empilhar|v|Pôr em pilha.|amontoar|Foi empilhar os livros.
+empinado|a|Levantado.|erguido|Tinha o nariz empinado.
+empirismo|m|Ideia de que o saber vem da experiência.||Estudou o empirismo.
+emplastro|m|Remédio em pasta colado na pele.|cataplasma|Brás Cubas sonhava com um emplastro.
+empoado|a|Coberto de pó.|empoeirado|Usava uma cabeleira empoada.
+empola|f|Bolha na pele.|bolha|O sapato fez uma empola.
+empoleirar|v|Pousar no poleiro.|encarapitar|A galinha foi se empoleirar.
+empolgação|f|Entusiasmo.|animação|Leu com empolgação.
+empolgante|a|Que entusiasma.|emocionante|A história é empolgante.
+emporcalhar|v|Sujar muito.|sujar|Não vá emporcalhar o chão.
+empório|m|Loja de variedades.|mercearia|Comprou no empório.
+empossar|v|Dar posse.|investir|Vão empossar o diretor.
+empreendedor|a|Que toma a frente de projetos.|arrojado|É um jovem empreendedor.
+empreendimento|m|Projeto ou negócio.|negócio|É um grande empreendimento.
+empregado|s|Quem trabalha para outro.|funcionário|O empregado abriu a loja.
+empregador|s|Quem emprega.|patrão|O empregador assinou.
+empregar|v|Dar trabalho ou usar.|usar|Soube empregar a palavra.
+emprego|m|Trabalho ou uso.|ocupação|Conseguiu um emprego.
+empreiteiro|s|Quem toma obra por empreitada.||O empreiteiro atrasou.
+empresa|f|Negócio organizado.|firma|Trabalha numa empresa.
+empresário|s|Dono de empresa ou agente de artista.||O empresário marcou o show.
+empréstimo|m|Coisa emprestada.||Fez um empréstimo.
+emproado|a|Cheio de si.|vaidoso|Entrou emproado.
+empunhadura|f|Parte por onde se segura a arma.|punho|A empunhadura é de prata.
+empurrão|m|Ato de empurrar.|impulso|Deu um empurrão na porta.
+empurrar|v|Forçar para longe.|impelir|Vamos empurrar o carro.
+emulação|f|Desejo de igualar ou superar.|rivalidade|Havia emulação entre os alunos.
+emulsão|f|Mistura de líquidos que não se unem sozinhos.||A maionese é uma emulsão.
+enamorado|a|Apaixonado.|apaixonado|Olhava enamorado.
+encabeçar|v|Estar à frente.|liderar|Vai encabeçar a lista.
+encabulado|a|Com vergonha.|acanhado|Ficou encabulado.
+encadernação|f|Capa costurada ou colada de um livro.||A encadernação é de couro.
+encafifar|v|Deixar intrigado.|intrigar|Aquilo veio me encafifar.
+encaixe|m|Ajuste de peças.|junção|O encaixe é perfeito.
+encaixotar|v|Pôr em caixas.|empacotar|Foi encaixotar os livros.
+encalhe|m|Aquilo que não se vendeu.||Houve encalhe de livros.
+encaminhamento|m|Direção dada a um assunto.|andamento|Pediu um encaminhamento.
+encanador|s|Quem conserta canos.|bombeiro|Chamou o encanador.
+encanamento|m|Sistema de canos.|tubulação|O encanamento vazou.
+encantado|a|Enfeitiçado ou muito contente.|fascinado|Fiquei encantado.
+encantador|a|Que encanta.|cativante|É uma história encantadora.
+encantamento|m|Feitiço ou fascínio.|magia|Quebrou o encantamento.
+encapar|v|Cobrir com capa.|revestir|Vou encapar o caderno.
+encapotar|v|Cobrir com capote; nublar.|embuçar|Saiu a se encapotar.
+encarapitar|v|Pôr-se no alto.|empoleirar|Foi se encarapitar no muro.
+encarecer|v|Tornar caro; pedir muito.|enaltecer|O frete vai encarecer o livro.
+encarecidamente|d|Com muito empenho.|insistentemente|Peço encarecidamente.
+encarnação|f|Vida num corpo; personificação.||É a encarnação da bondade.
+encarquilhado|a|Cheio de rugas.|enrugado|Tinha as mãos encarquilhadas.
+encarregado|s|Quem cuida de algo.|responsável|O encarregado assinou.
+encartar|v|Inserir folheto numa publicação.|inserir|Vão encartar um mapa.
+encarte|m|Folheto posto dentro.||O disco traz um encarte.
+encasquetar|v|Meter uma ideia na cabeça.|cismar|Veio a encasquetar que era tarde.
+encastoar|v|Engastar, embutir.|engastar|Mandou encastoar a pedra no anel.
+encéfalo|m|Parte do sistema nervoso dentro do crânio.|cérebro|O crânio protege o encéfalo.
+encenação|f|Montagem de peça; fingimento.|representação|O choro foi encenação.
+enceradeira|f|Máquina que dá brilho ao piso.||Ligou a enceradeira.
+encerar|v|Passar cera.|lustrar|Foi encerar o assoalho.
+encerramento|m|Fim, conclusão.|término|Ficou até o encerramento.
+enchente|f|Cheia de rio.|inundação|A enchente levou a ponte.
+encher|v|Ocupar o vazio.|preencher|Vá encher o copo.
+enchimento|m|O que preenche.|recheio|O enchimento é de algodão.
+enchova|f|Peixe do mar.|anchova|Assaram uma enchova.
+encíclica|f|Carta do papa a toda a Igreja.||O papa publicou uma encíclica.
+enciclopédia|f|Obra que reúne muitos saberes.||Consultou a enciclopédia.
+enciclopédico|a|Que abrange muitos saberes.|vasto|Tem cultura enciclopédica.
+encilhar|v|Pôr a sela no animal.|selar|Foi encilhar o cavalo.
+enciumado|a|Com ciúme.|ciumento|Ficou enciumado.
+enclave|m|Território cercado por outro.||É um enclave.
+ênclise|f|Pronome depois do verbo.||Em "dê-me" há ênclise.
+encolhido|a|Contraído, tímido.|retraído|Ficou encolhido no canto.
+encomendar|v|Pedir para fazer ou trazer.|pedir|Vou encomendar o livro.
+encontrar|v|Achar.|achar|Vou encontrar o marcador.
+encorajamento|m|Ato de dar coragem.|incentivo|Agradeceu o encorajamento.
+encostar|v|Apoiar.|apoiar|Vá encostar a escada.
+encosto|m|Parte para apoiar as costas.|apoio|A cadeira tem encosto.
+encravado|a|Preso, enterrado.|cravado|Está com a unha encravada.
+encrenca|f|Problema, confusão.|enrascada|Meteu-se numa encrenca.
+encrencar|v|Complicar.|complicar|O carro resolveu encrencar.
+encruado|a|Mal cozido.|cru|O arroz ficou encruado.
+encurvar|v|Dobrar em curva.|arquear|A idade fez o velho se encurvar.
+endecha|f|Poema triste.|elegia|Cantou uma endecha.
+endemia|f|Doença que persiste numa região.||A malária é uma endemia.
+endemoniado|a|Possuído; muito travesso.|endiabrado|É um menino endemoniado.
+endereço|m|Local onde se mora.|morada|Anote o endereço.
+endeusar|v|Tratar como deus.|idolatrar|Não se deve endeusar ninguém.
+endocrinologista|s|Médico das glândulas.||Consultou um endocrinologista.
+endoidar|v|Enlouquecer.|enlouquecer|Quase veio a endoidar.
+endosso|m|Apoio ou assinatura.|aval|Deu seu endosso.
+endurecido|a|Duro, insensível.|calejado|Tinha o coração endurecido.
+eneágono|m|Figura de nove lados.||Desenhou um eneágono.
+energético|a|Que dá energia.||É um alimento energético.
+energia|f|Força, vigor.|vigor|Acordou cheio de energia.
+energúmeno|s|Pessoa descontrolada ou estúpida.|boçal|Um energúmeno gritava.
+enfarado|a|Farto, enjoado.|enfastiado|Estava enfarado de tudo.
+enfardar|v|Fazer fardos.|empacotar|Foram enfardar o algodão.
+enfarte|m|Ataque do coração.|infarto|Sofreu um enfarte.
+ênfase|f|Destaque na fala.|realce|Disse com ênfase.
+enfático|a|Com destaque.|categórico|Deu um não enfático.
+enfatuado|a|Cheio de vaidade.|presunçoso|É um crítico enfatuado.
+enfermaria|f|Sala de doentes.||Foi para a enfermaria.
+enfermeiro|s|Quem cuida de doentes.||A enfermeira trouxe o remédio.
+enfezado|a|Irritado; raquítico.|zangado|Ficou enfezado.
+enfezar|v|Irritar.|aborrecer|Não vá me enfezar.
+enfiada|f|Série, fileira.|fileira|Contou uma enfiada de mentiras.
+enfiar|v|Meter dentro.|introduzir|Vá enfiar a linha na agulha.
+enfisema|m|Doença do pulmão.||O fumo causa enfisema.
+enfoque|m|Ponto de vista.|abordagem|O enfoque é novo.
+enforcamento|m|Morte pela forca.||A praça assistiu ao enforcamento.
+enforcar|v|Matar na forca; faltar num dia entre feriados.||Vão enforcar a sexta.
+enfraquecer|v|Perder a força.|debilitar|A fome vai enfraquecer.
+enfronhar|v|Pôr fronha; inteirar-se.|informar|Quis se enfronhar no assunto.
+enfunar|v|Encher a vela com o vento.|inflar|O vento veio enfunar as velas.
+engabelar|v|Enganar com agrados.|iludir|Não tente me engabelar.
+engaiolar|v|Prender em gaiola.|prender|Não se deve engaiolar pássaros.
+engajado|a|Comprometido com uma causa.|militante|É um escritor engajado.
+engajamento|m|Envolvimento.|participação|Notou o engajamento.
+engajar|v|Envolver-se.|alistar|Resolveu se engajar.
+engalfinhar|v|Atracar-se em briga.|atracar|Vieram a se engalfinhar.
+enganado|a|Que errou ou foi iludido.|iludido|Está enganado.
+engano|m|Erro.|equívoco|Foi um engano.
+engarrafamento|m|Trânsito parado.|congestionamento|Pegou um engarrafamento.
+engarrafar|v|Pôr em garrafa; travar o trânsito.||Vão engarrafar o vinho.
+engasgo|m|Sufocação na garganta.||Teve um engasgo.
+engaste|m|Base onde a pedra se prende.||O engaste é de ouro.
+engatar|v|Prender um no outro; pôr a marcha.|atrelar|Vá engatar o reboque.
+engatilhar|v|Armar a arma; preparar.|armar|Tratou de engatilhar a resposta.
+engelhado|a|Enrugado.|encarquilhado|A pele estava engelhada.
+engenharia|f|Arte de projetar e construir.||Estuda engenharia.
+engenheiro|s|Quem projeta obras ou máquinas.||A engenheira mediu a ponte.
+engenhoca|f|Aparelho improvisado.|geringonça|Inventou uma engenhoca.
+engessar|v|Pôr gesso.||Teve de engessar o braço.
+englobar|v|Reunir num todo.|abranger|O volume vem englobar três obras.
+engorda|f|Ato de engordar animais.||Comprou gado para engorda.
+engordar|v|Ganhar peso.||Teme engordar.
+engraçado|a|Que faz rir.|cômico|É um conto engraçado.
+engraçar|v|Simpatizar; tomar liberdades.|simpatizar|Veio a se engraçar com ela.
+engradado|m|Caixa com divisões para garrafas.||Trouxe um engradado.
+engravatado|a|De gravata.||Saiu todo engravatado.
+engravidar|v|Ficar grávida.|conceber|Queria engravidar.
+engraxar|v|Passar graxa.|lustrar|Foi engraxar os sapatos.
+engraxate|s|Quem limpa sapatos.||O engraxate cantava.
+engrenar|v|Encaixar; começar a funcionar.|engatar|A conversa demorou a engrenar.
+engrolar|v|Falar mal as palavras.|enrolar|Começou a engrolar a fala.
+enguia|f|Peixe comprido como cobra.||A enguia escorregou.
+enguiçar|v|Parar de funcionar.|quebrar|O carro veio a enguiçar.
+enguiço|m|Defeito que para a máquina.|pane|Houve um enguiço.
+enjeitado|a|Abandonado ou rejeitado.|rejeitado|Era um menino enjeitado.
+enjeitar|v|Rejeitar.|recusar|Não vá enjeitar o presente.
+enjoado|a|Com náusea; chato.|nauseado|Fiquei enjoado.
+enjoar|v|Sentir náusea ou cansar-se.|enfastiar|Pode enjoar no barco.
+enjoativo|a|Que enjoa.|nauseante|O doce é enjoativo.
+enjoo|m|Vontade de vomitar.|náusea|Sentiu enjoo.
+enlatado|a|Guardado em lata.||Evita comida enlatada.
+enlear|v|Envolver, enredar.|enredar|A trepadeira veio enlear o tronco.
+enluarado|a|Iluminado pela lua.||Era uma noite enluarada.
+enquadramento|m|Modo de enquadrar.||Gostou do enquadramento.
+enquanto|d|Durante o tempo em que.||Leio enquanto espero.
+enquete|f|Pesquisa de opinião.|sondagem|Fez uma enquete no clube.
+enrascada|f|Situação difícil.|apuro|Entrou numa enrascada.
+enregelado|a|Gelado de frio.|transido|Chegou enregelado.
+enrodilhar|v|Enrolar em círculos.|enroscar|A cobra foi se enrodilhar.
+enrolação|f|Demora proposital.|embromação|Chega de enrolação.
+enrustido|a|Que esconde o que é.|disfarçado|É um poeta enrustido.
+ensaboar|v|Passar sabão.|lavar|Vá ensaboar as mãos.
+ensaísta|s|Quem escreve ensaios.||O ensaísta analisou a obra.
+enseada|f|Pequena baía.|angra|Os barcos dormem na enseada.
+ensebado|a|Sujo de gordura.|gorduroso|Usava um chapéu ensebado.
+ensinar|v|Transmitir saber.|instruir|Vai ensinar a ler.
+ensino|m|Ato de ensinar.|instrução|O ensino é público.
+ensopado|m|Prato cozido com caldo.|guisado|Fez um ensopado.
+ensurdecedor|a|Muito barulhento.|estrondoso|Fez um ruído ensurdecedor.
+entalar|v|Ficar preso em lugar apertado.|engasgar|O anel veio a entalar.
+entanto|d|Usa-se em "no entanto": porém.|contudo|Choveu; no entanto, saímos.
+então|d|Nesse momento; portanto.|logo|Então ela sorriu.
+enteado|s|Filho que o cônjuge já tinha.||O enteado o chama de pai.
+entendedor|s|Quem entende.|conhecedor|Para bom entendedor, basta.
+entender|v|Compreender.|compreender|Agora consigo entender.
+entoação|f|Modo de variar a voz.|entonação|Leu com boa entoação.
+entocar|v|Esconder em toca.|enfurnar|O coelho foi se entocar.
+entonação|f|Melodia da fala.|inflexão|A entonação muda o sentido.
+entornar|v|Derramar.|derramar|Não vá entornar o leite.
+entorno|m|Área em volta.|arredores|O entorno é arborizado.
+entorpecente|m|Droga que entorpece.|narcótico|Apreenderam entorpecentes.
+entrançar|v|Fazer trança.|trançar|Foi entrançar o cabelo.
+entranha|f|Víscera; parte mais funda.|âmago|Desceu às entranhas da terra.
+entrar|v|Passar para dentro.|ingressar|Pode entrar.
+entre|d|No meio de.||Sentou entre os dois.
+entreaberto|a|Meio aberto.|semiaberto|A porta está entreaberta.
+entreabrir|v|Abrir um pouco.|abrir|Veio entreabrir os olhos.
+entregador|s|Quem entrega.||O entregador tocou.
+entregue|a|Que já foi dado; absorto.|absorto|Estava entregue à leitura.
+entremear|v|Pôr no meio.|intercalar|Gosta de entremear prosa e verso.
+entremeio|m|Aquilo que fica no meio.|intervalo|Nesse entremeio, saiu.
+entretanto|d|Porém.|porém|Entretanto, ela ficou.
+entretenimento|m|Diversão.|distração|Ler é entretenimento.
+entrevero|m|Briga, confusão.|rixa|Houve um entrevero.
+entrevista|f|Conversa com perguntas.||Deu uma entrevista.
+entrevistar|v|Fazer perguntas a alguém.|interrogar|Vai entrevistar a autora.
+entrevistador|s|Quem entrevista.||O entrevistador sorriu.
+entroncamento|m|Ponto onde caminhos se juntam.|cruzamento|A vila nasceu num entroncamento.
+entrudo|m|Antiga festa de carnaval.|carnaval|No entrudo jogavam água.
+entulhar|v|Encher demais.|abarrotar|Não vá entulhar o quarto.
+entusiasmar|v|Animar muito.|empolgar|A ideia vai entusiasmar.
+entusiasta|s|Quem se anima com algo.|apaixonado|É um entusiasta da poesia.
+entusiástico|a|Cheio de entusiasmo.|vibrante|Recebeu um apoio entusiástico.
+enumeração|f|Lista item a item.|relação|Fez uma enumeração.
+enumerar|v|Citar um a um.|listar|Vou enumerar os títulos.
+enunciado|m|Texto de uma questão.||Leia o enunciado.
+envelhecimento|m|Passagem da idade.||O tema é o envelhecimento.
+envelope|m|Capa de papel para carta.|sobrescrito|Selou o envelope.
+envenenamento|m|Intoxicação por veneno.||Suspeitam de envenenamento.
+envergadura|f|Extensão das asas; importância.|porte|É obra de grande envergadura.
+enviar|v|Mandar.|remeter|Vou enviar o texto.
+envidar|v|Empregar com empenho.|empenhar|Vamos envidar esforços.
+envidraçado|a|Com vidros.||A varanda é envidraçada.
+envio|m|Ato de mandar.|remessa|Confirmou o envio.
+envolto|a|Coberto, rodeado.|envolvido|A serra estava envolta em névoa.
+envoltório|m|Aquilo que envolve.|invólucro|Rasgou o envoltório.
+envolvimento|m|Participação ou ligação.|participação|Negou envolvimento.
+enxadrista|s|Quem joga xadrez.||O enxadrista pensou muito.
+enxárcia|f|Cordas que seguram os mastros.||O marujo subiu pela enxárcia.
+enxertar|v|Unir parte de uma planta a outra.|inserir|Foi enxertar a roseira.
+enxó|f|Ferramenta de desbastar madeira.||Usou a enxó.
+enxoval|m|Roupas de noiva ou bebê.||Bordou o enxoval.
+enxovalho|m|Ofensa que desonra.|afronta|Não suportou o enxovalho.
+enxovia|f|Prisão escura e úmida.|masmorra|Jogaram-no na enxovia.
+enxugar|v|Secar.|secar|Vá enxugar o rosto.
+egolatria|f|Adoração de si mesmo.|vaidade|A egolatria o isolou.
+eia|a|Exclamação para animar.|vamos|Eia, companheiros!
+elegíaco|a|Triste como uma elegia.|lamentoso|O tom é elegíaco.
+embarcadiço|s|Homem do mar.|marinheiro|O avô era embarcadiço.
+embocar|v|Pôr na boca; entrar.|enfiar|Foi embocar a bola.
+embófia|f|Orgulho vazio.|arrogância|Falou cheio de embófia.
+embromação|f|Enrolação.|tapeação|Chega de embromação.
+embrulhada|f|Confusão.|trapalhada|Meteu-se numa embrulhada.
+emersão|f|Ato de vir à tona.||Observou a emersão do submarino.
+empalhar|v|Encher de palha.||Mandou empalhar a ave.
+empapuçar|v|Inchar o rosto.|inchar|O choro fez os olhos se empapuçar.
+empastar|v|Cobrir de pasta.|besuntar|O gel veio empastar o cabelo.
+empavonar|v|Encher-se de vaidade.|envaidecer|Passou a se empavonar.
+empenar|v|Entortar a madeira.|entortar|A porta começou a empenar.
+empestar|v|Contaminar ou feder.|infestar|A fumaça veio empestar a sala.
+emplacar|v|Pôr placa; fazer sucesso.|vingar|A música vai emplacar.
+empulhação|f|Engano.|logro|Aquilo foi empulhação.
+êmulo|s|Rival que procura igualar.|competidor|Não teve êmulo.
+encafuar|v|Esconder num canto.|enfurnar|Foi se encafuar no sótão.
+encalacrar|v|Meter em apuros.|enrascar|Não vá se encalacrar.
+encalorado|a|Com muito calor.|calorento|Chegou encalorado.
+encarcerar|v|Prender.|aprisionar|Iam encarcerar o poeta.
+encasular|v|Fechar-se como em casulo.|isolar|Quis se encasular em casa.
+encavalar|v|Pôr um sobre o outro.|sobrepor|Os dentes vêm a se encavalar.
+encefálico|a|Do cérebro.|cerebral|Sofreu lesão encefálica.
+encompridar|v|Tornar comprido.|alongar|Não vá encompridar a conversa.
+encontrão|m|Choque de corpos.|esbarrão|Levou um encontrão.
+encorpar|v|Ganhar corpo.|engrossar|O molho vai encorpar.
+encouraçado|m|Navio de guerra blindado.|couraçado|O encouraçado partiu.
+encovado|a|Fundo, cavado.|cavado|Tinha os olhos encovados.
+encrenqueiro|a|Que arruma confusão.|briguento|É um sujeito encrenqueiro.
+encruar|v|Endurecer no cozimento.||O feijão pode encruar.
+endovenoso|a|Aplicado na veia.|intravenoso|Tomou remédio endovenoso.
+enervante|a|Que irrita.|irritante|É um ruído enervante.
+enfermagem|f|Profissão de cuidar de doentes.||Estuda enfermagem.
+enfocar|v|Pôr em foco.|abordar|Vai enfocar a infância.
+enfumaçado|a|Cheio de fumaça.|fumarento|Entrou no bar enfumaçado.
+engavetar|v|Guardar e esquecer.|adiar|Vão engavetar o projeto.
+engonço|m|Encaixe que articula peças.|dobradiça|O boneco tem engonços.
+engrinaldar|v|Enfeitar com grinalda.|coroar|Foram engrinaldar a noiva.
+engulhar|v|Causar náusea.|enjoar|O cheiro faz engulhar.
+engulho|m|Náusea.|enjoo|Sentiu engulhos.
+enjaular|v|Prender em jaula.|encerrar|Foram enjaular o tigre.
+enlambuzar|v|Sujar de coisa pegajosa.|lambuzar|Foi se enlambuzar de doce.
+enlutado|a|Em luto.||A família enlutada agradeceu.
+enormidade|f|Grandeza excessiva; absurdo.|absurdo|Disse uma enormidade.
+enrascar|v|Meter em apuros.|encalacrar|Não quero me enrascar.
+enrouquecer|v|Ficar rouco.||Vai enrouquecer de tanto gritar.
+entaipar|v|Fechar com paredes.|emparedar|Mandaram entaipar a janela.
+entesourar|v|Acumular riquezas.|acumular|Gostava de entesourar moedas.
+entreato|m|Intervalo entre os atos.|intervalo|Saiu no entreato.
+entrecho|m|Enredo.|trama|O entrecho é simples.
+entrechoque|m|Choque entre coisas.|embate|Houve um entrechoque de ideias.
+entrecortado|a|Interrompido aos poucos.|intermitente|Falou com voz entrecortada.
+entrelinha|f|Espaço entre linhas; sentido oculto.||Leia nas entrelinhas.
+entreolhar|v|Olhar um para o outro.||Puseram-se a se entreolhar.
+entrosar|v|Ajustar-se bem.|integrar|Demorou a se entrosar.
+envasar|v|Pôr em vasilha.|engarrafar|Vão envasar o azeite.
+envernizar|v|Passar verniz.|lustrar|Foi envernizar a mesa.
+enviuvar|v|Ficar viúvo.||Veio a enviuvar cedo.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
