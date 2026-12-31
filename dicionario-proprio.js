@@ -21003,6 +21003,160 @@ tiranete|m|Pequeno tirano.|mandão|Era um tiranete.
 titereiro|s|Quem maneja bonecos.|marionetista|O titereiro puxou os fios.
 titubeante|a|Hesitante.|vacilante|Deu passos titubeantes.
 tiziu|m|Passarinho preto que salta.||O tiziu pulou.
+tocado|a|Comovido; um pouco bêbado.|comovido|Ficou tocado.
+tocaiar|v|Espreitar para atacar.|emboscar|Vão tocaiar o coronel.
+todo-poderoso|a|Que pode tudo.|onipotente|Deus todo-poderoso.
+togado|a|Que usa toga.||É um juiz togado.
+tomado|a|Dominado.|possuído|Tomado de alegria.
+tomateiro|m|Pé de tomate.||Regou o tomateiro.
+tombamento|m|Registro como patrimônio; queda.||O tombamento do casarão.
+tonal|a|Do tom.||Música tonal.
+tonelagem|f|Capacidade do navio.||Navio de grande tonelagem.
+tonteira|f|Vertigem; tolice.|vertigem|Sentiu uma tonteira.
+topônimo|m|Nome de lugar.||"Itu" é um topônimo.
+torcido|a|Retorcido.|tortuoso|Um galho torcido.
+tordilho|a|Cavalo de pelo cinza manchado.||Montava um tordilho.
+torga|f|Espécie de urze.|urze|A torga da serra.
+torneiro|s|Quem trabalha no torno.||O torneiro fez a peça.
+torpedeiro|m|Navio lança-torpedos.||O torpedeiro atacou.
+torquês|f|Alicate de arrancar pregos.|alicate|Puxou com a torquês.
+torrado|a|Tostado.|tostado|Café torrado.
+tosta|f|Torrada.|torrada|Uma tosta com queijo.
+totalitarismo|m|Domínio total do Estado.||Orwell e o totalitarismo.
+toucado|m|Enfeite de cabeça.||Um toucado de flores.
+toxicidade|f|Grau de veneno.||A toxicidade do chumbo.
+toxicologia|f|Estudo dos venenos.||Perito em toxicologia.
+trabalheira|f|Muito trabalho.|canseira|Que trabalheira!
+traduzível|a|Que se traduz.||Nem tudo é traduzível.
+trailer|m|Prévia de filme; reboque-casa.||Viu o trailer.
+tramela|f|Tranca de madeira.|taramela|Passou a tramela.
+tramitar|v|Seguir as etapas.|correr|O pedido vai tramitar.
+tramoia|f|Armação.|ardil|Descobriu a tramoia.
+trancelim|m|Cordão fino de ouro.|cordão|Usava um trancelim.
+tranqueira|f|Barreira; traste.|estacada|Juntou tranqueiras.
+transatlântico|m|Navio de cruzar o oceano.||O transatlântico atracou.
+transfixar|v|Atravessar de lado a lado.|trespassar|A lança pode transfixar o escudo.
+transformador|a|Que transforma.|renovador|Leitura transformadora.
+transigência|f|Disposição de ceder.|tolerância|Faltou transigência.
+transladação|f|Mudança de lugar.|trasladação|A transladação dos restos.
+transladar|v|Levar para outro lugar.|trasladar|Vão transladar o corpo.
+transmontano|a|De além dos montes.||Sotaque transmontano.
+transoceânico|a|Que cruza o oceano.||Voo transoceânico.
+transpiração|f|Suor.|suor|Excesso de transpiração.
+transplante|m|Troca de órgão.||Fez um transplante.
+transviado|a|Desencaminhado.|perdido|Juventude transviada.
+trapezista|s|Artista do trapézio.|acrobata|A trapezista voou.
+trapista|a|Da ordem dos monges calados.||Um monge trapista.
+traque|m|Estalinho de festa.|estalo|Soltou um traque.
+traquinagem|f|Travessura.|arte|Levou bronca pela traquinagem.
+trasanteontem|d|Antes de anteontem.||Veio trasanteontem.
+traseiro|a|Que fica atrás.|posterior|Porta traseira.
+trasfegar|v|Passar líquido de vasilha.|transvasar|Vai trasfegar o vinho.
+trasgo|m|Duende travesso.|duende|O trasgo da lareira.
+tratador|s|Quem cuida de animais.||O tratador alimentou.
+trava-língua|m|Frase difícil de dizer rápido.||Errou o trava-língua.
+travamento|m|Ato de travar.|bloqueio|O travamento do programa.
+trecentista|a|Do século XIV.||Poeta trecentista.
+treco|m|Coisa; mal-estar.|troço|Teve um treco.
+treinador|s|Quem treina.|técnico|O treinador gritou.
+treinamento|m|Ato de treinar.|adestramento|Fez treinamento.
+tremelique|m|Tremor miúdo.|tremura|Teve um tremelique.
+tremoço|m|Semente amarela de petisco.||Comeu tremoços.
+tréplica|f|Resposta à réplica.||Veio a tréplica.
+trespassar|v|Atravessar.|traspassar|O frio vem trespassar a roupa.
+tresler|v|Ler errado; perder o juízo de tanto ler.||Dizia-se que leu até tresler.
+tresvariar|v|Delirar.|desvairar|A febre o fez tresvariar.
+tresvario|m|Delírio.|desvario|Foi um tresvario.
+treta|f|Manha; briga, na gíria.|ardil|Deixe de tretas.
+trezena|f|Treze dias de reza.||A trezena de Santo Antônio.
+triangular|a|De três ângulos.||Uma vela triangular.
+tribal|a|De tribo.||Dança tribal.
+tributário|a|De imposto; rio afluente.|afluente|Reforma tributária.
+tricampeão|a|Campeão três vezes.||Time tricampeão.
+tricentenário|m|Trezentos anos.||O tricentenário da cidade.
+tricotar|v|Fazer tricô.||A avó vai tricotar.
+trigonometria|f|Estudo dos triângulos.||Aula de trigonometria.
+trilhão|a|Mil bilhões.||Um trilhão de estrelas.
+trilíngue|a|Que fala três línguas.||É trilíngue.
+trineto|s|Filho do bisneto.||O trineto do poeta.
+trinômio|m|Expressão de três termos.||Um trinômio.
+trípode|f|Banco ou suporte de três pés.|tripé|A trípode da pitonisa.
+trissílabo|a|De três sílabas.||"Cavalo" é trissílabo.
+troada|f|Estrondo.|estampido|A troada do canhão.
+trocador|s|Cobrador de ônibus.|cobrador|O trocador avisou.
+trocista|a|Zombeteiro.|gozador|Um tipo trocista.
+troiano|a|De Troia.||O cavalo troiano.
+troika|f|Carro russo de três cavalos.||A troika na neve.
+trole|m|Carrinho sobre trilhos; antiga charrete.|charrete|Foi de trole.
+trombar|v|Bater de frente.|chocar|Vai trombar no poste.
+tropeço|m|Obstáculo, erro.|estorvo|Foi um tropeço.
+tropicar|v|Tropeçar.|tropeçar|Cuidado para não tropicar.
+tropicalismo|m|Movimento cultural dos anos 1960.||Estuda o Tropicalismo.
+trovadorismo|m|Poesia dos trovadores.||Estuda o Trovadorismo.
+trupe|f|Grupo de artistas.|companhia|A trupe chegou.
+truste|m|União de empresas para dominar.|monopólio|Combateu o truste.
+truz|d|Som de batida; "de truz": excelente.||Um jantar de truz.
+tsar|m|Imperador russo.|czar|O tsar ordenou.
+tua|d|De ti.||Tua carta.
+tuberculoso|a|Que tem tuberculose.|tísico|O poeta era tuberculoso.
+tubular|a|Em forma de tubo.||Estrutura tubular.
+tucunaré|m|Peixe amazônico.||Assou tucunaré.
+tuiuiú|m|Ave símbolo do Pantanal.||O tuiuiú voou.
+tumefação|f|Inchaço.|edema|Há uma tumefação.
+túmido|a|Inchado.|intumescido|Lábios túmidos.
+tunda|f|Surra.|sova|Levou uma tunda.
+tupã|m|Deus do trovão tupi.||Invocaram Tupã.
+tupiniquim|a|Brasileiro, com ironia.|nacional|Um herói tupiniquim.
+turbamulta|f|Multidão desordenada.|turba|Sumiu na turbamulta.
+turmalina|f|Pedra preciosa colorida.||Anel de turmalina.
+turrão|a|Teimoso.|cabeçudo|Um velho turrão.
+tuta-e-meia|f|Quase nada.|ninharia|Vendeu por tuta-e-meia.
+tutelar|a|Que protege.|protetor|Um anjo tutelar.
+tonadilha|f|Cançoneta.|cantiga|Cantou uma tonadilha.
+topetada|f|Cabeçada.|cabeçada|Deu uma topetada.
+topetudo|a|Atrevido.|audacioso|Era um rapaz topetudo.
+torá|f|Lei judaica.||Estudou a Torá.
+torçal|m|Cordão de seda.|cordão|Bordou com torçal.
+torrefação|f|Fábrica de torrar café.||Trabalha na torrefação.
+totem|m|Símbolo sagrado de um grupo.||Ergueram o totem.
+tourear|v|Lidar com touro.||Foi tourear.
+trabalhadeira|a|Que trabalha muito.|laboriosa|Era moça trabalhadeira.
+tracejar|v|Fazer traços.|riscar|Começou a tracejar.
+traficância|f|Negócio desonesto.|trapaça|Vivia de traficâncias.
+tramontana|f|Vento do norte; rumo.|norte|Perdeu a tramontana.
+transbordamento|m|Ato de transbordar.|enchente|O transbordamento do rio.
+transitável|a|Que dá passagem.||A estrada está transitável.
+transmutar|v|Mudar a natureza.|converter|Queriam transmutar chumbo em ouro.
+transmutação|f|Mudança de uma coisa em outra.|conversão|A transmutação dos alquimistas.
+transumano|a|Além do humano.|sobre-humano|Força transumana.
+trapeiro|s|Quem junta trapos.||O trapeiro passou.
+traquinada|f|Travessura.|peraltice|Fez uma traquinada.
+tratadista|s|Autor de tratados.||Um tratadista antigo.
+tratável|a|Que se trata; afável.|afável|É um homem tratável.
+travor|m|Travo.|amargor|O travor do fruto.
+travoso|a|Amargo, adstringente.|adstringente|Uma fruta travosa.
+trepidante|a|Que vibra; agitado.|vibrante|Ritmo trepidante.
+treplicar|v|Responder à réplica.||Quis treplicar.
+tresnoitado|a|Que não dormiu.|insone|Chegou tresnoitado.
+triciclo|m|Veículo de três rodas.||A criança no triciclo.
+tricórnio|m|Chapéu de três bicos.||Usava um tricórnio.
+trilar|v|Cantar em trinado.|trinar|O canário começa a trilar.
+trilhado|a|Muito percorrido.|batido|Um caminho trilhado.
+trinque|m|Elegância; "no trinque": bem vestido.|apuro|Saiu no trinque.
+tripartite|a|Dividido em três.||Acordo tripartite.
+triunfador|s|Vencedor.|campeão|Saudaram o triunfador.
+tromba-d'água|f|Chuva violenta.|aguaceiro|Caiu uma tromba-d'água.
+trombetear|v|Anunciar com alarde.|alardear|Saiu a trombetear.
+troncudo|a|De corpo largo.|atarracado|Um homem troncudo.
+trovar|v|Fazer trovas.|versejar|Saiu a trovar.
+truanice|f|Palhaçada.|chocarrice|Que truanice!
+trumbicar|v|Dar-se mal, na gíria.||Vai se trumbicar.
+tubagem|f|Canos.|encanamento|Trocou a tubagem.
+tuberosa|f|Flor branca perfumada.||O cheiro da tuberosa.
+tucum|m|Palmeira de fibra forte.||Anel de tucum.
+tufar|v|Inchar, encher.|inflar|O vento vai tufar a vela.
+tumular|a|De túmulo.|sepulcral|Silêncio tumular.
+tutear|v|Tratar por "tu".||Começaram a se tutear.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
