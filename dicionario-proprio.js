@@ -18404,6 +18404,112 @@ invendável|a|Que não se vende.|encalhado|O estoque é invendável.
 inverídico|a|Falso.|mentiroso|A notícia é inverídica.
 ironizar|v|Tratar com ironia.|zombar|Gosta de ironizar.
 irrecuperável|a|Que não se recupera.|perdido|O arquivo é irrecuperável.
+jabá|m|Carne-seca; suborno para divulgar.|charque|Almoçou jabá com jerimum.
+jaburu|m|Ave grande de bico comprido.|tuiuiú|O jaburu pousou no brejo.
+jabuticabeira|f|Árvore da jabuticaba.||Subiu na jabuticabeira.
+jacá|m|Cesto de cipó ou taquara.|cesto|Carregou milho no jacá.
+jacarandá|m|Árvore de madeira escura e flores roxas.||A mesa é de jacarandá.
+jacobino|a|Revolucionário radical.|radical|Era um orador jacobino.
+jactar|v|Gabar-se.|vangloriar|Vivia a se jactar.
+jacto|m|Jato.|jato|Um jacto de luz entrou.
+jacu|m|Ave do mato parecida com galinha.||O jacu cantou na serra.
+jaguatirica|f|Gato selvagem pintado.||A jaguatirica subiu na árvore.
+jaleco|m|Casaco leve de trabalho.|guarda-pó|O médico vestiu o jaleco.
+jamaicano|a|Da Jamaica.||Ouve música jamaicana.
+jamanta|f|Caminhão enorme; arraia gigante.||A jamanta bloqueou a rua.
+jambo|m|Fruta vermelha perfumada.||Tinha a pele cor de jambo.
+janeiro|m|Primeiro mês do ano.||Viajou em janeiro.
+janela|f|Abertura na parede para luz e ar.||Abriu a janela.
+janta|f|Refeição da noite.|jantar|A janta está pronta.
+jaó|m|Ave do mato, de canto triste.||O jaó piou ao entardecer.
+japonês|a|Do Japão.||Leu um romance japonês.
+jardinagem|f|Cuidado de jardins.||Gosta de jardinagem.
+jardinar|v|Cuidar do jardim.||Passou a tarde a jardinar.
+jardineira|f|Vaso comprido; roupa com peitilho.||Plantou na jardineira.
+jarrete|m|Parte de trás do joelho.||O cavalo feriu o jarrete.
+jarro|m|Vasilha para líquidos ou flores.|cântaro|Pôs flores no jarro.
+jaspe|m|Pedra colorida e opaca.||A coluna é de jaspe.
+javali|m|Porco selvagem.||Caçou um javali.
+javanês|a|Da ilha de Java.||"O homem que sabia javanês" é de Lima Barreto.
+javardo|m|Javali; pessoa grosseira.|javali|Chamou-o de javardo.
+jazz|m|Música nascida entre negros nos Estados Unidos.||Ouve jazz ao ler.
+jazzístico|a|De jazz.||A prosa tem ritmo jazzístico.
+jeca|s|Caipira, pessoa sem traquejo.|caipira|Riam do jeca.
+jegue|m|Burro pequeno.|jumento|O jegue levava a carga.
+jeira|f|Antiga medida de terra.||Arou uma jeira.
+jenipapo|m|Fruta que dá tinta escura.||Fez licor de jenipapo.
+jequitibá|m|Árvore gigante da mata.||O jequitibá tem séculos.
+jerimum|m|Abóbora.|abóbora|Cozinhou jerimum.
+jesuítico|a|Dos jesuítas; dissimulado.||Deu um sorriso jesuítico.
+jetom|m|Pagamento por reunião.||Recebia jetom.
+jiboiar|v|Descansar depois de comer muito.||Deitou para jiboiar.
+jiló|m|Fruto verde e amargo.||Não gosta de jiló.
+jiu-jitsu|m|Luta japonesa de imobilização.||Treina jiu-jitsu.
+joanete|m|Osso saliente no dedão.||O sapato aperta o joanete.
+joaninha|f|Besourinho vermelho de pintas.||Uma joaninha pousou na mão.
+joanino|a|De João ou das festas de São João.||Fez fogueira joanina.
+joeira|f|Peneira que separa o trigo.|peneira|Passou o trigo na joeira.
+joeirar|v|Peneirar; selecionar.|peneirar|É preciso joeirar os fatos.
+joelheira|f|Proteção do joelho.||Usava joelheiras.
+jogralesco|a|De jogral.||A cantiga tem tom jogralesco.
+jongo|m|Dança e canto de origem africana.||Dançaram jongo.
+jorna|f|Pagamento por dia de trabalho.|diária|Recebia a jorna.
+jornalismo|m|Ofício de dar notícias.|imprensa|Estuda jornalismo.
+jornalístico|a|De jornal.||É um texto jornalístico.
+jota|m|O nome da letra J.||Escreve-se com jota.
+joule|m|Unidade de energia.||Mede-se em joules.
+juá|m|Fruto de um arbusto espinhoso.||Colheu juá no sertão.
+juazeiro|m|Árvore do sertão sempre verde.||Descansaram sob o juazeiro.
+juçara|f|Palmeira de que se tira palmito.||Plantou juçara.
+judaico|a|Dos judeus.|hebraico|Estuda a tradição judaica.
+judaísmo|m|Religião dos judeus.||Escreveu sobre o judaísmo.
+judas|m|Traidor.|traidor|Chamaram-no de judas.
+judeu|s|Quem segue o judaísmo ou é desse povo.|hebreu|O autor era judeu.
+judicante|a|Que julga.||Exerce função judicante.
+judicial|a|Da justiça.|forense|Há um processo judicial.
+judiciar|v|Decidir como juiz.|julgar|Vai judiciar no interior.
+judiciário|a|Da justiça.|forense|É o poder judiciário.
+judoca|s|Quem pratica judô.||A judoca venceu.
+julgado|a|Que já teve sentença.|sentenciado|É caso julgado.
+julgador|s|Quem julga.|árbitro|Foi um julgador severo.
+julho|m|Sétimo mês do ano.||Saiu de férias em julho.
+juliana|f|Sopa de legumes em tirinhas.||Fez uma juliana.
+junho|m|Sexto mês do ano.||Há festa em junho.
+junino|a|De junho.||É festa junina.
+júnior|a|Mais novo.|moço|É da categoria júnior.
+junquilho|m|Flor amarela perfumada.||Colheu junquilhos.
+junta|f|Articulação; conselho; par de bois.|articulação|Sente dor nas juntas.
+jupiteriano|a|De Júpiter; imponente.||Franziu o cenho jupiteriano.
+jurássico|a|Do tempo dos dinossauros; antiquíssimo.|pré-histórico|Tem um computador jurássico.
+jurisprudência|f|Conjunto de decisões dos tribunais.||Citou a jurisprudência.
+jurista|s|Estudioso do direito.|jurisconsulto|A jurista opinou.
+juriti|f|Pombinha do mato.||A juriti gemia.
+justaposição|f|Colocação lado a lado.||O poema trabalha por justaposição.
+justiçar|v|Executar um condenado.|supliciar|Mandaram justiçar o traidor.
+justificação|f|Defesa, explicação.|justificativa|Ouviu a justificação.
+juvenilidade|f|Frescor de jovem.|mocidade|Escreve com juvenilidade.
+jactancioso|a|Que se gaba.|presunçoso|Era um sujeito jactancioso.
+jambeiro|m|Árvore do jambo.||O jambeiro forrou o chão de rosa.
+jamegão|m|Assinatura, na gíria.|rubrica|Ponha o jamegão aqui.
+jansenismo|m|Doutrina religiosa rigorosa do século 17.||O ensaio cita o jansenismo.
+jaqueira|f|Árvore da jaca.||Sentou sob a jaqueira.
+jararaca|f|Cobra venenosa.||Pisou perto de uma jararaca.
+jataí|f|Abelha pequena sem ferrão.||Cria jataí no quintal.
+jeans|m|Calça de tecido azul grosso.||Usava jeans.
+jeová|m|Nome de Deus na Bíblia.||O salmo louva Jeová.
+jeremiada|f|Lamentação sem fim.|lamúria|Cansou da jeremiada.
+joão-de-barro|m|Pássaro que faz casa de barro.||O joão-de-barro fez o ninho.
+jocosidade|f|Graça, humor.|comicidade|Narra com jocosidade.
+joelhada|f|Golpe com o joelho.||Levou uma joelhada.
+jordaniano|a|Da Jordânia.||Visitou um sítio jordaniano.
+judiação|f|Maldade, pena.|maldade|Que judiação!
+judicativo|a|De quem julga.||Falou em tom judicativo.
+judicatura|f|Cargo de juiz.|magistratura|Seguiu a judicatura.
+juramentado|a|Que prestou juramento.||É tradutor juramentado.
+juramentar|v|Fazer jurar.|ajuramentar|Vão juramentar a testemunha.
+juruti|f|Pomba silvestre.|juriti|Ouviu a juruti.
+justificável|a|Que se pode justificar.|compreensível|É um atraso justificável.
+juta|f|Fibra para sacos.||O saco é de juta.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
