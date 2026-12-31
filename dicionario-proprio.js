@@ -4803,6 +4803,231 @@ lintel|m|Viga sobre a porta.|verga|A data estava no lintel.
 lisonjeiro|a|Que agrada o amor-próprio.|elogioso|Ouviu um comentário lisonjeiro.
 livramento|m|Libertação.|salvação|Deu graças pelo livramento.
 luminar|m|Pessoa de grande saber.|sumidade|Era um luminar da ciência.
+digladiar|v|Lutar ou discutir com alguém de forma acirrada.|duelar|Os dois irmãos se digladiavam pela herança.
+dia|m|Período de vinte e quatro horas; o tempo com luz do sol.||Passou o dia lendo.
+diabo|m|O espírito do mal; pessoa travessa.|demônio|O menino era um diabo de esperto.
+diabólico|a|Próprio do diabo; muito malvado.|demoníaco|Deu uma risada diabólica.
+diagnóstico|m|Identificação de uma doença ou problema.||Esperava o diagnóstico do médico.
+diagonal|a|Inclinado, de um canto ao outro.|oblíquo|Traçou uma linha diagonal.
+dialeto|m|Modo de falar de uma região.|falar|Os velhos conversavam em dialeto.
+dialogar|v|Conversar trocando ideias.|conversar|Pai e filho voltaram a dialogar.
+diálogo|m|Conversa entre pessoas.|conversa|O romance é quase todo em diálogo.
+diamante|m|Pedra preciosa muito dura e brilhante.|brilhante|O anel tinha um diamante.
+diante|d|Na frente.|perante|Parou diante da porta.
+dianteira|f|A parte da frente; a primeira posição.|frente|Tomou a dianteira na corrida.
+diapasão|m|Peça que dá o tom; nível.|tom|Os dois falavam no mesmo diapasão.
+diário|m|Caderno onde se anota o que acontece cada dia.||Escreveu no diário antes de dormir.
+diarista|s|Quem trabalha e recebe por dia.||A diarista vinha às quartas.
+dicionário|m|Livro que explica as palavras.|léxico|Procurou o termo no dicionário.
+didático|a|Que ensina com clareza.|instrutivo|Deu uma explicação didática.
+dieta|f|Modo de se alimentar.|regime|O médico receitou uma dieta leve.
+difamar|v|Falar mal para destruir a reputação.|caluniar|Tentaram difamar o professor.
+diferença|f|Aquilo que distingue.|distinção|Não via diferença entre os dois.
+diferir|v|Ser diferente; adiar.|divergir|Nossos gostos diferem muito.
+difícil|a|Que dá trabalho.|árduo|Foi uma escolha difícil.
+dificuldade|f|O que torna algo difícil.|obstáculo|Lia com dificuldade sem os óculos.
+dificultar|v|Tornar difícil.|atrapalhar|A neblina dificultava a viagem.
+difundir|v|Espalhar.|propagar|Difundiu o gosto pela leitura.
+difuso|a|Espalhado, sem contorno claro.|vago|Uma luz difusa entrava pela janela.
+digerir|v|Transformar o alimento; assimilar.|assimilar|Levou dias para digerir a notícia.
+digestão|f|Trabalho do corpo com o alimento.||Cochilou durante a digestão.
+dígito|m|Cada algarismo de um número.|algarismo|A senha tem quatro dígitos.
+dignidade|f|Respeito por si mesmo.|decoro|Saiu com dignidade.
+dignificar|v|Tornar digno.|enobrecer|O trabalho o dignificava.
+dignitário|m|Pessoa de alto cargo.|autoridade|Os dignitários ocuparam a tribuna.
+digno|a|Que merece respeito.|honrado|Era um homem digno.
+digressão|f|Desvio do assunto.|divagação|O narrador faz longas digressões.
+diligência|f|Cuidado e rapidez; carruagem de passageiros.|zelo|A diligência parou na estalagem.
+dilúvio|m|Chuva enorme; grande quantidade.|inundação|Caiu um dilúvio na estrada.
+dimensão|f|Tamanho; importância.|extensão|Só depois entendeu a dimensão do erro.
+diminuir|v|Tornar menor.|reduzir|Diminuiu o passo.
+diminutivo|m|Forma de palavra que indica tamanho menor ou carinho.||Chamava o filho pelo diminutivo.
+dinâmica|f|O modo como algo se move ou funciona.|funcionamento|A dinâmica da casa mudou.
+dinâmico|a|Cheio de energia.|ativo|Era um professor dinâmico.
+dinastia|f|Sucessão de reis da mesma família.|linhagem|A dinastia durou dois séculos.
+dinheiro|m|Moedas e notas usadas para pagar.|grana|Contou o dinheiro na mesa.
+diocese|f|Região sob um bispo.|bispado|Visitou as paróquias da diocese.
+diploma|m|Documento que prova um curso feito.|certificado|Pendurou o diploma na parede.
+diplomacia|f|Habilidade de tratar assuntos delicados.|tato|Recusou o convite com diplomacia.
+diplomata|s|Quem representa um país; pessoa habilidosa.||O diplomata escolhia cada palavra.
+dique|m|Muro que segura a água.|barragem|O dique rompeu na enchente.
+direção|f|Rumo; comando.|rumo|Seguiu na direção do porto.
+direito|a|Reto; honesto; do lado direito.|correto|Era um homem direito.
+direto|a|Sem desvios.|reto|Fez uma pergunta direta.
+dirigir|v|Guiar, comandar.|conduzir|Dirigiu a escola por anos.
+discernimento|m|Capacidade de julgar bem.|juízo|Agiu sem discernimento.
+disciplina|f|Ordem e constância; matéria de estudo.|ordem|Lia com disciplina toda noite.
+discípulo|m|Quem aprende com um mestre.|aluno|O discípulo anotava tudo.
+disco|m|Objeto redondo e chato.||Pôs um disco na vitrola.
+discordar|v|Não concordar.|divergir|Discordava do final do livro.
+discórdia|f|Desacordo, briga.|desavença|A herança trouxe discórdia.
+discrição|f|Cuidado para não chamar atenção nem contar segredos.|reserva|Ajudou com discrição.
+discriminar|v|Separar, distinguir; tratar com injustiça.|distinguir|Discriminou cada gasto na lista.
+discursar|v|Fazer um discurso.|orar|Discursou na praça.
+discurso|m|Fala dirigida a um público.|oração|O discurso durou uma hora.
+discussão|f|Debate ou briga de palavras.|debate|A discussão acordou a casa.
+discutir|v|Debater.|debater|Discutiram o livro até tarde.
+disfarce|m|O que esconde a verdadeira aparência.|máscara|Usou um bigode como disfarce.
+disforme|a|Sem forma regular.|deformado|Viu uma sombra disforme.
+díspar|a|Muito diferente.|desigual|Eram opiniões díspares.
+disparar|v|Atirar; correr de repente.|atirar|O coração disparou.
+disparidade|f|Grande diferença.|desigualdade|A disparidade de idades não importava.
+dispêndio|m|Gasto.|despesa|Foi um grande dispêndio de energia.
+dispensa|f|Licença para não fazer algo.|isenção|Pediu dispensa do serviço.
+dispensar|v|Não precisar; liberar.|prescindir|Dispensou a ajuda.
+dispensável|a|Que se pode deixar de lado.|supérfluo|O prefácio era dispensável.
+dispersar|v|Espalhar.|espalhar|A chuva dispersou a multidão.
+disponível|a|Que está livre para uso.|livre|O quarto está disponível.
+disposição|f|Vontade; arrumação.|ânimo|Acordou com disposição.
+disposto|a|Com vontade de fazer.|pronto|Estava disposto a recomeçar.
+disputa|f|Luta por algo.|contenda|A disputa pela terra foi longa.
+disputar|v|Concorrer.|competir|Disputavam a atenção da mãe.
+dissecar|v|Cortar para estudar; analisar a fundo.|analisar|O crítico dissecou o poema.
+disseminar|v|Espalhar.|difundir|O vento disseminou as sementes.
+dissentir|v|Ter opinião diferente.|divergir|Ousou dissentir do mestre.
+dissertar|v|Falar ou escrever longamente.|discorrer|Dissertou sobre o amor.
+dissidente|a|Que se separa da opinião do grupo.|discordante|Era uma voz dissidente.
+dissimulação|f|Arte de esconder o que se sente.|fingimento|Seus olhos tinham dissimulação.
+dissimular|v|Esconder o que sente.|disfarçar|Dissimulou a surpresa.
+dissolver|v|Desfazer num líquido; encerrar.|diluir|O açúcar dissolveu no café.
+dissonante|a|Que soa mal ou destoa.|destoante|Uma voz dissonante cortou o coro.
+distância|f|Espaço entre dois pontos.|afastamento|Via a casa a distância.
+distante|a|Longe; frio no trato.|remoto|Estava distante naquele dia.
+distar|v|Ficar a certa distância.||A vila dista duas léguas do porto.
+dístico|m|Estrofe de dois versos; inscrição.|letreiro|Leu o dístico sobre a porta.
+distinção|f|Diferença; elegância; honra.|elegância|Recebeu-os com distinção.
+distinto|a|Diferente; elegante.|ilustre|Era um senhor distinto.
+distorcer|v|Alterar a forma ou o sentido.|deturpar|Distorceram suas palavras.
+distrair|v|Desviar a atenção; divertir.|entreter|O rádio o distraía.
+distraído|a|Sem atenção.|desatento|Andava distraído pela rua.
+distribuir|v|Repartir.|repartir|Distribuiu os livros.
+distrito|m|Parte de um município.|comarca|Morava num distrito afastado.
+distúrbio|m|Perturbação.|tumulto|Houve distúrbios na praça.
+dita|f|Boa sorte.|ventura|Teve a dita de conhecê-lo.
+ditado|m|Frase popular de sabedoria.|provérbio|Como diz o ditado, devagar se vai longe.
+ditador|m|Quem governa sem limites.|tirano|O ditador censurava os livros.
+ditar|v|Dizer para outro escrever; impor.|impor|Ditou a carta ao filho.
+dito|m|Frase, sentença.|máxima|Repetia os ditos do avô.
+ditongo|m|Encontro de duas vogais na mesma sílaba.||Em "pai" há um ditongo.
+diurno|a|Do dia.||Fazia o turno diurno.
+divã|m|Sofá sem encosto.|sofá|Deitou no divã.
+divergência|f|Diferença de opinião.|desacordo|Resolveram as divergências.
+diversão|f|Passatempo alegre.|entretenimento|O circo era a única diversão.
+diverso|a|Diferente; vários.|variado|Ouviu opiniões diversas.
+divertir|v|Alegrar.|entreter|As histórias o divertiam.
+dívida|f|O que se deve.|débito|Pagou a última dívida.
+dividir|v|Separar em partes.|repartir|Dividiu o pão.
+divinal|a|Divino, maravilhoso.|sublime|Serviu um doce divinal.
+divindade|f|Ser divino.|deidade|Adoravam uma divindade da chuva.
+divino|a|De Deus; maravilhoso.|sagrado|A música era divina.
+divisa|f|Limite; lema; sinal de posto.|fronteira|Cruzaram a divisa.
+divisão|f|Separação em partes.|partilha|A divisão da herança gerou brigas.
+divisória|f|Parede leve que separa.|tabique|Ouvia tudo pela divisória.
+divórcio|m|Fim legal de um casamento; separação.|separação|Pediu o divórcio.
+divulgação|f|Ato de tornar público.|difusão|Trabalhava na divulgação do livro.
+dizer|v|Falar, afirmar.|falar|Não disse uma palavra.
+dízimo|m|A décima parte dada à igreja.||Pagava o dízimo.
+doação|f|Ato de dar.|oferta|Fez uma doação à biblioteca.
+doar|v|Dar de graça.|ceder|Doou os livros à escola.
+dobra|f|Parte virada sobre si.|prega|Marcou a página com uma dobra.
+dobradiça|f|Peça que permite abrir a porta.|gonzo|A dobradiça rangia.
+dobrar|v|Virar sobre si; duplicar; curvar.|curvar|Dobrou a carta em três.
+dobre|m|Toque fúnebre dos sinos.||Ouviu o dobre ao longe.
+dobro|m|Duas vezes a quantidade.||Pagou o dobro.
+doca|f|Parte do porto onde os navios atracam.|cais|Trabalhava nas docas.
+doce|a|De sabor açucarado; meigo.|suave|Tinha uma voz doce.
+docente|s|Quem ensina.|professor|O docente chegou atrasado.
+docilidade|f|Facilidade de ser conduzido.|mansidão|O cavalo tinha grande docilidade.
+documento|m|Papel que prova algo.|registro|Guardava os documentos numa pasta.
+doçura|f|Qualidade do que é doce; meiguice.|ternura|Falou com doçura.
+dodói|m|Machucado, na fala de criança.|ferida|Mostrou o dodói à mãe.
+doença|f|Falta de saúde.|enfermidade|Curou-se da doença.
+doente|a|Sem saúde.|enfermo|Ficou doente no inverno.
+doentio|a|Que adoece; exagerado.|mórbido|Tinha um ciúme doentio.
+doer|v|Causar dor.|latejar|Doía-lhe a cabeça.
+dogma|m|Verdade que não se discute.|preceito|Não aceitava dogmas.
+dogmático|a|Que impõe ideias sem discussão.|categórico|Falava num tom dogmático.
+doidice|f|Loucura, tolice.|maluquice|Que doidice sair na chuva!
+doido|a|Louco.|maluco|Estava doido para ler o resto.
+dólmã|m|Casaco militar curto.||O oficial abotoou o dólmã.
+doloroso|a|Que causa dor.|penoso|Foi uma despedida dolorosa.
+doloso|a|Feito de propósito para prejudicar.|intencional|Foi um ato doloso.
+dom|m|Talento natural.|talento|Tinha o dom de contar histórias.
+domar|v|Amansar, dominar.|amansar|Domou o potro.
+doméstico|a|Da casa.|caseiro|Cuidava das tarefas domésticas.
+domicílio|m|Lugar onde se mora.|residência|Entregavam em domicílio.
+dominador|a|Que gosta de mandar.|autoritário|Tinha um olhar dominador.
+domingo|m|Primeiro dia da semana, de descanso.||Lia aos domingos.
+domínio|m|Poder, controle; território.|controle|Perdeu o domínio de si.
+donaire|m|Graça e elegância.|garbo|Andava com donaire.
+donativo|m|Algo doado.|doação|Recolheram donativos.
+donde|d|De onde.||Donde vinha aquele som?
+dondoca|f|Mulher fútil e ociosa, em tom de zombaria.||Levava vida de dondoca.
+dono|m|Proprietário.|senhor|O cão esperava o dono.
+donzel|m|Jovem nobre que ainda não era cavaleiro.|pajem|O donzel segurava o escudo.
+donzela|f|Moça jovem e solteira, nas histórias antigas.|moça|O cavaleiro salvou a donzela.
+dor|f|Sofrimento do corpo ou da alma.|sofrimento|Sentiu uma dor no peito.
+dormente|a|Sem sensibilidade; adormecido.|entorpecido|A perna ficou dormente.
+dormir|v|Descansar em sono.|adormecer|Dormiu com o livro na mão.
+dormitar|v|Dormir de leve.|cochilar|O vigia dormitava.
+dormitório|m|Quarto de dormir, com várias camas.|quarto|O dormitório do colégio era frio.
+dosagem|f|Quantidade certa de algo.|dose|Errou a dosagem do remédio.
+dose|f|Porção medida.|quantidade|Tomou uma dose de coragem.
+dossel|m|Cobertura de tecido sobre cama ou trono.||A cama tinha um dossel.
+dossiê|m|Conjunto de documentos sobre um assunto.|arquivo|O detetive abriu o dossiê.
+dotação|f|Verba destinada a algo.|verba|A escola perdeu a dotação.
+dotar|v|Dar qualidades ou bens.|prover|A natureza o dotara de boa memória.
+dote|m|Bens que a noiva levava; talento.|talento|Tinha dotes para o desenho.
+dourado|a|Da cor do ouro.|áureo|Os campos estavam dourados.
+dourar|v|Cobrir de ouro; dar cor de ouro.||O sol dourava os telhados.
+doutor|m|Quem tem doutorado; médico.||O doutor examinou o ferimento.
+doutrina|f|Conjunto de ideias que se ensina.|ensinamento|Seguia a doutrina do mestre.
+doutrinar|v|Ensinar uma doutrina para convencer.|catequizar|Tentava doutrinar os sobrinhos.
+doze|s|O número depois do onze.||O relógio bateu doze horas.
+draconiano|a|Severo demais.|rigoroso|Impôs regras draconianas.
+dragão|m|Animal lendário que cospe fogo.||O dragão guardava o tesouro.
+drama|m|Peça séria; situação triste.|tragédia|A família viveu um drama.
+dramático|a|Comovente ou exagerado.|teatral|Fez um gesto dramático.
+dramaturgo|m|Quem escreve peças de teatro.|teatrólogo|O dramaturgo assistiu à estreia.
+drástico|a|Forte e radical.|radical|Tomou uma medida drástica.
+drenar|v|Escoar a água.|escoar|Drenaram o brejo.
+dreno|m|Cano ou vala de escoamento.|vala|O dreno entupiu.
+driblar|v|Passar por um obstáculo com esperteza.|contornar|Driblou a pergunta.
+droga|f|Substância que altera o corpo; coisa ruim.|porcaria|O remédio era uma droga amarga.
+dromedário|m|Camelo de uma só corcova.|camelo|Atravessaram o deserto em dromedários.
+druida|m|Sacerdote dos antigos celtas.||O druida colhia ervas.
+dual|a|De dois.|duplo|Tinha um caráter dual.
+dualidade|f|Existência de dois lados.|duplicidade|O livro explora a dualidade humana.
+ducado|m|Território de um duque; antiga moeda.||Pagou dez ducados.
+ducha|f|Jato de água para banho.|chuveiro|Tomou uma ducha fria.
+duende|m|Ser pequeno e travesso das lendas.|gnomo|Dizia que um duende escondia as chaves.
+dueto|m|Música para duas vozes ou instrumentos.||Cantaram um dueto.
+dulcíssimo|a|Muito doce.|suavíssimo|Tinha um sorriso dulcíssimo.
+duna|f|Monte de areia formado pelo vento.|cômoro|Subiram a duna ao entardecer.
+duo|m|Par, dupla.|dupla|Formavam um duo inseparável.
+dupla|f|Par de pessoas ou coisas.|par|A dupla saiu junta.
+dúplice|a|Duplo; falso.|fingido|Teve um comportamento dúplice.
+duplicar|v|Tornar o dobro.|dobrar|A vila duplicou de tamanho.
+duplo|a|Dobrado; de dois.|dobrado|A frase tinha duplo sentido.
+duque|m|Título de nobreza abaixo de príncipe.||O duque recebeu os convidados.
+duração|f|Tempo que algo dura.|extensão|A viagem teve longa duração.
+durante|s|Palavra que indica o tempo em que algo acontece.||Leu durante a viagem.
+durar|v|Continuar no tempo.|persistir|A festa durou três dias.
+dureza|f|Qualidade do que é duro; severidade.|rigor|Falou com dureza.
+duro|a|Rígido; difícil; severo.|rijo|O pão estava duro.
+dúvida|f|Falta de certeza.|incerteza|Ficou na dúvida.
+duvidar|v|Não acreditar.|desconfiar|Duvidava da história.
+dúzia|f|Conjunto de doze.||Comprou uma dúzia de ovos.
+dignar-se|v|Fazer o favor de, em geral com ar superior.|condescender|Nem se dignou a responder.
+díscolo|a|Desobediente, briguento.|rebelde|Era um menino díscolo.
+disjuntiva|f|Escolha entre duas coisas.|alternativa|Ficou na disjuntiva de ir ou ficar.
+disparada|f|Corrida veloz.|carreira|Saiu em disparada.
+ditirambo|m|Poema ou fala de elogio exagerado.|louvação|Os jornais lhe dedicaram ditirambos.
+dolência|f|Tristeza suave.|mágoa|A canção tinha dolência.
+dragona|f|Enfeite de ombro em uniforme.||As dragonas brilhavam.
+duelar|v|Lutar em duelo.|digladiar|Duelaram ao amanhecer.
+duplicidade|f|Falsidade de quem age com duas caras.|falsidade|Descobriu a duplicidade do sócio.
+duradoiro|a|Que dura muito.|durável|Foi uma paz duradoira.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
