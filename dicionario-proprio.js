@@ -3781,6 +3781,23 @@ guloseima|f|Doce ou petisco saboroso.|iguaria|A avó trazia guloseimas.
 guloso|a|Que come com gula.|glutão|O menino guloso lambeu a panela.
 guri|m|Menino.|garoto|O guri soltava pipa.
 gutural|a|Som que vem do fundo da garganta.|rouco|Soltou um grito gutural.
+filharada|f|Muitos filhos.|prole|Criou a filharada sozinha.
+formigar|v|Sentir picadas leves; fervilhar.|comichar|O pé começou a formigar.
+fragoroso|a|Muito barulhento; enorme.|estrondoso|Sofreu uma derrota fragorosa.
+fraque|m|Casaco de cerimônia com abas compridas.||O noivo usava fraque.
+frouxidão|f|Falta de firmeza.|moleza|A frouxidão das regras gerou abusos.
+gagueira|f|Dificuldade de falar, repetindo sons.||A gagueira sumia quando cantava.
+galpão|m|Construção grande e aberta para guardar coisas.|armazém|Guardavam o trator no galpão.
+gargantilha|f|Colar curto, junto ao pescoço.|colar|Usava uma gargantilha de ouro.
+gasalhado|m|Abrigo, acolhida.|agasalho|Deram gasalhado aos peregrinos.
+godê|m|Corte de tecido que abre em ondas.||Usava uma saia godê.
+gradear|v|Cercar com grades.|cercar|Gradearam o jardim.
+gradil|m|Grade que cerca.|cerca|O gradil de ferro estava enferrujado.
+grandalhão|a|Muito grande, sobre uma pessoa.|corpulento|O grandalhão tinha voz mansa.
+grazinar|v|Falar muito e alto, como aves.|tagarelar|As comadres grazinavam no portão.
+greda|f|Argila.|barro|A estrada de greda ficava lisa na chuva.
+gurizada|f|Grupo de meninos.|meninada|A gurizada correu atrás do balão.
+gustativo|a|Relativo ao paladar.||A memória gustativa trouxe a infância.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
