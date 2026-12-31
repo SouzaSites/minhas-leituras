@@ -13667,6 +13667,600 @@ bruxulear|v|Brilhar tremendo, como chama fraca.|tremeluzir|A vela começou a bru
 bufante|a|Cheio, com volume.|fofo|O vestido tem mangas bufantes.
 bufonaria|f|Atitude de palhaço.|palhaçada|A cena virou bufonaria.
 burrico|m|Burro pequeno.|jumentinho|O menino montava um burrico.
+cá|d|Neste lugar, perto de quem fala.|aqui|Venha cá ver isto.
+cã|f|Cabelo branco.||As cãs do avô brilhavam ao sol.
+caatinga|f|Vegetação seca do sertão do Nordeste.||O vaqueiro atravessou a caatinga.
+cabala|f|Ensino místico judaico; ou trama secreta.|conluio|Estudava os segredos da cabala.
+cabana|f|Casa pequena e rústica.|choupana|Passaram a noite numa cabana.
+cabaré|m|Casa noturna com bebida e espetáculo.||A cantora se apresentava num cabaré.
+cabaz|m|Cesto com tampa ou alça.|cesto|Levou frutas num cabaz.
+cabeça|f|Parte do corpo onde ficam o cérebro e os olhos.||Bateu a cabeça na porta.
+cabeçada|f|Golpe dado com a cabeça.||Fez o gol de cabeçada.
+cabeçalho|m|Parte de cima de uma página, com título e dados.||Escreva o nome no cabeçalho.
+cabecear|v|Bater com a cabeça na bola ou pender de sono.||Começou a cabecear na poltrona.
+cabeceira|f|Lado da cama onde se deita a cabeça.||Deixa um livro na cabeceira.
+cabeçudo|a|De cabeça grande ou muito teimoso.|teimoso|O menino cabeçudo não cedia.
+cabeleira|f|Muito cabelo.|juba|Balançou a cabeleira ruiva.
+cabeleireiro|s|Quem corta e arruma cabelos.||Marcou hora no cabeleireiro.
+cabelo|m|Fios que nascem na cabeça.||Prendeu o cabelo.
+cabeludo|a|De muito cabelo; ou complicado.|intrincado|É um problema cabeludo.
+caber|v|Ter espaço suficiente dentro.||O livro vai caber na bolsa.
+cabide|m|Peça para pendurar roupa.||Pendurou o casaco no cabide.
+cabina|f|Pequeno compartimento fechado.|cabine|O piloto entrou na cabina.
+cabine|f|Pequeno espaço fechado para uma pessoa.||Provou a roupa na cabine.
+cabível|a|Que se pode aceitar ou aplicar.|pertinente|Não é cabível reclamar agora.
+cabo|m|Parte por onde se segura um objeto.||Segurou a faca pelo cabo.
+caboclo|s|Pessoa do interior, de origem indígena e branca.||O caboclo conhecia o rio.
+cabotagem|f|Navegação de porto em porto pela costa.||O navio fazia cabotagem.
+cabra|f|Fêmea do bode.||A cabra subiu no muro.
+cabreiro|a|Desconfiado.|cismado|Fiquei cabreiro com a oferta.
+cabriola|f|Salto divertido.|cambalhota|O palhaço deu cabriolas.
+cabriolar|v|Dar saltos alegres.|saltitar|O cabrito pôs-se a cabriolar.
+cabriolé|m|Carruagem leve de duas rodas.||Chegaram num cabriolé.
+cabrito|m|Filhote da cabra.||O cabrito mamava.
+cábula|a|Que foge das aulas ou do trabalho.|vadio|Era um estudante cábula.
+caça|f|Busca de animais para apanhar.||A caça é proibida no parque.
+caçada|f|Saída para caçar.||A caçada durou o dia todo.
+caçador|s|Quem caça.||O caçador perdeu-se na mata.
+caçamba|f|Recipiente grande de carga.||Jogou o entulho na caçamba.
+caçapa|f|Buraco da mesa de sinuca.||A bola caiu na caçapa.
+caçar|v|Perseguir para apanhar.|perseguir|O gato foi caçar o rato.
+cacareco|m|Objeto velho sem valor.|traste|O porão está cheio de cacarecos.
+cacarejar|v|Fazer o som da galinha.||A galinha começou a cacarejar.
+cacarejo|m|Voz da galinha.||Acordou com o cacarejo.
+caçarola|f|Panela com cabo.|panela|Refogou tudo numa caçarola.
+cacatua|f|Ave parecida com o papagaio, com crista.||A cacatua ergueu o penacho.
+cacau|m|Fruto de que se faz o chocolate.||A fazenda produz cacau.
+cacete|m|Pedaço de pau para bater; ou coisa chata.|porrete|O guarda levava um cacete.
+cachaça|f|Bebida alcoólica feita de cana.|aguardente|Serviu uma dose de cachaça.
+cachaço|m|Parte de trás do pescoço.|cangote|Levou um tapa no cachaço.
+cachalote|m|Grande baleia de cabeça enorme.||Moby Dick é um cachalote.
+cacheado|a|Que forma cachos.|encaracolado|Tem o cabelo cacheado.
+cachear|v|Formar cachos.|encaracolar|Quis cachear o cabelo.
+cachecol|m|Faixa de tecido em volta do pescoço.||Enrolou o cachecol.
+cachimbar|v|Fumar cachimbo.||O velho ficava a cachimbar na varanda.
+cacho|m|Conjunto de frutos presos num talo; ou mecha enrolada.||Colheu um cacho de uvas.
+cachoeira|f|Queda de água num rio.|cascata|Tomamos banho na cachoeira.
+cachola|f|Cabeça, em tom de brincadeira.||Tire isso da cachola.
+cachorrada|f|Atitude baixa contra alguém.|sacanagem|Fizeram uma cachorrada com ele.
+cachorro|m|Cão.|cão|O cachorro abanou o rabo.
+cacife|m|Dinheiro ou força para entrar numa disputa.|recursos|Não tinha cacife para competir.
+cacimba|f|Poço cavado até achar água.|poço|Buscava água na cacimba.
+cacique|m|Chefe de um povo indígena.||O cacique reuniu a aldeia.
+caco|m|Pedaço de coisa quebrada.|estilhaço|Pisou num caco de vidro.
+caçoada|f|Gozação.|zombaria|Não ligou para a caçoada.
+cacoete|m|Gesto repetido sem querer.|tique|Tinha o cacoete de piscar.
+cacofonia|f|Mistura de sons desagradáveis.||A rua era uma cacofonia.
+cacto|m|Planta do seco, com espinhos.||Regou pouco o cacto.
+caçula|s|O filho mais novo.||Ela é a caçula da casa.
+cada|a|Todos, um por um.||Cada livro tem seu lugar.
+cadarço|m|Cordão do calçado.||Amarre o cadarço.
+cadastrar|v|Registrar dados de alguém.|registrar|Precisa cadastrar o e-mail.
+cadastro|m|Registro de informações.|registro|Fez o cadastro na biblioteca.
+cadáver|m|Corpo morto.|corpo|O detetive examinou o cadáver.
+cadê|d|Onde está.||Cadê o meu marcador de página?
+cadeado|m|Fechadura portátil.||Trancou o baú com um cadeado.
+cadeia|f|Corrente ou prisão.|prisão|O ladrão foi para a cadeia.
+cadeira|f|Assento com encosto.||Puxou uma cadeira.
+cadela|f|Fêmea do cão.||A cadela teve cinco filhotes.
+cadenciado|a|Que segue um ritmo.|ritmado|Ouviu passos cadenciados.
+cadente|a|Que cai.||Fez um pedido à estrela cadente.
+caderneta|f|Caderno pequeno de anotações.||Anotou tudo na caderneta.
+caderno|m|Folhas presas para escrever.||Copiou a frase no caderno.
+cadete|m|Aluno de escola militar.||O cadete fez continência.
+caducar|v|Perder a validade.|prescrever|O documento vai caducar.
+caducidade|f|Perda de validade.||Declararam a caducidade do contrato.
+cafajeste|a|Sem caráter e grosseiro.|canalha|O vilão era um cafajeste.
+café|m|Bebida escura feita de grãos torrados.||Lê sempre tomando café.
+cafeeiro|m|Planta do café.||O cafeeiro floriu.
+cafeicultor|s|Quem planta café.||O cafeicultor temia a geada.
+cafeína|f|Substância do café que desperta.||Evita cafeína à noite.
+cafeteira|f|Aparelho ou bule de fazer café.||Ligou a cafeteira.
+cafezal|m|Plantação de café.||O cafezal cobria o morro.
+cáfila|f|Conjunto de camelos.|caravana|Uma cáfila cruzou o deserto.
+cafona|a|De mau gosto.|brega|Que gravata cafona!
+cafuné|m|Carinho na cabeça com os dedos.|afago|Dormiu recebendo cafuné.
+cafuzo|a|Filho de pessoa negra e indígena.||O censo registrava quem era cafuzo.
+cágado|m|Tartaruga de água doce.||O cágado tomava sol na pedra.
+caiaque|m|Canoa leve e fechada, de remo duplo.||Desceu o rio de caiaque.
+cãibra|f|Contração dolorosa de um músculo.||Sentiu cãibra na perna.
+caiçara|s|Morador do litoral que vive da pesca.||O caiçara consertava a rede.
+caimento|m|Modo como a roupa assenta no corpo.||O vestido tem ótimo caimento.
+caipira|a|Do interior, do campo.|matuto|Canta música caipira.
+caipirinha|f|Bebida de cachaça, limão, açúcar e gelo.||Pediram duas caipirinhas.
+cair|v|Ir ao chão pelo próprio peso.|tombar|A folha vai cair.
+caititu|m|Porco do mato.|cateto|Um bando de caititus cruzou a trilha.
+caixa|f|Recipiente com tampa.||Guardou as cartas numa caixa.
+caixão|m|Caixa onde se enterra um morto.|ataúde|Levaram o caixão em silêncio.
+caixeiro|s|Quem vende em loja ou viaja vendendo.|balconista|O caixeiro viajante bateu à porta.
+caixilho|m|Moldura de janela ou quadro.|moldura|O caixilho está empenado.
+caixote|m|Caixa rústica de madeira.||Sentou num caixote.
+cajá|m|Fruta amarela e azeda.||Fez suco de cajá.
+cajadada|f|Golpe de cajado.||Matou dois coelhos de uma cajadada.
+cajado|m|Bastão de apoio dos pastores.|bordão|O pastor ergueu o cajado.
+caju|m|Fruto do cajueiro, com a castanha na ponta.||Provou doce de caju.
+cal|f|Pó branco usado em tinta e argamassa.||Pintou a casa com cal.
+calada|f|Silêncio da noite.|quietude|Fugiu na calada da noite.
+calafetar|v|Tapar frestas.|vedar|Precisam calafetar o barco.
+calamitoso|a|Muito desastroso.|trágico|Vivia-se um tempo calamitoso.
+calango|m|Lagarto pequeno.|lagartixa|Um calango sumiu entre as pedras.
+calão|m|Linguagem grosseira.|gíria|Falou em baixo calão.
+calar|v|Parar de falar ou não dizer.|emudecer|Achou melhor calar a verdade.
+calça|f|Roupa que cobre as pernas.||Vestiu uma calça jeans.
+calçada|f|Parte da rua para pedestres.|passeio|Caminhou pela calçada.
+calçado|m|O que protege os pés.|sapato|Tirou o calçado na porta.
+calçamento|m|Pavimento de rua.||O calçamento é de pedras.
+calçar|v|Vestir os pés.||Vá calçar os sapatos.
+calcário|m|Rocha de onde se tira a cal.||A gruta é de calcário.
+calceteiro|s|Quem faz calçamento de ruas.||O calceteiro assentava as pedras.
+calcificar|v|Endurecer pelo acúmulo de cálcio.||A lesão pode calcificar.
+cálcio|m|Mineral importante para os ossos.||O leite tem cálcio.
+calço|m|Peça que firma ou nivela algo.|cunha|Pôs um calço na mesa.
+calculadora|f|Aparelho que faz contas.||Somou na calculadora.
+calcular|v|Fazer contas ou avaliar.|estimar|Tente calcular o tempo de leitura.
+calculista|a|Que age pensando só no próprio ganho.|frio|Era um homem calculista.
+cálculo|m|Conta; ou pedra que se forma no rim.|conta|Refez o cálculo.
+calda|f|Líquido grosso de açúcar.|xarope|Regou o pudim com calda.
+caldeira|f|Grande recipiente onde se ferve água.||A caldeira da fábrica explodiu.
+caldeirada|f|Ensopado de peixes.||Serviram uma caldeirada.
+caldo|m|Líquido do cozimento.||Tomou um caldo quente.
+caleça|f|Carruagem de quatro rodas com capota.|carruagem|A família saiu de caleça.
+calejar|v|Criar calos.|endurecer|O trabalho vai calejar as mãos.
+calendário|m|Quadro com os dias e meses.|folhinha|Marcou a data no calendário.
+calha|f|Canal que conduz a água da chuva.||A calha entupiu.
+calhamaço|m|Livro muito grosso.|tijolo|Leu um calhamaço de mil páginas.
+calhambeque|m|Carro velho.|lata-velha|O avô dirigia um calhambeque.
+calhau|m|Pedra solta.|seixo|Tropeçou num calhau.
+calibrar|v|Ajustar a medida ou a pressão.|regular|Mandou calibrar os pneus.
+calibre|m|Diâmetro de um cano; importância.|porte|É um autor de grande calibre.
+califa|m|Antigo chefe supremo muçulmano.||O califa ouvia as histórias.
+califado|m|Governo de um califa.||O califado se estendia até a Espanha.
+calígrafo|s|Quem tem a arte da bela escrita.||O calígrafo copiou o poema.
+calista|s|Quem trata dos calos dos pés.|pedicuro|Foi ao calista.
+calma|f|Estado de sossego.|tranquilidade|Leia com calma.
+calmante|a|Que acalma.|sedativo|Tomou um chá calmante.
+calmo|a|Sem agitação.|sereno|O mar estava calmo.
+calo|m|Pele endurecida pelo atrito.||Tinha um calo no dedo.
+calombo|m|Inchaço na pele.|galo|A pancada deixou um calombo.
+calor|m|Temperatura alta.|quentura|Faz muito calor.
+caloria|f|Medida da energia dos alimentos.||Contava cada caloria.
+calote|m|Dívida que não se paga.||Levou um calote do freguês.
+caloteiro|a|Que não paga o que deve.|velhaco|O caloteiro sumiu.
+calouro|s|Aluno novato.|novato|Os calouros chegaram.
+calúnia|f|Mentira para sujar o nome de alguém.|difamação|Processou o jornal por calúnia.
+caluniador|a|Que inventa acusações falsas.|difamador|Desmascararam o caluniador.
+caluniar|v|Acusar falsamente.|difamar|Tentou caluniar o rival.
+calunga|m|Boneco usado no maracatu.||A dama carrega a calunga.
+calva|f|Parte da cabeça sem cabelo.|careca|O sol queimou sua calva.
+calvície|f|Perda de cabelo.||A calvície é comum na família.
+cama|f|Móvel para dormir.|leito|Leu na cama.
+camada|f|Porção que cobre outra.|demão|Passou uma camada de tinta.
+camaleão|m|Lagarto que muda de cor.||O ator é um camaleão.
+câmara|f|Sala ou quarto; assembleia.|aposento|O rei dormia numa câmara enorme.
+camaradagem|f|Amizade entre companheiros.|companheirismo|Havia camaradagem no grupo.
+camarão|m|Pequeno crustáceo comestível.||Pediu moqueca de camarão.
+camareira|f|Mulher que arruma os quartos.|arrumadeira|A camareira trocou os lençóis.
+camarim|m|Quarto onde o artista se arruma.||A atriz esperou no camarim.
+camarote|m|Lugar reservado no teatro ou quarto de navio.||Viram a ópera de um camarote.
+cambada|f|Grupo de gente sem valor.|corja|Que cambada!
+cambaio|a|De pernas tortas.|cambado|O banco estava cambaio.
+cambalhota|f|Giro do corpo sobre si mesmo.|pirueta|A menina deu uma cambalhota.
+cambão|m|Peça de madeira que liga os bois ao carro.||Prendeu os bois ao cambão.
+cambiante|a|Que muda de cor ou tom.|variável|O céu tinha tons cambiantes.
+cambiar|v|Trocar, sobretudo moedas.|trocar|Precisou cambiar o dinheiro.
+câmbio|m|Troca de moedas; peça que muda as marchas.|troca|O câmbio subiu.
+cambista|s|Quem revende ingressos ou troca moedas.||Comprou a entrada de um cambista.
+cambraia|f|Tecido fino de algodão ou linho.||Usava um lenço de cambraia.
+cambucá|m|Fruta amarela da Mata Atlântica.||Há um pé de cambucá no parque.
+camélia|f|Flor branca ou rosada.||Levava uma camélia no peito.
+camelo|m|Animal do deserto com duas corcovas.||O camelo aguenta a sede.
+camelô|s|Vendedor de rua.|ambulante|Comprou o livro de um camelô.
+caminhada|f|Passeio ou percurso a pé.|andança|Fez uma longa caminhada.
+caminhante|s|Quem caminha.|andarilho|O caminhante pediu água.
+caminhão|m|Veículo grande de carga.||O caminhão atolou.
+caminhar|v|Andar.|andar|Gosta de caminhar ouvindo música.
+caminho|m|Faixa por onde se vai.|trilha|Perderam o caminho.
+caminhoneiro|s|Quem dirige caminhão.||O caminhoneiro parou para dormir.
+camioneta|f|Veículo menor que o caminhão.|caminhonete|Carregou a camioneta.
+camisa|f|Roupa de tronco com botões.||Passou a camisa.
+camiseta|f|Camisa simples de malha.||Usava uma camiseta branca.
+camisola|f|Roupa de dormir feminina.||Ainda estava de camisola.
+camomila|f|Planta usada em chá calmante.||Tomou chá de camomila.
+campa|f|Laje de sepultura.|lápide|Pôs flores na campa.
+campainha|f|Aparelho que toca para chamar.|sineta|A campainha tocou.
+campanha|f|Conjunto de ações com um objetivo.|mobilização|Começou a campanha do livro.
+campânula|f|Flor ou peça em forma de sino.|redoma|O relógio ficava sob uma campânula.
+campeão|s|Vencedor de uma disputa.|vencedor|Saiu campeão do torneio.
+campeonato|m|Disputa para escolher o melhor.|torneio|O campeonato começa em março.
+campesino|a|Do campo.|rural|Levava uma vida campesina.
+campina|f|Campo extenso sem árvores.|planície|O gado pastava na campina.
+campo|m|Terreno aberto fora da cidade.|roça|Passou as férias no campo.
+campônio|s|Homem do campo, em tom de desdém.|matuto|Riram do campônio.
+camuflagem|f|Disfarce para não ser visto.|disfarce|A camuflagem do inseto é perfeita.
+camundongo|m|Rato pequeno.|rato|Um camundongo roeu o livro.
+camurça|f|Couro macio e aveludado.||Usava botas de camurça.
+cana|f|Planta de caule doce, de que se faz açúcar.||Chupou cana na feira.
+canadense|a|Do Canadá.||Leu uma autora canadense.
+canal|m|Caminho por onde passa água.||O barco cruzou o canal.
+canalizar|v|Conduzir para um ponto.|direcionar|Soube canalizar a raiva.
+canapé|m|Sofá antigo; ou petisco sobre pão.|sofá|Serviram canapés.
+canarinho|m|Pequeno pássaro amarelo cantor.||O canarinho cantava na gaiola.
+canário|m|Pássaro amarelo de canto bonito.||Criava um canário.
+canastrão|s|Ator ruim e exagerado.||O canastrão estragou a peça.
+canavial|m|Plantação de cana.||O canavial pegou fogo.
+cancã|m|Dança animada com as pernas erguidas.||As dançarinas fizeram o cancã.
+canção|f|Composição para cantar.|música|Sabia a canção de cor.
+cancela|f|Porteira pequena.|porteira|Abriu a cancela do sítio.
+cancelar|v|Tornar sem efeito.|anular|Tiveram de cancelar a viagem.
+câncer|m|Doença em que células crescem sem controle.|tumor|Venceu um câncer.
+cancha|f|Quadra ou campo de jogo.|quadra|Jogaram na cancha.
+cancro|m|Ferida que destrói; mal que corrói.|praga|A corrupção é um cancro.
+candango|s|Trabalhador que construiu Brasília.||Os candangos ergueram a capital.
+candelabro|m|Castiçal de vários braços.|castiçal|O candelabro iluminava a mesa.
+candidatar|v|Apresentar-se para um cargo.||Resolveu se candidatar.
+candidato|s|Quem disputa um cargo ou vaga.||O candidato discursou.
+candidatura|f|Ato de disputar um cargo.||Lançou a candidatura.
+candomblé|m|Religião de origem africana.||Estuda o candomblé.
+candonga|f|Intriga ou lisonja falsa.|mexerico|Não dá ouvidos a candongas.
+caneca|f|Copo com alça.||Encheu a caneca de leite.
+caneco|m|Caneca; no esporte, a taça.|taça|O time levou o caneco.
+canela|f|Casca aromática; frente da perna.||Polvilhou canela no arroz-doce.
+caneta|f|Objeto de escrever com tinta.||Assinou com a caneta azul.
+cânfora|f|Substância branca de cheiro forte.||O armário cheirava a cânfora.
+canga|f|Peça de madeira no pescoço dos bois; pano de praia.|jugo|Estendeu a canga na areia.
+cangaceiro|s|Bandido armado do sertão antigo.|jagunço|O romance narra a vida de cangaceiros.
+cangaço|m|Modo de vida dos bandos armados do sertão.||Lampião marcou o cangaço.
+cangote|m|Parte de trás do pescoço.|nuca|Carregou o filho no cangote.
+canguru|m|Animal australiano que salta e leva o filhote numa bolsa.||Viu um canguru no zoológico.
+cânhamo|m|Planta de fibra resistente.||A corda é de cânhamo.
+canhão|m|Arma pesada que dispara grandes projéteis.||O canhão da fortaleza enferrujou.
+canhoto|a|Que usa mais a mão esquerda.||Sou canhoto.
+canibal|a|Que come a própria espécie.|antropófago|O relato falava de canibais.
+canil|m|Lugar onde se criam cães.||Adotou um cão do canil.
+canino|a|Do cão; dente pontudo.||Tem uma fidelidade canina.
+canivete|m|Faca pequena que se dobra.||Cortou o fio com um canivete.
+canja|f|Sopa de galinha com arroz; coisa fácil.|moleza|A prova foi canja.
+canjica|f|Doce de milho com leite.||Fez canjica na festa junina.
+cano|m|Tubo.|tubo|O cano estourou.
+canoa|f|Barco estreito a remo.|piroga|Desceram o rio de canoa.
+cânon|m|Regra ou conjunto de obras consideradas as melhores.|padrão|O livro entrou no cânon.
+canônico|a|Aceito como regra ou oficial.|oficial|Não é uma versão canônica.
+canonizar|v|Declarar santo.|santificar|Vão canonizar o religioso.
+canoro|a|Que canta bem.|melodioso|O sabiá é uma ave canora.
+cansado|a|Sem energia.|exausto|Chegou cansado.
+cansar|v|Tirar as forças.|fatigar|Essa subida vai cansar você.
+cantada|f|Fala para conquistar alguém.|galanteio|Ignorou a cantada.
+cantador|s|Poeta popular que canta versos.|repentista|O cantador improvisou.
+cantante|a|Que soa como canto.||Falava num sotaque cantante.
+cantão|m|Divisão de território, como na Suíça.||Mora num cantão suíço.
+cantar|v|Soltar a voz com melodia.|entoar|Ouviu o pássaro cantar.
+cantarolar|v|Cantar baixinho.|trautear|Saiu a cantarolar.
+cântaro|m|Vaso grande com alças para água.|jarro|Chovia a cântaros.
+canteiro|m|Pedaço de terra com flores ou verduras.||Regou o canteiro.
+cântico|m|Canto religioso ou de louvor.|hino|Entoaram um cântico.
+cantil|m|Recipiente para levar água.||Encheu o cantil.
+cantina|f|Lanchonete de escola ou restaurante simples.||Almoçou na cantina.
+canto|m|Ângulo entre duas paredes; som da voz que canta.|quina|Leu num canto da sala.
+cantochão|m|Canto religioso antigo, sem instrumentos.||Os monges entoavam o cantochão.
+cantoneira|f|Peça em ângulo para os cantos.||Fixou uma cantoneira.
+cantor|s|Quem canta.|intérprete|A cantora agradeceu.
+cantoria|f|Muito canto junto.||A cantoria foi até tarde.
+canudo|m|Tubo fino para beber; diploma enrolado.|tubo|Tomou o suco de canudo.
+cão|m|Animal doméstico que late.|cachorro|O cão guardava a casa.
+caos|m|Grande desordem.|confusão|O trânsito virou um caos.
+caótico|a|Muito desordenado.|confuso|Teve uma semana caótica.
+capa|f|Cobertura de livro ou roupa sem mangas.||Gostou da capa do livro.
+capacete|m|Proteção dura para a cabeça.|elmo|Ponha o capacete.
+capacho|m|Tapete da porta; pessoa servil.|tapete|Limpe os pés no capacho.
+capacidade|f|Poder de fazer ou de conter.|aptidão|Tem capacidade para vencer.
+capacitar|v|Tornar apto.|preparar|O curso vai capacitar os professores.
+capanga|m|Homem pago para proteger ou intimidar.|jagunço|O coronel tinha capangas.
+capão|m|Pequeno bosque isolado no campo.||Descansaram num capão.
+capar|v|Retirar os órgãos reprodutores de um animal.|castrar|Iam capar o porco.
+capela|f|Igreja pequena.|ermida|Casaram na capela.
+capelão|m|Padre que atende um lugar específico.||O capelão visitou o hospital.
+capelo|m|Capuz de doutor ou de frade.|capuz|Vestiu o capelo.
+capenga|a|Que manca; mal feito.|manco|A cadeira está capenga.
+capeta|m|Diabo; criança travessa.|diabo|Esse menino é um capeta.
+capilar|a|Do cabelo; fino como um fio.||Fez tratamento capilar.
+capim|m|Erva que cresce nos pastos.|relva|O boi mastigava capim.
+capinar|v|Cortar o mato.|roçar|Passou a manhã a capinar.
+capinzal|m|Terreno coberto de capim.||Sumiu no capinzal.
+capital|f|Cidade principal; dinheiro aplicado.|sede|Mora na capital.
+capitalismo|m|Sistema baseado na propriedade privada e no lucro.||O livro critica o capitalismo.
+capitalista|a|Ligado ao capitalismo.||Vive num país capitalista.
+capitanear|v|Comandar.|liderar|Coube-lhe capitanear a expedição.
+capitania|f|Antiga divisão do território do Brasil.||Recebeu uma capitania.
+capitão|m|Chefe de navio, time ou tropa.|comandante|O capitão deu a ordem.
+capitel|m|Parte de cima de uma coluna.||O capitel tem folhas esculpidas.
+capitulação|f|Rendição.|entrega|Assinaram a capitulação.
+capítulo|m|Cada divisão de um livro.|parte|Parei no terceiro capítulo.
+capivara|f|Grande roedor que vive perto da água.||Uma capivara nadava no lago.
+capixaba|a|Do Espírito Santo.||Provou moqueca capixaba.
+capô|m|Tampa do motor do carro.||Abriu o capô.
+capoeira|f|Luta e dança brasileira; mato ralo.||Joga capoeira.
+capoeirista|s|Quem pratica capoeira.||O capoeirista deu um salto.
+capota|f|Cobertura de carro ou carruagem.||Baixou a capota.
+capotar|v|Virar de cabeça para baixo.|emborcar|O carro quase veio a capotar.
+capote|m|Casaco comprido e grosso.|sobretudo|Vestiu o capote.
+caprino|a|De cabra ou bode.||Cria rebanho caprino.
+cápsula|f|Pequeno invólucro.|invólucro|Tomou uma cápsula.
+captura|f|Ato de prender.|prisão|A captura foi rápida.
+capturar|v|Prender ou apanhar.|apreender|Tentaram capturar o fugitivo.
+capuchinho|m|Frade de capuz pontudo.||Um capuchinho pregava na praça.
+caqui|m|Fruta alaranjada e macia.||Comeu um caqui maduro.
+cáqui|a|De cor marrom-amarelada.||Usava farda cáqui.
+cara|f|Rosto.|face|Lavou a cara.
+cará|m|Raiz comestível parecida com o inhame.||Cozinhou cará.
+carabina|f|Espingarda curta.|rifle|O guarda levava uma carabina.
+caracol|m|Molusco com concha em espiral.||O caracol deixou um rastro.
+caracolar|v|Andar fazendo voltas.|serpentear|O cavalo pôs-se a caracolar.
+característica|f|Traço que distingue.|atributo|A curiosidade é sua característica.
+característico|a|Próprio de algo.|típico|Tem um cheiro característico.
+caracterizar|v|Descrever os traços de algo.|definir|O autor sabe caracterizar as personagens.
+caradura|a|Sem vergonha.|descarado|O caradura pediu mais dinheiro.
+caramanchão|m|Armação coberta de plantas no jardim.|pérgula|Leu sob o caramanchão.
+carambola|f|Fruta que cortada parece uma estrela.||Enfeitou o prato com carambola.
+caramelo|m|Açúcar derretido e dourado.||Cobriu o pudim de caramelo.
+caramujo|m|Caracol, sobretudo de água.|caracol|Achou um caramujo no rio.
+caranguejo|m|Crustáceo que anda de lado.||O caranguejo entrou na toca.
+carapaça|f|Casco que protege o animal.|casco|A tartaruga recolheu-se na carapaça.
+carapinha|f|Cabelo muito crespo.||Penteava a carapinha.
+carapuça|f|Gorro pontudo.|gorro|A carapuça serviu nele.
+caratê|m|Luta japonesa sem armas.||Treina caratê.
+caráter|m|Modo de ser e de agir.|índole|É uma pessoa de bom caráter.
+caravana|f|Grupo que viaja junto.|comitiva|A caravana partiu ao amanhecer.
+caravançará|m|Hospedaria para caravanas no Oriente.|estalagem|Dormiram num caravançará.
+caravela|f|Antigo navio a vela dos portugueses.||As caravelas cruzaram o oceano.
+carbonizar|v|Queimar até virar carvão.|torrar|O fogo pôde carbonizar tudo.
+carbono|m|Elemento presente nos seres vivos.||O carvão é rico em carbono.
+carburador|m|Peça que mistura ar e combustível no motor.||Limpou o carburador.
+cárcere|m|Prisão.|cadeia|Escreveu o livro no cárcere.
+carcomer|v|Roer aos poucos.|corroer|O cupim vai carcomer a viga.
+carda|f|Instrumento que desembaraça a lã.||Passou a lã na carda.
+cardápio|m|Lista de pratos.|menu|Leu o cardápio.
+cardeal|m|Alto posto da Igreja; ave de crista vermelha.||O cardeal votou no conclave.
+cardíaco|a|Do coração.||Teve um ataque cardíaco.
+cardinal|a|Principal; número que conta.|fundamental|Os pontos cardeais e os números cardinais.
+cardiologista|s|Médico do coração.||Consultou um cardiologista.
+cardo|m|Planta com espinhos.||O caminho tinha cardos.
+careca|a|Sem cabelo.|calvo|Meu tio é careca.
+carente|a|Que sente falta.|necessitado|É um cão carente.
+carga|f|Aquilo que se transporta.|fardo|O navio levava carga.
+cargo|m|Função num emprego.|posto|Assumiu um cargo novo.
+cargueiro|m|Navio ou avião de carga.||Um cargueiro atracou.
+caricato|a|Ridículo, exagerado.|grotesco|O vilão era caricato.
+caricatura|f|Desenho que exagera os traços.|charge|Fez uma caricatura do chefe.
+caricaturista|s|Quem faz caricaturas.||O caricaturista trabalhava na praça.
+caridade|f|Ajuda aos que precisam.|beneficência|Vivia de caridade.
+caridoso|a|Que ajuda os outros.|generoso|Uma alma caridosa o acolheu.
+cárie|f|Buraco no dente.||Tratou uma cárie.
+carijó|a|De penas salpicadas de preto e branco.||A galinha carijó botou um ovo.
+caril|m|Tempero amarelo da Índia.|curry|Fez frango com caril.
+carimbar|v|Marcar com carimbo.||Foram carimbar o passaporte.
+carimbo|m|Peça que imprime marca.|selo|O documento tem carimbo.
+carinho|m|Gesto de afeto.|afeição|Trata os livros com carinho.
+carioca|a|Da cidade do Rio de Janeiro.||Tem sotaque carioca.
+carismático|a|Que atrai e encanta.|cativante|É uma personagem carismática.
+cariz|m|Aspecto ou feição.|aparência|O debate tomou um cariz político.
+carmelita|s|Religioso da ordem do Carmo.||Entrou para as carmelitas.
+carmesim|a|De vermelho vivo.|escarlate|Usava um manto carmesim.
+carnal|a|Da carne, dos sentidos.|sensual|Falava de desejos carnais.
+carnaúba|f|Palmeira que dá cera.||A cera de carnaúba dá brilho.
+carnaval|m|Festa popular antes da Quaresma.|folia|Viajou no carnaval.
+carnavalesco|a|Do carnaval.||Há um bloco carnavalesco na rua.
+carne|f|Parte macia do corpo; alimento de animais.||Não come carne.
+carnê|m|Bloco de boletos para pagar em parcelas.||Pagou a última folha do carnê.
+carnear|v|Abater e cortar o gado.||Iam carnear um boi.
+carneiro|m|Macho da ovelha.|ovino|O carneiro tem chifres curvos.
+carniça|f|Carne podre de animal morto.||Os urubus acharam carniça.
+carnívoro|a|Que come carne.||O leão é carnívoro.
+carnudo|a|Cheio de carne ou polpa.|polpudo|Tinha lábios carnudos.
+caro|a|De preço alto; querido.|estimado|Caro leitor, preste atenção.
+caroço|m|Parte dura no meio da fruta.|semente|Cuspiu o caroço.
+carona|f|Transporte de graça no carro de outro.|boleia|Pegou uma carona.
+carpa|f|Peixe de água doce, comum em lagos.||Alimentou as carpas.
+carpete|m|Tapete que cobre o piso todo.|alcatifa|Manchou o carpete.
+carpideira|f|Mulher paga para chorar em velórios.||A carpideira lamentava alto.
+carpintaria|f|Oficina ou ofício de trabalhar madeira.||Aprendeu carpintaria.
+carpinteiro|s|Quem faz peças de madeira.|marceneiro|O carpinteiro fez a estante.
+carranca|f|Cara fechada; figura de proa.|cenho|O barco tinha uma carranca.
+carrapato|m|Parasita que suga sangue.||O cão pegou carrapato.
+carrapicho|m|Sementinha que gruda na roupa.||A calça voltou cheia de carrapicho.
+carraspana|f|Bebedeira ou bronca.|pileque|Tomou uma carraspana.
+carrear|v|Transportar ou levar consigo.|arrastar|A chuva vai carrear a terra.
+carregador|s|Quem leva cargas; aparelho que carrega bateria.||Esqueci o carregador.
+carregamento|m|Carga transportada.|remessa|Chegou um carregamento de livros.
+carregar|v|Levar peso.|transportar|Ajudou a carregar as caixas.
+carreira|f|Profissão ao longo da vida; corrida.|trajetória|Fez carreira nas letras.
+carreiro|m|Caminho estreito; quem guia carro de bois.|trilha|Seguiu o carreiro.
+carreta|f|Grande veículo de carga.||A carreta tombou.
+carretel|m|Cilindro onde se enrola linha.|bobina|Acabou o carretel.
+carril|m|Trilho.|trilho|O trem saiu dos carris.
+carrilhão|m|Conjunto de sinos que toca melodia.||O carrilhão soou ao meio-dia.
+carrinho|m|Carro pequeno ou de compras.||Empurrou o carrinho.
+carro|m|Veículo de rodas.|automóvel|Deixou o livro no carro.
+carroça|f|Carro puxado por animal.||A carroça rangia.
+carroçaria|f|Parte de fora de um veículo.|lataria|Amassou a carroçaria.
+carroceiro|s|Quem conduz carroça.||O carroceiro parou na esquina.
+carrocinha|f|Veículo que recolhia cães de rua.||A carrocinha passou.
+carrossel|m|Brinquedo que gira com cavalinhos.||A menina andou no carrossel.
+carta|f|Mensagem escrita enviada a alguém.|missiva|Recebeu uma carta.
+cartão|m|Papel grosso; pedaço dele com dados.||Deixou um cartão.
+cartapácio|m|Livro grande e velho.|calhamaço|Folheou um cartapácio.
+cartaz|m|Folha grande com aviso ou propaganda.|pôster|Viu o cartaz do filme.
+carteado|m|Jogo de cartas.||Passava as noites no carteado.
+carteira|f|Objeto de guardar dinheiro; mesa de aluno.||Perdeu a carteira.
+carteiro|s|Quem entrega cartas.||O carteiro tocou duas vezes.
+cartel|m|Acordo de empresas para controlar preços.|monopólio|Denunciaram o cartel.
+cartilagem|f|Tecido firme e flexível do corpo.||A orelha é de cartilagem.
+cartografia|f|Arte de fazer mapas.||Estuda cartografia.
+cartola|f|Chapéu alto.||O mágico tirou o coelho da cartola.
+cartolina|f|Papel encorpado.||Fez um cartaz de cartolina.
+cartomante|s|Quem prevê o futuro nas cartas.|adivinha|Consultou uma cartomante.
+cartonagem|f|Trabalho com papelão.||A capa usa cartonagem.
+cartório|m|Lugar onde se registram documentos.||Reconheceu a firma no cartório.
+cartucho|m|Estojo com a carga de uma arma ou de tinta.||Trocou o cartucho.
+cartum|m|Desenho de humor.|charge|Publicou um cartum.
+cartunista|s|Quem desenha cartuns.||O cartunista assinou o álbum.
+cartuxa|f|Convento de monges muito reclusos.||Recolheu-se numa cartuxa.
+caruncho|m|Besourinho que rói madeira e grãos.|gorgulho|O feijão criou caruncho.
+carvalho|m|Árvore grande de madeira dura.||Descansou sob um carvalho.
+carvão|m|Material preto que se queima.||Acendeu o carvão.
+carvoeiro|s|Quem faz ou vende carvão.||O carvoeiro tinha o rosto preto.
+casa|f|Lugar onde se mora.|lar|Voltou para casa.
+casaca|f|Paletó de festa com abas atrás.|fraque|Vestiu a casaca.
+casaco|m|Roupa de frio.|agasalho|Leve um casaco.
+casado|a|Que se casou.||É casado há dez anos.
+casal|m|Par formado por duas pessoas ou animais.|par|O casal dançou.
+casamata|f|Abrigo fortificado.|fortim|Os soldados ficaram na casamata.
+casamenteiro|a|Que arranja casamentos.||A tia era casamenteira.
+casamento|m|União de duas pessoas.|matrimônio|Foi ao casamento.
+casar|v|Unir-se em casamento; combinar.|desposar|Vão casar em maio.
+casarão|m|Casa grande.|mansão|O casarão está abandonado.
+casca|f|Parte de fora de fruta, ovo ou árvore.|película|Tirou a casca.
+cascalho|m|Pedrinhas soltas.|pedregulho|O cascalho estalava.
+cascata|f|Queda de água.|cachoeira|Ouviu a cascata.
+cascavel|f|Cobra venenosa com chocalho na cauda.||A cascavel chacoalhou.
+casco|m|Unha do cavalo; fundo do navio.||O casco do barco rachou.
+cascudo|m|Pancada na cabeça com os dedos; peixe.|coque|Levou um cascudo.
+caseiro|a|Feito em casa; quem cuida de uma propriedade.|doméstico|Comeu pão caseiro.
+caserna|f|Alojamento de soldados.|quartel|Voltou à caserna.
+casimira|f|Tecido fino de lã.||Usava um terno de casimira.
+casinhola|f|Casa muito pequena.|casebre|Vivia numa casinhola.
+caso|m|Acontecimento ou situação.|episódio|Contou um caso engraçado.
+casório|m|Casamento, em tom brincalhão.||O casório foi animado.
+caspa|f|Escamas brancas do couro cabeludo.||Usa xampu contra caspa.
+casquete|m|Boné justo sem aba.|boina|Pôs o casquete.
+cassação|f|Perda de um direito ou mandato.|anulação|Votaram a cassação.
+cassar|v|Tirar um direito ou mandato.|anular|Iam cassar o deputado.
+cassete|m|Caixinha com fita gravada.||Achou uma fita cassete.
+cassetete|m|Bastão da polícia.|porrete|O guarda ergueu o cassetete.
+cassino|m|Casa de jogos.||Perdeu tudo no cassino.
+castanha|f|Semente comestível de casca dura.||Assou castanhas.
+castanheiro|m|Árvore que dá castanhas.||O castanheiro é antigo.
+castanho|a|Marrom.|marrom|Tem olhos castanhos.
+castelão|s|Senhor de um castelo.||O castelão recebeu o viajante.
+castelhano|m|A língua espanhola.|espanhol|Lê em castelhano.
+castelo|m|Grande construção fortificada.|fortaleza|O castelo fica na colina.
+castiço|a|Puro, sem mistura.|genuíno|Fala um português castiço.
+castigo|m|Punição.|pena|Ficou de castigo.
+castor|m|Roedor que constrói represas.||O castor roeu o tronco.
+castrar|v|Retirar os órgãos reprodutores.|capar|Levou o gato para castrar.
+casualidade|f|Acaso.|coincidência|Por casualidade, achei o livro.
+casuarina|f|Árvore de folhas finas como agulhas.||A praia tem casuarinas.
+casulo|m|Capa que envolve a lagarta.|invólucro|A borboleta saiu do casulo.
+cata|f|Ato de procurar e recolher.|busca|Saiu à cata de livros raros.
+catacumba|f|Galeria subterrânea de sepulturas.|cripta|Visitou as catacumbas.
+catalão|a|Da Catalunha.||Leu um autor catalão.
+catalepsia|f|Estado em que o corpo fica rígido e parado.||O conto fala de catalepsia.
+catalogar|v|Organizar em lista.|classificar|Vai catalogar a biblioteca.
+catálogo|m|Lista organizada.|relação|Procurou no catálogo.
+catana|f|Espada ou facão curvo.|facão|Abriu a mata com a catana.
+catapulta|f|Máquina antiga de lançar pedras.||A catapulta atacou a muralha.
+catapultar|v|Lançar com força para o alto.|impulsionar|O prêmio veio catapultar o autor.
+catar|v|Recolher um a um.|apanhar|Foi catar conchas.
+catarata|f|Grande queda de água; mancha no olho.|queda|Operou a catarata.
+catarro|m|Secreção das vias respiratórias.|muco|A tosse tinha catarro.
+catarse|f|Alívio de emoções presas.|purificação|O final provoca catarse.
+catastrófico|a|Muito desastroso.|trágico|Foi um erro catastrófico.
+catatau|m|Coisa ou livro muito grande.|calhamaço|Carregava um catatau.
+cata-vento|m|Peça que gira com o vento.||O cata-vento rodava no telhado.
+catecismo|m|Livro que ensina a doutrina religiosa.||Estudou o catecismo.
+cátedra|f|Cargo de professor titular.|cadeira|Conquistou a cátedra.
+catedral|f|Igreja principal de uma cidade.|sé|Os sinos da catedral tocaram.
+catedrático|s|Professor titular.|lente|O catedrático deu a aula.
+categoria|f|Grupo ou classe.|tipo|Escolha a categoria do livro.
+categórico|a|Claro e firme.|taxativo|Deu um não categórico.
+catequese|f|Ensino da religião.||Fez catequese.
+catequizar|v|Ensinar a religião.|doutrinar|Queriam catequizar o povo.
+caterva|f|Bando de gente ruim.|corja|Uma caterva tomou o lugar.
+cateter|m|Tubo fino usado em medicina.|sonda|Colocaram um cateter.
+cateto|m|Lado do ângulo reto do triângulo.||Calculou o cateto.
+catinga|f|Cheiro forte e ruim.|fedor|Que catinga!
+catolicismo|m|Religião católica.||O catolicismo marcou a cultura.
+católico|a|Da Igreja de Roma.||Estudou em colégio católico.
+catorze|a|Dez mais quatro.|quatorze|Tem catorze anos.
+catraia|f|Barco pequeno.|bote|Atravessou de catraia.
+catraca|f|Roleta que controla a entrada.|roleta|Passou pela catraca.
+caturra|a|Teimoso e apegado a manias.|ranzinza|O velho era caturra.
+caução|f|Valor deixado como garantia.|fiança|Pagou a caução do aluguel.
+caudal|m|Volume de água que corre.|torrente|O caudal do rio aumentou.
+caudilho|m|Chefe militar autoritário.|cacique|O caudilho tomou a vila.
+caule|m|Haste da planta.|talo|O caule é fino.
+causa|f|Aquilo que provoca algo.|motivo|A causa do incêndio é incerta.
+causar|v|Provocar.|gerar|A demora pode causar problemas.
+causídico|s|Advogado.|defensor|O causídico pediu a palavra.
+causo|m|História contada de boca, muitas vezes engraçada.|anedota|O avô contava causos.
+cauto|a|Prudente.|cauteloso|É um homem cauto.
+cava|f|Abertura da roupa onde entra o braço.||A cava da blusa está apertada.
+cavaco|m|Lasca de madeira; conversa.|lasca|Juntou cavacos para o fogo.
+cavado|a|Fundo, encovado.|encovado|Tinha olhos cavados.
+cavala|f|Peixe do mar.||Assaram uma cavala.
+cavalar|a|Muito grande.|enorme|Tomou uma dose cavalar.
+cavalaria|f|Tropa a cavalo.||A cavalaria avançou.
+cavalariça|f|Lugar onde ficam os cavalos.|estrebaria|Limpou a cavalariça.
+cavaleiro|s|Quem anda a cavalo; herói medieval.|ginete|O cavaleiro ergueu a lança.
+cavalete|m|Suporte de madeira para quadro.||Pôs a tela no cavalete.
+cavalgada|f|Passeio de muitos cavaleiros.||A cavalgada saiu cedo.
+cavalgadura|f|Animal de montaria; pessoa grosseira.|montaria|Desceu da cavalgadura.
+cavalheiro|m|Homem educado e gentil.||Portou-se como um cavalheiro.
+cavalo|m|Animal de montaria.|equino|O cavalo relinchou.
+cavanhaque|m|Barba só no queixo.||Deixou um cavanhaque.
+cavaquinho|m|Pequeno instrumento de quatro cordas.||Tocou cavaquinho no samba.
+cavar|v|Abrir buraco.|escavar|O cão foi cavar no jardim.
+cave|f|Adega ou porão.|porão|Guardou o vinho na cave.
+caveira|f|Ossos da cabeça.|crânio|A bandeira tinha uma caveira.
+cavernoso|a|Grave e oco, falando de voz.|cavo|Falou com voz cavernosa.
+caviar|m|Ovas de peixe salgadas, comida cara.||Serviram caviar.
+cavidade|f|Espaço oco.|buraco|O dente tinha uma cavidade.
+cavilha|f|Pino que prende duas peças.|pino|A cavilha soltou.
+cavo|a|Oco, profundo.|fundo|Ouviu um som cavo.
+caxinguelê|m|Esquilo brasileiro.|serelepe|Um caxinguelê subiu no tronco.
+caxumba|f|Doença que incha o pescoço.|papeira|Teve caxumba.
+cabideiro|m|Móvel com ganchos para pendurar.||Há um cabideiro na entrada.
+cabresto|m|Correia presa à cabeça do animal para guiá-lo.||Puxou o burro pelo cabresto.
+cabrocha|f|Moça mestiça que samba.||O samba fala de uma cabrocha.
+caieira|f|Forno de fazer cal.||A caieira soltava fumaça branca.
+cajueiro|m|Árvore que dá caju.||Descansou à sombra do cajueiro.
+cálamo|m|Cana usada antigamente para escrever.|pena|O escriba molhou o cálamo.
+calandra|f|Máquina de cilindros que alisa.||O tecido passou pela calandra.
+calorento|a|Que sente muito calor.|encalorado|Sou calorento.
+calota|f|Tampa redonda da roda do carro.||Perdeu uma calota.
+cambuci|m|Fruta azeda em forma de disco.||Fizeram geleia de cambuci.
+camerata|f|Pequeno grupo musical.||A camerata tocou Bach.
+campal|a|Que se trava em campo aberto.||Foi uma batalha campal.
+canalhice|f|Ato desprezível.|patifaria|Que canalhice!
+canceriano|a|De quem nasceu sob o signo de Câncer.||Ela é canceriana.
+cancerígeno|a|Que pode causar câncer.||O cigarro é cancerígeno.
+canelada|f|Pancada na canela.||Levou uma canelada no jogo.
+canhonaço|m|Tiro de canhão.||Ouviu-se um canhonaço.
+canibalismo|m|Ato de comer a própria espécie.|antropofagia|O tema é o canibalismo.
+canoeiro|s|Quem conduz uma canoa.|remador|O canoeiro conhecia as pedras.
+capitalizar|v|Tirar proveito.|aproveitar|Soube capitalizar o sucesso.
+capitólio|m|Templo ou sede de governo.||A multidão cercou o capitólio.
+capitoso|a|Que sobe à cabeça.|embriagante|Era um vinho capitoso.
+capricorniano|a|De quem nasceu sob o signo de Capricórnio.||Sou capricorniano.
+cariar|v|Criar cárie.||O dente começou a cariar.
+carochinha|f|Usa-se em "história da carochinha": conto infantil ou mentira.||Isso é história da carochinha.
+carreto|m|Transporte de carga e seu preço.|frete|Pagou o carreto.
+cartada|f|Jogada; tentativa decisiva.|lance|Fez a última cartada.
+cartógrafo|s|Quem faz mapas.||O cartógrafo desenhou a costa.
+carvoaria|f|Lugar onde se faz carvão.||Trabalhou numa carvoaria.
+casadoiro|a|Em idade de casar.||Tinha uma filha casadoira.
+cascão|m|Crosta de sujeira.|crosta|O menino tinha cascão no joelho.
+casquinha|f|Cone de sorvete; casca fina.||Pediu uma casquinha.
+castanholas|f|Instrumento de estalar nos dedos.||Dançou tocando castanholas.
+catadupa|f|Grande queda ou jorro.|torrente|Veio uma catadupa de palavras.
+catapora|f|Doença com bolhas que coçam.|varicela|A criança teve catapora.
+catatônico|a|Parado, sem reagir.|imóvel|Ficou catatônico com a notícia.
+caturrice|f|Teimosia.|birra|Era pura caturrice.
+caucho|m|Árvore de onde se tira borracha.||Extraíam látex do caucho.
+cauterizar|v|Queimar uma ferida para fechá-la.||O médico precisou cauterizar o corte.
+cavalheirismo|m|Gentileza e boas maneiras.|cortesia|Cedeu o lugar por cavalheirismo.
+cavaquear|v|Conversar à toa.|prosear|Ficaram a cavaquear na porta.
+cavilação|f|Argumento enganoso.|artimanha|Cansou-se das cavilações.
+caxias|a|Que cumpre tudo à risca.|rigoroso|O professor é caxias.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
