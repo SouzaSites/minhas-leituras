@@ -20314,6 +20314,205 @@ reconforto|m|Consolo.|alento|Achou reconforto nos livros.
 redondilha|f|Verso de cinco ou sete sílabas.||Camões fez redondilhas.
 reduplicar|v|Dobrar, repetir.|redobrar|Vai reduplicar o esforço.
 redutor|a|Que reduz ou simplifica demais.|simplista|É uma leitura redutora.
+reeducação|f|Nova aprendizagem.||Fez reeducação alimentar.
+reeleição|f|Nova eleição para o mesmo cargo.||Buscou a reeleição.
+reencarnação|f|Volta da alma em outro corpo.||Acredita em reencarnação.
+reencontro|m|Novo encontro.||O reencontro emocionou.
+reenviar|v|Enviar de novo.||Vou reenviar a carta.
+reescrever|v|Escrever de novo.|refazer|Vou reescrever o final.
+reestruturar|v|Organizar de outro modo.|reorganizar|Vão reestruturar o capítulo.
+reexaminar|v|Examinar de novo.|rever|Vou reexaminar o caso.
+referente|a|Que diz respeito.|relativo|O trecho referente à infância.
+referido|a|Já citado.|mencionado|O referido autor.
+refil|m|Peça de reposição.|recarga|Comprou um refil.
+refinamento|m|Apuro.|requinte|Escreve com refinamento.
+refinaria|f|Fábrica que refina.||Trabalha numa refinaria.
+refletor|m|Aparelho que lança luz.|holofote|Acenderam o refletor.
+refogar|v|Fritar temperos de leve.||Vou refogar a cebola.
+reformado|a|Modificado; aposentado.|aposentado|Era um capitão reformado.
+reformador|s|Quem reforma.|inovador|Foi um reformador.
+refratar|v|Desviar a luz.||O prisma vai refratar a luz.
+refrigeração|f|Resfriamento.||A refrigeração falhou.
+refrigerador|m|Geladeira.|geladeira|Guardou no refrigerador.
+refrigerante|m|Bebida com gás.||Pediu um refrigerante.
+refugar|v|Rejeitar.|recusar|O cavalo vai refugar o salto.
+refutação|f|Resposta que derruba.|contestação|Escreveu uma refutação.
+regalado|a|Satisfeito, farto.|deleitado|Ficou regalado.
+regeneração|f|Renovação, recuperação moral.|restauração|O tema é a regeneração.
+regicídio|m|Morte de um rei.||A peça trata de um regicídio.
+regionalismo|m|Modo próprio de uma região.||A obra tem regionalismos.
+regionalista|a|Que retrata uma região.||É um autor regionalista.
+registar|v|Registrar, em Portugal.|registrar|Vou registar a carta.
+regressão|f|Volta a estado anterior.|retrocesso|Houve regressão.
+regueira|f|Pequeno canal de água.|rego|A água corria na regueira.
+regulador|a|Que regula.||Há um órgão regulador.
+regulamentar|v|Criar regras.|normatizar|Vão regulamentar a lei.
+regularidade|f|Constância.|constância|Lê com regularidade.
+régulo|m|Rei de pequeno estado.||O régulo pagou tributo.
+regurgitar|v|Devolver o que engoliu; transbordar.|vomitar|O bebê vai regurgitar.
+reimpressão|f|Nova impressão.|reedição|Saiu a reimpressão.
+reinação|f|Travessura.|traquinagem|As reinações de Narizinho.
+reincidência|f|Repetir a falta.|repetição|A reincidência agrava.
+reinserir|v|Inserir de novo.|reintegrar|Querem reinserir o preso.
+reiteração|f|Repetição.|insistência|A reiteração cansa.
+reitoria|f|Sede ou cargo do reitor.||Foi à reitoria.
+reivindicação|f|Exigência de um direito.|exigência|Fez uma reivindicação.
+relacionamento|m|Convívio entre pessoas.|convivência|Tem bom relacionamento.
+relancear|v|Olhar de passagem.|espiar|Só fez relancear os olhos.
+relaxado|a|Descansado; desleixado.|tranquilo|Ficou relaxado.
+relaxamento|m|Descanso; desleixo.|descontração|Sentiu o relaxamento.
+relevância|f|Importância.|importância|Tem relevância.
+relincho|m|Voz do cavalo.|rincho|Ouviu um relincho.
+remitente|a|Que diminui e volta.||Teve febre remitente.
+remodelação|f|Mudança de forma.|reforma|Houve remodelação.
+renascentista|a|Do Renascimento.||É um poeta renascentista.
+renascimento|m|Novo nascimento; época das artes.|ressurgimento|Estuda o Renascimento.
+rendeiro|s|Quem faz renda ou arrenda terra.||A rendeira cantava.
+rendido|a|Entregue, vencido.|vencido|Ficou rendido ao charme.
+rendilhado|a|Cheio de recortes finos.|recortado|É um portal rendilhado.
+renomado|a|Famoso.|afamado|É um autor renomado.
+renovo|m|Broto novo.|rebento|A árvore deu renovos.
+rentabilidade|f|Capacidade de dar lucro.|lucratividade|Calculou a rentabilidade.
+repentista|s|Poeta que improvisa.|cantador|O repentista rimou.
+repetitivo|a|Que se repete.|monótono|É um enredo repetitivo.
+repositório|m|Lugar onde se guarda.|depósito|O livro é repositório de lendas.
+representativo|a|Que representa bem.|típico|É um conto representativo.
+repressor|a|Que reprime.|opressor|É um pai repressor.
+reprise|f|Repetição de um programa.|repetição|Viu a reprise.
+reprochar|v|Censurar.|reprovar|Ninguém pode reprochar isso.
+reproche|m|Censura.|crítica|Lançou um reproche.
+republicano|a|Da república.||Defende ideais republicanos.
+requeijão|m|Queijo cremoso.||Passou requeijão.
+réquiem|m|Missa ou música pelos mortos.||Ouviu o réquiem.
+requisição|f|Pedido formal.|solicitação|Fez a requisição.
+rescisão|f|Fim de contrato.|anulação|Assinou a rescisão.
+resenhar|v|Fazer resenha.|comentar|Vou resenhar o romance.
+residual|a|Que resta.||Há calor residual.
+resignado|a|Conformado.|conformado|Ficou resignado.
+resiliente|a|Que se recupera.||É uma personagem resiliente.
+resinoso|a|Com resina.||É uma madeira resinosa.
+resolvido|a|Decidido, solucionado.|solucionado|O caso está resolvido.
+respaldar|v|Apoiar.|endossar|Os dados vêm respaldar a tese.
+respectivo|a|Que cabe a cada um.|correspondente|Cada qual no respectivo lugar.
+respeitador|a|Que respeita.|atencioso|É um moço respeitador.
+respeitante|a|Relativo.|concernente|No respeitante ao estilo.
+respiração|f|Ato de respirar.|fôlego|Prendeu a respiração.
+responsabilizar|v|Atribuir a culpa.|culpar|Vão responsabilizar o autor.
+ressarcimento|m|Devolução do prejuízo.|indenização|Pediu ressarcimento.
+ressonante|a|Que ressoa.|sonoro|Tem voz ressonante.
+restauração|f|Conserto que devolve o original.|recuperação|A restauração do quadro.
+restaurador|s|Quem restaura.||O restaurador limpou a tela.
+restituição|f|Devolução.|devolução|Recebeu a restituição.
+restrito|a|Limitado.|reservado|O acesso é restrito.
+resultante|a|Que resulta.|decorrente|O efeito resultante.
+reta|f|Linha sem curva.||Trace uma reta.
+retaco|a|Baixo e forte.|atarracado|Era um homem retaco.
+retangular|a|Em forma de retângulo.||A mesa é retangular.
+retângulo|m|Figura de quatro ângulos retos.||Desenhou um retângulo.
+retardado|a|Atrasado.|atrasado|Teve efeito retardado.
+retemperar|v|Revigorar.|revigorar|O descanso vai retemperar as forças.
+retícula|f|Rede fina de pontos.||A foto mostra a retícula.
+retificação|f|Correção.|emenda|Publicou uma retificação.
+retilíneo|a|Em linha reta.|reto|É um caminho retilíneo.
+reto|a|Sem curva; honesto.|direito|É um homem reto.
+retomada|f|Ato de retomar.|reconquista|A retomada da leitura.
+retorcido|a|Muito torcido; rebuscado.|torto|É um tronco retorcido.
+retórico|a|Da retórica.||Fez uma pergunta retórica.
+retrasado|a|Antes do passado.||Foi no ano retrasado.
+retratação|f|Ato de desdizer-se.|desmentido|Exigiu retratação.
+retrátil|a|Que se recolhe.||O gato tem garras retráteis.
+retribuição|f|Recompensa, troca.|recompensa|Não esperava retribuição.
+retroação|f|Ação sobre o passado.||A lei não admite retroação.
+retroativo|a|Que vale para o passado.||Recebeu um aumento retroativo.
+retrospectiva|f|Revisão do que passou.|balanço|Fez a retrospectiva do ano.
+retrospectivo|a|Que olha para trás.||Lançou um olhar retrospectivo.
+revalidar|v|Validar de novo.||Vai revalidar o diploma.
+revel|a|Rebelde; que não se defende.|rebelde|Foi julgado revel.
+revenda|f|Venda do que se comprou.||Trabalha com revenda.
+revender|v|Vender de novo.||Vão revender os livros.
+reverberação|f|Reflexo de som ou luz.|eco|A reverberação na igreja.
+reverente|a|Respeitoso.|devoto|Ouviu reverente.
+reversão|f|Volta ao anterior.|retorno|Houve reversão.
+revestimento|m|O que cobre.|cobertura|O revestimento caiu.
+revezamento|m|Troca de turnos.|alternância|Ganhou no revezamento.
+revide|m|Resposta a um ataque.|desforra|Foi um revide.
+revisitar|v|Visitar de novo.|rever|Quero revisitar o romance.
+revolto|a|Agitado.|tempestuoso|O mar está revolto.
+revolucionar|v|Mudar por completo.|transformar|O livro vai revolucionar o gênero.
+ribeirão|m|Rio menor.|córrego|O ribeirão encheu.
+ridente|a|Que ri, alegre.|risonho|Era um campo ridente.
+rilhar|v|Ranger os dentes.|trincar|Começou a rilhar os dentes.
+rinite|f|Inflamação do nariz.||Tem rinite.
+rinoceronte|m|Animal grande com chifre no focinho.||O rinoceronte bufou.
+risota|f|Riso de zombaria.|troça|Ouviu risotas.
+rítmico|a|Que tem ritmo.|cadenciado|É uma prosa rítmica.
+rixento|a|Briguento.|belicoso|Era um homem rixento.
+robalo|m|Peixe de carne fina.||Assou um robalo.
+robustez|f|Força, solidez.|vigor|A robustez do argumento.
+rocambole|m|Bolo enrolado.||Fez um rocambole.
+roceiro|s|Quem vive na roça.|caipira|O roceiro contou causos.
+rocim|m|Cavalo ruim.|pangaré|O rocim de Dom Quixote.
+rodagem|f|Ato de rodar; estrada.||Filme em rodagem.
+rodoviária|f|Estação de ônibus.||Esperou na rodoviária.
+rojar|v|Arrastar pelo chão.|arrastar|Vai se rojar aos pés do rei.
+românico|a|Estilo anterior ao gótico.||É uma igreja românica.
+romantizar|v|Idealizar.|idealizar|Não convém romantizar a pobreza.
+rombo|m|Grande furo; desfalque.|buraco|Deixou um rombo no caixa.
+romeno|a|Da Romênia.||Leu um autor romeno.
+roqueiro|s|Músico de rock.||O roqueiro cantou.
+roseta|f|Enfeite em forma de rosa; roda da espora.||A roseta da espora.
+rossio|m|Praça larga.|praça|Reuniram-se no rossio.
+rótula|f|Osso do joelho.|patela|Machucou a rótula.
+rotular|v|Pôr rótulo; classificar.|classificar|Não convém rotular o autor.
+rotunda|f|Construção circular.||Passeou na rotunda.
+rotura|f|Ruptura.|quebra|Sofreu rotura.
+roubalheira|f|Roubo grande e repetido.|ladroeira|Que roubalheira!
+roufenho|a|De som fanhoso e rouco.|fanhoso|Ouviu uma voz roufenha.
+rouparia|f|Lugar de guardar roupas.||Foi à rouparia.
+ruibarbo|m|Planta de talos azedos.||Fez doce de ruibarbo.
+ruminante|a|Que rumina.||O boi é ruminante.
+rupestre|a|Feito na rocha.||É pintura rupestre.
+reedição|f|Nova edição.|reimpressão|Saiu uma reedição.
+reerguer|v|Levantar de novo.|reconstruir|Quer reerguer a casa.
+reformatar|v|Mudar o formato.||Precisou reformatar o arquivo.
+refulgência|f|Brilho intenso.|fulgor|A refulgência do ouro.
+regateio|m|Ato de regatear.|barganha|Após muito regateio.
+regredir|v|Voltar atrás.|retroceder|O doente pode regredir.
+reinante|a|Que reina ou domina.|dominante|O silêncio reinante.
+relembrança|f|Recordação.|memória|Foi uma doce relembrança.
+relojoaria|f|Loja ou arte de relógios.||Levou à relojoaria.
+remansado|a|Calmo, parado.|sereno|É um rio remansado.
+remarcar|v|Marcar de novo.|reagendar|Vou remarcar o encontro.
+remediado|a|Nem rico nem pobre.|arranjado|Era gente remediada.
+remelento|a|Cheio de remela.||Era um gato remelento.
+rendado|a|Com renda.||Usava uma blusa rendada.
+renitência|f|Teimosia.|obstinação|Cansou pela renitência.
+reordenar|v|Ordenar de novo.|reorganizar|Vou reordenar a estante.
+repousante|a|Que descansa.|relaxante|É uma leitura repousante.
+requebro|m|Meneio do corpo.|ginga|Dançou com requebros.
+respeitabilidade|f|Qualidade de respeitável.|dignidade|Perdeu a respeitabilidade.
+respingo|m|Gota que salta.|salpico|Levou um respingo.
+ressábio|m|Gosto ruim que fica; mágoa.|ranço|Ficou um ressábio.
+ressentido|a|Magoado.|magoado|Ficou ressentido.
+ressurgimento|m|Volta a surgir.|renascimento|O ressurgimento da poesia.
+restabelecimento|m|Recuperação.|recuperação|Deseja pronto restabelecimento.
+restritivo|a|Que restringe.|limitador|É uma cláusula restritiva.
+resvés|d|Bem rente.|rente|Passou resvés do muro.
+retina|f|Fundo do olho que capta a imagem.||A imagem ficou na retina.
+revoltante|a|Que indigna.|indignante|É uma injustiça revoltante.
+rezingão|a|Que resmunga.|ranzinza|É um velho rezingão.
+ricto|m|Contração da boca.|esgar|Um ricto de dor.
+rimbombante|a|Barulhento, pomposo.|retumbante|Usa palavras rimbombantes.
+rodamoinho|m|Redemoinho.|redemoinho|O rodamoinho de poeira.
+rogado|a|Pedido; "fazer-se de rogado": recusar por charme.||Não se fez de rogado.
+rogativa|f|Súplica.|prece|Ouviu a rogativa.
+rolagem|f|Ato de rolar.||A rolagem da tela.
+romanceiro|m|Coleção de poemas narrativos.||O Romanceiro da Inconfidência.
+rombudo|a|Sem ponta; lento de ideias.|obtuso|Era um lápis rombudo.
+roséola|f|Manchas avermelhadas na pele.||A criança teve roséola.
+rubente|a|Avermelhado.|rubro|Era um céu rubente.
+rumoroso|a|Barulhento; que dá o que falar.|estrepitoso|Foi um caso rumoroso.
+rurícola|a|Que vive no campo.|camponês|É um povo rurícola.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
