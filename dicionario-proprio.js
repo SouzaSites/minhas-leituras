@@ -18410,7 +18410,6 @@ jabuticabeira|f|Árvore da jabuticaba.||Subiu na jabuticabeira.
 jacá|m|Cesto de cipó ou taquara.|cesto|Carregou milho no jacá.
 jacarandá|m|Árvore de madeira escura e flores roxas.||A mesa é de jacarandá.
 jacobino|a|Revolucionário radical.|radical|Era um orador jacobino.
-jactar|v|Gabar-se.|vangloriar|Vivia a se jactar.
 jacto|m|Jato.|jato|Um jacto de luz entrou.
 jacu|m|Ave do mato parecida com galinha.||O jacu cantou na serra.
 jaguatirica|f|Gato selvagem pintado.||A jaguatirica subiu na árvore.
@@ -18510,6 +18509,248 @@ juramentar|v|Fazer jurar.|ajuramentar|Vão juramentar a testemunha.
 juruti|f|Pomba silvestre.|juriti|Ouviu a juruti.
 justificável|a|Que se pode justificar.|compreensível|É um atraso justificável.
 juta|f|Fibra para sacos.||O saco é de juta.
+kafkiano|a|Absurdo e sufocante, como em Kafka.|absurdo|Viveu uma espera kafkiana.
+kantiano|a|Do filósofo Kant.||Defende uma ética kantiana.
+karaokê|m|Cantoria sobre música gravada.||Cantou no karaokê.
+karatê|m|Luta japonesa de golpes.|caratê|Treina karatê.
+kardecismo|m|Doutrina espírita de Allan Kardec.|espiritismo|Estuda o kardecismo.
+kart|m|Carrinho de corrida pequeno.||Correu de kart.
+ketchup|m|Molho de tomate adocicado.||Pôs ketchup no lanche.
+kitsch|a|De gosto exagerado e brega.|cafona|A decoração é kitsch.
+kiwi|m|Fruta verde por dentro e peluda por fora.|quiuí|Comeu um kiwi.
+labial|a|Dos lábios.||Fez leitura labial.
+laborar|v|Trabalhar; incorrer em erro.|trabalhar|Não quero laborar em erro.
+laconismo|m|Economia de palavras.|concisão|Surpreendeu pelo laconismo.
+lacrado|a|Fechado com lacre.|selado|O envelope veio lacrado.
+lacrau|m|Escorpião.|escorpião|Um lacrau saiu da pedra.
+lacrimoso|a|Choroso.|plangente|Contou um caso lacrimoso.
+lactação|f|Período de amamentar.|amamentação|Está em lactação.
+lactante|f|Mulher que amamenta.||Há lugar para lactantes.
+lácteo|a|De leite; leitoso.|leitoso|Consome produtos lácteos.
+lacticínio|m|Produto do leite.|laticínio|Vende lacticínios.
+lactose|f|Açúcar do leite.||Não tolera lactose.
+ladrido|m|Latido.|latido|Ouviu um ladrido.
+ladrilhar|v|Cobrir de ladrilhos.|azulejar|Vão ladrilhar o pátio.
+ladroagem|f|Roubalheira.|ladroeira|Denunciou a ladroagem.
+lagarto|m|Réptil de quatro patas.||O lagarto tomava sol.
+lagostim|m|Crustáceo parecido com lagosta pequena.||Pescou um lagostim.
+lamacento|a|Cheio de lama.|lodoso|O caminho está lamacento.
+lambança|f|Trapalhada, sujeira.|bagunça|Fez uma lambança.
+lambida|f|Passada de língua.||O cão deu uma lambida.
+lambido|a|Liso, sem graça.||Usava o cabelo lambido.
+lambiscar|v|Comer aos pouquinhos.|petiscar|Passa o dia a lambiscar.
+lambreta|f|Motoneta.|motoneta|Passeou de lambreta.
+lambuja|f|Vantagem a mais.|brinde|Levou outro de lambuja.
+lameiro|m|Lugar de lama.|atoleiro|Atolou no lameiro.
+lamentação|f|Queixa demorada.|lamúria|Cansou de lamentações.
+lamentoso|a|Que se queixa.|plangente|Cantou em tom lamentoso.
+lampinho|a|Sem barba.|imberbe|Era um rapaz lampinho.
+lampreia|f|Peixe comprido sem mandíbula.||Comeu lampreia em Portugal.
+lançamento|m|Ato de lançar; estreia.|estreia|Fui ao lançamento do livro.
+lanceiro|m|Soldado de lança.||Os lanceiros avançaram.
+lanceta|f|Pequena lâmina de cirurgia.|bisturi|Abriu com a lanceta.
+lanche|m|Refeição leve.|merenda|Preparou um lanche.
+lanchonete|f|Casa de lanches.||Comeu na lanchonete.
+lanço|m|Lance; trecho de escada ou muro.|trecho|Subiu um lanço de escada.
+lanhar|v|Arranhar fundo.|ferir|O galho veio lanhar o braço.
+lanoso|a|Com lã ou pelos.|felpudo|A folha é lanosa.
+lanterninha|s|Último colocado; guia no cinema.||O time é o lanterninha.
+lapidação|f|Polimento de pedras; apedrejamento.|polimento|A lapidação valoriza a pedra.
+lapiseira|f|Lápis de grafite trocável.||Usa lapiseira.
+laquê|m|Fixador de cabelo.||Passou laquê.
+larga|f|Usa-se em "à larga": com fartura.|fartura|Vivia à larga.
+largado|a|Abandonado; desleixado.|abandonado|O livro ficou largado.
+laringite|f|Inflamação da laringe.||Ficou rouco de laringite.
+lasanha|f|Massa em camadas ao forno.||Fez lasanha.
+lascívia|f|Sensualidade exagerada.|luxúria|O sermão condena a lascívia.
+laser|m|Feixe de luz muito concentrado.||Operou a laser.
+lastimável|a|Que dá pena.|deplorável|Está em estado lastimável.
+lastimoso|a|Que causa pena.|doloroso|Fez um relato lastimoso.
+latão|m|Liga amarela de cobre e zinco.||O sino é de latão.
+lataria|f|A chapa do carro.||Amassou a lataria.
+latejo|m|Pulsação.|pulsação|Sentiu o latejo no dedo.
+latência|f|Estado do que ainda não apareceu.||A doença fica em latência.
+látex|m|Seiva da borracha.||O látex escorre da árvore.
+laticínio|m|Produto do leite.|lacticínio|Come poucos laticínios.
+latinidade|f|Cultura dos povos latinos.||Celebrou a latinidade.
+latinismo|m|Expressão tirada do latim.||"Álibi" é um latinismo.
+latino|a|Do latim ou dos povos latinos.||Gosta de autores latinos.
+latino-americano|a|Da América Latina.||Lê romance latino-americano.
+latoeiro|s|Quem faz peças de lata.|funileiro|O latoeiro soldou a panela.
+latrina|f|Privada.|privada|O quintal tinha uma latrina.
+latrocínio|m|Roubo seguido de morte.||Foi condenado por latrocínio.
+laurel|m|Coroa de louros; prêmio.|galardão|Recebeu o laurel.
+lavadouro|m|Lugar de lavar roupa.|tanque|Foi ao lavadouro.
+lavagem|f|Ato de lavar; comida de porco.||Fez a lavagem do tapete.
+lavanderia|f|Lugar de lavar roupa.||Levou à lavanderia.
+lavatório|m|Pia.|pia|O lavatório é de louça.
+laxante|m|Remédio que solta o intestino.|purgante|Tomou um laxante.
+lazareto|m|Antigo lugar de quarentena.||Ficaram presos no lazareto.
+lebréu|m|Cão de caçar lebres.|galgo|O lebréu corria.
+ledo|a|Alegre.|contente|Foi um ledo engano.
+legalidade|f|Conformidade com a lei.|licitude|Questionou a legalidade.
+legalizar|v|Tornar legal.|regularizar|Vão legalizar o terreno.
+legislação|f|Conjunto de leis.||A legislação mudou.
+legislativo|a|Que faz leis.||É o poder legislativo.
+legislatura|f|Período de um parlamento.|mandato|A lei foi da legislatura passada.
+legista|s|Médico que examina mortos.||O legista deu o laudo.
+legitimidade|f|Qualidade do que é justo e válido.|validade|Discute a legitimidade do rei.
+leiloar|v|Vender em leilão.|arrematar|Vão leiloar a coleção.
+leiloeiro|s|Quem conduz leilão.||O leiloeiro bateu o martelo.
+leite|m|Líquido branco das fêmeas.||Bebeu leite.
+leiteiro|s|Quem vende leite.||O leiteiro passava cedo.
+leitoso|a|Cor de leite.|lácteo|O céu estava leitoso.
+lembrete|m|Aviso para não esquecer.|memorando|Deixou um lembrete.
+lêndea|f|Ovo de piolho.||Catou lêndeas.
+lenhoso|a|Duro como madeira.|duro|A planta tem caule lenhoso.
+lenimento|m|Alívio.|lenitivo|O verso trouxe lenimento.
+lentilha|f|Grão pequeno e achatado.||Comeu lentilha na virada.
+leopardo|m|Felino de pintas.||O leopardo subiu na árvore.
+leporino|a|De lebre.||Operou o lábio leporino.
+leproso|s|Termo antigo para quem tinha hanseníase.||A lei isolava o leproso.
+lerdeza|f|Lentidão.|moleza|Irritou-se com a lerdeza.
+lero-lero|m|Conversa sem rumo.|conversa fiada|Sem lero-lero.
+lesivo|a|Que prejudica.|nocivo|É um ato lesivo.
+leso|a|Ferido, prejudicado.|lesado|Foi crime de leso patrimônio.
+letivo|a|Do período de aulas.||Começou o ano letivo.
+léu|m|Usa-se em "ao léu": à toa.|esmo|Andava ao léu.
+leucemia|f|Câncer do sangue.||Venceu a leucemia.
+leucócito|m|Célula branca do sangue.|glóbulo branco|Os leucócitos defendem o corpo.
+levada|f|Canal de água; ritmo.|canal|A música tem boa levada.
+levantamento|m|Pesquisa; ato de erguer.|apuração|Fez um levantamento.
+levedar|v|Fermentar.|fermentar|A massa vai levedar.
+levedura|f|Fungo que fermenta.|fermento|Usou levedura.
+levita|m|Membro da tribo dos sacerdotes de Israel.||O levita serviu no templo.
+levitação|f|Ato de flutuar no ar.||Fingia levitação.
+levitar|v|Erguer-se no ar.|flutuar|O mago parecia levitar.
+lexical|a|Das palavras.|vocabular|Tem riqueza lexical.
+lexicógrafo|s|Quem faz dicionários.|dicionarista|O lexicógrafo registrou o termo.
+lhama|f|Animal dos Andes de pescoço longo.||A lhama cuspiu.
+lia|f|Borra do vinho.|borra|No fundo ficou a lia.
+libanês|a|Do Líbano.||Provou um prato libanês.
+liberação|f|Soltura; permissão.|soltura|Aguarda a liberação.
+liberalismo|m|Doutrina da liberdade individual.||Estuda o liberalismo.
+libertação|f|Ato de libertar.|soltura|Festejou a libertação.
+libertador|s|Quem liberta.|salvador|Aclamaram o libertador.
+libertário|a|Que defende liberdade total.||Tinha ideias libertárias.
+libertinagem|f|Vida sem freios morais.|devassidão|O padre condenou a libertinagem.
+licenciado|a|Autorizado; formado.|diplomado|É licenciado em Letras.
+licenciatura|f|Curso para professor.||Fez licenciatura.
+licitação|f|Disputa para contratar com o governo.|concorrência|Venceu a licitação.
+liderança|f|Papel de líder.|comando|Assumiu a liderança.
+ligamento|m|Tecido que liga os ossos.||Rompeu o ligamento.
+limão|m|Fruta azeda.||Espremeu o limão.
+limeira|f|Árvore da lima.||Colheu na limeira.
+liminar|f|Decisão provisória do juiz.||Conseguiu uma liminar.
+limonada|f|Suco de limão.||Fez limonada.
+limoso|a|Coberto de limo.|lodoso|Escorregou na pedra limosa.
+limpador|s|Quem ou o que limpa.||Ligou o limpador.
+limpar|v|Tirar a sujeira.|assear|Vou limpar a estante.
+limpeza|f|Ato de limpar.|asseio|Fez a limpeza.
+linchamento|m|Morte dada pela multidão.||O conto narra um linchamento.
+lindeira|a|Que faz divisa.|limítrofe|São terras lindeiras.
+lindeza|f|Beleza.|formosura|Que lindeza!
+linfático|a|Da linfa; sem energia.|apático|Tinha um ar linfático.
+linguado|m|Peixe achatado.||Grelhou um linguado.
+linguajar|m|Modo de falar.|falar|Imita o linguajar do sertão.
+lingueta|f|Peça em forma de língua.||Puxou a lingueta.
+linguiça|f|Carne ensacada.|chouriço|Fritou linguiça.
+linguista|s|Quem estuda as línguas.||A linguista gravou os falantes.
+linguística|f|Estudo das línguas.||Estuda linguística.
+linimento|m|Remédio para esfregar na pele.|unguento|Passou um linimento.
+lipídio|m|Gordura do organismo.|gordura|O exame mede os lipídios.
+liquidação|f|Venda com desconto; acerto.|queima|A livraria fez liquidação.
+liquidez|f|Facilidade de virar dinheiro.||O investimento tem liquidez.
+liquidificador|m|Aparelho que bate alimentos.||Bateu no liquidificador.
+lírica|f|Poesia do sentimento.||Admira a lírica de Camões.
+lisboeta|a|De Lisboa.|lisbonense|Era um poeta lisboeta.
+listar|v|Pôr em lista.|arrolar|Vou listar os livros.
+listrado|a|Com listras.|riscado|Usava meia listrada.
+litigante|s|Quem disputa na justiça.|demandante|Os litigantes fizeram acordo.
+litigar|v|Disputar na justiça.|demandar|Vão litigar pela herança.
+litigioso|a|Disputado.|contestado|Foi um divórcio litigioso.
+litorâneo|a|Do litoral.|costeiro|É uma cidade litorânea.
+litro|m|Unidade de volume.||Comprou um litro de leite.
+lituano|a|Da Lituânia.||Conheceu um poeta lituano.
+litúrgico|a|Da liturgia.||Ouviu um canto litúrgico.
+livre-arbítrio|m|Liberdade de escolher.|vontade|O romance discute o livre-arbítrio.
+livresco|a|Aprendido só nos livros.|teórico|Tem um saber livresco.
+lixar|v|Polir com lixa.|polir|Vou lixar a mesa.
+lixeira|f|Lata de lixo.||Jogou na lixeira.
+lixeiro|s|Quem recolhe o lixo.|gari|O lixeiro passou.
+lixívia|f|Água de cinzas para lavar.|barrela|Lavou com lixívia.
+loa|f|Louvor; canto de elogio.|louvor|Cantou loas ao herói.
+loba|f|Fêmea do lobo.||A loba amamentou os gêmeos.
+lóbulo|m|Parte mole da orelha.||Furou o lóbulo.
+locador|s|Quem aluga a outro.|senhorio|O locador pediu fiador.
+locadora|f|Loja de aluguel.||Foi à locadora.
+locatário|s|Quem aluga.|inquilino|O locatário pagou.
+locupletar|v|Enriquecer-se.|enriquecer|Quis se locupletar no cargo.
+lodoso|a|Cheio de lodo.|lamacento|O fundo é lodoso.
+logaritmo|m|Cálculo ligado às potências.||Estudou logaritmo.
+logística|f|Organização de transporte e recursos.||Cuida da logística.
+logo|d|Em breve.|já|Volto logo.
+logotipo|m|Desenho de uma marca.|logo|O logotipo mudou.
+lojista|s|Dono de loja.|comerciante|O lojista abriu cedo.
+lombar|a|Da parte baixa das costas.||Sente dor lombar.
+lombriga|f|Verme do intestino.||O menino tinha lombriga.
+londrino|a|De Londres.||Descreve o nevoeiro londrino.
+longa-metragem|m|Filme comprido.|filme|Dirigiu um longa-metragem.
+longitudinal|a|No sentido do comprimento.||Fez um corte longitudinal.
+lotação|f|Capacidade de um lugar.|capacidade|A lotação esgotou.
+lotado|a|Cheio.|repleto|O ônibus está lotado.
+loteamento|m|Divisão de terra em lotes.||Mora num loteamento.
+loto|m|Planta aquática; jogo de números.|lótus|Jogou loto em família.
+lótus|m|Flor de água, sagrada no Oriente.|loto|A flor de lótus se abriu.
+lubrificante|m|Produto que diminui o atrito.|graxa|Passou lubrificante.
+ludopédio|m|Nome antigo proposto para futebol.|futebol|O cronista chamou de ludopédio.
+lula|f|Molusco do mar.||Comeu lula.
+lumbago|m|Dor na parte baixa das costas.|lombalgia|Sofre de lumbago.
+lúpulo|m|Planta que amarga a cerveja.||A cerveja leva lúpulo.
+luso|a|Português.|lusitano|É de origem lusa.
+lusófono|a|Que fala português.||São países lusófonos.
+lutador|s|Quem luta.|combatente|É uma lutadora.
+luterano|a|De Lutero.||Frequenta a igreja luterana.
+luxação|f|Osso fora do lugar.|deslocamento|Teve uma luxação.
+luxar|v|Deslocar um osso.|desconjuntar|Pode luxar o ombro.
+kit|m|Conjunto de coisas para um fim.|estojo|Ganhou um kit de pintura.
+laceração|f|Rasgão.|dilaceração|Sofreu uma laceração.
+lacerante|a|Que corta ou dói muito.|dilacerante|Sentiu uma dor lacerante.
+lacrimal|a|Das lágrimas.||A glândula lacrimal inflamou.
+lajedo|m|Chão de pedras.|lajeado|A água corria no lajedo.
+lambari|m|Peixinho de rio.||Pescou um lambari.
+lancetar|v|Abrir com lanceta.||Vão lancetar o abscesso.
+lanchar|v|Fazer lanche.|merendar|Vamos lanchar.
+lanolina|f|Gordura tirada da lã.||A pomada tem lanolina.
+lantejoula|f|Disquinho brilhante de enfeite.||O vestido tem lantejoulas.
+lanternagem|f|Conserto de lataria.|funilaria|O carro foi para a lanternagem.
+laquear|v|Cobrir de laca; amarrar um vaso.|envernizar|Mandou laquear o móvel.
+laranjada|f|Suco de laranja com água.||Tomou uma laranjada.
+laranjal|m|Plantação de laranjas.||Passeou no laranjal.
+lastrear|v|Pôr lastro; dar base.|fundamentar|Precisa lastrear a tese.
+latada|f|Armação para trepadeiras.|caramanchão|Sentaram sob a latada.
+latejante|a|Que pulsa.|pulsante|Tinha uma dor latejante.
+latifundiário|s|Dono de grande propriedade rural.||O latifundiário mandava na região.
+latoaria|f|Oficina de latoeiro.||Trabalha numa latoaria.
+legatário|s|Quem recebe um legado.|herdeiro|O legatário aceitou.
+leitaria|f|Loja de leite e derivados.||Tomou café na leitaria.
+leviatã|m|Monstro marinho; poder enorme.|monstro|O Estado virou um leviatã.
+ligadura|f|Faixa de amarrar.|atadura|Trocou a ligadura.
+lígneo|a|De madeira.|lenhoso|A planta tem parte lígnea.
+liliputiano|a|Muito pequeno.|minúsculo|Morava num quarto liliputiano.
+limadura|f|Pó que sai ao limar.|limalha|Juntou a limadura.
+lingote|m|Barra de metal fundido.|barra|Guardava lingotes de ouro.
+liofilizar|v|Secar congelando.||Vão liofilizar o café.
+litogravura|f|Gravura em pedra.|litografia|O livro traz litogravuras.
+lividez|f|Palidez extrema.|palidez|Assustou a lividez do rosto.
+loca|f|Toca sob pedra no rio.|toca|O peixe se escondeu na loca.
+locomover|v|Deslocar-se.|mover|Mal pode se locomover.
+logradouro|m|Rua ou praça.||O logradouro mudou de nome.
+longânime|a|Paciente e generoso.|paciente|É um mestre longânime.
+lotear|v|Dividir em lotes.|repartir|Vão lotear a fazenda.
+lourejar|v|Ficar dourado.|dourar|O trigo começa a lourejar.
+luciferino|a|Diabólico.|satânico|Deu um riso luciferino.
+lugar-tenente|m|Quem substitui o chefe.|substituto|Era o lugar-tenente do rei.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
