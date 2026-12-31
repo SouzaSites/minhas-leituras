@@ -20852,6 +20852,157 @@ suspensivo|a|Que suspende.||O recurso tem efeito suspensivo.
 sutache|f|Trancinha de enfeite.||Bordou com sutache.
 sutilizar|v|Refinar demais.|apurar|Gosta de sutilizar o argumento.
 suturar|v|Costurar ferida.|costurar|Vão suturar o corte.
+tá|d|Forma falada de "está"; concordância.|certo|Tá bom.
+tabaréu|s|Matuto, roceiro.|caipira|O tabaréu chegou à cidade.
+tabelionato|m|Cartório de tabelião.|cartório|Foi ao tabelionato.
+taberneiro|s|Dono de taberna.|botequineiro|O taberneiro encheu o copo.
+tabular|v|Organizar em tabela.||Vai tabular os votos.
+tailandês|a|Da Tailândia.||Provou comida tailandesa.
+talhado|a|Cortado; próprio para.|apto|Nasceu talhado para a poesia.
+talharim|m|Macarrão em tiras.||Fez talharim.
+talião|m|Pena igual à ofensa.||A lei de talião.
+tamanquear|v|Fazer barulho com tamancos.||Saiu a tamanquear.
+tamoio|s|Antigo povo indígena do litoral.||A Confederação dos Tamoios.
+tampinha|f|Tampa pequena.||Juntava tampinhas.
+tanajura|f|Fêmea alada da saúva.||Caçava tanajuras.
+tangedor|s|Quem toca instrumento ou gado.|tocador|O tangedor de viola.
+tangerineira|f|Árvore da tangerina.||Subiu na tangerineira.
+tanoaria|f|Oficina de barris.||Trabalhou na tanoaria.
+tantã|a|Maluco; tambor.|doido|Ficou meio tantã.
+tapada|f|Parque murado.|cerrado|Caçavam na tapada.
+tapado|a|Fechado; lento de ideias.|obtuso|Não sou tão tapado.
+tapeceiro|s|Quem faz ou forra com tapetes.|estofador|O tapeceiro forrou a poltrona.
+taramela|f|Peça de madeira que tranca porta.|tramela|Girou a taramela.
+tarantela|f|Dança italiana viva.||Dançaram a tarantela.
+tarântula|f|Aranha grande e peluda.||A tarântula subiu.
+tarimbado|a|Experiente.|calejado|É um revisor tarimbado.
+tarso|m|Ossos do pé.||Fraturou o tarso.
+tártaro|m|Crosta nos dentes; inferno antigo.||Limpou o tártaro.
+tarugo|m|Pino de madeira.|cavilha|Prendeu com um tarugo.
+tataraneto|s|Filho do trineto.|tetraneto|Conheceu o tataraneto.
+tataravô|s|Pai do trisavô.|tetravô|O tataravô veio de Portugal.
+tático|a|De tática.|estratégico|Fez um recuo tático.
+taturana|f|Lagarta que queima.|lagarta|A taturana na folha.
+tatuzinho|m|Bicho que se enrola em bola.||Brincava com tatuzinhos.
+taxativo|a|Categórico.|categórico|Foi taxativo.
+taxidermia|f|Arte de empalhar animais.||Praticava taxidermia.
+taxista|s|Motorista de táxi.||O taxista contou um caso.
+tcheco|a|Da República Tcheca.||Leu um autor tcheco.
+teatrólogo|s|Autor de teatro.|dramaturgo|O teatrólogo estreou.
+tebano|a|De Tebas.||O herói tebano.
+tecnológico|a|Da tecnologia.||Houve avanço tecnológico.
+teco-teco|m|Avião pequeno.||Voou num teco-teco.
+telão|m|Tela grande.||Viu no telão.
+telecomunicação|f|Comunicação a distância.||Trabalha em telecomunicação.
+telefônico|a|Do telefone.||Uma lista telefônica.
+telenovela|f|Novela de televisão.|novela|Viu a telenovela.
+teleologia|f|Estudo dos fins.||Discutiu a teleologia.
+telespectador|s|Quem vê televisão.||O telespectador votou.
+televisionar|v|Transmitir na TV.||Vão televisionar o debate.
+televisor|m|Aparelho de TV.||Comprou um televisor.
+telhar|v|Cobrir com telhas.|destelhar|Vão telhar a casa.
+temático|a|De um tema.||Uma feira temática.
+temente|a|Que teme.|receoso|É temente a Deus.
+têmpera|f|Dureza do metal; feitio; tinta.|índole|É homem de boa têmpera.
+tempestivo|a|Na hora certa.|oportuno|A resposta foi tempestiva.
+templário|m|Cavaleiro da Ordem do Templo.||A lenda dos templários.
+temporalidade|f|Condição do que é no tempo.||A temporalidade no romance.
+tenista|s|Quem joga tênis.||A tenista venceu.
+tentado|a|Com vontade.|seduzido|Fiquei tentado a ler.
+tenuidade|f|Finura.|delicadeza|A tenuidade do fio.
+teocracia|f|Governo religioso.||Viviam numa teocracia.
+teodiceia|f|Defesa da justiça de Deus.||Leibniz e a teodiceia.
+teológico|a|Da teologia.||Foi um debate teológico.
+terapeuta|s|Quem trata.|psicólogo|O terapeuta ouviu.
+terapêutica|f|Parte que trata das doenças.|tratamento|Mudou a terapêutica.
+terapêutico|a|De tratamento.|curativo|A leitura é terapêutica.
+terça|f|Terça-feira; terça parte.||Volto na terça.
+terçol|m|Inflamação na pálpebra.||Apareceu um terçol.
+terebinto|m|Árvore resinosa.||Sentou sob o terebinto.
+teresinense|a|De Teresina.||É um poeta teresinense.
+tergiversação|f|Rodeio, evasiva.|evasiva|Basta de tergiversação.
+termodinâmica|f|Estudo do calor e energia.||Estudou termodinâmica.
+ternário|a|De três partes.||A valsa é ternária.
+terracota|f|Barro cozido.||Estátua de terracota.
+terraplenagem|f|Nivelamento de terreno.||Começou a terraplenagem.
+territorial|a|Do território.||Uma disputa territorial.
+terroso|a|Cor ou jeito de terra.|barrento|Tinha a pele terrosa.
+tessitura|f|Alcance de voz; organização da obra.|trama|A tessitura do texto.
+testamentário|a|De testamento.||Cláusula testamentária.
+testemunhal|a|De testemunha.||Um relato testemunhal.
+testificar|v|Atestar.|comprovar|Vai testificar a verdade.
+tesura|f|Qualidade de esticado.|rigidez|A tesura da corda.
+teteia|f|Coisa ou pessoa graciosa.|mimo|Que teteia!
+tetracampeão|a|Campeão quatro vezes.||Time tetracampeão.
+tetraedro|m|Sólido de quatro faces.||Montou um tetraedro.
+tetralogia|f|Conjunto de quatro obras.||É uma tetralogia.
+tetraneto|s|Filho do trineto.|tataraneto|O tetraneto herdou.
+tetravô|s|Pai do trisavô.|tataravô|Retrato do tetravô.
+teutônico|a|Dos antigos alemães.|germânico|Lenda teutônica.
+ti|d|Forma de "tu" após preposição.||É para ti.
+tibetano|a|Do Tibete.||Um monge tibetano.
+tiete|s|Fã entusiasmado.|fã|É tiete do autor.
+tigresa|f|Fêmea do tigre.||A tigresa rugiu.
+tílburi|m|Carro leve de duas rodas.|coche|O tílburi parou na rua do Ouvidor.
+tília|f|Árvore de flores perfumadas.||Chá de tília.
+tinha|f|Micose do couro cabeludo.||Pegou tinha.
+tintureiro|s|Quem tinge ou lava roupa.||O tintureiro entregou.
+tio-avô|s|Irmão do avô.||O tio-avô era poeta.
+tipificar|v|Caracterizar.|exemplificar|O herói vem tipificar uma época.
+tipográfico|a|Da tipografia.||Há um erro tipográfico.
+tipologia|f|Estudo dos tipos.|classificação|Fez uma tipologia.
+tirante|d|Exceto.|salvo|Tirante isso, está bom.
+tiririca|f|Praga de capim; furioso.|furioso|Ficou tiririca.
+tirso|m|Bastão de Baco.||Ergueu o tirso.
+tisana|f|Chá de ervas.|infusão|Tomou uma tisana.
+tisnar|v|Escurecer, manchar.|enegrecer|A fumaça vai tisnar a parede.
+tisne|m|Fuligem.|fuligem|O rosto sujo de tisne.
+titia|f|Tia, na fala carinhosa.|tia|A titia chegou.
+titica|f|Coisa sem valor.|ninharia|Ganhou uma titica.
+tabatinga|f|Barro branco.||Caiou com tabatinga.
+tablilha|f|Pequena tábua para escrever.||Gravou na tablilha de barro.
+tacógrafo|m|Aparelho que registra a velocidade.||Leu o tacógrafo.
+tafona|f|Moinho.|atafona|A velha tafona parada.
+talagada|f|Grande gole de bebida.|trago|Tomou uma talagada.
+táler|m|Antiga moeda alemã.||Pagou um táler.
+talhadeira|f|Ferramenta de cortar.|cinzel|Usou a talhadeira.
+talmude|m|Livro da tradição judaica.||Estudou o Talmude.
+tamarineiro|m|Árvore do tamarindo.||O tamarineiro do poeta.
+tapagem|f|Ato de tapar; cerca no rio.||Fez uma tapagem.
+tapeação|f|Enganação.|logro|Era pura tapeação.
+taquaral|m|Mata de taquaras.|bambuzal|O vento no taquaral.
+teatralidade|f|Jeito de cena.||A teatralidade do narrador.
+tecnicismo|m|Excesso de termos técnicos.||Evitou o tecnicismo.
+tectônico|a|Das placas da Terra.||Um movimento tectônico.
+temperamental|a|De humor instável.|volúvel|É um artista temperamental.
+tendal|m|Toldo, cobertura.|toldo|Sentou sob o tendal.
+tendente|a|Que tende.|inclinado|Lei tendente a mudar.
+tenência|f|Cargo de tenente; cuidado.||Tome tenência.
+tentacular|a|Que se espalha como tentáculos.||Uma cidade tentacular.
+tentativo|a|Experimental.|provisório|É um esboço tentativo.
+teologal|a|Da teologia.||As virtudes teologais.
+tepidez|f|Mornidão.|tibieza|A tepidez da tarde.
+terceiranista|s|Aluno do terceiro ano.||É terceiranista.
+terciopelo|m|Veludo.|veludo|Manto de terciopelo.
+térmita|f|Cupim.|cupim|As térmitas roeram o móvel.
+termostato|m|Regulador de temperatura.||Ajustou o termostato.
+terral|m|Vento que sopra da terra.||O terral empurrou o barco.
+terrenal|a|Terreno.|mundano|Deixou os bens terrenais.
+terriço|m|Terra com matéria vegetal.|húmus|Espalhou terriço.
+terrificante|a|Que apavora.|aterrador|Um grito terrificante.
+tesourada|f|Corte de tesoura.||Deu uma tesourada.
+testa-de-ferro|s|Quem aparece no lugar de outro.|laranja|Era só um testa-de-ferro.
+testada|f|Frente de um terreno.||A testada da chácara.
+testador|s|Quem faz testamento.||O testador deixou livros.
+testamenteiro|s|Quem cumpre o testamento.||Nomeou um testamenteiro.
+testudo|a|De cabeça grande; teimoso.|cabeçudo|Era um menino testudo.
+tifoide|a|Do tipo do tifo.||Febre tifoide.
+tijuco|m|Lama, barro.|lama|Atolou no tijuco.
+tira-gosto|m|Petisco.|aperitivo|Serviu um tira-gosto.
+tiranete|m|Pequeno tirano.|mandão|Era um tiranete.
+titereiro|s|Quem maneja bonecos.|marionetista|O titereiro puxou os fios.
+titubeante|a|Hesitante.|vacilante|Deu passos titubeantes.
+tiziu|m|Passarinho preto que salta.||O tiziu pulou.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
