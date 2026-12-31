@@ -2157,6 +2157,21 @@ vislumbre|m|Visão rápida ou incompleta.|relance|Teve um vislumbre do rosto na 
 voragem|f|Redemoinho que engole; o que consome tudo.|abismo|Foi tragado pela voragem das dívidas.
 zombar|v|Fazer pouco de alguém.|caçoar|Zombavam do seu jeito de falar.
 zombaria|f|Ato de ridicularizar.|troça|Ouviu as zombarias de cabeça baixa.
+adentrar|v|Entrar em um lugar.|ingressar|Adentrou a floresta antes que o sol nascesse.
+aferrar-se|v|Agarrar-se com teimosia a uma ideia ou coisa.|apegar-se|Aferrou-se à esperança de que o irmão voltaria.
+assiduamente|d|Com frequência e sem faltar.|frequentemente|Frequentava assiduamente a biblioteca do bairro.
+baque|m|Pancada surda; choque emocional.|impacto|A demissão foi um baque que ele demorou a superar.
+compadecer-se|v|Sentir pena do sofrimento de alguém.|apiedar-se|Compadeceu-se do mendigo e lhe deu o pão.
+compenetrado|a|Muito concentrado e sério no que faz.|absorto|Compenetrado, o menino montava o quebra-cabeça.
+desconsolado|a|Muito triste, sem consolo.|aflito|O menino ficou desconsolado quando o balão estourou.
+desencanto|m|Perda da ilusão.|desilusão|O desencanto veio quando conheceu o ídolo de perto.
+desiludido|a|Que perdeu a esperança ou a ilusão.|desencantado|Desiludido com a política, parou de ler jornais.
+desolado|a|Muito triste; vazio e abandonado.|arrasado|Voltou para a casa desolada onde ninguém o esperava.
+exultante|a|Muito alegre.|radiante|Voltou exultante com a notícia da vaga.
+fastidiar|v|Causar tédio.|enfadar|As mesmas histórias já o fastidiavam.
+indecifrável|a|Que não se consegue decifrar.|enigmático|Tinha uma letra indecifrável.
+languidamente|d|De modo mole e sem forças.|molemente|Abanava-se languidamente na rede.
+rispidez|f|Aspereza no trato.|grosseria|Respondeu com rispidez e depois se desculpou.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
