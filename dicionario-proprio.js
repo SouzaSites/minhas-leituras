@@ -602,6 +602,924 @@ xucro|a|Não domado; rude.||O potro xucro nunca tinha sentido uma sela.
 zelo|m|Cuidado e dedicação.|desvelo|Guardava as cartas da mãe com todo o zelo.
 zombeteiro|a|Que caçoa.|trocista|Com ar zombeteiro, imitava o jeito de andar do diretor.
 zéfiro|m|Vento suave.|brisa|Um zéfiro suave mal balançava as folhas.
+abalizado|a|Que entende muito do assunto e merece crédito.|autorizado, competente|Antes de comprar o quadro, pediu a opinião abalizada de um restaurador.
+abarcar|v|Abranger, conter ou alcançar.|abranger, envolver|O tronco era tão grosso que três homens não conseguiam abarcá-lo com os braços.
+abissal|a|Imenso e fundo como um abismo.|profundo, insondável|Entre o salário do patrão e o do empregado havia uma diferença abissal.
+ablução|f|Ato de lavar o corpo, muitas vezes como purificação.|lavagem|Antes da prece, fez suas abluções na fonte do pátio.
+abominar|v|Detestar com horror.|odiar, repudiar|Abomina a mentira a ponto de romper com quem o engana.
+abrandar|v|Tornar ou ficar mais suave.|amenizar, suavizar|Ao ver o choro do menino, o pai abrandou a voz.
+absorto|a|Tão concentrado que não percebe o que se passa em volta.|distraído, imerso|Absorto na leitura, deixou o ônibus passar.
+abster-se|v|Deixar de fazer ou de participar por escolha.|privar-se|Preferiu abster-se e não votou em nenhum dos dois.
+acatar|v|Aceitar e cumprir uma ordem ou opinião.|obedecer|Mesmo contrariado, acatou a decisão do juiz e devolveu a chave.
+acautelar|v|Prevenir, proteger contra um risco.|precaver|Para se acautelar dos ladrões, pôs duas trancas na porta.
+achaque|m|Mal-estar ou doença que volta sempre.|indisposição|O velho vivia se queixando dos achaques: ora as costas, ora o estômago.
+acicate|m|Aquilo que incentiva a agir.|estímulo|A dúvida dos colegas foi o acicate para estudar ainda mais.
+aclamar|v|Aplaudir e aprovar com gritos de entusiasmo.|ovacionar|A multidão aclamou o campeão aos gritos quando ele desceu do carro.
+acometer|v|Atacar ou atingir de repente.|assaltar|No meio da noite, foi acometido por uma febre altíssima.
+açodamento|m|Pressa excessiva.|precipitação|No açodamento de sair, calçou um sapato de cada cor.
+acrimônia|f|Aspereza e amargura no jeito de falar.|azedume|Respondeu com tanta acrimônia que a conversa acabou ali.
+adejar|v|Bater as asas de leve, voando sem destino certo.|esvoaçar|Uma borboleta adejava sobre as flores sem pousar em nenhuma.
+adensar|v|Tornar ou ficar mais denso.|condensar|A névoa se adensou até esconder a casa do outro lado da rua.
+adornar|v|Enfeitar.|ornamentar|Flores do campo adornavam a mesa da festa.
+adstrito|a|Limitado, preso a algo.|restrito|Seu poder está adstrito ao que a lei permite, nada além.
+aduzir|v|Apresentar argumentos ou provas.|alegar|O advogado aduziu novos documentos para sustentar a defesa.
+adventício|a|Que veio de fora ou surgiu por acaso.|forasteiro|Os moradores antigos desconfiavam daquele comerciante adventício.
+advento|m|Chegada ou aparecimento de algo importante.|vinda|Com o advento da luz elétrica, as noites da vila mudaram.
+afagar|v|Acariciar com a mão.|acarinhar|Afagava a cabeça do cão enquanto lia.
+afeito|a|Acostumado.|habituado|Afeito ao frio da serra, saía sem casaco em pleno inverno.
+aferir|v|Medir ou conferir com um padrão.|avaliar|O fiscal aferiu a balança e descobriu que roubava no peso.
+afiançar|v|Garantir com a própria palavra.|assegurar|Afianço que o rapaz é honesto: trabalha comigo há anos.
+afixar|v|Prender um aviso ou cartaz num lugar visível.|pregar|Afixaram na porta o aviso de que a loja fecharia.
+afluir|v|Correr ou dirigir-se em grande quantidade para um lugar.|convergir|Romeiros de todo o estado afluíam à pequena cidade.
+afoito|a|Apressado e ousado, sem pensar muito.|precipitado|Afoito, respondeu antes de ouvir o fim da pergunta.
+agastar|v|Irritar ou aborrecer.|zangar|Agastou-se com a demora e foi embora bufando.
+ágio|m|Valor cobrado acima do preço oficial.|acréscimo|Os ingressos esgotados eram revendidos com ágio de cem por cento.
+agreste|a|Rude, próprio do campo bravio.|selvagem|A paisagem agreste só tinha pedras, cactos e vento.
+aguilhão|m|Ferrão; aquilo que fere ou estimula.|ferrão|O aguilhão do remorso não o deixava dormir.
+ajuizado|a|Que age com bom senso.|sensato|Menino ajuizado, guardou metade da mesada.
+alabastro|m|Pedra branca e lisa usada em esculturas.||Seu rosto pálido parecia esculpido em alabastro.
+alameda|f|Rua ou caminho ladeado de árvores.|aleia|Caminhavam pela alameda à sombra das mangueiras.
+alardear|v|Contar vantagem, anunciar com exagero.|gabar-se|Alardeava a todos que ficaria rico em um mês.
+alastrar|v|Espalhar-se aos poucos por uma área.|propagar|O fogo se alastrou pelo mato seco em poucos minutos.
+alçada|f|Limite do que alguém pode decidir.|competência|Dar desconto maior não está na minha alçada; só o gerente pode.
+alegoria|f|Narrativa ou imagem que representa uma ideia por símbolos.|metáfora|A fábula é uma alegoria da ganância humana.
+alento|m|Ânimo, força para continuar.|fôlego, coragem|A carta do filho deu-lhe novo alento para seguir lutando.
+alfanje|m|Espada curta de lâmina curva.|cimitarra|O pirata ergueu o alfanje, cuja curva brilhou ao sol.
+algibeira|f|Bolso da roupa.|bolso|Tirou da algibeira duas moedas e um lenço amassado.
+algidez|f|Frio intenso, sobretudo do corpo.|frieza|A algidez das mãos do doente assustou a enfermeira.
+alijar|v|Lançar fora um peso; afastar alguém.|descartar|Para o barco não afundar, alijaram a carga ao mar.
+aliciar|v|Atrair alguém para um fim suspeito.|seduzir|Tentaram aliciar o vigia com dinheiro para abrir o portão.
+alinhavar|v|Costurar provisoriamente; esboçar.|esboçar|Alinhavou as ideias num guardanapo antes de escrever o discurso.
+altercação|f|Discussão acalorada.|bate-boca|A altercação sobre a herança acabou em portas batidas.
+altaneiro|a|Que se eleva muito; orgulhoso.|altivo|O pico altaneiro aparecia acima das nuvens.
+altruísmo|m|Disposição de ajudar os outros sem esperar retorno.|generosidade|Doar um rim a um desconhecido é puro altruísmo.
+alvissareiro|a|Que traz boas notícias.|promissor|Chegou o resultado alvissareiro: o exame não acusava nada.
+amainar|v|Perder a força (vento, chuva, raiva).|acalmar|Esperamos a tempestade amainar para voltar ao mar.
+amálgamar|v|Misturar coisas diferentes num todo.|fundir|O compositor amalgamava samba e música erudita na mesma canção.
+ambivalente|a|Que tem dois sentimentos ou valores opostos ao mesmo tempo.||Sentia algo ambivalente pelo pai: saudade e raiva.
+ameno|a|Suave, agradável.|brando|O clima ameno permitia jantar ao ar livre.
+amortalhar|v|Envolver um morto em pano.||As mulheres amortalharam o corpo num lençol de linho.
+amuado|a|Aborrecido e calado, de cara fechada.|emburrado|Ficou amuado num canto porque não o deixaram brincar.
+anacoreta|s|Pessoa que vive isolada para rezar e meditar.|eremita|O anacoreta vivia há anos sozinho numa gruta, orando.
+ancestral|m|Antepassado.|antepassado|O retrato mostrava um ancestral de bigode farto, morto há dois séculos.
+ancião|m|Homem muito idoso e respeitado.|velho|Os jovens se calaram para ouvir o conselho do ancião.
+andrajos|m|Roupas velhas e rasgadas.|trapos, farrapos|O mendigo cobria-se com andrajos que mal o protegiam do frio.
+anelar|v|Desejar muito.|ansiar|O prisioneiro anelava ver o céu sem grades.
+angariar|v|Conseguir pedindo ou conquistando.|arrecadar|Bateu de porta em porta para angariar fundos para a escola.
+animosidade|f|Hostilidade, antipatia.|rancor|A animosidade entre os vizinhos vinha de uma briga antiga.
+aniquilar|v|Destruir por completo.|exterminar|A geada aniquilou a plantação: não sobrou um pé.
+anuir|v|Concordar, consentir.|assentir|Sem dizer nada, anuiu com um leve movimento de cabeça.
+apaziguar|v|Acalmar, restabelecer a paz.|pacificar|A avó entrou na sala para apaziguar os netos que brigavam.
+aplacar|v|Diminuir a intensidade de fome, dor ou raiva.|saciar, acalmar|Um copo de água gelada aplacou a sede.
+apoquentar|v|Aborrecer com insistência.|importunar|Pare de me apoquentar com a mesma pergunta!
+aprazer|v|Agradar.|satisfazer|Faça como lhe aprouver: a escolha é sua.
+apregoar|v|Anunciar em voz alta.|proclamar|O vendedor apregoava as frutas pela rua.
+aprisco|m|Curral de ovelhas.|redil|Ao anoitecer, o pastor recolheu as ovelhas ao aprisco.
+aquiescer|v|Concordar, sobretudo cedendo.|assentir|Depois de muita insistência, o pai aquiesceu.
+arbítrio|m|Poder de decidir pela própria vontade.|vontade|A escolha ficou ao arbítrio de cada um.
+arcabouço|m|Estrutura que sustenta algo.|esqueleto|Da casa incendiada restou só o arcabouço de vigas.
+ardor|m|Calor intenso; entusiasmo.|fervor|Defendia a causa com o ardor de um recém-convertido.
+árduo|a|Difícil e cansativo.|penoso|Foi um trabalho árduo, de sol a sol.
+arenga|f|Discurso longo e maçante.|falatório|O prefeito soltou uma arenga de uma hora sobre os bueiros.
+argênteo|a|Cor de prata.|prateado|A lua punha reflexos argênteos sobre o rio.
+aridez|f|Secura; falta de vida ou de graça.|secura|A aridez do solo não deixava nada brotar.
+arraial|m|Pequeno povoado; lugar de festa popular.|vilarejo|O arraial tinha meia dúzia de casas e uma capela.
+arrefecer|v|Esfriar; perder o entusiasmo.|esfriar|Com o tempo, a paixão arrefeceu e viraram só conhecidos.
+arrivista|s|Quem quer subir na vida a qualquer custo.|oportunista|O arrivista bajulava quem pudesse lhe render um cargo.
+arrogar-se|v|Atribuir a si um direito que não tem.|apropriar-se|Arrogou-se o direito de mandar na casa alheia.
+arrolar|v|Fazer uma lista, incluir numa relação.|listar|O advogado arrolou três testemunhas no processo.
+artífice|s|Quem faz algo com arte; autor.|artesão|Foi o principal artífice do acordo de paz.
+ascender|v|Subir, elevar-se.|subir|Começou como office-boy e ascendeu à presidência.
+asfixiar|v|Impedir de respirar.|sufocar|A fumaça densa quase o asfixiou.
+asilo|m|Abrigo, proteção.|refúgio|Perseguido, pediu asilo na embaixada.
+aspergir|v|Borrifar água ou outro líquido.|espargir|Aspergiu água na roupa antes de passar o ferro.
+assanhado|a|Agitado, excitado; atrevido.|alvoroçado|As abelhas, assanhadas, saíram todas da colmeia.
+assertivo|a|Que afirma com clareza e segurança.|categórico|Foi assertiva: disse o que queria sem agredir ninguém.
+assolar|v|Devastar.|arrasar|Uma seca assolou a região por três anos.
+assomar|v|Aparecer num lugar alto ou de repente.|surgir|A figura do pai assomou à janela.
+assombro|m|Grande espanto.|pasmo|Olhou com assombro o mágico fazer a mesa flutuar.
+astúcia|f|Esperteza para enganar ou se sair bem.|manha|Com astúcia, o menino convenceu o irmão a lavar a louça no seu lugar.
+atalaia|f|Torre ou posto de vigia; sentinela.|vigia|Do alto da atalaia, o guarda avistou os navios.
+atarantado|a|Atrapalhado, sem saber o que fazer.|aturdido|Com três telefones tocando, ficou atarantado.
+atarefado|a|Cheio de afazeres.|ocupado|Atarefada com o casamento, mal parava para comer.
+atavio|m|Enfeite.|adorno|Vestia-se com simplicidade, sem atavios.
+atemporal|a|Que não depende da época.|eterno|O amor é um tema atemporal, que todo século retoma.
+atenuar|v|Diminuir a força ou a gravidade.|suavizar|A sombra das árvores atenuava o calor.
+aterrador|a|Que causa terror.|pavoroso|Um grito aterrador rompeu o silêncio da madrugada.
+atilado|a|Esperto, atento.|sagaz|Menino atilado, percebia tudo o que os adultos escondiam.
+átrio|m|Pátio de entrada de um edifício.|saguão|Os visitantes aguardavam no átrio do palácio.
+atroar|v|Fazer grande estrondo.|retumbar|Os canhões atroavam os ares.
+atrofiar|v|Perder força ou tamanho por falta de uso.|definhar|A perna engessada atrofiou em dois meses.
+atulhar|v|Encher demais.|abarrotar|Caixas velhas atulhavam o quarto até o teto.
+aturdir|v|Deixar tonto ou confuso.|atordoar|A pancada o aturdiu por alguns segundos.
+audácia|f|Coragem de arriscar; atrevimento.|ousadia|Teve a audácia de pedir emprestado a quem já devia.
+auferir|v|Obter lucro ou vantagem.|ganhar|Auferia bons lucros alugando as terras.
+augurar|v|Prever, desejar.|prognosticar|Todos auguravam um belo futuro ao rapaz.
+áulico|s|Bajulador que vive na corte ou junto do poder.|cortesão|Cercado de áulicos, o rei só ouvia elogios.
+áureo|a|De ouro; brilhante, glorioso.|dourado|Foi a época áurea do teatro na cidade.
+auscultar|v|Escutar com atenção, em especial o corpo; sondar.|sondar|O médico auscultou o peito do menino.
+avantajado|a|Maior que o comum.|corpulento|Um homem de porte avantajado ocupava dois assentos.
+avassalador|a|Que domina ou arrasa.|esmagador|Sentiu uma saudade avassaladora e não conteve o choro.
+aventar|v|Propor uma ideia como possibilidade.|sugerir|Aventou-se a hipótese de adiar a viagem.
+aversão|f|Repulsa forte.|repugnância|Tem aversão a injeção desde pequeno.
+avesso|a|Contrário, que não gosta.|hostil|Avesso a festas, saiu antes do bolo.
+avidez|f|Desejo intenso.|sofreguidão|Leu a carta com avidez, sem nem se sentar.
+aviltar|v|Rebaixar, tirar a dignidade ou o valor.|degradar|Aceitar aquele salário era aviltar o próprio trabalho.
+azedume|m|Mau humor, amargura.|acidez|Desde a demissão, responde a tudo com azedume.
+baço|a|Sem brilho, turva.|fosco|A luz baça do lampião mal mostrava os rostos.
+bailéu|m|Andaime suspenso.|andaime|Os pintores subiram no bailéu para alcançar o alto da fachada.
+baixeza|f|Ação indigna.|vileza|Ler o diário alheio é uma baixeza.
+balar|v|Soltar balidos, como a ovelha.|balir|O cordeiro perdido balava atrás da mãe.
+balaustrada|f|Fileira de pequenas colunas que forma um parapeito.|parapeito|Debruçou-se na balaustrada da varanda para ver a rua.
+balbuciar|v|Falar de modo incompleto e hesitante.|gaguejar|Nervoso, balbuciou um pedido de desculpas quase inaudível.
+baluarte|m|Fortaleza; aquilo que defende uma ideia.|bastião|O jornal foi um baluarte da liberdade naqueles anos.
+banal|a|Comum, sem nada de especial.|trivial|Começaram a brigar por um motivo banal: a tampa da pasta.
+bandear-se|v|Passar para o outro lado.|debandar|Às vésperas da eleição, bandeou-se para o partido rival.
+barganha|f|Troca ou negócio em que se busca vantagem.|permuta|Na barganha, deu um relógio velho por uma bicicleta.
+basto|a|Espesso, cerrado, numeroso.|denso|Tinha bastas sobrancelhas que quase se uniam.
+bastião|m|Parte avançada de fortaleza; defesa firme.|baluarte|A biblioteca era o último bastião de silêncio da escola.
+beatitude|f|Felicidade serena e profunda.|bem-aventurança|Dormia com um ar de beatitude, sorrindo.
+beligerante|a|Que está em guerra ou quer briga.|belicoso|Os países beligerantes recusaram a trégua.
+beneplácito|m|Aprovação, consentimento de quem manda.|aval|Só viajou com o beneplácito do pai.
+benesse|f|Vantagem ou favor recebido.|benefício|O cargo trazia benesses: carro, casa e motorista.
+benfeitor|m|Quem faz o bem a alguém ou a uma causa.|patrono|O órfão nunca soube quem era o benfeitor que pagava seus estudos.
+berrante|a|De cor muito viva e chamativa.|gritante|Apareceu com uma gravata amarela berrante.
+bisonho|a|Inexperiente, desajeitado.|novato|O soldado bisonho segurava o fuzil ao contrário.
+blandícia|f|Carinho, palavra doce.|afago|Com blandícias, convenceu o avô a contar mais uma história.
+blasfêmia|f|Ofensa ao que se considera sagrado.|sacrilégio|Gritar contra os santos foi visto como blasfêmia.
+boçal|a|Grosseiro e ignorante.|rude|O sujeito boçal ria alto no meio do velório.
+bojo|m|Parte arredondada e saliente; o interior de algo.|âmago|No bojo da reforma vinham outras mudanças que ninguém leu.
+bonachão|a|De gênio bom, simples e paciente.|pacato|O padeiro bonachão dava pão a quem não podia pagar.
+borrasca|f|Tempestade violenta e rápida.|temporal|A borrasca virou o barco em poucos minutos.
+bramir|v|Soltar urro forte, como fera ou mar bravo.|rugir|O mar bramia contra os rochedos.
+brandir|v|Agitar uma arma ou objeto no ar.|empunhar|Saiu à porta brandindo a vassoura contra o invasor.
+brando|a|Suave, fraco, sem violência.|ameno|Cozinhe em fogo brando para não queimar.
+bravata|f|Ameaça ou valentia só de boca.|fanfarronice|Dizia que enfrentaria dez, mas era tudo bravata.
+breu|m|Escuridão total.|escuridão|Faltou luz e a casa virou um breu.
+brio|m|Sentimento de dignidade e coragem.|pundonor|Ferido em seu brio, treinou até vencer quem o humilhara.
+bruma|f|Nevoeiro.|névoa|O navio desapareceu na bruma da manhã.
+brusco|a|Repentino e áspero.|abrupto|Uma freada brusca jogou todos para a frente.
+bulir|v|Mexer, tocar; provocar.|mexer|Não bula nos papéis que estão sobre a mesa.
+burburinho|m|Som confuso de muitas vozes baixas.|murmúrio|Um burburinho percorreu a sala quando a noiva atrasou.
+cabotino|a|Que faz de tudo para aparecer e ser elogiado.|presunçoso|O cabotino interrompia todos para falar dos próprios prêmios.
+caçoar|v|Zombar, fazer troça.|troçar|Os primos caçoavam do seu chapéu de palha.
+cadência|f|Ritmo regular.|compasso|Os remadores batiam os remos na mesma cadência.
+cadinho|m|Vaso para fundir metais; lugar onde tudo se mistura.||O porto era um cadinho de línguas e costumes.
+caduco|a|Velho demais, sem validade.|obsoleto|Aquela lei caduca ainda proibia assobiar na praça.
+caiar|v|Pintar com cal.|branquear|Todo dezembro caiavam a fachada da casa.
+caipora|f|Má sorte; ser lendário das matas.|azar|Era tanta caipora que o guarda-chuva quebrou no primeiro temporal.
+calabouço|m|Prisão subterrânea.|masmorra|Jogaram o rebelde no calabouço úmido do castelo.
+calcinar|v|Queimar até virar cinza ou cal.|carbonizar|O incêndio calcinou as vigas da igreja.
+cálido|a|Quente, acolhedor.|caloroso|Uma brisa cálida soprava do mar.
+calvário|m|Longo sofrimento.|martírio|Conseguir o documento foi um calvário de seis meses.
+canastra|f|Cesta larga com tampa.|cesto|Guardava as roupas de inverno numa canastra de palha.
+cancioneiro|m|Coletânea de canções ou poemas.|coletânea|O cancioneiro popular guarda histórias que ninguém escreveu.
+candura|f|Pureza, inocência.|ingenuidade|Perguntou, com candura, se os peixes dormiam.
+canícula|f|Calor muito forte.|calorão|Na canícula de janeiro, até os cachorros buscavam sombra.
+cantilena|f|Canto ou queixa monótona e repetida.|ladainha|Todo dia a mesma cantilena sobre o preço do tomate.
+caprichoso|a|Que muda de vontade sem motivo; cuidadoso no fazer.|voluntarioso|O clima caprichoso fazia sol e chuva na mesma hora.
+carência|f|Falta do que é necessário.|escassez|A carência de médicos deixava o posto lotado.
+carestia|f|Preços muito altos.|encarecimento|Com a carestia, a carne sumiu da mesa.
+carmim|m|Vermelho muito vivo.|escarlate|Pintou os lábios de carmim antes de sair.
+carniceiro|a|Cruel, que gosta de sangue.|sanguinário|O tirano carniceiro mandava matar por qualquer suspeita.
+casario|m|Conjunto de casas.||Do morro se via o casario branco descendo até o mar.
+casuísmo|m|Regra ou decisão feita sob medida para um caso, por interesse.||Mudar a lei às vésperas da eleição foi puro casuísmo.
+catalisar|v|Provocar ou acelerar um processo.|acelerar|O discurso catalisou a revolta que já fervia.
+catre|m|Cama estreita e pobre.||Dormia num catre de tábuas, sem colchão.
+caudatário|a|Que segue servilmente outro.|subserviente|Era um político caudatário: repetia tudo o que o chefe dizia.
+cáustico|a|Que corrói; muito irônico e ferino.|mordaz|Com humor cáustico, não poupava nem a própria mãe.
+cautela|f|Cuidado para evitar dano.|prudência|Por cautela, guardou uma cópia da chave com a vizinha.
+cediço|a|Sabido de todos, batido.|notório|É cediço que ninguém aprende sem praticar.
+ceifar|v|Cortar a colheita; tirar a vida.|segar|A epidemia ceifou milhares de vidas.
+célebre|a|Famoso.|afamado|O célebre pianista lotava os teatros.
+celibato|m|Estado de quem não se casa.||Os monges faziam voto de celibato.
+cerrar|v|Fechar.|fechar|Cerrou os punhos para não responder.
+cerzir|v|Remendar um tecido com pontos miúdos.|remendar|A avó cerzia as meias furadas à luz do abajur.
+cessar|v|Parar, acabar.|interromper|Quando a chuva cessou, as crianças voltaram ao quintal.
+cetro|m|Bastão que simboliza o poder de um rei.||O rei ergueu o cetro e a sala se calou.
+chaga|f|Ferida aberta; grande mal.|úlcera|A corrupção é uma chaga que não fecha.
+chancela|f|Aprovação oficial.|aval|O projeto só saiu com a chancela do diretor.
+charada|f|Enigma.|adivinha|O sumiço das chaves virou uma charada.
+charco|m|Terreno alagado e lamacento.|pântano|Os sapos coaxavam no charco atrás da casa.
+chasco|m|Zombaria, gracejo ofensivo.|escárnio|Aguentou os chascos dos colegas sem revidar.
+chibata|f|Vara ou correia para açoitar.|açoite|O feitor estalava a chibata no ar.
+chofre|m|Pancada súbita; "de chofre" é de repente.||A notícia veio de chofre, sem aviso.
+choupana|f|Casa rústica e pobre.|cabana|O pescador morava numa choupana de palha à beira-mar.
+chusma|f|Grande quantidade de gente.|multidão|Uma chusma de curiosos cercou o carro capotado.
+cicatriz|f|Marca deixada por ferida.|sinal|A guerra deixou cicatrizes no corpo e na memória.
+cicerone|s|Guia que mostra um lugar aos visitantes.|guia|Meu primo serviu de cicerone pelas ruas antigas.
+cimo|m|O ponto mais alto.|cume|No cimo do morro havia uma cruz.
+cingir|v|Rodear, apertar em volta.|cercar|Uma faixa vermelha cingia-lhe a cintura.
+cintilar|v|Brilhar tremendo.|faiscar|As luzes da cidade cintilavam ao longe.
+circundar|v|Rodear.|contornar|Um fosso circundava o castelo.
+cisma|f|Ideia fixa ou desconfiança; divisão de um grupo.|teima|Ficou com a cisma de que o vizinho o espiava.
+cizânia|f|Discórdia plantada entre pessoas.|desavença|Com fofocas, semeou a cizânia entre os irmãos.
+clamar|v|Pedir aos gritos.|bradar|O povo clamava por justiça diante do tribunal.
+clamor|m|Grito de protesto ou súplica.|brado|O clamor das ruas obrigou o governo a recuar.
+clarim|m|Instrumento de sopro de som agudo.|corneta|O toque do clarim acordou o quartel.
+clarividência|f|Capacidade de ver as coisas com grande clareza.|lucidez|Com clarividência, previu a crise um ano antes.
+clausura|f|Vida reclusa num convento; isolamento.|reclusão|Passou trinta anos na clausura, sem ver a rua.
+clemência|f|Perdão ou brandura de quem pode punir.|indulgência|O réu pediu clemência ao juiz.
+coação|f|Uso de força ou ameaça para obrigar.|constrangimento|Assinou sob coação, com um homem armado ao lado.
+coalhar|v|Talhar o leite; encher completamente.|apinhar|Barcos coalhavam a baía no dia da festa.
+coesão|f|União firme entre as partes.|unidade|Sem coesão, o time de craques perdia para times fracos.
+coetâneo|a|Da mesma época ou idade.|contemporâneo|Os dois poetas eram coetâneos e frequentavam o mesmo café.
+cogente|a|Que obriga, que não se pode recusar.|imperativo|Havia razões cogentes para partir naquela noite.
+colear|v|Mover-se em curvas como uma cobra.|serpentear|A estrada coleava serra abaixo.
+colérico|a|Que se enfurece facilmente.|irascível|Colérico, atirou o copo por causa de uma piada.
+coligir|v|Reunir, juntar o que está disperso.|compilar|Passou anos coligindo as cartas do escritor.
+colimar|v|Ter como objetivo.|visar|Todas as medidas colimavam o mesmo fim: economizar água.
+colisão|f|Choque entre corpos ou ideias.|batida|A colisão dos dois caminhões fechou a estrada.
+colóquio|m|Conversa; encontro para debater.|diálogo|Os amantes trocavam colóquios em voz baixa no jardim.
+comarca|f|Região sob a autoridade de um juiz.|circunscrição|O processo correu na comarca vizinha.
+comensal|s|Quem come à mesma mesa.|conviva|Os comensais brindaram ao anfitrião.
+cominar|v|Fixar uma pena para quem desobedecer.|impor|A sentença cominava multa diária em caso de atraso.
+comoção|f|Abalo emocional forte, muitas vezes coletivo.|emoção|A morte do cantor causou comoção em todo o país.
+compêndio|m|Livro que resume um assunto.|manual|Estudou num compêndio de anatomia de mil páginas.
+compelir|v|Obrigar, forçar.|coagir|A fome o compeliu a vender o relógio do pai.
+complacente|a|Que tolera demais para agradar.|condescendente|Pais complacentes deixavam o menino fazer tudo.
+compleição|f|Constituição física de uma pessoa.|porte|De compleição robusta, carregava dois sacos de uma vez.
+complacência|f|Disposição de tolerar ou agradar.|condescendência|O juiz não teve complacência com o reincidente.
+compulsar|v|Folhear e examinar documentos ou livros.|consultar|Compulsou velhos registros atrás do nome do bisavô.
+compulsório|a|Obrigatório.|forçado|O voto era compulsório para todos os adultos.
+comutar|v|Trocar uma pena por outra mais leve; permutar.|substituir|O governador comutou a pena de morte em prisão.
+concernir|v|Dizer respeito.|referir-se|No que concerne ao pagamento, nada mudou.
+conciso|a|Que diz muito com poucas palavras.|sucinto|Escreveu um bilhete conciso: "Volto às oito. Alimente o gato."
+concórdia|f|Paz e acordo entre pessoas.|harmonia|Depois de anos de briga, reinava a concórdia na família.
+condescender|v|Ceder por bondade ou paciência.|transigir|Condescendeu em ouvir o neto tocar bateria por uma hora.
+condoer-se|v|Sentir pena.|compadecer-se|Condoeu-se do cachorro molhado e o levou para casa.
+confabular|v|Conversar em voz baixa, trocando segredos.|cochichar|Os dois confabulavam no canto, olhando para os lados.
+confinar|v|Prender ou manter num limite; fazer fronteira.|enclausurar|A doença o confinou ao quarto por um mês.
+confrade|m|Companheiro de irmandade ou de profissão.|colega|O poeta leu os versos aos confrades da academia.
+conjurar|v|Tramar contra; afastar um mal.|conspirar|Os nobres conjuraram para derrubar o rei.
+conspurcar|v|Sujar, manchar.|macular|O escândalo conspurcou o nome da instituição.
+constranger|v|Obrigar; deixar sem graça.|embaraçar|Os elogios em público o constrangeram.
+contemporizar|v|Ceder ou adiar para evitar conflito.|transigir|Em vez de enfrentar o filho, a mãe preferiu contemporizar.
+contenda|f|Briga, disputa.|litígio|A contenda pelas terras durou três gerações.
+contíguo|a|Que está ao lado, encostado.|adjacente|Ouvia-se tudo do quarto contíguo.
+contristar|v|Entristecer.|afligir|A notícia contristou a todos na mesa.
+contrito|a|Arrependido.|compungido|Contrito, confessou que tinha quebrado o vaso.
+contumélia|f|Ofensa, insulto.|afronta|Não respondeu às contumélias gritadas da calçada.
+contundente|a|Que fere ou convence com força.|incisivo|A foto foi uma prova contundente.
+convalescer|v|Recuperar-se depois de uma doença.|restabelecer-se|Passou o mês na fazenda para convalescer da pneumonia.
+convergir|v|Dirigir-se ao mesmo ponto.|confluir|Todas as ruas convergem para a praça.
+convicto|a|Plenamente convencido.|certo|Vegetariano convicto, não provou nem o caldo.
+convívio|m|Vida em companhia.|convivência|O convívio diário transformou os colegas em amigos.
+copioso|a|Abundante.|farto|Uma chuva copiosa caiu a noite toda.
+coadjuvar|v|Ajudar, auxiliar.|colaborar|Dois aprendizes coadjuvavam o mestre na oficina.
+corcel|m|Cavalo veloz e bonito.|ginete|O cavaleiro montou seu corcel negro e partiu a galope.
+cordato|a|Sensato e fácil de acordo.|conciliador|Homem cordato, preferia ceder a discutir.
+coruscar|v|Brilhar muito, faiscar.|cintilar|As espadas coruscavam ao sol.
+cotejar|v|Comparar.|confrontar|Cotejando as duas cartas, viu que a letra não era a mesma.
+couraça|f|Armadura do peito; proteção.|blindagem|A ironia era sua couraça contra a mágoa.
+cróceo|a|Da cor do açafrão, amarelo-avermelhado.|açafroado|O céu ganhou um tom cróceo ao entardecer.
+crédulo|a|Que acredita em tudo.|ingênuo|Crédulo, mandou dinheiro a um príncipe que nunca existiu.
+crepitar|v|Estalar, como lenha no fogo.|estalar|A lenha crepitava na lareira.
+crisol|m|Vaso de fundir metais; prova que revela o valor.|cadinho|A guerra foi o crisol em que se forjou seu caráter.
+crivar|v|Furar em muitos pontos; encher de.|perfurar|Crivaram o candidato de perguntas.
+cruento|a|Sangrento.|sanguinolento|Foi uma batalha cruenta, com milhares de mortos.
+cuidoso|a|Pensativo, preocupado.|apreensivo|Voltou cuidoso, remoendo o que o médico dissera.
+culminar|v|Chegar ao ponto mais alto.|atingir|A briga culminou com a saída dos dois sócios.
+cultor|m|Quem se dedica a uma arte ou estudo.|adepto|Era um cultor do bom português.
+cumeeira|f|A parte mais alta do telhado.|espigão|O galo cantava empoleirado na cumeeira.
+cumular|v|Encher de algo, em geral favores.|acumular|Cumulou a neta de presentes.
+cúpido|a|Que cobiça riquezas.|ambicioso|Os herdeiros cúpidos já contavam a prata da casa.
+curador|m|Quem cuida de bens ou organiza uma exposição.|administrador|O curador escolheu as telas que seriam expostas.
+cutelo|m|Faca larga e pesada.|facão|O açougueiro partiu o osso com o cutelo.
+dardejar|v|Lançar como dardos (olhares, raios).|arremessar|Seus olhos dardejavam ódio.
+debelar|v|Vencer, dominar um mal.|extinguir|Os bombeiros debelaram o fogo antes do amanhecer.
+debicar|v|Zombar de leve; comer muito pouco.|caçoar|Sem fome, apenas debicou o jantar.
+debutar|v|Estrear.|estrear|Debutou nos palcos aos sessenta anos.
+decaído|a|Que perdeu a posição ou o vigor.|arruinado|Morava num bairro decaído, de casarões sem telhas.
+decalque|m|Cópia de um desenho por cima; imitação.|cópia|O segundo romance era um decalque do primeiro.
+decantar|v|Exaltar em versos; separar um líquido do depósito.|enaltecer|Os poetas decantaram a beleza daquela baía.
+decoro|m|Comportamento digno e respeitoso.|compostura|Gritar no plenário fere o decoro.
+decretar|v|Determinar oficialmente.|ordenar|O prefeito decretou feriado no dia da enchente.
+dédalo|m|Labirinto; confusão de caminhos.|labirinto|Perdeu-se no dédalo de ruelas do mercado.
+deferência|f|Atenção respeitosa.|consideração|Tratava os mais velhos com deferência, cedendo-lhes o lugar.
+deferir|v|Atender um pedido.|conceder|O juiz deferiu o pedido e soltou o preso.
+definhar|v|Enfraquecer aos poucos.|murchar|Sem o dono, o cão parou de comer e definhou.
+defraudar|v|Enganar para tirar proveito.|lesar|O gerente defraudou os clientes por anos.
+degredo|m|Pena de ser mandado para longe da terra.|desterro|Condenado ao degredo, nunca mais viu Lisboa.
+delatar|v|Denunciar alguém.|entregar|Preso, delatou os cúmplices para reduzir a pena.
+deleitar|v|Dar grande prazer.|encantar|A voz da cantora deleitava o salão.
+delgado|a|Fino, magro.|esguio|Um fio delgado de fumaça subia da chaminé.
+delíquio|m|Desmaio.|desfalecimento|Com o calor da igreja, teve um delíquio.
+delongar|v|Demorar, adiar.|protelar|Não delongue mais: diga logo o que houve.
+demasia|f|Excesso.|exagero|Comeu em demasia e passou mal.
+demover|v|Fazer alguém desistir.|dissuadir|Nada conseguiu demovê-lo da ideia de partir.
+denotar|v|Indicar, revelar.|demonstrar|As olheiras denotavam noites sem dormir.
+deplorar|v|Lamentar muito.|lastimar|Deplorou não ter visitado o amigo a tempo.
+depor|v|Prestar depoimento; tirar do cargo.|testemunhar|Os militares depuseram o presidente.
+depredar|v|Destruir bens alheios.|vandalizar|A torcida furiosa depredou o ônibus.
+derrear|v|Curvar, deixar sem forças.|prostrar|O peso dos sacos derreava o carregador.
+derrisão|f|Zombaria desdenhosa.|escárnio|Sua proposta foi recebida com derrisão.
+desafeto|m|Pessoa com quem se tem inimizade.|inimigo|Sentaram o noivo ao lado de um antigo desafeto.
+desagravo|m|Reparação de uma ofensa.|reparação|Os colegas fizeram um ato de desagravo ao professor insultado.
+desairoso|a|Sem elegância; que envergonha.|deselegante|Saiu de modo desairoso, tropeçando nos convidados.
+desalinho|m|Desordem na aparência.|desarrumação|Surgiu à porta em desalinho, de cabelo em pé.
+desapego|m|Falta de apego.|desprendimento|Com desapego, doou todos os livros que já lera.
+desarraigar|v|Arrancar pela raiz.|extirpar|É difícil desarraigar um hábito de vinte anos.
+desassombro|m|Coragem, franqueza sem medo.|ousadia|Falou com desassombro diante dos poderosos.
+desatar|v|Desfazer o nó; começar de repente.|soltar|Desatou a chorar no meio da rua.
+desbaratar|v|Desfazer, derrotar; gastar à toa.|dissipar|A polícia desbaratou a quadrilha.
+descalabro|m|Grande ruína ou desordem.|desastre|As contas da empresa eram um descalabro.
+descomunal|a|Muito maior que o normal.|enorme|Trouxeram uma abóbora descomunal, que dois homens carregavam.
+desditoso|a|Infeliz, sem sorte.|desventurado|O desditoso rapaz perdeu o trem, a mala e a noiva.
+desencargo|m|Alívio de cumprir uma obrigação.|alívio|Por desencargo de consciência, voltou para ver se trancara a porta.
+desenfreado|a|Sem controle.|desmedido|Uma corrida desenfreada às compras esvaziou as prateleiras.
+desenlace|m|Desfecho.|final|O desenlace do caso surpreendeu a todos.
+desertar|v|Abandonar o posto ou o grupo.|fugir|O soldado desertou na véspera da batalha.
+desfaçatez|f|Falta de vergonha.|descaramento|Teve a desfaçatez de pedir o troco do dinheiro que roubou.
+desfalecer|v|Perder as forças ou os sentidos.|desmaiar|Desfaleceu nos braços da irmã ao ouvir a notícia.
+desfastio|m|O que distrai e tira o tédio.|passatempo|Fazia palavras cruzadas por desfastio.
+desfraldar|v|Abrir ao vento (bandeira, vela).|hastear|Desfraldaram as velas e o barco ganhou o mar.
+designar|v|Indicar, nomear para algo.|nomear|Designaram a mais jovem para falar pelo grupo.
+desígnio|m|Intenção, plano.|propósito|Ninguém conhecia os desígnios do misterioso hóspede.
+desjejum|m|A primeira refeição do dia.|café da manhã|Tomou um desjejum de pão e café antes da estrada.
+deslindar|v|Esclarecer algo complicado.|desvendar|O delegado deslindou o caso em dois dias.
+desmantelar|v|Desfazer, demolir.|desmontar|Desmantelaram o esquema de fraude.
+desmesurado|a|Fora de medida.|excessivo|Tinha um orgulho desmesurado do próprio bigode.
+desnorteado|a|Sem rumo, confuso.|desorientado|Saiu desnorteado, sem saber para onde ir.
+desolar|v|Arrasar; causar profunda tristeza.|devastar|A partida do filho a desolou.
+despeito|m|Mágoa por se sentir preterido.|ressentimento|Criticou o prêmio do colega por puro despeito.
+déspota|s|Governante ou pessoa que manda com tirania.|tirano|Em casa, era um déspota: ninguém podia discordar.
+desprendido|a|Que não se apega a bens.|desapegado|Desprendida, emprestava o carro a quem pedisse.
+desterro|m|Expulsão da própria terra; solidão.|exílio|No desterro, escrevia cartas que nunca chegavam.
+destoar|v|Não combinar, desafinar.|divergir|A gargalhada destoava do clima do velório.
+destreza|f|Habilidade, agilidade.|perícia|Descascava a laranja com destreza, numa só tira.
+destro|a|Hábil; que usa a mão direita.|ágil|O destro esgrimista desarmou o rival num golpe.
+desvairar|v|Perder o juízo.|delirar|A febre o fazia desvairar e chamar por gente morta.
+desvanecer|v|Desaparecer aos poucos.|esvair-se|Com o sol, a neblina se desvaneceu.
+desventura|f|Infelicidade, má sorte.|infortúnio|Contou suas desventuras: dois naufrágios e um casamento.
+detrator|m|Quem fala mal para diminuir.|difamador|Os detratores não leram uma página do livro.
+devaneio|m|Sonho acordado.|fantasia|Perdido em devaneios, deixou o leite derramar.
+devassar|v|Invadir e expor o que é reservado.|invadir|A janela nova devassava o quintal dos vizinhos.
+devoto|a|Muito religioso; dedicado.|fervoroso|Devota de Santo Antônio, acendia uma vela toda terça.
+dicção|f|Modo de pronunciar as palavras.|pronúncia|O locutor tinha uma dicção clara, sílaba por sílaba.
+dilacerar|v|Rasgar com violência; causar grande dor.|despedaçar|A notícia dilacerou seu coração.
+dilapidar|v|Gastar ou destruir um patrimônio.|esbanjar|Dilapidou a fortuna do avô em apostas.
+dilatar|v|Aumentar o tamanho; prolongar.|expandir|O calor dilatou os trilhos.
+dileto|a|Querido, preferido.|predileto|Dirigiu a carta ao seu dileto amigo.
+diluir|v|Dissolver em líquido; enfraquecer.|dissolver|Diluiu o suco em água.
+dimanar|v|Brotar, originar-se.|emanar|A autoridade dimana da confiança do povo.
+dínamo|m|Gerador de energia; pessoa muito ativa.||A diretora era um dínamo: resolvia dez coisas antes do almoço.
+diretriz|f|Orientação a seguir.|norma|A empresa mudou as diretrizes de atendimento.
+discernir|v|Perceber a diferença entre as coisas.|distinguir|No escuro, não dava para discernir quem era quem.
+discorrer|v|Falar longamente sobre algo.|dissertar|Discorreu por uma hora sobre abelhas.
+discrepância|f|Diferença, desacordo.|divergência|Havia discrepância entre o recibo e o valor cobrado.
+dissensão|f|Desacordo entre pessoas.|divergência|A dissensão no partido acabou em racha.
+dissipar|v|Desfazer, fazer sumir; esbanjar.|dispersar|Uma explicação simples dissipou as dúvidas.
+dissoar|v|Soar mal; discordar.|destoar|Só uma voz dissoava no coro de elogios.
+dissuadir|v|Convencer a desistir.|demover|Tentei dissuadi-lo de viajar com aquela chuva.
+distender|v|Esticar; aliviar a tensão.|relaxar|Uma piada distendeu o ambiente.
+divagar|v|Falar ou pensar fugindo do assunto.|desviar-se|O professor começou pela história romana e divagou até a receita de pão.
+divisar|v|Avistar, enxergar ao longe.|vislumbrar|Do convés, divisaram as primeiras luzes da costa.
+dizimar|v|Destruir grande parte de uma população.|aniquilar|A praga dizimou o rebanho.
+doidivanas|s|Pessoa leviana, sem juízo.|estroina|O doidivanas vendeu a cama para ir ao baile.
+dolo|m|Intenção de enganar ou causar dano.|má-fé|Provou-se que houve dolo: ele sabia do defeito.
+dorso|m|Costas.|lombo|O menino dormia sobre o dorso do cavalo.
+douradura|f|Camada dourada que reveste algo.||A douradura do altar já descascava.
+dúbio|a|Que deixa dúvida.|ambíguo|Seu passado era dúbio: ninguém sabia de onde vinha o dinheiro.
+dúctil|a|Que se molda ou estica sem quebrar; dócil.|maleável|O ouro é tão dúctil que vira fio finíssimo.
+duelo|m|Combate entre duas pessoas; disputa.|confronto|Resolveram a ofensa num duelo ao amanhecer.
+dúlcido|a|Doce, suave.|meigo|Sua voz dúlcida fazia a criança adormecer.
+ebriedade|f|Estado de quem está bêbado ou fora de si.|embriaguez|Na ebriedade da vitória, prometeu pagar a conta de todos.
+ebulição|f|Fervura; grande agitação.|efervescência|O país estava em ebulição, com greves todo dia.
+eclodir|v|Surgir de repente; sair do ovo.|irromper|Uma revolta eclodiu na madrugada.
+ecumênico|a|Que reúne diferentes religiões ou grupos.|universal|Fizeram um culto ecumênico com padre, pastor e rabino.
+edificante|a|Que dá bom exemplo moral.|instrutivo|A história do bombeiro que voltou para salvar o gato é edificante.
+efeméride|f|Data ou fato que se comemora.|aniversário|O jornal publicava as efemérides de cada dia.
+efervescente|a|Que borbulha; cheio de agitação.|agitado|Era um bairro efervescente, com música em cada esquina.
+efetivar|v|Tornar real ou definitivo.|concretizar|Depois de três meses de teste, efetivaram o rapaz.
+efígie|f|Imagem de uma pessoa, como em moeda.|retrato|A moeda antiga trazia a efígie do imperador.
+efusivo|a|Que demonstra afeto com entusiasmo.|caloroso|Recebeu-nos de modo efusivo, com abraços e gritos.
+egresso|a|Que saiu de um lugar ou instituição.||O programa emprega pessoas egressas do sistema prisional.
+eivado|a|Cheio de falhas ou de algo ruim.|viciado|O relatório estava eivado de erros.
+ejetar|v|Lançar para fora.|expelir|O piloto se ejetou antes da queda.
+elã|m|Impulso, entusiasmo.|vigor|Voltou das férias com novo elã.
+elegia|f|Poema de lamento, em geral por uma morte.||Escreveu uma elegia ao amigo morto.
+eloquente|a|Que fala bem e convence; muito expressivo.|expressivo|O silêncio dela foi mais eloquente que qualquer resposta.
+emanar|v|Sair, desprender-se de.|exalar|Um calor agradável emanava do forno.
+emaranhado|m|Conjunto de coisas enroladas ou confusas.|enredo|Perdeu-se num emaranhado de fios e siglas.
+embargar|v|Impedir; a emoção embargar a voz é travá-la.|obstruir|Com a voz embargada, não conseguiu terminar o discurso.
+embate|m|Choque, confronto.|colisão|O embate das ondas abalava o cais.
+embevecido|a|Encantado.|extasiado|O avô, embevecido, via a neta dançar.
+emblema|m|Figura que representa algo.|símbolo|A coruja é o emblema da sabedoria.
+embotar|v|Tirar o corte ou a sensibilidade.|entorpecer|A rotina embotou sua curiosidade.
+embrenhar-se|v|Meter-se num lugar fechado, como o mato.|adentrar|Os fugitivos se embrenharam na mata.
+embuçar|v|Cobrir o rosto para não ser reconhecido.|encobrir|Um homem embuçado na capa esperava na esquina.
+embuir|v|Encher de um sentimento ou ideia.|imbuir|Embuído de coragem, bateu à porta do chefe.
+emergir|v|Vir à tona, aparecer.|surgir|O mergulhador emergiu com uma concha na mão.
+emigrar|v|Sair do próprio país para viver em outro.|expatriar-se|O avô emigrou da Itália com uma mala só.
+eminente|a|Que se destaca pelo valor ou posição.|ilustre|Um eminente cientista presidiu a banca.
+emissário|m|Pessoa enviada com uma missão ou recado.|mensageiro|O rei mandou um emissário propor a paz.
+empalidecer|v|Ficar pálido.|descorar|Empalideceu ao reconhecer a letra na carta.
+empanar|v|Tirar o brilho.|ofuscar|O erro não empana uma carreira de trinta anos.
+empáfia|f|Orgulho vazio, ar de superioridade.|arrogância|Cheio de empáfia, nem respondeu ao bom-dia.
+empecilho|m|O que atrapalha.|obstáculo|A falta de documento foi o único empecilho.
+empedrar|v|Ficar duro como pedra; calçar com pedras.|endurecer|A farinha empedrou com a umidade.
+empenho|m|Dedicação para conseguir algo.|afinco|Graças ao empenho da turma, a feira saiu.
+emplumado|a|Coberto de penas ou enfeitado com plumas.||Os cavaleiros emplumados desfilavam pela praça.
+empobrecer|v|Ficar ou tornar pobre.|depauperar|Três secas seguidas empobreceram a região.
+empolado|a|Cheio de palavras pomposas.|rebuscado|Fez um discurso empolado que ninguém entendeu.
+emular|v|Imitar tentando igualar ou superar.|rivalizar|O aprendiz emulava o mestre em cada traço.
+encalço|m|Perseguição de perto.|rastro|A polícia saiu no encalço do ladrão.
+encarniçado|a|Feroz, muito disputado.|renhido|Foi uma luta encarniçada até o último minuto.
+encetar|v|Começar.|iniciar|Encetaram viagem antes do sol nascer.
+encimar|v|Estar no alto de.|coroar|Um galo de ferro encimava a torre.
+encômio|m|Elogio.|louvor|O livro recebeu encômios de toda a crítica.
+enclausurar|v|Prender ou isolar.|confinar|Enclausurou-se no quarto para terminar o romance.
+encorpado|a|Que tem corpo, consistência.|denso|Um vinho encorpado, escuro na taça.
+encurralar|v|Fechar sem saída.|acuar|Encurralaram a onça contra o barranco.
+endêmico|a|Próprio de um lugar; que ali persiste.|nativo|A corrupção parecia endêmica na repartição.
+endossar|v|Apoiar; assinar o verso de um cheque.|apoiar|Endosso tudo o que ela disse.
+enfadonho|a|Que causa tédio.|maçante|Foi uma reunião enfadonha, de três horas.
+enfastiar|v|Causar tédio ou fastio.|entediar|Enfastiou-se da festa antes da meia-noite.
+enfermo|a|Doente.|adoentado|Visitava o tio enfermo todas as tardes.
+enfronhar-se|v|Envolver-se a fundo num assunto.|inteirar-se|Enfronhou-se na história da família e não saiu mais do cartório.
+engalanar|v|Enfeitar com luxo ou alegria.|adornar|A vila se engalanou para a festa do padroeiro.
+engendrar|v|Criar, inventar (um plano).|arquitetar|Engendrou um plano para surpreender a mãe.
+engodo|m|Isca para enganar.|embuste|O sorteio grátis era um engodo para pegar os dados.
+engolfar|v|Envolver por completo.|tragar|A escuridão engolfou a estrada.
+enlace|m|União; casamento.|matrimônio|A família celebrou o enlace dos dois.
+enleio|m|Embaraço, confusão; encanto.|perplexidade|Diante da pergunta, ficou num enleio sem saber o que dizer.
+enlutar|v|Cobrir de luto.|entristecer|A tragédia enlutou a cidade.
+enobrecer|v|Tornar nobre ou digno.|dignificar|O trabalho bem feito o enobrecia.
+enovelar|v|Enrolar; confundir.|enredar|O gato enovelou-se na linha de tricô.
+enraizado|a|Fixo, arraigado.|arraigado|É um costume enraizado no interior.
+enredo|m|Sequência dos acontecimentos de uma história.|trama|O enredo do romance gira em torno de uma carta perdida.
+enrijecer|v|Ficar rijo.|endurecer|Os músculos enrijeceram de frio.
+ensandecer|v|Enlouquecer.|alucinar|O barulho da obra quase o fez ensandecer.
+ensejar|v|Dar ocasião a.|propiciar|A chuva ensejou uma longa conversa na varanda.
+entediar|v|Causar tédio.|enfastiar|A espera no banco o entediava.
+entrave|m|Obstáculo.|empecilho|A burocracia é o maior entrave ao projeto.
+entrementes|d|Enquanto isso.|nesse ínterim|Eles discutiam; entrementes, o bolo queimava.
+entronizar|v|Colocar no trono; exaltar.|coroar|A cidade entronizou o jogador como herói.
+entrever|v|Ver de modo incompleto.|vislumbrar|Pela fresta, entreviu uma luz acesa.
+enunciar|v|Expressar com clareza.|declarar|Enunciou a regra antes de começar o jogo.
+envergar|v|Vestir (uma roupa solene); curvar.|trajar|Envergou a farda pela última vez.
+enveredar|v|Seguir por um caminho.|encaminhar-se|A conversa enveredou pela política e azedou.
+envilecer|v|Tornar vil, rebaixar.|degradar|A ganância o envileceu aos olhos de todos.
+enxergar|v|Ver, perceber.|avistar|Sem óculos, não enxergava o letreiro.
+épico|a|Grandioso, digno de epopeia.|heroico|Foi uma virada épica nos acréscimos.
+epidérmico|a|Superficial, da pele.|superficial|Sua reação foi epidérmica: nem pensou antes de gritar.
+epistolar|a|Relativo a cartas.||É um romance epistolar, contado só por cartas.
+epitáfio|m|Inscrição num túmulo.||Seu epitáfio dizia apenas: "Enfim, sossego".
+epítome|m|Resumo; exemplo perfeito de algo.|síntese|Ele era o epítome da gentileza.
+equânime|a|Justo e sereno, que não toma partido.|imparcial|O professor era equânime: ouvia os dois lados.
+equidade|f|Justiça que considera cada caso.|imparcialidade|Dividiu a herança com equidade.
+erário|m|Dinheiro público.|tesouro|A obra custou caro ao erário.
+ereto|a|Em pé, reto.|aprumado|Aos noventa anos, ainda andava ereto.
+ergástulo|m|Prisão, cárcere.|masmorra|Apodreceu anos num ergástulo sem janela.
+eriçar|v|Arrepiar, levantar os pelos.|ouriçar|O gato eriçou o pelo ao ver o cão.
+erigir|v|Erguer, construir.|edificar|Erigiram um monumento aos pescadores.
+ermitão|m|Quem vive sozinho, afastado.|eremita|Vivia como um ermitão no alto da serra.
+erradicar|v|Acabar de vez, pela raiz.|extirpar|A vacina erradicou a doença.
+errante|a|Que anda sem destino.|vagante|Um cão errante nos seguiu até a porta.
+esbaforido|a|Ofegante de tanto correr.|arquejante|Chegou esbaforido, com a camisa colada ao corpo.
+esbelto|a|Esguio e elegante.|delgado|As palmeiras esbeltas balançavam ao vento.
+esboço|m|Primeiro desenho ou plano.|rascunho|Mostrou o esboço da casa feito num guardanapo.
+esbulho|m|Tomada ilegal do que é de outro.|usurpação|Os posseiros denunciaram o esbulho das terras.
+escabroso|a|Indecente ou chocante; acidentado.|obsceno|O jornal explorava os detalhes escabrosos do crime.
+escarcéu|m|Alvoroço, gritaria.|estardalhaço|Fez um escarcéu porque o café esfriou.
+escarpado|a|Muito íngreme.|íngreme|Subiram pela encosta escarpada agarrando-se às raízes.
+escassez|f|Falta.|carência|A escassez de água obrigou ao racionamento.
+escol|m|O que há de melhor num grupo.|elite|Reuniu o escol dos músicos da cidade.
+escolho|m|Recife; obstáculo perigoso.|empecilho|O navio bateu num escolho oculto.
+escorchar|v|Cobrar um preço abusivo; tirar a pele.|explorar|O hotel escorchava os turistas.
+escrutínio|m|Exame minucioso; votação.|análise|Cada frase passou pelo escrutínio do editor.
+escudeiro|m|Quem acompanha e serve um cavaleiro.|pajem|O fiel escudeiro carregava a lança do amo.
+esculpir|v|Talhar uma figura em material duro.|entalhar|Esculpiu um cavalo num toco de madeira.
+esfalfar|v|Cansar ao extremo.|extenuar|Esfalfou-se carregando a mudança.
+esfíngico|a|Misterioso, indecifrável.|enigmático|Deu um sorriso esfíngico e não respondeu.
+esgarçar|v|Abrir os fios de um tecido.|desfiar|A manga já esgarçava de tanto uso.
+esgueirar-se|v|Passar de mansinho, escondido.|escapulir|Esgueirou-se pela porta dos fundos.
+eslavo|a|Relativo aos povos do leste europeu de línguas aparentadas.||O russo e o polonês são línguas eslavas.
+esmaecer|v|Perder a cor ou a força.|desbotar|As fotos esmaeceram com o tempo.
+esmorecer|v|Perder o ânimo.|desanimar|Apesar das recusas, não esmoreceu.
+espairecer|v|Distrair a mente.|distrair-se|Saiu para caminhar e espairecer.
+espaventar|v|Assustar, afugentar.|espantar|O tiro espaventou os pássaros.
+especioso|a|Que parece verdadeiro, mas engana.|enganoso|Com um argumento especioso, quase o convenceu a assinar.
+espelunca|f|Lugar sujo e mal frequentado.|antro|Jantamos numa espelunca de mesas engorduradas.
+espreitar|v|Observar escondido.|espiar|O gato espreitava o passarinho atrás do vaso.
+espólio|m|Bens deixados por quem morreu; o que se toma na guerra.|herança|O espólio do pintor foi dividido entre os sobrinhos.
+esquálido|a|Muito magro e abatido.|macilento|Um cão esquálido, de costelas à mostra, revirava o lixo.
+esquife|m|Caixão.|féretro|Seis homens carregaram o esquife.
+esquivo|a|Que foge do contato.|arredio|Esquivo, sumia quando chegavam visitas.
+estafa|f|Cansaço extremo.|exaustão|Trabalhou tanto que caiu de estafa.
+estagnado|a|Parado, sem avanço.|paralisado|A água estagnada atraía mosquitos.
+estampido|m|Som seco e forte de tiro ou explosão.|estouro|Ouviu-se um estampido e todos se abaixaram.
+estandarte|m|Bandeira de um grupo.|pendão|A porta-bandeira erguia o estandarte da escola.
+estapafúrdio|a|Absurdo, extravagante.|disparatado|Inventou uma desculpa estapafúrdia sobre um ganso ladrão.
+estéril|a|Que não produz.|infértil|Foi uma discussão estéril, que não levou a nada.
+estigma|m|Marca de vergonha ou preconceito.|mácula|Carregou o estigma de ex-presidiário.
+estilhaçar|v|Quebrar em pedaços.|despedaçar|A pedra estilhaçou a vidraça.
+estiolar|v|Definhar por falta de luz ou de estímulo.|murchar|Naquele emprego sem desafios, seu talento estiolou.
+estirpe|f|Linhagem, origem de família.|casta|Orgulhava-se de sua estirpe de marinheiros.
+estorvo|m|O que atrapalha.|incômodo|A cadeira no corredor era um estorvo.
+estouvado|a|Que age sem cuidado.|desastrado|Estouvado, derrubou a jarra ao levantar.
+estrênuo|a|Corajoso e persistente.|denodado|Foi um estrênuo defensor dos pobres.
+estribilho|m|Verso que se repete.|refrão|Todos cantaram juntos o estribilho.
+estridor|m|Ruído agudo e áspero.|chiado|O estridor das cigarras enchia a tarde.
+estrondo|m|Barulho muito forte.|fragor|O trovão caiu com um estrondo.
+estuante|a|Que ferve, cheio de vida.|fervente|Era um mercado estuante de gente.
+estulto|a|Tolo.|néscio|Só um homem estulto venderia o poço para comprar água.
+esvair-se|v|Escoar, sumir aos poucos.|desvanecer|Sentia as forças se esvaírem.
+étimo|m|A palavra de origem de outra.||O étimo de "janela" é uma palavra latina para portinha.
+eufemismo|m|Modo suave de dizer algo duro.||"Ele nos deixou" é um eufemismo para "morreu".
+euforia|f|Alegria intensa.|exultação|A euforia do título durou a noite toda.
+evadir-se|v|Fugir.|escapar|O preso evadiu-se pelo telhado.
+evasivo|a|Que foge de responder.|vago|Deu uma resposta evasiva e mudou de assunto.
+evidenciar|v|Deixar claro.|demonstrar|A conta evidenciou o desperdício.
+evocar|v|Trazer à memória.|relembrar|Aquela música evoca os verões na praia.
+exalar|v|Soltar cheiro ou vapor.|emanar|As flores exalavam um perfume doce.
+exaltar|v|Elogiar muito; irritar-se.|enaltecer|O discurso exaltou a coragem dos bombeiros.
+exasperar|v|Irritar profundamente.|enfurecer|A lentidão do atendimento o exasperava.
+exaurir|v|Esgotar.|extenuar|A caminhada exauriu suas forças.
+exceder|v|Passar do limite.|ultrapassar|O gasto excedeu o previsto.
+excelso|a|Muito elevado, sublime.|eminente|O poema canta as excelsas virtudes da heroína.
+execrar|v|Detestar, amaldiçoar.|abominar|A vila execrava o nome do traidor.
+exegese|f|Interpretação cuidadosa de um texto.|interpretação|O professor fez a exegese do poema verso por verso.
+exequível|a|Que se pode fazer.|viável|O plano é bonito, mas não é exequível com esse dinheiro.
+exíguo|a|Muito pequeno ou escasso.|diminuto|Moravam num quarto exíguo, onde mal cabia a cama.
+eximir|v|Livrar de uma obrigação.|isentar|A idade o eximia do serviço.
+exonerar|v|Tirar do cargo; livrar de um peso.|destituir|O ministro foi exonerado na segunda-feira.
+exorbitante|a|Que passa muito do razoável.|excessivo|Cobraram um preço exorbitante pela água.
+exótico|a|Que vem de longe; diferente.|incomum|Havia frutas exóticas que ninguém sabia como comer.
+expatriar|v|Mandar ou ir para fora da pátria.|exilar|Teve de se expatriar durante a ditadura.
+expedito|a|Rápido e desembaraçado.|diligente|Expedito, resolveu tudo antes do almoço.
+expelir|v|Lançar para fora.|expulsar|O vulcão expelia cinzas.
+expurgar|v|Limpar do que é indesejável.|depurar|Expurgaram do texto os trechos ofensivos.
+extasiado|a|Arrebatado de admiração.|maravilhado|Ficou extasiado diante da aurora.
+extenuado|a|Muito cansado.|exausto|Voltou extenuado da colheita.
+extirpar|v|Arrancar pela raiz.|erradicar|O cirurgião extirpou o tumor.
+extorquir|v|Tirar à força ou por ameaça.|arrancar|Tentaram extorquir dinheiro do comerciante.
+extrapolar|v|Ir além do limite.|exceder|A conversa extrapolou o horário.
+extremoso|a|Muito carinhoso e dedicado.|devotado|Era um pai extremoso, que não perdia uma apresentação.
+exuberante|a|Muito abundante e viçoso.|viçoso|A mata exuberante escondia o rio.
+exumar|v|Desenterrar.|desenterrar|A justiça mandou exumar o corpo.
+fábula|f|Narrativa curta com lição, muitas vezes com animais.|apólogo|A fábula da lebre e da tartaruga ensina a não desistir.
+facção|f|Grupo dentro de um grupo maior, com interesses próprios.|ala|O clube se dividiu em duas facções.
+fachada|f|Frente de um prédio; aparência enganosa.|aparência|A loja era fachada para o jogo ilegal.
+faina|f|Trabalho pesado e contínuo.|labuta|Os pescadores começavam a faina de madrugada.
+fanático|a|Que defende algo de modo cego.|sectário|Torcedor fanático, pintou a casa com as cores do time.
+fanfarrão|a|Que conta vantagem.|gabola|O fanfarrão jurava ter pescado um tubarão no rio.
+farfalhar|v|Fazer ruído de folhas ou seda.|rumorejar|As folhas secas farfalhavam sob os pés.
+farsante|s|Quem finge ser o que não é.|impostor|O médico era um farsante: nunca pisara numa faculdade.
+fastidioso|a|Que aborrece.|enfadonho|Leu um relatório fastidioso de cem páginas.
+fastígio|m|O ponto mais alto.|apogeu|No fastígio da fama, abandonou os palcos.
+fatal|a|Que causa morte ou é inevitável.|mortal|Um passo em falso ali seria fatal.
+fatigar|v|Cansar.|extenuar|A viagem longa fatigou os viajantes.
+fátuo|a|Tolo e presunçoso; passageiro.|vaidoso|Era um rapaz fátuo, que só falava de si.
+favônio|m|Vento brando do oeste.|zéfiro|O favônio trazia o cheiro dos pomares.
+fecundo|a|Que produz muito.|fértil|Foi um autor fecundo, com mais de cinquenta livros.
+feérico|a|Que parece mundo de fadas, deslumbrante.|encantado|As lanternas davam à praça um ar feérico.
+fel|m|Bile; grande amargura.|amargor|Suas palavras destilavam fel.
+felonia|f|Traição, deslealdade.|perfídia|O cavaleiro foi punido por felonia contra o rei.
+fenda|f|Abertura estreita.|rachadura|A luz entrava por uma fenda na parede.
+fênix|f|Ave mítica que renasce das cinzas.||Como uma fênix, a empresa renasceu depois da falência.
+féretro|m|Caixão com o corpo.|esquife|O féretro saiu da igreja sob aplausos.
+ferino|a|Cruel, que fere.|mordaz|Tinha a língua ferina e poucos amigos.
+fervor|m|Entusiasmo ardente.|ardor|Rezava com fervor, de olhos apertados.
+festim|m|Festa com comida farta; cartucho sem bala.|banquete|Os vencedores celebraram num festim até o amanhecer.
+fétido|a|Que cheira muito mal.|malcheiroso|O pântano exalava um vapor fétido.
+fidalguia|f|Nobreza de modos.|distinção|Recebeu o adversário com fidalguia.
+figadal|a|Intenso, profundo (ódio, inimigo).|visceral|Eram inimigos figadais desde a escola.
+filar|v|Conseguir de graça, à custa de outro.||Vivia filando cigarro dos colegas.
+filigrana|f|Trabalho delicado em fios de metal; detalhe minúsculo.||O brinco era uma filigrana de prata.
+findar|v|Acabar.|terminar|Ao findar o dia, recolheram as redes.
+finório|a|Espertalhão.|astuto|O finório vendeu o mesmo terreno duas vezes.
+firmamento|m|O céu.|abóbada celeste|As estrelas enchiam o firmamento.
+fiúza|f|Confiança.|fé|Na fiúza de que choveria, plantou o milho.
+flagelo|m|Grande calamidade; chicote.|praga|A fome era o flagelo daquela terra.
+flagrante|a|Evidente; visto no ato.|manifesto|Foi uma flagrante injustiça.
+flama|f|Chama; ardor.|labareda|A flama da juventude ainda ardia nele.
+flanar|v|Passear sem rumo, observando.|perambular|Gostava de flanar pelas ruas do centro nas tardes livres.
+flébil|a|Choroso, fraco.|lamentoso|Uma voz flébil pedia água.
+florão|m|Enfeite em forma de flor; o que há de mais precioso.||A catedral era o florão da cidade.
+fluido|a|Que corre com facilidade.|fluente|Escrevia numa prosa fluida, sem tropeços.
+fluir|v|Correr, escoar.|correr|A conversa fluiu até tarde.
+fogaréu|m|Fogo grande; tocha.|fogueira|O fogaréu iluminava o terreiro.
+foice|f|Ferramenta de lâmina curva para ceifar.||O lavrador afiava a foice para cortar o capim.
+foragido|a|Que fugiu da justiça.|fugitivo|O assaltante continua foragido.
+forasteiro|m|Quem vem de fora.|estrangeiro|Todos olharam o forasteiro que entrou no bar.
+forcejar|v|Fazer força.|esforçar-se|Forcejou para abrir a porta emperrada.
+forjar|v|Moldar o metal; falsificar, inventar.|fabricar|Forjou um atestado para faltar.
+formidável|a|Enorme, extraordinário; antes, terrível.|descomunal|O inimigo dispunha de um exército formidável.
+fortim|m|Pequena fortaleza.|forte|Os soldados se abrigaram no fortim.
+fosco|a|Sem brilho.|baço|O vidro fosco deixava ver só vultos.
+fraga|f|Rocha escarpada.|penhasco|A águia fez o ninho no alto da fraga.
+fragrância|f|Cheiro agradável.|aroma|A fragrância das laranjeiras entrava pela janela.
+fraguedo|m|Conjunto de rochas íngremes.|penedia|O rio se quebrava no fraguedo.
+franquear|v|Liberar o acesso.|permitir|O fazendeiro franqueou a casa aos viajantes.
+fraterno|a|De irmão.|fraternal|Deu-lhe um abraço fraterno.
+fraudar|v|Enganar para tirar vantagem.|burlar|Tentou fraudar o concurso copiando as respostas.
+fremir|v|Tremer, vibrar.|estremecer|A multidão fremia de expectativa.
+frenesi|m|Agitação violenta, entusiasmo descontrolado.|delírio|A liquidação causou um frenesi nas lojas.
+fremente|a|Que vibra de emoção.|vibrante|Com voz fremente, acusou o sócio.
+frenético|a|Muito agitado.|alucinado|O ritmo frenético dos tambores não parava.
+freguês|m|Quem compra sempre no mesmo lugar.|cliente|O freguês antigo tinha conta anotada no caderno.
+friúra|f|Frio.|frialdade|A friúra da madrugada entrava pelos ossos.
+frondoso|a|Cheio de folhas e galhos.|copado|Descansaram sob uma mangueira frondosa.
+frugal|a|Simples e moderado (comida, vida).|sóbrio|Fez uma refeição frugal: pão, queijo e uma maçã.
+fruir|v|Desfrutar.|gozar|Aposentado, quis fruir o tempo livre.
+fulcro|m|Ponto de apoio; o principal de uma questão.|cerne|O fulcro da discussão era quem pagaria a conta.
+fúlgido|a|Muito brilhante.|resplandecente|O sol fúlgido do meio-dia cegava.
+fulminante|a|Súbito e arrasador.|devastador|Lançou um olhar fulminante ao atrasado.
+fulvo|a|Amarelo-avermelhado.|alaranjado|A juba fulva do leão brilhava ao sol.
+fumegante|a|Que solta fumaça ou vapor.||Trouxe uma sopa fumegante.
+funambulesco|a|Extravagante, ridículo como número de circo.|excêntrico|Suas manobras funambulescas para fugir da dívida divertiam a vila.
+furor|m|Fúria; grande entusiasmo.|ira|O vestido causou furor na festa.
+fuste|m|O corpo de uma coluna.||O fuste das colunas era de pedra lisa.
+fútil|a|Sem importância.|frívolo|Brigaram por um motivo fútil.
+gabar|v|Elogiar; gabar-se é contar vantagem.|vangloriar-se|Gabava-se de nunca ter perdido no dominó.
+gaiato|a|Brincalhão, travesso.|maroto|O menino gaiato escondeu os óculos do avô.
+galante|a|Cortês e sedutor.|cortês|Galante, ofereceu o guarda-chuva à moça.
+galardão|m|Prêmio, recompensa.|láurea|O Nobel é o mais alto galardão da literatura.
+galé|f|Antigo navio a remos; pena de remar nele.||O pirata foi condenado às galés.
+galvanizar|v|Animar de repente, eletrizar.|empolgar|O gol galvanizou a torcida.
+garbo|m|Elegância no porte.|donaire|O cavaleiro desfilou com garbo.
+garrido|a|Vistoso, de cores vivas.|enfeitado|Usava uma saia garrida, cheia de flores.
+gazeta|f|Jornal; matar aula.|periódico|A gazeta da vila saía às sextas.
+genioso|a|De gênio difícil.|irritadiço|A menina geniosa batia o pé quando contrariada.
+genuíno|a|Verdadeiro, puro.|autêntico|Sua alegria era genuína.
+ginete|m|Cavalo de boa raça; bom cavaleiro.|corcel|O ginete domava o potro sem cair.
+girândola|f|Roda de fogos de artifício.||Uma girândola de foguetes encerrou a festa.
+gizar|v|Traçar com giz; planejar.|delinear|Gizou o plano numa lousa.
+gládio|m|Espada curta.|espada|O gladiador ergueu o gládio.
+gleba|f|Porção de terra para cultivo.|terreno|Recebeu uma gleba para plantar.
+glutão|a|Que come demais.|comilão|O tio glutão repetiu o prato quatro vezes.
+gorjeio|m|Canto dos pássaros.|trinado|Acordou com o gorjeio dos canários.
+gorar|v|Fracassar.|malograr|A chuva fez gorar o passeio.
+gracejar|v|Dizer brincadeiras.|brincar|Gracejava até no dentista.
+grácil|a|Delicado e gracioso.|delicado|A garça grácil pisava devagar na água rasa.
+gradual|a|Que acontece aos poucos.|paulatino|A melhora foi gradual, semana após semana.
+gravitar|v|Girar em torno de algo.|orbitar|Os bajuladores gravitavam em torno do chefe.
+grenha|f|Cabelo despenteado.|guedelha|Acordou com a grenha em pé.
+grilhão|m|Corrente de prisioneiro; o que prende.|algema|Quebrou os grilhões da timidez.
+grimpar|v|Subir, trepar.|escalar|Os meninos grimpavam pelos muros.
+grisalho|a|De cabelos misturados de brancos.|encanecido|Um homem grisalho lia no banco.
+gris|a|Cinzento.|pardo|O céu gris anunciava garoa.
+grosa|f|Doze dúzias.||Comprou uma grosa de botões para a confecção.
+guapo|a|Bonito e valente.|galhardo|O guapo rapaz montou sem estribo.
+guedelha|f|Mecha longa de cabelo.|madeixa|A guedelha caía-lhe sobre os olhos.
+guerrear|v|Fazer guerra.|combater|Os dois reinos guerrearam por um século.
+gume|m|O lado cortante de uma lâmina.|fio|Passou o dedo no gume da faca.
+hagiografia|f|Biografia de santo; biografia que só elogia.||O livro sobre o empresário era uma hagiografia, sem um defeito.
+haurir|v|Tirar, sorver de uma fonte.|sorver|Hauria das conversas com o avô toda a sua sabedoria.
+hausto|m|Gole ou aspiração funda.|sorvo|Bebeu a água de um só hausto.
+hebetado|a|Embotado, sem reação.|apalermado|Ficou hebetado diante da televisão por horas.
+hecatombe|f|Grande matança ou desastre.|carnificina|A queda da barragem foi uma hecatombe.
+hediondez|f|Caráter do que é horrível.|atrocidade|A hediondez do crime chocou o júri.
+herege|s|Quem contraria a doutrina de uma religião.|herético|Foi queimado como herege por dizer que a Terra girava.
+heresia|f|Ideia contrária ao que se aceita como certo.||Pôr ketchup na pizza é heresia para o meu pai.
+heurístico|a|Que ajuda a descobrir por tentativa.||O jogo é um método heurístico: a criança aprende testando.
+hialino|a|Transparente como vidro.|cristalino|As águas hialinas mostravam os peixes.
+hibernar|v|Passar o inverno dormindo.||O urso hiberna até a primavera.
+híbrido|a|Que mistura duas origens.|misto|É um gênero híbrido, meio conto, meio reportagem.
+hierático|a|Solene e rígido, como coisa sagrada.|solene|O sacerdote mantinha uma pose hierática.
+higidez|f|Boa saúde.|vigor|O exame atestou sua higidez.
+hilário|a|Muito engraçado.|cômico|A cena do tombo foi hilária.
+hílare|a|Alegre, risonho.|jovial|Voltou hílare da festa.
+himeneu|m|Casamento.|núpcias|O poema celebrava o himeneu dos príncipes.
+hipérbole|f|Exagero para dar ênfase.|exagero|"Morri de rir" é uma hipérbole.
+hipocondríaco|a|Que acha que está sempre doente.||O hipocondríaco leu a bula e já sentiu todos os efeitos.
+hipócrita|a|Que finge virtudes que não tem.|falso|Hipócrita, pregava a paz e batia no cachorro.
+hirsuto|a|De pelos duros e arrepiados.|eriçado|Tinha a barba hirsuta de náufrago.
+histrião|m|Ator cômico; pessoa exagerada.|bufão|Na assembleia, portou-se como um histrião.
+holofote|m|Projetor de luz forte; atenção pública.|refletor|De repente, estava sob os holofotes da imprensa.
+homérico|a|Enorme, épico.|colossal|Tomaram um porre homérico.
+homilia|f|Sermão que explica um texto religioso.|sermão|A homilia do padre durou meia hora.
+homiziar|v|Esconder da justiça.|acoitar|A fazenda homiziava o fugitivo.
+honorífico|a|Que dá honra, sem pagar.||Recebeu o título honorífico de cidadão da cidade.
+horda|f|Bando indisciplinado e violento.|turba|Uma horda de invasores saqueou a aldeia.
+horrendo|a|Que causa horror.|medonho|Um grito horrendo veio do porão.
+hortelão|m|Quem cuida de horta.|horticultor|O hortelão regava os canteiros ao amanhecer.
+hospício|m|Antigo abrigo ou asilo para doentes mentais.|manicômio|O velho hospício virou museu.
+hulha|f|Carvão mineral.|carvão|As minas de hulha empregavam a vila inteira.
+humílimo|a|Muito humilde.|modesto|Nasceu numa casa humílima.
+húmus|m|Matéria orgânica que fertiliza o solo.|adubo|O húmus escuro fazia a horta vicejar.
+iconoclasta|s|Quem ataca o que todos veneram.|contestador|Iconoclasta, criticava até os autores intocáveis.
+ideário|m|Conjunto de ideias de um grupo ou pessoa.|doutrina|O ideário do partido defendia a escola pública.
+idôneo|a|Honesto e apto.|confiável|Exigiram um fiador idôneo.
+ignaro|a|Ignorante.|inculto|O discurso enganou a plateia ignara.
+ígneo|a|De fogo.|ardente|As rochas ígneas vêm da lava.
+igualitário|a|Que trata todos como iguais.|equitativo|Sonhava com uma sociedade igualitária.
+ileso|a|Sem ferimento.|incólume|Saiu ileso do desabamento.
+ilídimo|a|Ilegítimo.|espúrio|Contestou a posse como ilídima.
+iludir|v|Enganar.|ludibriar|O mágico iludia os olhos da plateia.
+ilusório|a|Que engana, irreal.|enganoso|A sensação de segurança era ilusória.
+imaculado|a|Sem mancha.|puro|Vestia um uniforme imaculado.
+imanente|a|Que faz parte da própria natureza de algo.|inerente|O risco é imanente a qualquer aventura.
+imbróglio|m|Situação confusa.|enrosco|A herança virou um imbróglio de anos.
+imbuir|v|Encher de um sentimento ou ideia.|impregnar|Imbuído de esperança, recomeçou.
+imergir|v|Mergulhar.|afundar|Imergiu o pano na tinta.
+iminência|f|Proximidade de acontecer.|proximidade|Na iminência da enchente, ergueram os móveis.
+imiscível|a|Que não se mistura.||Água e óleo são imiscíveis.
+imo|m|O mais íntimo.|âmago|No imo do peito, sabia que errara.
+impacientar|v|Fazer perder a paciência.|irritar|A fila parada o impacientava.
+impalpável|a|Que não se pode tocar.|intangível|Havia uma tensão impalpável na sala.
+ímpar|a|Sem igual.|único|Foi uma artista ímpar.
+impassível|a|Que não demonstra emoção.|imperturbável|Ouviu a sentença impassível.
+impelir|v|Empurrar, levar a agir.|impulsionar|A curiosidade o impeliu a abrir a caixa.
+impenitente|a|Que não se arrepende nem muda.|incorrigível|Era um fumante impenitente.
+imperativo|a|Que ordena ou é urgente.|imperioso|É imperativo ferver a água.
+imperecível|a|Que não morre.|eterno|Deixou uma obra imperecível.
+imperícia|f|Falta de habilidade no ofício.|inaptidão|O acidente se deu por imperícia do motorista.
+impérvio|a|Por onde não se pode passar.|inacessível|A serra impérvia isolava a aldeia.
+impetrar|v|Pedir à justiça.|requerer|O advogado impetrou um recurso.
+impetuoso|a|Que age com força e sem pensar.|arrebatado|O jovem impetuoso desafiou o homem mais forte do bar.
+implacável|a|Que não perdoa nem se abranda.|inflexível|O crítico era implacável.
+implorar|v|Suplicar.|rogar|Implorou por mais uma chance.
+imponderável|a|Que não se pode medir nem prever.|imprevisível|O futebol vive do imponderável.
+imponente|a|Que impressiona pela grandeza.|majestoso|A catedral imponente dominava a praça.
+importunar|v|Incomodar com insistência.|aborrecer|Os vendedores importunavam quem passava.
+imprecar|v|Rogar pragas, amaldiçoar.|praguejar|Imprecava contra o céu enquanto a água subia.
+impregnar|v|Penetrar e encher por inteiro.|embeber|O cheiro de fumaça impregnou a roupa.
+imprescindível|a|Que não pode faltar.|indispensável|A água é imprescindível.
+impreciso|a|Sem exatidão.|vago|Deu uma descrição imprecisa do ladrão.
+imprevidente|a|Que não pensa no futuro.|descuidado|Imprevidente, gastou tudo antes do inverno.
+improbidade|f|Desonestidade.|corrupção|Foi processado por improbidade.
+ímprobo|a|Desonesto; também muito trabalhoso.|desonesto|O administrador ímprobo desviava a merenda.
+impudência|f|Falta de vergonha.|descaramento|Teve a impudência de rir da vítima.
+impugnar|v|Contestar.|refutar|A oposição impugnou a eleição.
+imputar|v|Atribuir culpa.|acusar|Imputaram-lhe um crime que não cometeu.
+inabalável|a|Que não se abala.|firme|Tinha uma fé inabalável.
+inadvertido|a|Sem atenção; feito sem querer.|desatento|Um passo inadvertido derrubou o vaso.
+inanição|f|Fraqueza por falta de comida.|desnutrição|Os náufragos quase morreram de inanição.
+inapto|a|Sem capacidade.|incapaz|Foi considerado inapto para o serviço.
+inarredável|a|Que não se afasta.|inflexível|Manteve a posição inarredável.
+inaugural|a|Que abre, inicia.|inicial|Fez a aula inaugural do curso.
+incandescente|a|Em brasa, que emite luz.|ardente|O ferro incandescente chiava na água.
+incansável|a|Que não se cansa.|infatigável|Lutou de modo incansável.
+incensar|v|Perfumar com incenso; bajular.|adular|A imprensa incensava o novo ministro.
+incesto|m|Relação sexual entre parentes próximos.||A tragédia grega gira em torno de um incesto involuntário.
+incipiente|a|Que está começando.|inicial|A indústria ainda era incipiente.
+incisivo|a|Direto e cortante.|penetrante|Fez perguntas incisivas.
+incitar|v|Instigar.|provocar|O orador incitava o povo à revolta.
+incongruência|f|Falta de coerência.|incoerência|Há uma incongruência entre o que diz e o que faz.
+inconsútil|a|Sem costura, inteiriço.||A túnica inconsútil era tecida numa só peça.
+incontinência|f|Falta de moderação ou de controle.|descomedimento|Sua incontinência verbal lhe custou o emprego.
+incorrer|v|Cair em (erro, pena).|cometer|Quem atrasar incorre em multa.
+incrustar|v|Embutir numa superfície.|encravar|Pedras incrustadas enfeitavam o punhal.
+incubar|v|Chocar; guardar algo que ainda vai aparecer.|chocar|Incubava a ideia do livro havia anos.
+incutir|v|Fazer entrar na mente.|inculcar|O pai lhe incutiu o amor pelos livros.
+indagar|v|Perguntar, investigar.|inquirir|Indagou onde eu estivera.
+indébito|a|Indevido.|injusto|Pediu a devolução da cobrança indébita.
+indeclinável|a|Que não se pode recusar.|irrecusável|Era um dever indeclinável.
+indelicado|a|Sem delicadeza.|grosseiro|Foi indelicado perguntar a idade dela.
+indevassável|a|Que não se pode ver por dentro.|impenetrável|A mata era indevassável.
+indício|m|Sinal que sugere algo.|pista|A lama no tapete era um indício.
+indigente|a|Muito pobre.|miserável|O abrigo acolhia a população indigente.
+indigitar|v|Apontar, indicar (um culpado).|apontar|Indigitaram o caseiro como autor do furto.
+indignar|v|Causar revolta.|revoltar|A injustiça indignou a todos.
+indiviso|a|Não dividido.|uno|A herança permanecia indivisa.
+indizível|a|Que não se consegue expressar.|inefável|Sentiu uma paz indizível.
+indulgência|f|Disposição de perdoar.|clemência|Olhou a travessura com indulgência.
+indulto|m|Perdão de pena.|anistia|O preso recebeu indulto de Natal.
+industrioso|a|Trabalhador e engenhoso.|diligente|As industriosas formigas não paravam.
+inebriar|v|Embriagar; encantar.|extasiar|O sucesso o inebriou.
+inédito|a|Nunca publicado ou visto.|inaudito|Encontraram um conto inédito do autor.
+inepto|a|Incapaz, sem aptidão.|incompetente|O gerente inepto perdeu todos os clientes.
+inércia|f|Falta de ação.|apatia|A inércia do governo agravou a crise.
+inerente|a|Que é próprio de algo.|intrínseco|O erro é inerente ao ser humano.
+inescrutável|a|Que não se pode compreender.|insondável|Tinha um rosto inescrutável.
+inevitável|a|Que não se pode evitar.|fatal|O choque era inevitável.
+inexaurível|a|Que não se esgota.|inesgotável|Parecia ter uma paciência inexaurível.
+inextricável|a|Que não se consegue desembaraçar.|emaranhado|Caiu num inextricável labirinto de papéis.
+infâmia|f|Grande desonra; calúnia.|ignomínia|Espalharam uma infâmia sobre a viúva.
+infatigável|a|Que não se cansa.|incansável|Era um pesquisador infatigável.
+infenso|a|Contrário, hostil.|avesso|Era infenso a qualquer novidade.
+inferir|v|Concluir a partir de indícios.|deduzir|Pelas malas, inferi que ele partiria.
+infesto|a|Que assola, nocivo.|danoso|Os insetos infestos arruinaram a safra.
+inflamar|v|Pôr fogo; exaltar os ânimos.|incendiar|O discurso inflamou a multidão.
+inflexível|a|Que não cede.|rígido|O pai foi inflexível: ninguém sairia.
+influxo|m|Influência; afluência.|influência|A cidade cresceu com o influxo de imigrantes.
+infortúnio|m|Desgraça, má sorte.|desventura|Teve o infortúnio de perder a casa num incêndio.
+infrene|a|Sem freio.|desenfreado|Lançou-se numa ambição infrene.
+infundir|v|Inspirar um sentimento.|incutir|Sua presença infundia respeito.
+ingênito|a|Que nasce com a pessoa.|inato|Tinha um talento ingênito para o desenho.
+íngreme|a|De subida muito inclinada.|escarpado|A ladeira íngreme cansava as pernas.
+ingerência|f|Intromissão.|interferência|Não aceitava ingerência em sua vida.
+inglório|a|Sem glória, em vão.|baldado|Foi uma luta inglória contra o mato.
+inibir|v|Impedir, constranger.|reprimir|A presença do chefe o inibia.
+inimputável|a|Que não pode ser responsabilizado.||Por ter nove anos, é inimputável.
+iniquidade|f|Grande injustiça.|perversidade|A escravidão foi uma iniquidade.
+iníquo|a|Muito injusto.|perverso|Protestaram contra o imposto iníquo.
+injúria|f|Ofensa.|insulto|Processou o vizinho por injúria.
+inquebrantável|a|Que não se quebra nem se dobra.|inabalável|Tinha uma vontade inquebrantável.
+inquirir|v|Perguntar oficialmente.|interrogar|O juiz inquiriu as testemunhas.
+insalubre|a|Que faz mal à saúde.|nocivo|Trabalhava num porão úmido e insalubre.
+insano|a|Louco; muito intenso.|demente|Fez um esforço insano para entregar no prazo.
+insaciável|a|Que nunca se satisfaz.|voraz|Tinha uma curiosidade insaciável.
+insidiar|v|Armar ciladas.|emboscar|Os rivais o insidiavam pelas costas.
+insinuar|v|Dar a entender sem dizer.|sugerir|Insinuou que eu estava mentindo.
+insípido|a|Sem sabor nem graça.|insosso|Foi uma conversa insípida sobre o tempo.
+insolente|a|Atrevido e desrespeitoso.|petulante|O rapaz insolente riu na cara do guarda.
+insolvente|a|Que não tem como pagar.|falido|A empresa ficou insolvente.
+insondável|a|Que não se pode sondar.|inescrutável|Há mistérios insondáveis no fundo do mar.
+insone|a|Sem sono.|desperto|Passou a noite insone, rolando na cama.
+instar|v|Pedir com insistência.|solicitar|A mãe instou para que ficássemos para o jantar.
+instigar|v|Incitar, estimular.|incitar|O mistério instigava o leitor.
+insubordinação|f|Desobediência a quem manda.|rebeldia|Foi preso por insubordinação.
+insular|a|De ilha; isolado.|ilhéu|Levavam uma vida insular, longe de tudo.
+insulso|a|Sem sal, sem graça.|insosso|Contou uma piada insulsa.
+insurreição|f|Revolta armada.|sublevação|A insurreição tomou o quartel.
+intangível|a|Que não se pode tocar.|impalpável|A confiança é um bem intangível.
+integérrimo|a|De grande integridade.|honradíssimo|Era um magistrado integérrimo.
+intentar|v|Tentar, planejar.|empreender|Intentou uma ação contra a empresa.
+intercalar|v|Pôr entre uma coisa e outra.|alternar|Intercalava estudo e descanso.
+interceder|v|Pedir em favor de outro.|mediar|A tia intercedeu pelo sobrinho.
+interdito|a|Proibido, impedido.|vedado|A ponte ficou interditada e a entrada, interdita.
+ínterim|m|Intervalo entre dois fatos.|meio-tempo|Nesse ínterim, o telefone tocou.
+interpelar|v|Dirigir-se a alguém pedindo explicação.|questionar|O repórter interpelou o prefeito na saída.
+intimidar|v|Amedrontar.|atemorizar|Tentou me intimidar com gritos.
+intransigente|a|Que não faz concessões.|inflexível|Era intransigente quanto a horários.
+intricado|a|Complicado, enredado.|complexo|O romance tem um enredo intricado.
+intrínseco|a|Que pertence à essência.|inerente|O ouro tem valor intrínseco.
+intuir|v|Perceber sem raciocinar.|pressentir|Intuiu que algo estava errado.
+inumar|v|Enterrar um morto.|sepultar|Inumaram o corpo ao lado da mulher.
+inundar|v|Alagar; encher.|alagar|A luz da manhã inundou o quarto.
+invectiva|f|Ataque violento em palavras.|diatribe|Lançou invectivas contra o governo.
+invólucro|m|Aquilo que envolve.|envoltório|Rasgou o invólucro de papel pardo.
+irado|a|Cheio de ira.|furioso|Saiu irado, batendo a porta.
+irisado|a|Com as cores do arco-íris.|furta-cor|A bolha de sabão era irisada.
+irmanar|v|Unir como irmãos.|unir|A enchente irmanou os vizinhos.
+irromper|v|Entrar ou surgir de repente.|invadir|O menino irrompeu na sala aos gritos.
+isento|a|Livre de obrigação; imparcial.|neutro|Queria um juiz isento.
+jactar-se|v|Gabar-se.|vangloriar-se|Jactava-se das próprias conquistas.
+jaculatória|f|Oração curta.||Murmurou uma jaculatória antes de saltar.
+jaça|f|Mancha numa pedra preciosa; defeito.|mácula|Era um nome sem jaça.
+jactante|a|Vaidoso, gabola.|presunçoso|Com ar jactante, mostrou o troféu.
+jovial|a|Alegre e bem-humorado.|risonho|Aos oitenta, seguia jovial e brincalhão.
+júbilo|m|Alegria intensa.|regozijo|A cidade recebeu os atletas com júbilo.
+judicioso|a|Sensato, de bom julgamento.|ponderado|Deu um conselho judicioso.
+jugular|v|Dominar, acabar com.|debelar|O exército jugulou a revolta.
+juncar|v|Cobrir o chão com muitas coisas.|cobrir|Pétalas juncavam o caminho da noiva.
+jungir|v|Prender ao jugo; unir à força.|subjugar|Jungiu os bois ao carro.
+junco|m|Planta fina e flexível de brejo.||O vento dobrava os juncos sem quebrá-los.
+jus|m|Direito; "fazer jus" é merecer.|direito|Seu esforço fez jus ao prêmio.
+jusante|f|A direção para onde o rio corre.||A cidade fica a jusante da represa.
+justapor|v|Pôr lado a lado.||Justapôs as duas fotos para comparar.
+labareda|f|Grande chama.|língua de fogo|As labaredas subiam acima do telhado.
+lábia|f|Conversa hábil para convencer.|manha|Com muita lábia, vendeu gelo no inverno.
+lábil|a|Instável, que muda ou escorrega fácil.|instável|Tinha o humor lábil: ria e chorava em minutos.
+labuta|f|Trabalho duro.|lida|Voltou cansado da labuta diária.
+lacerar|v|Rasgar, ferir.|dilacerar|Os espinhos laceraram seus braços.
+ladino|a|Esperto, manhoso.|astuto|O ladino menino sempre escapava da louça.
+lagar|m|Tanque onde se pisam uvas ou se prensam azeitonas.||Pisavam as uvas no lagar, rindo e cantando.
+laico|a|Sem ligação com religião.|leigo|A escola pública é laica.
+lancinante|a|Que dói como um golpe de lança.|pungente|Soltou um grito lancinante.
+langoroso|a|Lânguido, sem vigor.|mole|Cantava numa voz langorosa.
+lapidar|v|Talhar pedra preciosa; aperfeiçoar.|polir|Lapidou o texto até não sobrar uma palavra.
+lapso|m|Falha de memória ou atenção; intervalo.|descuido|Por um lapso, esqueceu o aniversário.
+largueza|f|Generosidade; fartura.|liberalidade|Gastava com largueza nas festas.
+lascar|v|Partir em lascas.|estilhaçar|O machado lascou o tronco.
+lassidão|f|Cansaço, moleza.|prostração|Uma lassidão tomou conta dele depois do banho quente.
+látego|m|Chicote.|açoite|O cocheiro estalou o látego.
+latejar|v|Pulsar doendo.|palpitar|O dedo martelado latejava.
+latente|a|Escondido, ainda não manifesto.|oculto|Havia um conflito latente entre os sócios.
+láurea|f|Prêmio, honraria.|galardão|Recebeu a láurea de melhor aluno.
+lavoura|f|Plantação; trabalho na terra.|cultivo|A geada acabou com a lavoura.
+lavrar|v|Arar a terra; redigir um documento.|arar|O tabelião lavrou a escritura.
+lazarento|a|Doente e repugnante; miserável.||Um cão lazarento dormia na porta da venda.
+lenho|m|Madeira; tronco.|madeiro|O machado feriu o lenho.
+lenidade|f|Brandura, suavidade excessiva.|complacência|A lenidade do juiz revoltou a família.
+leniente|a|Que suaviza; tolerante demais.|brando|Foi leniente com o atraso.
+lentejoula|f|Pequeno disco brilhante de enfeite.|paetê|O vestido cheio de lentejoulas faiscava.
+léria|f|Conversa fiada.|lorota|Deixe de léria e diga a verdade.
+letárgico|a|Sonolento, sem energia.|entorpecido|O calor deixava todos letárgicos.
+leviano|a|Que age sem pensar nas consequências.|irresponsável|Foi leviano espalhar o boato sem conferir.
+libação|f|Ato de beber ou derramar bebida em ritual.|brinde|Depois das libações, começaram os discursos.
+libar|v|Beber; sugar o néctar.|sorver|A abelha libava o mel das flores.
+libidinoso|a|Que mostra desejo sexual.|lascivo|Repeliu o olhar libidinoso.
+liça|f|Arena de combate; campo de disputa.|arena|Os dois candidatos entraram na liça.
+lenga-lenga|f|Conversa longa e repetitiva.|ladainha|Pare com a lenga-lenga e vá ao ponto.
+limiar|m|Soleira; o começo.|umbral|Parou no limiar da porta.
+limítrofe|a|Que faz fronteira.|vizinho|São duas cidades limítrofes.
+linhagem|f|Sequência de antepassados.|estirpe|Vinha de uma linhagem de ferreiros.
+lisonjear|v|Elogiar para agradar.|adular|Lisonjeava o chefe a cada frase.
+litígio|m|Disputa, sobretudo na justiça.|contenda|O terreno estava em litígio.
+litania|f|Oração em invocações repetidas; queixa sem fim.|ladainha|Recitou a litania dos seus males.
+livor|m|Cor arroxeada; palidez.|palidez|O livor do rosto assustou o médico.
+lograr|v|Conseguir; enganar.|alcançar|Não logrou convencer o júri.
+logro|m|Engano, trapaça.|embuste|Percebeu o logro ao abrir a caixa vazia.
+longevo|a|Que vive muito.|velho|A família era longeva: quase todos passavam dos noventa.
+longínquo|a|Muito distante.|remoto|Partiu para terras longínquas.
+lorpa|a|Tolo, pateta.|parvo|Fez cara de lorpa e não entendeu a piada.
+louçania|f|Viço, beleza fresca.|frescor|Aos cinquenta, conservava a louçania.
+loução|a|Viçoso, elegante.|garboso|Passou o loução rapaz de terno claro.
+louvaminha|f|Elogio exagerado.|bajulação|Não se deixava levar por louvaminhas.
+lucilar|v|Brilhar fracamente, piscando.|tremeluzir|Uma vela lucilava na janela.
+lucubração|f|Reflexão longa e trabalhosa.|cogitação|Perdido em lucubrações, não ouviu o sino.
+ludibriar|v|Enganar, zombando.|iludir|O golpista ludibriou meia cidade.
+lúdico|a|Relativo a jogos e brincadeiras.|recreativo|Usava atividades lúdicas para ensinar frações.
+lufada|f|Rajada de vento.|sopro|Uma lufada apagou as velas.
+lúrido|a|Muito pálido, amarelado.|lívido|A luz lúrida dava-lhe ar de doente.
+lusco-fusco|m|A hora em que o dia vira noite.|crepúsculo|No lusco-fusco, os morcegos saíam.
+lustro|m|Brilho; período de cinco anos.|brilho|Deu lustro aos sapatos.
+luzidio|a|Que brilha, polido.|reluzente|O cavalo tinha o pelo luzidio.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
