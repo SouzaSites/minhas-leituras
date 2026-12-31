@@ -20583,6 +20583,142 @@ saquinho|m|Saco pequeno.||Um saquinho de chá.
 saracoteio|m|Meneio animado.|requebro|O saracoteio da dança.
 saracura|f|Ave de brejo.||A saracura cantou.
 saxônio|a|Do antigo povo saxão.|saxão|Um rei saxônio.
+seboso|a|Gorduroso, sujo.|engordurado|Tinha o cabelo seboso.
+secador|m|Aparelho de secar.||Ligou o secador.
+secagem|f|Ato de secar.||A secagem demora.
+secção|f|Seção; corte.|seção|Fez uma secção no caule.
+seccionar|v|Cortar em partes.|dividir|Vão seccionar a peça.
+secretamente|d|Às escondidas.|ocultamente|Amava secretamente.
+sectarismo|m|Espírito de seita.|intolerância|Fugiu do sectarismo.
+secularizar|v|Passar do religioso ao civil.|laicizar|Vão secularizar o convento.
+sedentarismo|m|Vida sem exercício.|inatividade|O sedentarismo faz mal.
+sediar|v|Ser a sede de.|abrigar|A cidade vai sediar a feira.
+sedimentação|f|Acúmulo no fundo.|deposição|Houve sedimentação.
+sega|f|Colheita com foice.|ceifa|Era tempo de sega.
+sege|f|Antiga carruagem de duas rodas.|coche|O conselheiro tomou a sege.
+segmentar|v|Dividir em partes.|fracionar|Vou segmentar o texto.
+segmento|m|Parte de um todo.|porção|Atende outro segmento.
+segregação|f|Separação discriminatória.|isolamento|Denunciou a segregação.
+seguidamente|d|Sem parar.|sucessivamente|Choveu seguidamente.
+seguido|a|Sem intervalo.|consecutivo|Leu dois dias seguidos.
+seguimento|m|Continuação.|sequência|Deu seguimento à obra.
+segunda|f|Segunda-feira.||Volto na segunda.
+segurado|s|Quem tem seguro.||O segurado recebeu.
+seguradora|f|Empresa de seguros.||Ligou para a seguradora.
+seguramente|d|Com certeza.|certamente|Seguramente virá.
+seiscentos|a|Seis vezes cem.||Tem seiscentas páginas.
+seja|d|Ou; usa-se em "seja como for".||Seja como for, irei.
+selaria|f|Loja ou oficina de selas.||Levou o arreio à selaria.
+seleiro|s|Quem faz selas.||O seleiro costurou o couro.
+seletivo|a|Que escolhe com rigor.|criterioso|É um leitor seletivo.
+selvático|a|Da selva.|silvestre|É uma paisagem selvática.
+semântico|a|Do significado.||Houve mudança semântica.
+semibreve|f|Nota musical longa.||Segurou a semibreve.
+semiótica|f|Estudo dos signos.||Cursou semiótica.
+semitom|m|Meio tom musical.||Subiu um semitom.
+semivogal|f|Som vocálico fraco no ditongo.||Em "pai", o "i" é semivogal.
+sem-vergonha|a|Descarado.|desavergonhado|Que gato sem-vergonha!
+sena|f|Carta ou dado de seis.||Saiu a sena.
+senhorita|f|Moça solteira.|moça|A senhorita lê muito.
+sensacionalismo|m|Exagero para chamar atenção.||Criticou o sensacionalismo.
+sensacionalista|a|Que exagera para chocar.|alarmista|É um jornal sensacionalista.
+sensitiva|f|Planta que se fecha ao toque.|dormideira|Tocou a sensitiva.
+sensor|m|Aparelho que detecta.||O sensor acendeu a luz.
+sensorial|a|Dos sentidos.||É uma leitura sensorial.
+sentado|a|Apoiado no assento.||Leu sentado.
+sentimentalismo|m|Exagero de sentimento.|pieguice|Evitou o sentimentalismo.
+separado|a|Apartado.|apartado|Guarde separado.
+separatismo|m|Desejo de separar uma região.||Havia separatismo.
+septicemia|f|Infecção no sangue.||Morreu de septicemia.
+sepulcral|a|De túmulo.|fúnebre|Fez um silêncio sepulcral.
+sepultamento|m|Enterro.|funeral|O sepultamento foi cedo.
+sequestrador|s|Quem sequestra.|raptor|O sequestrador ligou.
+serapilheira|f|Pano grosso; folhas caídas na mata.|estopa|Cobriu com serapilheira.
+serelepe|a|Vivo, esperto.|ladino|É um menino serelepe.
+seresteiro|s|Cantor de serestas.||O seresteiro afinou.
+sergipano|a|De Sergipe.||É um autor sergipano.
+seriado|m|Filme em episódios.|série|Viu o seriado.
+seriamente|d|Com seriedade.|gravemente|Falo seriamente.
+seriar|v|Pôr em série.|ordenar|Vai seriar os dados.
+seringueiro|s|Quem tira borracha.||O seringueiro cortou o tronco.
+serralho|m|Harém de um sultão.|harém|A história se passa num serralho.
+serrano|a|Da serra.|montanhês|É um clima serrano.
+sertanista|s|Conhecedor do sertão.|desbravador|O sertanista abriu trilhas.
+serventuário|s|Funcionário da justiça.||O serventuário anotou.
+sérvio|a|Da Sérvia.||Leu um autor sérvio.
+seteira|f|Fresta no muro para atirar.||Espiou pela seteira.
+setuagésimo|a|Que ocupa o lugar setenta.||É o setuagésimo ano.
+seva|f|Ralador de mandioca.||Passou na seva.
+sexagésimo|a|Que ocupa o lugar sessenta.||É o sexagésimo aniversário.
+sexta|f|Sexta-feira.||Até sexta.
+sextante|m|Instrumento de navegação.||Mediu com o sextante.
+sezão|f|Febre de malária.|maleita|Tremia de sezão.
+siamês|a|Do Sião; raça de gato; gêmeo unido.||Tem um gato siamês.
+siberiano|a|Da Sibéria.|gélido|Fazia um frio siberiano.
+siciliano|a|Da Sicília.||É um romance siciliano.
+siderar|v|Deixar atônito.|fulminar|A notícia vai siderar a todos.
+silabar|v|Ler por sílabas.|soletrar|A criança começa a silabar.
+silábico|a|Das sílabas.||Fez a divisão silábica.
+silepse|f|Concordância pela ideia.||"A gente fomos" é silepse.
+sílfide|f|Ser do ar; mulher esbelta.||Era leve como uma sílfide.
+silício|m|Elemento dos chips.||Vale do Silício.
+silicone|m|Material elástico.||Vedou com silicone.
+simbolismo|m|Uso de símbolos; escola poética.||Estuda o Simbolismo.
+simbologia|f|Conjunto de símbolos.||A simbologia do romance.
+simpatizante|s|Quem apoia.|adepto|É simpatizante da causa.
+simplesmente|d|Apenas.|somente|Simplesmente sumiu.
+simplificação|f|Ato de tornar simples.||A simplificação empobrece.
+simulação|f|Fingimento; imitação.|fingimento|Era pura simulação.
+simulado|a|Fingido.|falso|Fez um exame simulado.
+simultaneidade|f|Acontecer ao mesmo tempo.|coincidência|A simultaneidade das cenas.
+sinapismo|m|Cataplasma de mostarda.|cataplasma|Aplicou um sinapismo.
+sincretismo|m|Mistura de crenças ou culturas.|fusão|O sincretismo religioso.
+sincronia|f|Ação ao mesmo tempo.|simultaneidade|Dançaram em sincronia.
+sindical|a|De sindicato.||É um líder sindical.
+sinfônico|a|De sinfonia.||Uma orquestra sinfônica.
+singularizar|v|Distinguir.|destacar|O estilo vem singularizar o autor.
+sinistra|f|A mão esquerda.|esquerda|Ergueu a sinistra.
+sinonímia|f|Relação entre sinônimos.||Estuda a sinonímia.
+sintático|a|Da sintaxe.||Fez análise sintática.
+sintonia|f|Harmonia; ajuste de estação.|afinidade|Estão em sintonia.
+sirena|f|Sirene.|sirene|Tocou a sirena.
+siri|m|Parente do caranguejo.||Comeu casquinha de siri.
+sírio|a|Da Síria.||É um poeta sírio.
+sismo|m|Terremoto.|terremoto|O sismo derrubou casas.
+sístole|f|Contração do coração.||Entre sístole e diástole.
+sitiado|a|Cercado.|cercado|A cidade sitiada.
+sizígia|f|Alinhamento de astros.||Maré de sizígia.
+secadora|f|Máquina de secar roupa.||Pôs na secadora.
+secarrão|a|Frio no trato.|ríspido|Era um velho secarrão.
+secretar|v|Soltar secreção.|segregar|As glândulas vão secretar o suco.
+secundinas|f|Placenta que sai depois do parto.|placenta|Saíram as secundinas.
+secundogênito|s|Segundo filho.||O secundogênito partiu.
+segundanista|s|Aluno do segundo ano.||É segundanista de Letras.
+selagem|f|Ato de selar.||Fez a selagem da carta.
+sem-fim|m|Quantidade sem limite.|infinidade|Um sem-fim de histórias.
+semimorto|a|Quase morto.|moribundo|Chegou semimorto de cansaço.
+seminal|a|Que dá origem a muito.|inspirador|É uma obra seminal.
+seminarista|s|Aluno de seminário.||Bentinho foi seminarista.
+sem-par|a|Sem igual.|ímpar|É de beleza sem-par.
+sempre-viva|f|Flor que não murcha depois de seca.||Guardou uma sempre-viva.
+senatorial|a|Do senado.||Ocupou a cadeira senatorial.
+senhorial|a|De senhor, nobre.|aristocrático|É uma casa senhorial.
+senhoril|a|Digno, nobre.|majestoso|Tinha porte senhoril.
+separata|f|Impressão avulsa de um artigo.||Distribuiu a separata.
+sermonário|m|Coleção de sermões.||Leu o sermonário.
+serralharia|f|Oficina de ferro.||Fez o portão na serralharia.
+serraria|f|Fábrica de serrar madeira.||Trabalha na serraria.
+serrilha|f|Borda dentada.||A moeda tem serrilha.
+setilha|f|Estrofe de sete versos.||Compôs uma setilha.
+sevilhano|a|De Sevilha.||Um barbeiro sevilhano.
+sextilha|f|Estrofe de seis versos.||O cordel usa sextilhas.
+sêxtuplo|a|Seis vezes maior.||Pagou o sêxtuplo.
+siará|m|Ave parecida com a saracura.||Cantou o siará.
+sicômoro|m|Espécie de figueira.||Zaqueu subiu no sicômoro.
+simplismo|m|Visão simples demais.||Fugiu do simplismo.
+simplista|a|Simples demais.|redutor|É uma leitura simplista.
+sinaleiro|s|Quem faz sinais.||O sinaleiro ergueu a bandeira.
+singradura|f|Caminho do navio num dia.||Fez longa singradura.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
