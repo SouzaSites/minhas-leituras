@@ -17656,6 +17656,237 @@ fundente|m|Que ajuda a fundir.||Usou um fundente.
 furador|m|Instrumento de furar.||Usou o furador de papel.
 furgão|m|Caminhonete fechada.||O furgão fez a entrega.
 futrica|f|Intriga, fofoca.|mexerico|Vive de futricas.
+gabaritado|a|Muito qualificado.|capacitado|É um tradutor gabaritado.
+gabarito|m|Folha com as respostas certas; nível.|padrão|Conferiu o gabarito.
+gabola|a|Que conta vantagem.|fanfarrão|Era um sujeito gabola.
+gaélico|a|Da língua antiga dos celtas.||Ouviu uma canção gaélica.
+gago|a|Que fala aos trancos.|tartamudo|O menino era gago.
+gaio|a|Alegre.|jovial|Vestia cores gaias.
+gaiteiro|s|Quem toca gaita.||O gaiteiro animou o baile.
+gajo|m|Sujeito, em Portugal.|cara|O gajo sumiu.
+galanteador|a|Que faz a corte.|sedutor|Era um rapaz galanteador.
+galantear|v|Cortejar.|cortejar|Tentou galantear a moça.
+galardoar|v|Premiar.|laurear|Vão galardoar o escritor.
+galego|a|Da Galícia, na Espanha.||Leu um poema galego.
+galeota|f|Pequena galé.||O rei passeou numa galeota.
+galês|a|Do País de Gales.||Ouviu um coro galês.
+galeto|m|Frango novo assado.||Almoçou galeto.
+galhada|f|Chifres ramificados do veado.||O cervo tem uma galhada enorme.
+galhardete|m|Bandeirinha de enfeite.|flâmula|A rua tinha galhardetes.
+galheteiro|m|Suporte de azeite e vinagre.||Pôs o galheteiro na mesa.
+galhofeiro|a|Que vive brincando.|zombeteiro|Era um velho galhofeiro.
+galinheiro|m|Lugar das galinhas.||A raposa rondava o galinheiro.
+galopante|a|Que avança muito depressa.|rápido|Há uma inflação galopante.
+galopar|v|Correr a galope.||O cavalo saiu a galopar.
+galopim|m|Moleque de rua ou cabo eleitoral.||O galopim levou o recado.
+gamado|a|Apaixonado.|caído|Ficou gamado nela.
+gamar|v|Apaixonar-se.|apaixonar|Veio a gamar no livro.
+gambá|m|Animal que solta mau cheiro.||Um gambá entrou no quintal.
+gambiarra|f|Conserto improvisado.|remendo|Fez uma gambiarra.
+gambito|m|Jogada de sacrificar para ganhar vantagem.|lance|Usou o gambito da dama.
+gangorra|f|Tábua em que se sobe e desce.||Brincaram na gangorra.
+gangrena|f|Morte de um tecido do corpo.||A ferida virou gangrena.
+gângster|s|Membro de bando criminoso.|bandido|O filme tem um gângster.
+gangue|f|Bando.|quadrilha|Uma gangue agia no bairro.
+ganha-pão|m|Meio de sustento.|sustento|A pesca era seu ganha-pão.
+ganhador|s|Quem ganha.|vencedor|O ganhador sorriu.
+garatujar|v|Rabiscar.|rabiscar|Ficou a garatujar no caderno.
+garçonete|f|Mulher que serve nas mesas.||A garçonete sorriu.
+gare|f|Plataforma de estação.|plataforma|Esperou na gare.
+gargalhar|v|Rir alto.|rir|Todos começaram a gargalhar.
+gargarejar|v|Agitar líquido na garganta.||Vá gargarejar com sal.
+gari|s|Quem limpa as ruas.|varredor|O gari varria cedo.
+garimpar|v|Procurar ouro; buscar com paciência.|catar|Gosta de garimpar livros no sebo.
+garnisé|s|Galinha pequena e briguenta.||O garnisé cantou.
+garoar|v|Chover fino.|chuviscar|Começou a garoar.
+garota|f|Menina ou moça.|moça|A garota lia no ônibus.
+garoupa|f|Peixe do mar.||Comeu garoupa.
+garrafada|f|Remédio caseiro em garrafa; golpe com ela.||Tomou uma garrafada de ervas.
+garrafão|m|Garrafa grande.||Encheu o garrafão.
+garrafal|a|Muito grande (letra).|enorme|Escreveu em letras garrafais.
+garrancho|m|Letra feia.|rabisco|Que garrancho!
+garrulice|f|Tagarelice.|loquacidade|Cansou com tanta garrulice.
+gárrulo|a|Tagarela.|falador|Era um pássaro gárrulo.
+gasganete|m|Garganta.|goela|Agarrou-o pelo gasganete.
+gasolina|f|Combustível de carro.||Pôs gasolina.
+gasoso|a|Em forma de gás; com bolhas.||Bebeu água gasosa.
+gaspacho|m|Sopa fria de tomate.||Serviu gaspacho.
+gastador|a|Que gasta muito.|perdulário|É um marido gastador.
+gastrite|f|Inflamação do estômago.||Tem gastrite.
+gastronomia|f|Arte de comer e cozinhar bem.|culinária|Estuda gastronomia.
+gata|f|Fêmea do gato.||A gata teve filhotes.
+gatafunho|m|Rabisco.|garatuja|Não leu os gatafunhos.
+gatinhar|v|Andar de quatro.|engatinhar|O bebê começou a gatinhar.
+gaulês|a|Da antiga Gália.||Leu sobre um guerreiro gaulês.
+gávea|f|Plataforma no alto do mastro.||O marujo gritou da gávea.
+gavinha|f|Fio com que a planta se agarra.||A videira lança gavinhas.
+gazear|v|Faltar à aula; cantar como garça.|cabular|Costumava gazear a aula.
+gazeteiro|a|Que falta à aula.|vadio|Era um aluno gazeteiro.
+gazua|f|Ferro que abre fechaduras.||O ladrão usou uma gazua.
+gêiser|m|Jato natural de água quente.||Viu um gêiser.
+geladeira|f|Aparelho que conserva no frio.|refrigerador|Guardou na geladeira.
+gelatina|f|Doce mole e trêmulo.||Comeu gelatina.
+gelatinoso|a|Mole como gelatina.|viscoso|É uma massa gelatinosa.
+gelosia|f|Grade de madeira na janela.|rótula|Espiou pela gelosia.
+gemada|f|Gema batida com açúcar.||Tomou gemada.
+geminado|a|Ligado a outro igual.|duplicado|Mora numa casa geminada.
+gene|m|Unidade que transmite os traços.||O gene passa aos filhos.
+genebra|f|Bebida forte de zimbro.|gim|Tomou um gole de genebra.
+generalidade|f|Ideia geral e vaga.||Ficou nas generalidades.
+generalização|f|Conclusão que vale para todos.||Cuidado com a generalização.
+genérico|a|Geral, sem detalhes.|vago|Deu uma resposta genérica.
+genética|f|Estudo da hereditariedade.||Estuda genética.
+genético|a|Dos genes.|hereditário|É um traço genético.
+gengibre|m|Raiz de gosto ardido.||Fez chá de gengibre.
+genialidade|f|Talento extraordinário.|gênio|A obra mostra genialidade.
+genocídio|m|Extermínio de um povo.|massacre|O tribunal julga o genocídio.
+gentílico|a|Que indica o lugar de origem.||"Baiano" é um gentílico.
+genuflexão|f|Ato de ajoelhar.||Fez uma genuflexão.
+genuflexório|m|Móvel para ajoelhar e rezar.||Ajoelhou no genuflexório.
+geocêntrico|a|Que põe a Terra no centro.||Era o modelo geocêntrico.
+geografia|f|Estudo da Terra e dos lugares.||Adora geografia.
+geográfico|a|Da geografia.||Consultou um mapa geográfico.
+geógrafo|s|Quem estuda geografia.||O geógrafo mediu o rio.
+geologia|f|Estudo das rochas e da Terra.||Cursa geologia.
+geólogo|s|Quem estuda geologia.||O geólogo examinou a pedra.
+geométrico|a|De formas regulares.||Fez um desenho geométrico.
+gerenciar|v|Administrar.|gerir|Vai gerenciar a loja.
+gerente|s|Quem administra.|administrador|A gerente resolveu.
+gergelim|m|Semente pequena usada em pães.|sésamo|O pão tem gergelim.
+geriatra|s|Médico de idosos.||Consultou o geriatra.
+geringonça|f|Coisa mal feita ou esquisita.|engenhoca|Que geringonça é essa?
+germânico|a|Da Alemanha antiga.|alemão|Estudou os povos germânicos.
+gerúndio|m|Forma do verbo terminada em "ndo".||"Lendo" é gerúndio.
+gibi|m|Revista em quadrinhos.||Lia gibi na infância.
+giesta|f|Arbusto de flores amarelas.||A encosta tinha giestas.
+gigantismo|m|Crescimento exagerado.||Criticou o gigantismo da obra.
+gilete|f|Lâmina de barbear.||Cortou-se com a gilete.
+ginasta|s|Quem pratica ginástica.||A ginasta saltou.
+ginástica|f|Exercício do corpo.|exercício|Faz ginástica.
+ginecologia|f|Medicina do corpo da mulher.||Fez residência em ginecologia.
+ginecologista|s|Médico de mulheres.||Marcou com a ginecologista.
+ginga|f|Balanço gracioso do corpo.|bamboleio|Tem ginga.
+gira|a|Bonito, divertido, em Portugal.|legal|Que vestido giro!
+glaciar|m|Geleira.|geleira|Caminhou num glaciar.
+gladíolo|m|Flor em haste comprida.|palma|Levou gladíolos.
+glande|f|Fruto do carvalho.|bolota|O esquilo guardou a glande.
+glicerina|f|Líquido grosso usado em sabonete.||O sabão tem glicerina.
+glicose|f|Açúcar do sangue.||Mediu a glicose.
+glóbulo|m|Corpo redondo muito pequeno.||Há glóbulos vermelhos no sangue.
+glote|f|Abertura entre as cordas vocais.||A glote se fechou.
+glutonaria|f|Comilança exagerada.|gula|Passou mal de glutonaria.
+gnose|f|Conhecimento secreto e espiritual.||O tratado fala da gnose.
+gogó|m|Saliência no pescoço do homem.|pomo de adão|O gogó subiu e desceu.
+goiabada|f|Doce firme de goiaba.||Comeu goiabada com queijo.
+goiano|a|De Goiás.||Leu uma poeta goiana.
+goleada|f|Vitória com muitos gols.||Levaram uma goleada.
+golfe|m|Jogo de tacos e buracos.||Joga golfe.
+golo|m|Gol, em Portugal.|gol|Marcou um golo.
+gondoleiro|s|Quem conduz gôndola.||O gondoleiro cantava.
+gorado|a|Que não deu certo.|frustrado|Foi um plano gorado.
+gorducho|a|Um pouco gordo.|rechonchudo|É um bebê gorducho.
+gorduroso|a|Cheio de gordura.|oleoso|A comida está gordurosa.
+gorgulho|m|Besourinho que ataca grãos.|caruncho|O milho tinha gorgulho.
+gorila|m|O maior dos macacos.||O gorila bateu no peito.
+goro|a|Que não vingou.|gorado|Era um ovo goro.
+gostosura|f|Coisa muito boa.|delícia|Que gostosura!
+gourmet|s|Apreciador de comida fina.|gastrônomo|É um gourmet.
+governador|s|Chefe de um estado.||O governador visitou.
+governamental|a|Do governo.|oficial|Há um programa governamental.
+governante|s|Quem governa.|dirigente|O governante ouviu o povo.
+grã|f|Tinta vermelha antiga.||O manto era tingido de grã.
+graça|f|Favor; beleza; humor.|encanto|Não vejo graça.
+graduação|f|Curso superior; divisão em graus.|formatura|Fez graduação em História.
+graduado|a|Diplomado; de alto posto.|formado|É graduado em Letras.
+gráfico|m|Desenho que mostra dados.|diagrama|Veja o gráfico.
+grafologia|f|Estudo do caráter pela letra.||Interessa-se por grafologia.
+gramatical|a|Da gramática.||Há um erro gramatical.
+gramático|s|Quem estuda gramática.||O gramático explicou.
+grampeador|m|Aparelho de grampear.||Usou o grampeador.
+grampear|v|Prender com grampo; escutar telefone.||Vá grampear as folhas.
+granadeiro|m|Soldado que lançava granadas.||Os granadeiros marcharam.
+granadino|a|De Granada.||Leu o poeta granadino.
+grande|a|De tamanho além do comum.|amplo|É uma casa grande.
+grânulo|m|Grão muito pequeno.||Tomou os grânulos.
+grasnar|v|Fazer o som do pato ou corvo.|crocitar|O pato começou a grasnar.
+gratificante|a|Que dá satisfação.|recompensador|Foi uma leitura gratificante.
+gratinar|v|Dourar no forno.||Levou o prato para gratinar.
+gratuidade|f|Isenção de pagamento.||Há gratuidade para idosos.
+graúna|f|Pássaro preto de canto bonito.||Cabelos negros como a graúna.
+gravador|m|Aparelho que grava.||Ligou o gravador.
+grave|a|Sério; de som baixo.|sério|É um problema grave.
+graviola|f|Fruta verde de polpa branca.||Tomou suco de graviola.
+gravitação|f|Atração entre os corpos.||Newton explicou a gravitação.
+greco-romano|a|Da Grécia e de Roma antigas.||Estudou a arte greco-romana.
+grego|a|Da Grécia.||Lê mitos gregos.
+gregoriano|a|De São Gregório ou de Gregório.||Ouviu um canto gregoriano.
+grelar|v|Criar brotos.|brotar|A batata começou a grelar.
+grená|a|Vermelho escuro.|vinho|Usava uma blusa grená.
+grife|f|Marca famosa.|marca|Usa roupa de grife.
+grilagem|f|Tomada ilegal de terras.||Denunciaram a grilagem.
+grimpa|f|O ponto mais alto.|cume|Subiu à grimpa da árvore.
+gripar|v|Ficar gripado.|resfriar|Acabou por se gripar.
+grita|f|Gritaria, protesto.|alarido|Houve uma grita geral.
+grogue|a|Tonto, atordoado.|zonzo|Acordou grogue.
+guabiroba|f|Fruta amarela do mato.||Colheu guabirobas.
+guache|m|Tinta opaca solúvel em água.||Pintou com guache.
+guaiamu|m|Caranguejo azulado.||Pegou um guaiamu no mangue.
+guaraná|m|Fruto da Amazônia; refrigerante dele.||Tomou um guaraná.
+guarani|a|De um povo indígena da América do Sul.||Aprendeu palavras guaranis.
+guarda-chuva|m|Proteção contra a chuva.|sombrinha|Esqueceu o guarda-chuva.
+guardador|s|Quem guarda.|vigia|Era guardador de rebanhos.
+guarda-noturno|m|Vigia da noite.||O guarda-noturno apitou.
+guarda-pó|m|Jaleco que protege a roupa.|jaleco|O professor usava guarda-pó.
+guarda-roupa|m|Armário de roupas.|roupeiro|Arrumou o guarda-roupa.
+guarda-sol|m|Proteção contra o sol.|sombreiro|Abriu o guarda-sol.
+guardião|s|Protetor.|protetor|É o guardião dos arquivos.
+guasca|f|Tira de couro cru.||Amarrou com guasca.
+gueixa|f|Artista japonesa que entretém convidados.||A gueixa serviu o chá.
+guerrilheiro|s|Membro de guerrilha.||O guerrilheiro se escondeu na mata.
+guilda|f|Associação antiga de artesãos.|corporação|Entrou na guilda.
+guirlanda|f|Coroa ou cordão de flores.|grinalda|Pendurou uma guirlanda.
+guisar|v|Refogar.|ensopar|Vai guisar a carne.
+guita|f|Barbante; dinheiro, na gíria.|cordel|Amarrou com guita.
+guitarrista|s|Quem toca guitarra.||O guitarrista fez um solo.
+guria|f|Menina, no Sul.|garota|A guria lia.
+gabardine|f|Tecido resistente; capa de chuva.||Vestiu uma gabardine.
+gabolice|f|Ato de se gabar.|bazófia|Cansou da gabolice.
+gaforina|f|Cabelo despenteado.|grenha|Passou o pente na gaforina.
+galanteria|f|Gentileza refinada.|cortesia|Tratou-a com galanteria.
+galopada|f|Corrida a galope.||Deu uma galopada.
+gangrenar|v|Apodrecer por gangrena.||O membro pode gangrenar.
+garço|a|Esverdeado, falando dos olhos.||Tinha olhos garços.
+garfada|f|Porção que vai no garfo.||Deu uma garfada.
+gargantear|v|Cantar com trinados; contar vantagem.|trinar|Pôs-se a gargantear.
+garotada|f|Grupo de garotos.|meninada|A garotada correu.
+gaseificar|v|Acrescentar gás.||Vão gaseificar a água.
+gasômetro|m|Depósito de gás.||Visitou o antigo gasômetro.
+gastronômico|a|Da boa comida.|culinário|Fez um roteiro gastronômico.
+gastrônomo|s|Apreciador de boa comida.|gourmet|O gastrônomo provou.
+gaveteiro|m|Móvel de gavetas.|cômoda|Arrumou o gaveteiro.
+geminiano|a|De quem nasceu sob o signo de Gêmeos.||Sou geminiano.
+germicida|a|Que mata germes.|desinfetante|Usa um produto germicida.
+gineteada|f|Disputa de montar cavalo bravo.||Viu uma gineteada no Sul.
+girante|a|Que gira.|rotativo|Há uma porta girante.
+goleta|f|Pequena escuna.|escuna|A goleta deixou o porto.
+goniômetro|m|Aparelho de medir ângulos.||Usou o goniômetro.
+goraz|m|Peixe do mar.||Grelhou um goraz.
+gorgolejar|v|Fazer ruído de líquido na garganta.|borbotar|A água começou a gorgolejar.
+gosmento|a|Viscoso.|pegajoso|O quiabo ficou gosmento.
+gramar|v|Aguentar; gostar, em Portugal.|aturar|Teve de gramar a fila.
+granuloso|a|Com grãozinhos.|áspero|A parede é granulosa.
+gravurista|s|Quem faz gravuras.||O gravurista ilustrou o poema.
+grecismo|m|Palavra vinda do grego.||"Filosofia" é um grecismo.
+grilheta|f|Argola de ferro no preso.|grilhão|O forçado arrastava a grilheta.
+grimório|m|Livro de feitiços.||O mago abriu o grimório.
+grisu|m|Gás que explode em minas.||O grisu matou mineiros.
+gritante|a|Muito evidente.|flagrante|É um erro gritante.
+grosseirão|a|Muito grosseiro.|rude|Era um grosseirão.
+grugulejar|v|Fazer o som do peru.||O peru começou a grugulejar.
+guarda-comida|m|Armário de guardar alimentos.||Guardou o pão no guarda-comida.
+gurupés|m|Mastro inclinado na proa.||A vela do gurupés rasgou.
+gusano|m|Verme que rói madeira.||O gusano furou o casco.
+guzerá|a|Raça de gado vinda da Índia.||Cria gado guzerá.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
