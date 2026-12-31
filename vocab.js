@@ -1,4 +1,4 @@
-// Vocabulário: a consulta ao dicionário e as regras, sem tela. Cada registro em dados.vocabulario:
+// Vocabulário: a consulta ao dicionário do app (dicionario-proprio.js) e as regras, sem tela. Cada registro em dados.vocabulario:
 // { id, palavra, definicao, classe, sinonimos, exemplo, fonte, ocorrencias: [{ id, livro, pagina, pos, onde, contexto, criado }],
 //   status: 'nova'|'revisar'|'sei', revisadaEm, aprendidaEm, criado, modificado, excluida }
 // Sem definição, o registro está "pendente de consulta". Excluído vira só uma marca, para não voltar de outro aparelho.
@@ -88,94 +88,13 @@ const Vocab = (() => {
       porLivro: [...porLivro].map(([livro, quantas]) => ({ livro, quantas })).sort((a, b) => b.quantas - a.quantas) };
   }
 
-  /* ---------- Wikcionário ---------- */
-  const CLASSES = /^(substantivo|adjetivo|verbo|advérbio|adverbio|pronome|preposição|conjunção|interjeição|numeral|artigo|contração|expressão|prefixo|sufixo|locução|forma|particípio|nome próprio|antropônimo|topônimo|sigla)/i;
-  function limparWiki(t) {
-    let s = String(t).replace(/<ref[^>]*\/>|<ref[\s\S]*?<\/ref>|<!--[\s\S]*?-->|<[^>]+>/g, '')
-      .replace(/\{\{(?:escopo2?|term|âmbito)\|(?:pt\|)?([^{}|]+)[^{}]*\}\}/gi, '($1)')
-      .replace(/\{\{(?:l|link|ligação|m)\|(?:pt\|)?([^{}|]+)[^{}]*\}\}/gi, '$1');
-    for (let i = 0; i < 3; i++) s = s.replace(/\{\{[^{}]*\}\}/g, '');
-    return s.replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, '$1').replace(/\[https?:\S+ ?([^\]]*)\]/g, '$1').replace(/'{2,}/g, '')
-      .replace(/&nbsp;/g, ' ').replace(/\(\s*\)/g, '').replace(/\s+([,;.:])/g, '$1').replace(/\s+/g, ' ').replace(/^[\s,;:]+|[\s,;:]+$/g, '');
-  }
-
-  function lerWikcionario(texto) {
-    const vazio = { sentidos: [], sinonimos: [], base: '' };
-    const ini = /(^|\n)=\s*\{\{-pt-\}\}\s*=[^\n]*\n/.exec(texto || '');
-    if (!ini) return vazio;
-    const corpo = texto.slice(ini.index + ini[0].length).split(/\n=\s*\{\{-[a-z-]+-\}\}\s*=/)[0];
-    const sentidos = [], sinonimos = [], porClasse = {};
-    let classe = '', parte = '', base = '';
-    for (const linha of corpo.split('\n')) {
-      const h = /^(={2,5})\s*(.*?)\s*\1\s*$/.exec(linha);
-      if (h) {
-        const nome = (/^\{\{\s*([^|{}]+)/.exec(h[2])?.[1] || limparWiki(h[2])).trim();
-        if (CLASSES.test(nome)) { classe = nome.charAt(0).toUpperCase() + nome.slice(1); parte = 'classe'; }
-        else parte = /^sin[ôó]nimos?$/i.test(nome) ? 'sin' : '';
-        continue;
-      }
-      if (parte === 'sin' && /^\*/.test(linha)) {
-        const desta = porClasse[classe] ||= [];
-        for (const m of linha.matchAll(/\[\[(?:[^\]|]*\|)?([^\]:]+)\]\]/g)) {
-          if (!sinonimos.includes(m[1])) sinonimos.push(m[1]);
-          if (!desta.includes(m[1])) desta.push(m[1]);
-        }
-      } else if (parte === 'classe' && /^#(?![*:#])/.test(linha)) {
-        const definicao = limparWiki(linha.slice(1));
-        if (definicao.length < 2) continue;
-        if (/^forma/i.test(classe)) base ||= /do (?:verbo|substantivo|adjetivo)\s+\[\[(?:[^\]|]*\|)?([^\]]+)\]\]/i.exec(linha)?.[1] || /\bde\s+'{0,3}\[\[(?:[^\]|]*\|)?([^\]]+)\]\]'{0,3}\s*\.?\s*$/i.exec(linha)?.[1] || '';
-        // as palavras que a própria definição aponta: dá para abrir o significado delas
-        const termos = [...linha.matchAll(/\[\[([^\]|#:]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]/g)].map(m => m[1]).filter(t => /^[\p{L}-]{6,}$/u.test(t));
-        sentidos.push({ classe, definicao, exemplo: '', termos: [...new Set(termos)].slice(0, 3) });
-      } else if (parte === 'classe' && /^#[*:]/.test(linha) && sentidos.length) {
-        // só frases em itálico são exemplo de uso; o resto é referência bibliográfica
-        const resto = linha.replace(/^#[*:#]+\s*/, '').trim(), ultimo = sentidos.at(-1);
-        if (!ultimo.exemplo && /^''(?!')[\s\S]*''\.?$/.test(resto)) ultimo.exemplo = limparWiki(resto);
-      }
-    }
-    // cada sentido leva os sinônimos da sua classe gramatical, não os de todas
-    const umaClasse = new Set(sentidos.map(s => s.classe)).size === 1;
-    for (const s of sentidos) s.sinonimos = (porClasse[s.classe] || (umaClasse ? sinonimos : [])).slice(0, 10);
-    return { sentidos: sentidos.slice(0, 12), sinonimos: sinonimos.slice(0, 10), base };
-  }
-
-  /* ---------- Dicionário Aberto (Cândido de Figueiredo, 1913) ---------- */
-  const GRAMATICA = [[/^adj/i, 'Adjetivo'], [/^adv/i, 'Advérbio'], [/^interj/i, 'Interjeição'], [/^prep/i, 'Preposição'], [/^pron/i, 'Pronome'],
-    [/^conj/i, 'Conjunção'], [/^v/i, 'Verbo'], [/^m\b|^m\./i, 'Substantivo masculino'], [/^f\b|^f\./i, 'Substantivo feminino']];
-  function lerDicionarioAberto(entradas) {
-    const sentidos = [];
-    for (const e of Array.isArray(entradas) ? entradas : []) {
-      for (const s of String(e.xml || '').match(/<sense[\s\S]*?<\/sense>/g) || []) {
-        const g = /<gramGrp>([\s\S]*?)<\/gramGrp>/.exec(s)?.[1]?.trim() || '';
-        const def = /<def>([\s\S]*?)<\/def>/.exec(s)?.[1] || '';
-        const classe = GRAMATICA.find(([re]) => re.test(g))?.[1] || '';
-        for (const linha of def.split('\n')) {
-          const definicao = linha.replace(/<[^>]+>/g, '').replace(/_|\^\d/g, '').trim();
-          if (definicao.length > 1) sentidos.push({ classe, definicao, exemplo: '' });
-        }
-      }
-    }
-    return { sentidos: sentidos.slice(0, 12), sinonimos: [], base: '' };
-  }
-
-  const FONTES = {
-    wikcionario: { nome: 'Wikcionário', licenca: 'CC BY-SA 4.0', licencaUrl: 'https://creativecommons.org/licenses/by-sa/4.0/deed.pt', pagina: p => 'https://pt.wiktionary.org/wiki/' + encodeURIComponent(p) },
-    aberto: { nome: 'Dicionário Aberto', licenca: 'CC BY-SA 2.5 PT', licencaUrl: 'https://creativecommons.org/licenses/by-sa/2.5/pt/', pagina: p => 'https://dicionario-aberto.net/?search=' + encodeURIComponent(p) },
-  };
-  const fonteDe = (f, p) => ({ nome: FONTES[f].nome, licenca: FONTES[f].licenca, url: FONTES[f].pagina(p) });
-
-  /* Formas que costumam não ter verbete próprio: as palavras de onde podem ter vindo. */
+  /* Formas que não têm verbete próprio: as palavras de onde podem ter vindo. */
   const TROCAS = [[/ões$/, 'ão'], [/ães$/, 'ão'], [/ais$/, 'al'], [/éis$/, 'el'], [/eis$/, 'el'], [/óis$/, 'ol'], [/is$/, 'il'], [/ns$/, 'm'], [/([rzs])es$/, '$1'], [/s$/, ''],
-    [/ou$/, 'ar'], [/eu$/, 'er'], [/iu$/, 'ir'], [/avam?$/, 'ar'], [/ando$/, 'ar'], [/endo$/, 'er'], [/indo$/, 'ir'], [/aram$/, 'ar'], [/eram$/, 'er'], [/iram$/, 'ir'],
-    [/ei$/, 'ar'], [/ad[oa]s?$/, 'ar'], [/id[oa]s?$/, 'ir'], [/id[oa]s?$/, 'er'], [/ia[m]?$/, 'er'], [/as?$/, 'o']];
-  const candidatos = nome => [...new Set(TROCAS.filter(([re]) => re.test(nome)).map(([re, por]) => nome.replace(re, por)))].filter(c => c.length > 2 && c !== nome).slice(0, 8);
-  const soForma = r => r.sentidos.length > 0 && r.base && r.sentidos.every(s => /^forma|partic[ií]pio/i.test(s.classe));
-
-  const pedir = async (url, buscar) => {
-    const r = await buscar(url, { signal: AbortSignal.timeout(9000) });
-    if (!r.ok) throw Object.assign(new Error(r.status), { ocupado: r.status === 429 });
-    return r.json();
-  };
+    [/a$/, 'o'], [/as$/, 'o']];
+  // terminações de verbo: só valem se o verbete encontrado for mesmo um verbo
+  const VERBAIS = [[/(a|am|ou|ava|avam|ando|aram|ei|ad[oa]s?)$/, 'ar'], [/(e|em|eu|ia|iam|endo|eram|id[oa]s?)$/, 'er'], [/(e|em|iu|ia|iam|indo|iram|id[oa]s?)$/, 'ir']];
+  const candidatos = nome => [...new Set(TROCAS.filter(([re]) => re.test(nome)).map(([re, por]) => nome.replace(re, por)))].filter(c => c.length > 2 && c !== nome);
+  const verbos = nome => VERBAIS.filter(([re]) => re.test(nome)).map(([re, por]) => nome.replace(re, por)).filter(c => c.length > 3 && c !== nome);
 
   /* ---------- organizar os sentidos para a tela ---------- */
   const VAZIAS = new Set('para como algo alguem alguém pessoa outra outro onde sobre entre quando mais menos muito pouco essa esse esta este isso aquele aquela pela pelo pelos pelas seus suas você ambos estar esta fazer sentido'.split(' '));
@@ -214,50 +133,18 @@ const Vocab = (() => {
 
   const doApp = p => (typeof DicionarioProprio !== 'undefined' && DicionarioProprio.achar(chave(p))) || null;
 
-  /* { estado: 'ok'|'nao'|'erro', palavra, sentidos, sinonimos, fonte, base, de, forma }.
+  /* { estado: 'ok'|'nao', palavra, sentidos, sinonimos, fonte, de }. Tudo acontece no aparelho.
      `de` é o que se digitou quando o verbete mostrado é o de outra palavra (flexão). */
-  async function consultar(palavra, buscar = fetch) {
+  async function consultar(palavra) {
     const nome = chave(palavra);
     if (!nome) return { estado: 'nao', sentidos: [] };
-    // vários títulos num pedido só; devolve o primeiro que tem definição
-    const wiki = async (...titulos) => {
-      // o dicionário do app vem primeiro: responde na hora, sem internet
-      for (const titulo of titulos) {
-        const s = doApp(titulo);
-        if (s) return { titulo, sentidos: [s], sinonimos: s.sinonimos, base: '', doApp: true };
-      }
-      const j = await pedir('https://pt.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&origin=*&titles=' + encodeURIComponent(titulos.join('|')), buscar);
-      const paginas = j.query?.pages || [];
-      for (const titulo of titulos) {
-        const p = paginas.find(x => x.title === titulo) || (titulos.length === 1 ? paginas[0] : null);
-        const lido = lerWikcionario(p?.revisions?.[0]?.slots?.main?.content);
-        if (lido.sentidos.length) return { titulo, ...lido };
-      }
-      return { titulo: titulos[0], sentidos: [], sinonimos: [], base: '' };
-    };
-    try {
-      const digitado = limpar(palavra);
-      let lido = await wiki(...new Set([nome, digitado])), de = '', forma = '';
-      // verbete que só manda ver outra grafia: segue uma vez
-      const outro = lido.sentidos.length === 1 && /^(?:vide|ver|veja|o mesmo que)\s+([\p{L}-]+)\.?$/iu.exec(lido.sentidos[0].definicao)?.[1];
-      if (outro) { const la = await wiki(outro); if (la.sentidos.some(s => !/^(vide|ver|veja)\s/i.test(s.definicao))) lido = la; else lido.sentidos = []; }
-      if (!lido.sentidos.length) {
-        const reserva = lerDicionarioAberto(await pedir('https://api.dicionario-aberto.net/word/' + encodeURIComponent(nome), buscar));
-        if (reserva.sentidos.length) return { estado: 'ok', palavra: nome, ...reserva, de: '', forma: '', fonte: fonteDe('aberto', nome) };
-        const c = candidatos(nome);
-        if (c.length) { const la = await wiki(...c); if (la.sentidos.length) { lido = la; de = nome; } }
-      }
-      // "plural de cidadão": o que interessa é o significado de cidadão
-      if (soForma(lido)) {
-        const la = await wiki(lido.base);
-        if (la.sentidos.length && !soForma(la)) { forma = lido.sentidos[0].definicao; de = nome; lido = la; }
-      }
-      if (!lido.sentidos.length) return { estado: 'nao', palavra: nome, sentidos: [] };
-      // "futuro do subjuntivo do verbo namorar" não é significado de namorar, se há significados
-      const deVerdade = lido.sentidos.filter(s => !/^forma/i.test(s.classe));
-      if (deVerdade.length) lido = { ...lido, sentidos: deVerdade };
-      return { estado: 'ok', ...lido, palavra: de ? lido.titulo : nome, de, forma, fonte: lido.doApp ? { nome: 'Dicionário do app' } : fonteDe('wikcionario', lido.titulo) };
-    } catch (e) { return { estado: 'erro', ocupado: !!e.ocupado, palavra: nome, sentidos: [] }; }
+    const acha = (titulo, soVerbo) => [titulo, `${titulo}-se`].map(x => ({ titulo: x, s: doApp(x) })).find(x => x.s && (!soVerbo || x.s.classe === 'Verbo'));
+    let achado = acha(nome);
+    for (const c of candidatos(nome)) achado ||= acha(c);
+    for (const c of verbos(nome)) achado ||= acha(c, true);
+    if (!achado) return { estado: 'nao', palavra: nome, sentidos: [] };
+    const { titulo, s } = achado;
+    return { estado: 'ok', palavra: titulo, sentidos: [s], sinonimos: s.sinonimos, base: '', de: titulo === nome ? '' : nome, forma: '', fonte: { nome: 'Dicionário do app' } };
   }
 
   /* Outros dicionários só como ligação para abrir no navegador: os termos deles não deixam copiar para dentro do app. */
@@ -268,7 +155,7 @@ const Vocab = (() => {
       ['Priberam', `https://dicionario.priberam.org/${encodeURIComponent(p)}`]];
   };
 
-  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, comparar, candidatos, organizar, doApp };
+  return { STATUS_VOCAB, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, consultar, comparar, candidatos, organizar, doApp };
 })();
 
 if (typeof module !== 'undefined') module.exports = Vocab;

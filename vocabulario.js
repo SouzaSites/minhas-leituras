@@ -49,7 +49,7 @@ function folhaPalavra({ palavra = '', livroId, pagina, pos, frase = '', rid, edi
       <details class="voc-contexto"><summary>Frase em que encontrei (opcional)</summary>
         <textarea id="voc-contexto" rows="2" maxlength="400" aria-label="Frase em que encontrei"></textarea>
         ${frase ? `<button type="button" class="voc-ligacao" data-voc="usar-frase">Usar a frase do livro</button>` : ''}</details>`}
-    <p class="voc-privado">Só a palavra é enviada ao dicionário. A frase e o livro ficam com você.</p>
+    <p class="voc-privado">A consulta é feita no seu aparelho. A frase e o livro ficam com você.</p>
     </div>
     <div class="d-salvar voc-rodape"><p class="erro" id="voc-erro" role="alert" hidden></p>
       <button class="dourado">${editar ? 'Salvar alterações' : 'Salvar no vocabulário'}</button></div>
@@ -126,20 +126,18 @@ async function entenderTermo(termo) {
   if (!el) return;
   el.textContent = 'Consultando…';
   const r = await Vocab.consultar(termo);
-  if (el.isConnected) el.innerHTML = r.estado === 'ok' ? `<b>${esc(r.palavra)}:</b> ${esc(r.sentidos[0].definicao)}` : 'Não consegui consultar essa palavra agora.';
+  if (el.isConnected) el.innerHTML = r.estado === 'ok' ? `<b>${esc(r.palavra)}:</b> ${esc(r.sentidos[0].definicao)}` : 'Essa palavra não está no dicionário do app.';
 }
 
 async function consultarPalavra() {
   const campo = document.getElementById('voc-palavra'), palavra = Vocab.limpar(campo?.value), meu = ++form.pedido, este = form;
   if (!palavra) return mostrarErro('voc-erro', 'Escreva a palavra.');
   document.getElementById('voc-erro').hidden = true;
-  if (!navigator.onLine && !Vocab.doApp(palavra)) return mostrarResultado('<p class="voc-aviso">Você está sem internet, e a consulta precisa de conexão. Salve a palavra como pendente e pesquise depois.</p>');
   mostrarResultado(`<p class="voc-carregando" role="status">Consultando “${esc(palavra)}”…</p>`);
   const r = await Vocab.consultar(palavra);
   if (form !== este || meu !== form.pedido || !document.getElementById('voc-form')) return;
   form.resultado = r;
-  if (r.estado === 'erro') return mostrarResultado(`<p class="voc-aviso">${r.ocupado ? 'O dicionário recebeu pedidos demais. Espere um instante.' : 'A consulta falhou.'} O que você digitou continua aqui. <button type="button" class="voc-ligacao" data-voc="consultar">Tentar de novo</button></p>${compararHtml(palavra)}`);
-  if (r.estado === 'nao') return mostrarResultado(`<p class="voc-aviso">Não encontrei “${esc(palavra)}” nos dicionários consultados. Confira a grafia, ou salve como pendente e escreva o significado depois.</p>${compararHtml(palavra)}`);
+  if (r.estado === 'nao') return mostrarResultado(`<p class="voc-aviso">“${esc(palavra)}” ainda não está no dicionário do app. Confira a grafia, escreva o significado com suas palavras ou salve como pendente.</p>${compararHtml(palavra)}`);
   // flexão: mostra o verbete da palavra de origem, avisando, e deixa voltar ao que se digitou
   if (r.de) campo.value = r.palavra;
   form.escolheu = false;
@@ -190,7 +188,7 @@ async function guardarDoLeitor(sel, contexto) {
   const g = Vocab.guardar(dados, { palavra, ocorrencia: { livro: l.id, pagina: epub ? '' : String(sel.pagina), onde: epub ? ondeDe(l, pos) : '', pos, contexto: '' } });
   salvar();
   avisarSalvo(g.repetida ? 'Essa palavra já estava guardada aqui' : '✓ Palavra guardada');
-  if (!Vocab.pendente(g.registro) || !navigator.onLine) return;
+  if (!Vocab.pendente(g.registro)) return;
   const r = await Vocab.consultar(palavra);
   const p = Vocab.achar(dados, palavra);
   if (r.estado !== 'ok' || r.sentidos.length !== 1 || !p || !Vocab.pendente(p)) return;

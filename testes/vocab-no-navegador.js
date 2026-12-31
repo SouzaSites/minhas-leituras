@@ -8,29 +8,12 @@ window.roteiroVocab = async fotos => {
   const clicar = s => { const el = q(s); if (!el) throw new Error('não achei ' + s); el.click(); };
   const escrever = (s, v) => { const el = q(s); el.value = v; el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); };
   window.confirm = () => true;
-  // o roteiro testa a consulta pela internet; o dicionário do app é conferido à parte, no fim
-  const doApp = DicionarioProprio.achar;
-  DicionarioProprio.achar = () => undefined;
-
-  const verbetes = {
-    'lacônico': '={{-pt-}}=\n==Adjetivo==\n# [[resumido]], [[sucinto]], [[breve]]\n#* \'\'Uma resposta lacônica.\'\'\n===Sinônimos===\n* [[sucinto]]\n',
-    'manga': '={{-pt-}}=\n==Substantivo==\n# fruto da mangueira\n# parte da roupa que cobre o braço\n',
-    'ermo': '={{-pt-}}=\n==Adjetivo==\n# solitário\n',
-    'linha': '={{-pt-}}=\n==Substantivo==\n# fio de costura\n',
-  };
-  const original = window.fetch;
-  let semRede = false, consultas = [];
-  Object.defineProperty(navigator, 'onLine', { configurable: true, get: () => !semRede });
-  window.fetch = async (url, op) => {
-    const u = String(url);
-    if (!/wiktionary|dicionario-aberto/.test(u)) return original(url, op);
-    consultas.push(u);
-    if (semRede) throw new TypeError('sem rede');
-    await espera(120);
-    if (u.includes('dicionario-aberto')) return { ok: true, json: async () => [] };
-    const pages = new URL(u).searchParams.get('titles').split('|').map(title => verbetes[title] ? { title, revisions: [{ slots: { main: { content: verbetes[title] } } }] } : { title, missing: true });
-    return { ok: true, json: async () => ({ query: { pages } }) };
-  };
+  // verbetes fixos, para o roteiro não depender do conteúdo do dicionário
+  const entrada = (classe, definicao, sinonimos = [], exemplo = '') => ({ classe, definicao, sinonimos, exemplo });
+  const verbetes = { 'lacônico': entrada('Adjetivo', 'Que diz muito pouco.', ['conciso'], 'Sua resposta lacônica foi um não.'), 'cidadão': entrada('Substantivo', 'Quem mora numa cidade.') };
+  DicionarioProprio.achar = p => verbetes[p];
+  const consultas = [], original = window.fetch;
+  window.fetch = (url, op) => { if (/wiktionary|dicionario-aberto/.test(String(url?.url || url))) consultas.push(String(url)); return original(url, op); };
   const palavra = async p => { escrever('#voc-palavra', p); clicar('#voc-form [data-voc=consultar]'); };
   const reg = p => Vocab.achar(dados, p);
   const foto = async nome => { if (fotos) { await espera(700); window.__foto = nome; await ate(() => window.__foto === null, 8000); } };
@@ -49,49 +32,15 @@ window.roteiroVocab = async fotos => {
   clicar('#voc-form [data-voc=consultar]');
   ok('semPalavra', !q('#voc-erro').hidden);
   await palavra('xyzzy');
-  ok('carregando', !!q('.voc-carregando'));
-  ok('naoEncontrada', await ate(() => q('.voc-aviso')?.textContent.includes('Não encontrei')) && q('#voc-palavra').value === 'xyzzy');
-  const bom = window.fetch;
-  window.fetch = async () => { throw new TypeError('caiu'); };
-  await palavra('Lacônico');
-  ok('falhaDeConexao', await ate(() => q('.voc-aviso')?.textContent.includes('falhou')) && q('#voc-palavra').value === 'Lacônico' && q('#voc-pagina').value === '114');
-  window.fetch = bom;
-  await palavra('manga');
-  ok('variosSentidos', await ate(() => todos('[data-voc=sentido]').length === 2) && q('#voc-definicao').value === 'fruto da mangueira' && !q('.voc-outros').open);
-  ok('classeUmaVez', todos('#voc-resultado .voc-classe').length === 1, todos('#voc-resultado .voc-classe').length);
-  q('.voc-outros summary').click(); clicar('[data-voc=sentido][data-v="1"]');
-  ok('escolheSentido', q('#voc-definicao').value.includes('braço') && q('#voc-escolhido').textContent.includes('braço') && !q('.voc-outros').open);
-  q('#voc-contexto').closest('details').open = true; escrever('#voc-contexto', 'Ele colheu a fruta da mangueira.');
-  ok('contextoMantemEscolha', q('#voc-definicao').value.includes('braço'));
-  escrever('#voc-contexto', '');
-  // muitos sentidos, como "namorar": formas verbais fora, parecidos juntos, o da frase na frente
-  verbetes['namorar'] = '={{-pt-}}=\n==Verbo==\n# [[andar]] de namoro com\n# [[procurar]] ou inspirar amor\n# pretender o amor de\n# manter uma relação afetiva com outra pessoa\n# admirar\n#* \'\'Ficava namorando as vitrines.\'\'\n# (Trás-os-Montes) copular\n==Forma verbal==\n# futuro do subjuntivo do verbo [[namorar]]\n# infinitivo pessoal do verbo [[namorar]]\n';
-  await palavra('namorar');
-  ok('namorarEnxuto', await ate(() => q('.voc-outros summary')?.textContent.includes('(4)')) && !q('#folha').textContent.includes('infinitivo') && todos('#voc-resultado .voc-classe').length === 1, q('#voc-resultado').textContent);
-  ok('semConsultarAMesma', !q('#voc-resultado [data-voc=base]'));
-  await foto('namorar');
-  const salvar_ = q('.voc-rodape .dourado').getBoundingClientRect();
-  ok('salvarAVista', salvar_.bottom <= innerHeight && salvar_.top >= 0, `${salvar_.top} ${salvar_.bottom} ${innerHeight}`);
-  q('.voc-outros summary').click(); await espera(150);
-  const salvar2 = q('.voc-rodape .dourado').getBoundingClientRect();
-  ok('salvarFixoComListaAberta', salvar2.bottom <= innerHeight && salvar2.top >= 0 && semSobra(), `${salvar2.bottom} ${innerHeight}`);
-  await foto('namorar-aberto');
-  q('.voc-outros').open = false;
-  q('#voc-contexto').closest('details').open = true; escrever('#voc-contexto', 'Parava diante das vitrines, namorando um relógio.');
-  ok('sentidoDaFrase', q('#voc-escolhido').textContent.includes('admirar') && q('.voc-nota').textContent.includes('sua frase'), q('#voc-escolhido').textContent);
-  escrever('#voc-contexto', '');
-  await palavra('manga');
-  await ate(() => q('#voc-escolhido')?.textContent.includes('mangueira'));
-  q('.voc-outros summary').click(); clicar('[data-voc=sentido][data-v="1"]');
-  await foto('sentidos');
+  ok('naoEncontrada', await ate(() => q('.voc-aviso')?.textContent.includes('não está no dicionário')) && q('#voc-palavra').value === 'xyzzy');
   await palavra('lacônico');
-  ok('achada', await ate(() => q('#voc-definicao').value === 'resumido, sucinto, breve') && q('#voc-resultado').textContent.includes('Sinônimos') && q('.voc-fonte a').href.includes('wiktionary'));
-  ok('soAPalavraSai', consultas.every(u => !/Dom|114|Casmurro/.test(u)));
+  ok('achada', await ate(() => q('#voc-definicao').value === 'Que diz muito pouco.') && q('#voc-resultado').textContent.includes('Sinônimos') && q('#voc-resultado').textContent.includes('Exemplo') && !q('.voc-fonte a'));
+  ok('nadaSaiDoAparelho', consultas.length === 0);
   escrever('#voc-contexto', 'Sua resposta lacônica encerrou a conversa.');
   ok('semSobraNaJanela', semSobra());
   await foto('achada');
   clicar('#voc-form button.dourado');
-  ok('salva', !folha.open && reg('lacônico')?.ocorrencias[0].pagina === '114' && reg('lacônico').fonte.nome === 'Wikcionário');
+  ok('salva', !folha.open && reg('lacônico')?.ocorrencias[0].pagina === '114' && reg('lacônico').fonte.nome === 'Dicionário do app');
   ok('cronometroIntacto', JSON.stringify(dados.cronometro) === antes);
 
   // de novo, em outro livro: não duplica
@@ -103,30 +52,18 @@ window.roteiroVocab = async fotos => {
   folhaPalavra({ palavra: 'lacônico' });
   ok('jaSalva', q('#voc-resultado').textContent.includes('já salvou')); folha.close();
 
-  /* ---------- flexão, dicionário antigo e palavras da definição ---------- */
-  verbetes['cidadãos'] = '={{-pt-}}=\n== Forma de substantivo ==\n# plural de [[cidadão]]\n';
-  verbetes['cidadão'] = '={{-pt-}}=\n==Substantivo==\n# [[habitante]] de uma [[cidade]]\n';
-  verbetes['habitante'] = '={{-pt-}}=\n==Substantivo==\n# quem mora num lugar\n';
+  /* ---------- flexão e palavra fora do dicionário ---------- */
   clicar('.d-palavra'); await palavra('cidadãos');
-  ok('flexao', await ate(() => q('#voc-palavra').value === 'cidadão' && q('.voc-achado').textContent.includes('plural de cidadão')), q('#voc-resultado').textContent);
-  clicar('[data-voc=termo][data-v=habitante]');
-  ok('entenderTermo', await ate(() => q('#voc-termo').textContent.includes('quem mora')));
+  ok('flexao', await ate(() => q('#voc-palavra').value === 'cidadão' && q('.voc-achado').textContent.includes('não tem verbete próprio')), q('#voc-resultado').textContent);
   ok('comparar', todos('.voc-comparar a').length === 3 && todos('.voc-comparar a').every(a => a.target === '_blank'));
   await foto('flexao');
   clicar('[data-voc=manter]');
   ok('manterForma', q('#voc-palavra').value === 'cidadãos');
-  await palavra('qwerty');
-  ok('naoEncontradaEmNenhum', await ate(() => q('.voc-aviso')?.textContent.includes('Não encontrei') && consultas.some(u => u.includes('dicionario-aberto'))));
-  ok('semAvisoDeAntigo', !/1913|antig/i.test(q('#folha').textContent));
   folha.close();
-
-  /* ---------- sem internet ---------- */
-  semRede = true;
   clicar('.d-palavra'); await palavra('inefável');
-  ok('semInternetAvisa', await ate(() => q('.voc-aviso')?.textContent.includes('sem internet')));
+  ok('foraDoDicionario', await ate(() => q('.voc-aviso')?.textContent.includes('não está no dicionário')));
   clicar('#voc-form button.dourado');
   ok('pendente', reg('inefável') && Vocab.pendente(reg('inefável')) && JSON.parse(localStorage.getItem('minhas-leituras')).vocabulario.length === 2);
-  semRede = false;
   dados.cronometro = null; salvar();
 
   /* ---------- PDF ---------- */
@@ -209,7 +146,7 @@ window.roteiroVocab = async fotos => {
   ok('ordemAZ', String(nomes) === String([...nomes].sort((a, b) => a.localeCompare(b, 'pt-BR'))), nomes);
 
   // consultar a pendente depois
-  verbetes['inefável'] = '={{-pt-}}=\n==Adjetivo==\n# que não se pode exprimir\n';
+  verbetes['inefável'] = entrada('Adjetivo', 'que não se pode exprimir');
   clicar('[data-v="p-inefável"]'); clicar('#folha [data-voc=pesquisar]');
   await ate(() => q('#voc-definicao')?.value);
   clicar('#voc-form button.dourado');
