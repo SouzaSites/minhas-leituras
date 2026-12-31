@@ -9521,6 +9521,860 @@ substancioso|a|Nutritivo; rico em conteúdo.|nutritivo|Serviu um caldo substanci
 sufocante|a|Que sufoca.|abafado|Fazia um calor sufocante.
 sumidouro|m|Buraco por onde algo some.|sorvedouro|O rio entra num sumidouro.
 supurar|v|Soltar pus.||A ferida supurou.
+taba|f|Aldeia indígena.|aldeia|Voltaram à taba ao anoitecer.
+tabacaria|f|Loja de fumo e revistas.||Passou na tabacaria.
+tabaco|m|Planta de que se faz o fumo.|fumo|O avô cheirava a tabaco.
+tabagismo|m|Vício em fumar.||O médico falou do tabagismo.
+tabefe|m|Tapa.|bofetada|Levou um tabefe.
+tabela|f|Quadro com dados em linhas e colunas.|quadro|Consultou a tabela.
+tabelar|v|Fixar preços.|fixar|Tabelaram o pão.
+tabelião|m|Quem registra documentos em cartório.|notário|O tabelião reconheceu a assinatura.
+taberna|f|Botequim antigo.|taverna|Beberam na taberna.
+tabernáculo|m|Lugar onde se guarda o sagrado.|sacrário|Acenderam velas ante o tabernáculo.
+tabique|m|Parede fina de separação.|divisória|Ouvia tudo através do tabique.
+tablete|m|Pedaço achatado de algo.|barra|Comeu um tablete de chocolate.
+tabloide|m|Jornal de formato pequeno.||Leu o escândalo num tabloide.
+tabu|m|Assunto proibido de se falar.|interdito|A morte era um tabu na casa.
+tábua|f|Peça plana de madeira.|prancha|Pregou a tábua.
+tabuada|f|Tabela das contas de multiplicar.||Decorou a tabuada.
+tabuleiro|m|Superfície de jogo; bandeja grande.|bandeja|Arrumou as peças no tabuleiro.
+taça|f|Copo com pé; troféu.|cálice|Ergueu a taça.
+tacada|f|Golpe com taco; lance de sorte.|golpe|Ganhou tudo numa tacada.
+tacha|f|Prego pequeno de cabeça larga; defeito.|defeito|Fixou o cartaz com tachas.
+tachar|v|Acusar de um defeito.|qualificar|Tacharam-no de covarde.
+tacho|m|Vasilha larga de cozinhar.|caçarola|Fez doce no tacho.
+taco|m|Bastão de jogo; pedaço de madeira do piso.|bastão|Segurou o taco.
+tagarela|a|Que fala muito.|falador|A menina era tagarela.
+tagarelar|v|Falar sem parar.|palrar|Tagarelavam no portão.
+tagarelice|f|Falatório.|loquacidade|A tagarelice o cansava.
+tainha|f|Peixe do mar e do mangue.||Assaram uma tainha.
+taipa|f|Parede de barro.||A casa era de taipa.
+tal|s|Desse tipo.||Nunca vi tal coisa.
+tala|f|Peça que imobiliza um osso.||Puseram uma tala no dedo.
+talante|m|Vontade, gosto.|arbítrio|Agia a seu talante.
+talão|m|Bloco de folhas; calcanhar.|bloco|Guardou o talão de recibos.
+talar|v|Destruir campos.|devastar|O inimigo talou as lavouras.
+talco|m|Pó branco e macio.||Passou talco.
+talento|m|Aptidão natural.|dom|Tinha talento para narrar.
+talentoso|a|Que tem talento.|dotado|Era um artista talentoso.
+talha|f|Vaso de barro; entalhe em madeira.|entalhe|A igreja tem talha dourada.
+talhada|f|Fatia.|fatia|Comeu uma talhada de melancia.
+talhar|v|Cortar, dar forma; coalhar.|cortar|Talhou a madeira.
+talhe|m|Feitio, porte.|porte|Era um homem de talhe esguio.
+talher|m|Garfo, faca ou colher.||Pôs os talheres na mesa.
+talho|m|Corte.|golpe|Fez um talho no dedo.
+talismã|m|Objeto que traria sorte.|amuleto|Levava a pedra como talismã.
+talo|m|Haste de uma planta.|caule|Mastigou um talo de capim.
+taludo|a|Crescido, forte.|corpulento|Era um menino taludo.
+talude|m|Rampa de terra.|declive|A grama cobria o talude.
+talvez|d|Quem sabe.|porventura|Talvez chova.
+tamanco|m|Calçado de madeira.|soco|Os tamancos batiam no chão.
+tamanduá|m|Animal que come formigas.||O tamanduá cruzou a estrada.
+tamanho|m|Medida de grandeza.|dimensão|Qual é o tamanho da sala?
+tâmara|f|Fruta doce da tamareira.||Comeu tâmaras secas.
+tamareira|f|Palmeira das tâmaras.||Descansaram sob a tamareira.
+tamarindo|m|Fruta azeda de vagem.||Fez suco de tamarindo.
+também|d|Do mesmo modo.||Eu também li.
+tambor|m|Instrumento de bater.||O tambor soou.
+tamborete|m|Banco sem encosto.|banco|Sentou num tamborete.
+tamborilar|v|Bater os dedos repetidamente.|batucar|Tamborilava na mesa.
+tamborim|m|Tambor pequeno.||Tocou tamborim.
+tampa|f|Peça que fecha.||Perdeu a tampa.
+tampão|m|Peça que veda.|rolha|Pôs um tampão no furo.
+tampar|v|Fechar com tampa.|vedar|Tampou a panela.
+tampo|m|Parte de cima de um móvel.||O tampo era de mármore.
+tampouco|d|Também não.||Não leu, tampouco ouviu.
+tanga|f|Pano que cobre só a parte de baixo do corpo.||O náufrago usava uma tanga.
+tangente|f|Linha que toca uma curva; saída hábil.|evasiva|Saiu pela tangente.
+tanger|v|Tocar instrumento; conduzir gado.|tocar|O menino tangia os bois.
+tangerina|f|Fruta cítrica de casca solta.|mexerica|Descascou uma tangerina.
+tango|m|Dança e música argentina.||Dançaram um tango.
+tanino|m|Substância que amarra na boca.||O vinho tem muito tanino.
+tanoeiro|m|Quem faz barris.||O tanoeiro apertava os aros.
+tanque|m|Reservatório; carro de guerra.|reservatório|Lavou roupa no tanque.
+tanso|a|Bobo.|tolo|Que sujeito tanso!
+tantalizar|v|Atormentar com o que não se alcança.|atormentar|O cheiro o tantalizava.
+tanto|d|Em tal quantidade.||Riu tanto que chorou.
+tão|d|Em tal grau.||Era tão tarde.
+tapa|m|Golpe com a mão.|bofetada|Deu um tapa na mesa.
+tapar|v|Cobrir, fechar.|vedar|Tapou os ouvidos.
+tapear|v|Enganar.|ludibriar|Tapearam o freguês.
+tapeçaria|f|Tecido bordado de enfeitar parede.||A tapeçaria mostrava uma caçada.
+tapera|f|Casa abandonada.|pardieiro|Dormiram numa tapera.
+tapete|m|Peça que cobre o chão.|alcatifa|Limpou os pés no tapete.
+tapioca|f|Goma de mandioca.||Comeu tapioca no café.
+tapir|m|Anta.|anta|Um tapir bebia no rio.
+tapume|m|Cerca de tábuas.|cerca|A obra tinha tapumes.
+taquara|f|Tipo de bambu.|bambu|Fez um cesto de taquara.
+taquicardia|f|Coração acelerado.||O susto deu taquicardia.
+taquigrafia|f|Escrita rápida por sinais.||Anotava em taquigrafia.
+taquígrafo|m|Quem escreve por sinais rápidos.||O taquígrafo registrou o discurso.
+tara|f|Peso da embalagem; obsessão doentia.|obsessão|Descontou a tara.
+tarado|a|Que tem obsessão.|obcecado|Era tarado por livros antigos.
+tardança|f|Demora.|demora|Desculpou a tardança.
+tardar|v|Demorar.|atrasar|Não tarda a chegar.
+tarde|f|Parte do dia entre o meio-dia e a noite.||Leu a tarde toda.
+tardio|a|Que vem tarde.|serôdio|Teve um sucesso tardio.
+tareco|m|Traste velho.|cacareco|Juntou seus tarecos.
+tarefa|f|Trabalho a fazer.|incumbência|Cumpriu a tarefa.
+tarifa|f|Preço fixado de um serviço.|taxa|A tarifa subiu.
+tarimba|f|Prática adquirida.|experiência|Tinha muita tarimba.
+tarja|f|Faixa escura.|faixa|A carta de luto tinha tarja preta.
+tarô|m|Baralho de adivinhação.||A cigana abriu o tarô.
+tarrafa|f|Rede redonda de pesca.||Lançou a tarrafa.
+tartamudo|a|Gago.|gago|Ficou tartamudo de medo.
+tartaruga|f|Réptil de casco.||A tartaruga seguia lenta.
+tartufo|m|Fingido, falso devoto.|hipócrita|Era um tartufo.
+tasca|f|Botequim humilde.|taberna|Almoçaram numa tasca.
+tascar|v|Morder, arrancar um pedaço.|abocanhar|O cavalo tascava o freio.
+tatear|v|Procurar pelo tato.|apalpar|Tateou a parede no escuro.
+tática|f|Modo de agir para vencer.|estratégia|Mudou de tática.
+tátil|a|Do tato.||Tinha memória tátil.
+tato|m|Sentido do toque; jeito delicado.|delicadeza|Deu a notícia com tato.
+tatu|m|Animal de carapaça que cava.||O tatu entrou na toca.
+tatuagem|f|Desenho feito na pele.||Tinha uma tatuagem.
+tatuar|v|Desenhar na pele.||Tatuou uma frase.
+tauromaquia|f|Arte de tourear.||O livro fala de tauromaquia.
+taverna|f|Botequim antigo.|taberna|Os piratas bebiam na taverna.
+taverneiro|m|Dono de taverna.||O taverneiro encheu a caneca.
+távola|f|Mesa.|mesa|Os cavaleiros da távola redonda.
+taxa|f|Valor cobrado; índice.|tributo|Pagou a taxa.
+taxar|v|Cobrar imposto; qualificar.|tributar|Taxaram o sal.
+táxi|m|Carro de aluguel com motorista.||Pegou um táxi.
+tchau|s|Despedida.|adeus|Disse tchau e saiu.
+te|s|Forma de "a ti".||Eu te espero.
+tear|m|Máquina de tecer.||O tear batia o dia todo.
+teatral|a|De teatro; exagerado.|dramático|Fez uma pausa teatral.
+teatro|m|Arte de representar; a casa de espetáculos.||Foi ao teatro.
+tecelagem|f|Fábrica ou arte de tecer.||Trabalhava na tecelagem.
+tecelão|m|Quem tece.||O tecelão escolheu os fios.
+tecer|v|Entrelaçar fios.|entrelaçar|Teceu uma manta.
+tecido|m|Pano.|pano|Era um tecido leve.
+tecla|f|Peça que se aperta para escrever ou tocar.||Bateu na tecla.
+teclado|m|Conjunto de teclas.||Os dedos corriam no teclado.
+teclar|v|Apertar teclas.|digitar|Teclava depressa.
+técnica|f|Modo de fazer com habilidade.|método|Aprendeu a técnica.
+técnico|m|Especialista.|perito|Chamou o técnico.
+tecnologia|f|Uso da ciência em instrumentos.||A tecnologia mudou a leitura.
+tecto|m|Teto.|teto|A chuva batia no tecto.
+tédio|m|Aborrecimento de quem não acha graça em nada.|enfado|Morria de tédio.
+tedioso|a|Que dá tédio.|enfadonho|Foi um dia tedioso.
+teia|f|Rede de fios.|trama|A aranha fez a teia.
+teima|f|Insistência.|teimosia|Ficou na sua teima.
+teimar|v|Insistir.|obstinar-se|Teimou em sair.
+teimosia|f|Obstinação.|obstinação|Sua teimosia irritava.
+teimoso|a|Que não desiste da ideia.|obstinado|Era teimoso como uma mula.
+teísmo|m|Crença em Deus.||O ensaio discute o teísmo.
+teixo|m|Árvore de madeira dura.||O arco era de teixo.
+tela|f|Pano de pintar; superfície de projeção.|quadro|Pintou a tela.
+telefonar|v|Falar por telefone.|ligar|Telefonou à irmã.
+telefone|m|Aparelho de falar à distância.||O telefone tocou.
+telefonema|m|Ligação.|chamada|Recebeu um telefonema.
+telefonia|f|Transmissão de voz; antigo rádio.||Ouvia a telefonia.
+telefonista|s|Quem faz as ligações.||A telefonista atendeu.
+telegrafar|v|Mandar telegrama.||Telegrafou ao pai.
+telégrafo|m|Aparelho que envia mensagens por sinais.||A notícia veio pelo telégrafo.
+telegrama|m|Mensagem curta por telégrafo.||Chegou um telegrama.
+telepatia|f|Comunicação só pelo pensamento.||Parecia telepatia.
+telescópio|m|Instrumento de ver os astros.|luneta|Apontou o telescópio.
+televisão|f|Aparelho que mostra imagens e som.||Desligou a televisão.
+telha|f|Peça que cobre o telhado.||Uma telha caiu.
+telhado|m|Cobertura da casa.||O gato andava no telhado.
+telheiro|m|Cobertura aberta.|alpendre|Guardaram a lenha no telheiro.
+telintar|v|Tilintar.|tilintar|As moedas telintavam.
+telúrico|a|Da terra.|terrestre|Sentia uma força telúrica.
+tema|m|Assunto.|assunto|O tema é a saudade.
+temática|f|Conjunto de temas.|assunto|Gostava daquela temática.
+temeridade|f|Ousadia imprudente.|imprudência|Era temeridade sair.
+temeroso|a|Com medo.|receoso|Olhou temeroso.
+temido|a|Que causa medo.|terrível|Era um crítico temido.
+temível|a|Que mete medo.|assustador|Era um adversário temível.
+temperado|a|Com tempero; nem quente nem frio.|ameno|O clima era temperado.
+temperamento|m|Modo de ser.|índole|Tinha temperamento forte.
+temperança|f|Moderação.|sobriedade|Prezava a temperança.
+temperar|v|Pôr tempero; moderar.|condimentar|Temperou a salada.
+temperatura|f|Grau de calor.||A temperatura caiu.
+tempero|m|O que dá sabor.|condimento|Faltava tempero.
+tempestade|f|Chuva forte com vento.|temporal|Veio uma tempestade.
+tempestuoso|a|Com tempestade; agitado.|turbulento|Teve um romance tempestuoso.
+templo|m|Casa de culto.|santuário|Entraram no templo.
+tempo|m|Duração das coisas; clima.|época|Não tinha tempo.
+têmpora|f|O lado da testa.|fonte|Massageou as têmporas.
+temporada|f|Período.|época|Passou uma temporada fora.
+temporal|m|Tempestade.|borrasca|O temporal derrubou árvores.
+temporão|a|Que vem antes ou fora de época.|precoce|Era um figo temporão.
+temporário|a|Por algum tempo.|provisório|Foi um emprego temporário.
+temporizar|v|Ganhar tempo.|contemporizar|Temporizou para não responder.
+tenacidade|f|Firmeza.|persistência|Admirou sua tenacidade.
+tenção|f|Intenção.|propósito|Fez tenção de voltar.
+tencionar|v|Ter intenção.|pretender|Tencionava partir.
+tenda|f|Barraca.|barraca|Armaram a tenda.
+tendão|m|Parte que liga o músculo ao osso.||Feriu o tendão.
+tendência|f|Inclinação.|propensão|Tinha tendência a sonhar.
+tendencioso|a|Que puxa para um lado.|parcial|Era um relato tendencioso.
+tender|v|Ter inclinação; estender.|inclinar-se|Tendia a exagerar.
+tênder|m|Vagão de carvão; pernil defumado.||Serviram tênder.
+tenebroso|a|Muito escuro; terrível.|sombrio|Era uma noite tenebrosa.
+tenente|m|Posto militar de oficial.||O tenente deu a ordem.
+tênis|m|Jogo de raquete; sapato esportivo.||Calçou o tênis.
+tenor|m|Cantor de voz aguda masculina.||O tenor foi aplaudido.
+tenro|a|Macio; novo.|mole|A carne estava tenra.
+tensão|f|Estado de esticado ou nervoso.|nervosismo|Havia tensão no ar.
+tenso|a|Esticado; nervoso.|apreensivo|Estava tenso.
+tentação|f|Desejo de fazer o que não se deve.||Resistiu à tentação.
+tentáculo|m|Braço mole de um animal.||O polvo agitava os tentáculos.
+tentador|a|Que atrai.|sedutor|Era uma proposta tentadora.
+tentar|v|Fazer esforço para; atrair.|experimentar|Tentou dormir.
+tentativa|f|Ato de tentar.|ensaio|Falhou na primeira tentativa.
+tentear|v|Sondar; fazer durar.|sondar|Tenteou o terreno.
+tento|m|Ponto num jogo; cuidado.|cuidado|Tome tento!
+teologia|f|Estudo sobre Deus.||Estudou teologia.
+teólogo|m|Estudioso de teologia.||O teólogo respondeu.
+teor|m|Conteúdo de um texto; proporção.|conteúdo|Não soube o teor da carta.
+teorema|m|Afirmação que se prova.||Demonstrou o teorema.
+teoria|f|Explicação ainda em ideia.|hipótese|Tinha uma teoria.
+teórico|a|Da teoria.|especulativo|Era um saber só teórico.
+teorizar|v|Criar teorias.|especular|Gostava de teorizar.
+teosofia|f|Doutrina mística sobre o divino.||Interessou-se por teosofia.
+tépido|a|Morno.|morno|Tomou um banho tépido.
+ter|v|Possuir.|possuir|Quero ter tempo.
+terapia|f|Tratamento.|tratamento|Começou a terapia.
+terça-feira|f|O dia depois de segunda.||Voltou na terça-feira.
+terçado|m|Espada curta e larga.|alfanje|Trazia um terçado.
+terçar|v|Cruzar armas; misturar.|lutar|Terçaram armas.
+terceiro|a|Que vem depois do segundo.||Leu o terceiro volume.
+terceto|m|Estrofe de três versos.||O soneto acaba em tercetos.
+terciário|a|Que está em terceiro lugar.||Trabalha no setor terciário.
+terço|m|Terceira parte; rosário curto.|rosário|Rezou o terço.
+terebintina|f|Líquido que dilui tinta.|aguarrás|O ateliê cheirava a terebintina.
+termal|a|De água quente natural.||Visitou as fontes termais.
+termas|f|Lugar de banhos quentes.|caldas|Passaram dias nas termas.
+térmico|a|Do calor.||Usava garrafa térmica.
+terminação|f|Parte final.|desinência|Mudou a terminação da palavra.
+terminal|a|Do fim.|final|Era a estação terminal.
+terminar|v|Acabar.|concluir|Terminou o livro.
+término|m|Fim.|conclusão|Aguardou o término.
+terminologia|f|Termos de uma área.|nomenclatura|Estranhou a terminologia.
+termo|m|Palavra; limite, fim.|vocábulo|Explicou o termo.
+termômetro|m|Aparelho que mede o calor.||O termômetro subiu.
+terno|a|Meigo.|carinhoso|Lançou um olhar terno.
+terra|f|O solo; o nosso planeta.|solo|Plantou na terra.
+terraço|m|Área aberta no alto de casa.|varanda|Lia no terraço.
+terramoto|m|Terremoto.|abalo|O terramoto derrubou a torre.
+terraplenar|v|Nivelar um terreno.|aterrar|Terraplenaram o campo.
+terreiro|m|Espaço de terra diante da casa.|pátio|Dançaram no terreiro.
+terremoto|m|Tremor de terra.|sismo|O terremoto abalou a cidade.
+terreno|m|Porção de terra.|chão|Comprou um terreno.
+térreo|a|No nível do chão.||Morava no andar térreo.
+terrestre|a|Da Terra ou do chão.||Era um animal terrestre.
+terrificar|v|Aterrorizar.|apavorar|O grito o terrificou.
+terrina|f|Vasilha funda de servir.|sopeira|Trouxe a terrina de caldo.
+território|m|Extensão de terra de um dono.|domínio|Entrou em território inimigo.
+terrível|a|Que causa terror; muito ruim.|horrível|Teve uma dor terrível.
+terror|m|Medo extremo.|pavor|Sentiu terror.
+terrorismo|m|Violência para espalhar medo.||O romance fala de terrorismo.
+terso|a|Limpo, polido.|puro|Escrevia uma prosa tersa.
+tese|f|Ideia que se defende.|proposição|Defendeu a tese.
+teso|a|Esticado, rígido.|retesado|A corda estava tesa.
+tesoura|f|Instrumento de duas lâminas.||Cortou com a tesoura.
+tesourar|v|Cortar com tesoura; falar mal.|cortar|Tesouravam a vida alheia.
+tesouraria|f|Setor do dinheiro.|caixa|Passou na tesouraria.
+tesoureiro|m|Quem cuida do dinheiro.|caixa|O tesoureiro fez as contas.
+tesouro|m|Riqueza guardada; coisa preciosa.|fortuna|Acharam um tesouro.
+testa|f|Parte de cima do rosto.|fronte|Beijou-lhe a testa.
+testamento|m|Documento com a vontade para depois da morte.||Leu o testamento.
+testar|v|Pôr à prova; deixar em testamento.|experimentar|Testou o aparelho.
+teste|m|Prova.|exame|Fez um teste.
+testemunha|f|Quem viu um fato.||A testemunha depôs.
+testemunhar|v|Contar o que viu.|presenciar|Testemunhou o acidente.
+testemunho|m|Declaração de quem viu.|depoimento|Deu o seu testemunho.
+testo|m|Tampa de panela.|tampa|Ergueu o testo.
+teta|f|Mama de animal.|úbere|O leitão procurava a teta.
+tétano|m|Doença que endurece os músculos.||Tomou vacina contra tétano.
+teto|m|Parte de cima de um cômodo.|forro|Olhava o teto.
+teu|s|Que pertence a ti.||Este é o teu livro.
+tevê|f|Televisão.|televisão|Ligou a tevê.
+têxtil|a|De tecidos.||Trabalhava na indústria têxtil.
+texto|m|O que está escrito.|escrito|Leu o texto.
+textual|a|Exatamente como está escrito.|literal|Fez uma citação textual.
+textura|f|Modo como algo é ao toque.|trama|Sentiu a textura do papel.
+tez|f|Pele do rosto.|cútis|Tinha a tez morena.
+tia|f|Irmã do pai ou da mãe.||A tia fazia doces.
+tiara|f|Enfeite de cabeça.|diadema|Usava uma tiara.
+tíbia|f|Osso da perna.|canela|Fraturou a tíbia.
+tição|m|Pedaço de lenha em brasa.|brasa|Tirou um tição do fogo.
+tico|m|Pedacinho.|bocado|Quero só um tico.
+tico-tico|m|Passarinho comum do campo.||O tico-tico pulava.
+tifo|m|Doença que dá febre alta.||Morreu de tifo.
+tigela|f|Vasilha funda sem asas.|malga|Tomou caldo na tigela.
+tigre|m|Felino de listras.||O tigre rugiu.
+tijolo|m|Bloco de barro cozido.||Assentou os tijolos.
+til|m|Sinal que indica som nasal.||Faltou o til.
+tilintar|v|Soar como metal ou vidro.|retinir|As chaves tilintavam.
+timão|m|Leme; vara do arado.|leme|O capitão segurou o timão.
+timbrar|v|Marcar com timbre; caprichar em.|esmerar-se|Timbrava em ser pontual.
+timbre|m|Qualidade de uma voz; marca impressa.|selo|Reconheceu o timbre da voz.
+time|m|Equipe.|equipe|Torcia pelo time.
+timidez|f|Acanhamento.|retraimento|Venceu a timidez.
+tímido|a|Acanhado.|retraído|Era um rapaz tímido.
+timoneiro|m|Quem governa o leme.|piloto|O timoneiro evitou os rochedos.
+timorato|a|Medroso.|receoso|Era timorato demais.
+tímpano|m|Membrana do ouvido.||O estrondo feriu o tímpano.
+tina|f|Vasilha grande de lavar.|dorna|Banhou-se na tina.
+tingir|v|Dar cor.|colorir|Tingiu o pano de azul.
+tinhoso|a|Teimoso; o diabo.|teimoso|Era um sujeito tinhoso.
+tinir|v|Soar como metal.|retinir|Os copos tiniam.
+tino|m|Juízo, bom senso.|discernimento|Tinha tino para negócios.
+tinta|f|Líquido colorido de escrever ou pintar.||Acabou a tinta.
+tinteiro|m|Vidro de tinta.||Molhou a pena no tinteiro.
+tintim|m|Som de brinde; usado em "tintim por tintim".||Contou tudo tintim por tintim.
+tinto|a|Colorido; vinho escuro.|tingido|Pediu vinho tinto.
+tintura|f|Ato ou líquido de tingir.|corante|Passou tintura no cabelo.
+tinturaria|f|Lugar que tinge ou lava roupas.|lavanderia|Levou o terno à tinturaria.
+tio|m|Irmão do pai ou da mãe.||O tio contava histórias.
+típico|a|Próprio de algo.|característico|Era um prato típico.
+tipo|m|Espécie, modelo; sujeito.|gênero|Que tipo de livro?
+tipografia|f|Oficina de imprimir.|gráfica|Trabalhou numa tipografia.
+tipógrafo|m|Quem compõe o texto para imprimir.|impressor|O tipógrafo errou a letra.
+tipoia|f|Faixa que segura o braço ferido.||Andava de braço na tipoia.
+tique|m|Movimento repetido involuntário.|cacoete|Tinha um tique no olho.
+tíquete|m|Bilhete.|bilhete|Guardou o tíquete.
+tira|f|Faixa estreita.|faixa|Rasgou uma tira de pano.
+tiracolo|m|Usado em "a tiracolo": atravessado no corpo.||Levava a bolsa a tiracolo.
+tirada|f|Frase espirituosa; trecho longo.|dito|Teve uma boa tirada.
+tiragem|f|Número de exemplares impressos.|edição|A tiragem foi pequena.
+tirania|f|Governo cruel.|despotismo|Lutaram contra a tirania.
+tirânico|a|Cruel no mando.|despótico|Era um pai tirânico.
+tiranizar|v|Oprimir.|oprimir|Tiranizava os criados.
+tirano|m|Governante cruel.|déspota|O tirano caiu.
+tirar|v|Retirar.|retirar|Tirou os sapatos.
+tiritar|v|Tremer de frio.|tremer|Tiritava na chuva.
+tiro|m|Disparo.|disparo|Ouviu um tiro.
+tiroteio|m|Muitos tiros.|fuzilaria|Houve tiroteio.
+tísica|f|Tuberculose.|tuberculose|O poeta morreu de tísica.
+tísico|a|Tuberculoso; muito magro.|definhado|Era um moço tísico.
+titã|m|Gigante; pessoa de força enorme.|colosso|Foi um titã das letras.
+titânico|a|Enorme, colossal.|hercúleo|Fez um esforço titânico.
+títere|m|Boneco de cordões; pessoa manipulada.|marionete|Era um títere do tio.
+titilar|v|Fazer cócegas leves; cintilar.|coçar|A pena titilava o nariz.
+titular|a|Que ocupa o cargo de direito.|efetivo|Era o professor titular.
+título|m|Nome de uma obra; grau.|nome|Esqueceu o título.
+toa|f|Usado em "à toa": sem motivo.||Riu à toa.
+toada|f|Melodia; tom.|cantiga|Cantou uma toada.
+toalete|m|Banheiro; arrumação pessoal.|lavabo|Foi ao toalete.
+toalha|f|Pano de enxugar ou de mesa.||Estendeu a toalha.
+toar|v|Soar; combinar.|soar|A desculpa não toava bem.
+tobogã|m|Rampa de escorregar.|escorrega|Desceu no tobogã.
+toca|f|Buraco de animal.|covil|O coelho entrou na toca.
+tocador|m|Quem toca instrumento.|músico|O tocador de viola chegou.
+tocaia|f|Emboscada.|emboscada|Caiu numa tocaia.
+tocante|a|Comovente.|comovedor|Foi uma cena tocante.
+tocar|v|Encostar; soar instrumento.|encostar|Tocou piano.
+tocata|f|Peça musical.||Tocou uma tocata.
+tocha|f|Facho de fogo.|archote|Acenderam as tochas.
+toco|m|Resto de tronco ou vela.|cepo|Sentou num toco.
+todavia|s|Porém.|contudo|Era tarde; todavia, saiu.
+todo|s|Inteiro.|inteiro|Leu o livro todo.
+toga|f|Veste de juiz ou de romano.|beca|O juiz vestiu a toga.
+toicinho|m|Gordura de porco.|toucinho|Fritou o toicinho.
+toilette|f|Traje e arrumação.|toalete|Cuidou da toilette.
+toiro|m|Touro.|touro|O toiro investiu.
+tojal|m|Lugar cheio de tojos.||Atravessou o tojal.
+tojo|m|Arbusto espinhoso.||O tojo florescia amarelo.
+tola|f|Cabeça, na gíria.|cachola|Bateu com a tola.
+tolda|f|Cobertura de barco.|toldo|Abrigou-se sob a tolda.
+toldar|v|Cobrir, turvar.|nublar|Nuvens toldaram o sol.
+toldo|m|Cobertura de lona.|cobertura|Baixou o toldo.
+toleima|f|Tolice.|parvoíce|Deixe de toleimas.
+tolerante|a|Que aceita os outros.|indulgente|Era um pai tolerante.
+tolerar|v|Suportar.|suportar|Não tolerava mentiras.
+tolerável|a|Que se pode aguentar.|suportável|O calor era tolerável.
+tolher|v|Impedir, travar.|estorvar|O medo tolhia seus passos.
+tolice|f|Bobagem.|asneira|Que tolice!
+tolo|a|Bobo.|parvo|Não seja tolo.
+tom|m|Altura ou modo de um som ou fala; matiz.|timbre|Falou em tom baixo.
+tomada|f|Conquista; peça onde se liga aparelho.|conquista|A tomada da cidade durou um dia.
+tomar|v|Pegar; beber.|apanhar|Tomou um café.
+tomara|s|Expressa desejo.|oxalá|Tomara que chova.
+tomate|m|Fruto vermelho usado em salada.||Cortou o tomate.
+tombadilho|m|Parte alta do convés.|convés|O capitão subiu ao tombadilho.
+tombar|v|Cair; registrar como patrimônio.|cair|A árvore tombou.
+tombo|m|Queda.|queda|Levou um tombo.
+tômbola|f|Sorteio.|rifa|Ganhou na tômbola.
+tomilho|m|Erva de tempero.||Pôs tomilho na carne.
+tomo|m|Volume de uma obra.|volume|Leu o segundo tomo.
+tona|f|Superfície.|superfície|A verdade veio à tona.
+tonalidade|f|Tom de cor ou som.|matiz|Escolheu outra tonalidade.
+tonel|m|Barril grande.|pipa|O vinho envelhece em tonéis.
+tonelada|f|Mil quilos.||Pesava uma tonelada.
+tônico|a|Que fortalece; acentuado.|fortificante|Tomou um tônico.
+tonificar|v|Dar força.|fortalecer|O ar frio tonificava.
+tonsura|f|Corte redondo no alto da cabeça de monges.||O frade tinha tonsura.
+tontear|v|Ficar tonto.|atordoar|A altura o tonteava.
+tonto|a|Zonzo; bobo.|atordoado|Ficou tonto.
+tontura|f|Sensação de que tudo gira.|vertigem|Sentiu tontura.
+topar|v|Encontrar; aceitar.|deparar|Topou com um velho amigo.
+topázio|m|Pedra preciosa amarela.||O broche tinha um topázio.
+tope|m|Laço; topo.|laço|Usava um tope no chapéu.
+topete|m|Cabelo erguido na frente; atrevimento.|atrevimento|Teve o topete de rir.
+tópico|m|Assunto, item.|ponto|Passou ao próximo tópico.
+topo|m|A parte mais alta.|cume|Chegou ao topo.
+topografia|f|Forma do terreno.|relevo|Estudou a topografia.
+topógrafo|m|Quem mede terrenos.|agrimensor|O topógrafo mediu o lote.
+toponímia|f|Nomes de lugares.||Estudava a toponímia local.
+toque|m|Ato de tocar.|contato|Sentiu um toque no ombro.
+tora|f|Pedaço grosso de tronco.|cepo|Rachou a tora.
+tórax|m|O peito.|peito|O golpe atingiu o tórax.
+torção|f|Ato de torcer.|torcedura|Sofreu uma torção.
+torcedor|m|Quem torce por um time.||O torcedor gritava.
+torcedura|f|Mau jeito numa junta.|entorse|Teve torcedura no pé.
+torcer|v|Virar, retorcer; apoiar um time.|retorcer|Torceu o pano.
+torcicolo|m|Dor no pescoço que impede virar.||Acordou com torcicolo.
+torcida|f|Grupo que apoia; pavio.|pavio|A torcida vibrou.
+tordo|m|Pássaro cantor.||Um tordo cantava.
+tormenta|f|Tempestade.|temporal|A tormenta passou.
+tornado|m|Vento em funil.|ciclone|O tornado destelhou casas.
+tornar|v|Voltar; fazer ficar.|regressar|O tempo tornou-o sábio.
+tornear|v|Dar forma no torno.|moldar|Torneou a madeira.
+torneio|m|Competição.|campeonato|Venceu o torneio.
+torneira|f|Peça que abre e fecha a água.||Fechou a torneira.
+torniquete|m|Aperto para parar o sangue.|garrote|Fez um torniquete.
+torno|m|Máquina de girar e moldar; usado em "em torno".||Falaram em torno do fogo.
+tornozelo|m|Junta entre o pé e a perna.||Torceu o tornozelo.
+toro|m|Tronco cortado.|tora|Queimou um toro.
+toronja|f|Fruta cítrica amarga.||Tomou suco de toronja.
+toró|m|Chuva muito forte.|aguaceiro|Caiu um toró.
+torpedo|m|Projétil lançado na água.||O torpedo atingiu o navio.
+torpeza|f|Baixeza.|vileza|Revoltou-se com a torpeza.
+torrada|f|Pão tostado.||Comeu torradas.
+torrão|m|Pedaço de terra; a terra natal.|terra|Voltou ao seu torrão.
+torrar|v|Tostar; gastar.|tostar|Torrou o café.
+torre|f|Construção alta e estreita.||O sino da torre bateu.
+torreão|m|Torre larga de castelo.|torre|A princesa vivia no torreão.
+torrencial|a|Como torrente.|copioso|Caiu chuva torrencial.
+torrente|f|Curso de água impetuoso; grande quantidade.|enxurrada|Veio uma torrente de lágrimas.
+torresmo|m|Toicinho frito.||Comeu torresmo.
+torso|m|O tronco do corpo.|busto|A estátua só tinha o torso.
+torta|f|Doce ou salgado de massa com recheio.||Assou uma torta.
+torto|a|Que não é reto.|torcido|O quadro estava torto.
+tortuoso|a|Cheio de curvas.|sinuoso|Seguiu um caminho tortuoso.
+tortura|f|Sofrimento imposto.|suplício|A espera era uma tortura.
+torturar|v|Fazer sofrer.|atormentar|A dúvida o torturava.
+torvelinho|m|Redemoinho.|turbilhão|Sumiu no torvelinho.
+torvo|a|Ameaçador no olhar.|sinistro|Lançou um olhar torvo.
+tosa|f|Corte de pelo de animal.||Levou o cão à tosa.
+tosar|v|Cortar o pelo.|tosquiar|Tosaram as ovelhas.
+tosco|a|Rude, mal-acabado.|grosseiro|Era uma mesa tosca.
+tosquia|f|Corte da lã.|tosa|Era tempo de tosquia.
+tosquiar|v|Cortar a lã.|tosar|Tosquiou o carneiro.
+tosse|f|Expulsão ruidosa de ar.||Tinha tosse seca.
+tossir|v|Ter tosse.||Tossiu a noite toda.
+tostão|m|Moeda de pouco valor.|vintém|Não tinha um tostão.
+tostar|v|Queimar de leve.|torrar|Tostou o queijo.
+total|a|Inteiro, completo.|completo|Fez silêncio total.
+totalidade|f|O todo.|integridade|Leu a obra na totalidade.
+totalitário|a|Que controla tudo.|ditatorial|Era um regime totalitário.
+totalizar|v|Somar o todo.|perfazer|Os gastos totalizam cem.
+touca|f|Cobertura para a cabeça.|gorro|O bebê usava touca.
+toucador|m|Móvel com espelho para se arrumar.|penteadeira|Sentou-se ao toucador.
+touceira|f|Moita.|moita|A cobra estava na touceira.
+toucinho|m|Gordura de porco.|toicinho|Pôs toucinho no feijão.
+toupeira|f|Animal que cava e vê mal; pessoa sem esperteza.||A toupeira fez um túnel.
+tourada|f|Espetáculo com touros.||Foram à tourada.
+toureiro|m|Quem enfrenta o touro.||O toureiro agitou a capa.
+touro|m|Boi não castrado.||O touro bufava.
+toutiço|m|Nuca, cabeça.|nuca|Levou um golpe no toutiço.
+tóxico|a|Venenoso.|venenoso|Havia um gás tóxico.
+toxina|f|Veneno produzido por ser vivo.||A bactéria solta toxinas.
+trabalhador|m|Quem trabalha.|operário|Era um trabalhador honesto.
+trabalhar|v|Exercer um ofício.|laborar|Trabalhava de noite.
+trabalhista|a|Do trabalho.||Entrou com ação trabalhista.
+trabalho|m|Ocupação; esforço.|labor|Saiu do trabalho.
+trabalhoso|a|Que dá trabalho.|árduo|Foi um serviço trabalhoso.
+trabuco|m|Arma de fogo antiga.|bacamarte|Carregava um trabuco.
+traça|f|Inseto que rói papel e roupa.||A traça furou o livro.
+traçado|m|Desenho, linha.|esboço|Seguiu o traçado da estrada.
+traçar|v|Riscar, desenhar.|delinear|Traçou um plano.
+tração|f|Força que puxa.||O carro tem tração nas rodas.
+traço|m|Risco; característica.|risco|Tinha traços delicados.
+tradição|f|Costume que passa de pai para filho.|costume|Mantiveram a tradição.
+tradicional|a|De costume antigo.|costumeiro|Era uma festa tradicional.
+tradução|f|Passagem para outra língua.|versão|Leu a tradução.
+tradutor|m|Quem traduz.||O tradutor errou o nome.
+traduzir|v|Passar para outra língua.|verter|Traduziu o poema.
+trafegar|v|Circular.|transitar|Os carros trafegavam devagar.
+tráfego|m|Movimento de veículos.|trânsito|O tráfego parou.
+traficante|m|Quem faz comércio ilegal.|contrabandista|Prenderam o traficante.
+traficar|v|Comerciar o proibido.|contrabandear|Traficava armas.
+tráfico|m|Comércio ilegal.|contrabando|O livro denuncia o tráfico.
+tragar|v|Engolir.|devorar|O mar tragou o barco.
+tragédia|f|Desgraça; peça de fim triste.|catástrofe|A tragédia abalou a vila.
+trágico|a|Muito triste.|funesto|Teve um fim trágico.
+tragicomédia|f|Peça triste e engraçada.||A vida é uma tragicomédia.
+trago|m|Gole.|sorvo|Tomou um trago.
+traição|f|Quebra de confiança.|deslealdade|Sofreu uma traição.
+traiçoeiro|a|Que engana.|pérfido|O mar é traiçoeiro.
+traidor|m|Quem trai.|desleal|Chamaram-no de traidor.
+trair|v|Enganar quem confia.|atraiçoar|Não traiu o amigo.
+trajar|v|Vestir.|vestir|Trajava luto.
+traje|m|Roupa.|vestimenta|Usava traje de gala.
+trajeto|m|Caminho.|percurso|O trajeto foi curto.
+trajetória|f|Caminho percorrido.|percurso|Contou sua trajetória.
+tralha|f|Coisas sem valor.|cacarecos|Levou toda a tralha.
+trama|f|Fios cruzados; enredo.|enredo|A trama é envolvente.
+tramar|v|Planejar em segredo.|urdir|Tramaram uma fuga.
+trambolho|m|Coisa grande que atrapalha.|estorvo|Tire esse trambolho daqui.
+trâmite|m|Etapa de um processo.|procedimento|Seguiu os trâmites.
+trampolim|m|Prancha de saltar; meio de subir.||O cargo foi um trampolim.
+trampa|f|Trapaça.|logro|Caiu numa trampa.
+tranca|f|Peça que fecha a porta.|ferrolho|Passou a tranca.
+trança|f|Fios entrelaçados.||Fez uma trança.
+trancafiar|v|Prender.|encarcerar|Trancafiaram o ladrão.
+trancar|v|Fechar à chave.|fechar|Trancou a gaveta.
+trançar|v|Entrelaçar.|entrelaçar|Trançou o cabelo.
+tranco|m|Solavanco.|sacudida|O trem deu um tranco.
+tranquilidade|f|Calma.|sossego|Lia com tranquilidade.
+tranquilizar|v|Acalmar.|sossegar|A carta o tranquilizou.
+tranquilo|a|Calmo.|sereno|Teve um sono tranquilo.
+transação|f|Negócio.|negócio|Fechou a transação.
+transato|a|Passado.|anterior|No ano transato, viajou.
+transbordar|v|Sair pelas bordas.|extravasar|O rio transbordou.
+transcendência|f|O que vai além do comum.|superioridade|Buscava transcendência.
+transcendente|a|Que vai além.|superior|Teve importância transcendente.
+transcender|v|Ir além.|ultrapassar|A obra transcende a época.
+transcorrer|v|Passar, decorrer.|decorrer|A noite transcorreu calma.
+transcrever|v|Copiar por escrito.|copiar|Transcreveu a carta.
+transcrição|f|Cópia escrita.|cópia|Fez a transcrição.
+transe|m|Estado fora de si; momento aflitivo.|êxtase|Lia em transe.
+transeunte|s|Quem passa na rua.|passante|Um transeunte parou.
+transferência|f|Mudança de lugar ou dono.|remoção|Pediu transferência.
+transferidor|m|Régua de medir ângulos.||Usou o transferidor.
+transferir|v|Mudar de lugar.|deslocar|Transferiram o escritório.
+transfigurar|v|Mudar o aspecto.|transformar|A alegria o transfigurou.
+transformação|f|Mudança.|metamorfose|Passou por uma transformação.
+transformar|v|Mudar de forma.|converter|O livro o transformou.
+trânsfuga|s|Desertor.|desertor|Era um trânsfuga.
+transfusão|f|Passagem de sangue para outra pessoa.||Precisou de transfusão.
+transgredir|v|Desobedecer a lei.|infringir|Transgrediu a regra.
+transgressão|f|Desobediência.|infração|Pagou pela transgressão.
+transgressor|m|Quem desobedece.|infrator|Puniram o transgressor.
+transição|f|Passagem de um estado a outro.|mudança|Viveu uma fase de transição.
+transido|a|Tomado de frio ou medo.|gelado|Chegou transido de frio.
+transigir|v|Ceder para acordo.|ceder|Não transigia em nada.
+transir|v|Penetrar de frio ou medo.|gelar|O vento o transia.
+transistor|m|Pequena peça eletrônica.||Ouvia um rádio de transistor.
+transitar|v|Passar.|circular|Transitavam pela ponte.
+transitivo|a|Verbo que pede complemento.||"Ler" pode ser transitivo.
+trânsito|m|Movimento de veículos; passagem.|tráfego|Pegou trânsito.
+transitório|a|Passageiro.|efêmero|A dor é transitória.
+translação|f|Movimento em volta do Sol; tradução.||A translação dura um ano.
+translúcido|a|Que deixa passar um pouco de luz.|diáfano|O papel era translúcido.
+transmissão|f|Envio.|difusão|Ouviu a transmissão.
+transmissor|m|Aparelho que envia sinal.||O transmissor falhou.
+transmitir|v|Passar adiante.|comunicar|Transmitiu o recado.
+transparência|f|Qualidade do que se vê através.|limpidez|Admirou a transparência da água.
+transparecer|v|Deixar perceber.|revelar-se|O medo transparecia.
+transparente|a|Que se vê através; franco.|límpido|O vidro é transparente.
+transpassar|v|Atravessar.|trespassar|A espada transpassou o escudo.
+transpirar|v|Suar; vir a público.|suar|O segredo transpirou.
+transplantar|v|Mudar de lugar uma planta ou órgão.||Transplantou a muda.
+transpor|v|Passar além.|atravessar|Transpôs a porta.
+transportar|v|Levar.|conduzir|Transportou os móveis.
+transporte|m|Ato ou meio de levar.|condução|Faltava transporte.
+transposição|f|Ato de passar além.|travessia|Fez a transposição do rio.
+transtornar|v|Perturbar.|perturbar|A notícia o transtornou.
+transtorno|m|Incômodo, perturbação.|contratempo|Causou transtorno.
+transudar|v|Sair como suor.|ressudar|A parede transudava umidade.
+transvasar|v|Passar para outro vaso.|trasladar|Transvasou o vinho.
+transversal|a|Atravessado.|oblíquo|Entrou na rua transversal.
+trapaça|f|Engano.|fraude|Ganhou com trapaça.
+trapacear|v|Enganar no jogo.|burlar|Trapaceava nas cartas.
+trapaceiro|a|Que trapaceia.|velhaco|Era um jogador trapaceiro.
+trapalhada|f|Confusão.|embrulhada|Meteu-se numa trapalhada.
+trapalhão|a|Desastrado.|atrapalhado|O herói é um trapalhão.
+trapézio|m|Barra suspensa; figura de quatro lados.||A acrobata voou no trapézio.
+trapiche|m|Armazém junto ao cais.|armazém|Dormiam no trapiche.
+trapo|m|Pano velho.|farrapo|Limpou com um trapo.
+traqueia|f|Canal que leva o ar aos pulmões.||O ar passa pela traqueia.
+traquejo|m|Prática, jeito.|experiência|Tinha traquejo social.
+traquinas|a|Travesso.|levado|Era um menino traquinas.
+traquinice|f|Travessura.|peraltice|Riu da traquinice.
+trás|d|Na parte posterior.||Olhou para trás.
+traseira|f|A parte de trás.|retaguarda|Sentou na traseira.
+trasladar|v|Mudar de lugar; copiar.|transferir|Trasladaram os ossos.
+traslado|m|Transporte; cópia.|transporte|Cuidou do traslado.
+traspassar|v|Atravessar; transferir.|transpassar|A dor lhe traspassou o peito.
+traste|m|Objeto velho; pessoa sem valor.|cacareco|Jogou fora um traste.
+tratado|m|Acordo entre países; livro extenso.|pacto|Assinaram o tratado.
+tratamento|m|Modo de tratar; cuidado médico.|cuidado|Seguiu o tratamento.
+tratante|m|Velhaco.|patife|Aquele tratante fugiu.
+tratar|v|Cuidar; lidar.|cuidar|Tratou o ferimento.
+trato|m|Acordo; modo de tratar.|acordo|Fizeram um trato.
+trator|m|Máquina de puxar no campo.||O trator arava.
+trauma|m|Choque que deixa marca.|choque|Guardou um trauma.
+traumático|a|Que deixa trauma.|chocante|Foi uma experiência traumática.
+trautear|v|Cantarolar.|cantarolar|Trauteava uma canção.
+trava|f|Peça que impede mover.|freio|Soltou a trava.
+travar|v|Prender, deter; começar.|frear|Travaram amizade.
+trave|f|Viga; barra do gol.|viga|A bola bateu na trave.
+través|m|Lado; usado em "de través": de lado.|soslaio|Olhou de través.
+travessa|f|Prato comprido; rua curta.|viela|Morava numa travessa.
+travessão|m|Sinal de fala no texto.||Abriu o diálogo com travessão.
+travesseiro|m|Almofada de dormir.|almofada|Afofou o travesseiro.
+travessia|f|Ato de atravessar.|passagem|A travessia durou um dia.
+travessura|f|Arte de criança.|peraltice|Confessou a travessura.
+travo|m|Gosto amargo; ressentimento.|amargor|Ficou um travo na voz.
+trazer|v|Levar para perto.|portar|Trouxe flores.
+trecho|m|Pedaço de texto ou caminho.|passagem|Releu o trecho.
+trégua|f|Pausa numa luta.|armistício|Pediu uma trégua.
+treinar|v|Praticar para melhorar.|exercitar|Treinava a memória.
+treino|m|Exercício.|adestramento|Faltou ao treino.
+trejeito|m|Gesto ou careta.|momice|Imitou os trejeitos dele.
+trela|f|Correia de cão; liberdade de conversa.|correia|Não lhe dê trela.
+treliça|f|Grade de ripas cruzadas.||A rosa subia na treliça.
+trem|m|Vagões sobre trilhos.|comboio|Perdeu o trem.
+trema|m|Dois pontos sobre uma letra.||O trema caiu quase todo.
+tremedal|m|Pântano.|atoleiro|O boi afundou no tremedal.
+tremedeira|f|Tremor.|tremor|Deu-lhe uma tremedeira.
+tremelicar|v|Tremer de leve.|tiritar|A chama tremelicava.
+tremeluzir|v|Brilhar tremendo.|cintilar|As luzes tremeluziam.
+tremendo|a|Enorme; terrível.|formidável|Fez um esforço tremendo.
+tremer|v|Agitar-se.|estremecer|Tremia de frio.
+tremor|m|Agitação.|estremecimento|Sentiu um tremor.
+tremular|v|Agitar-se ao vento.|flamular|A bandeira tremulava.
+trêmulo|a|Que treme.|vacilante|Falou com voz trêmula.
+trena|f|Fita de medir.|fita métrica|Mediu com a trena.
+trenó|m|Carro que desliza na neve.||O trenó corria no gelo.
+trepadeira|f|Planta que sobe.||A trepadeira cobria o muro.
+trepar|v|Subir agarrando-se.|escalar|Trepou na árvore.
+trepidação|f|Tremor.|vibração|A trepidação o incomodava.
+trepidar|v|Tremer.|vibrar|O chão trepidava.
+três|s|O número depois do dois.||Leu três contos.
+tresmalhar|v|Perder-se do rebanho.|extraviar|Uma ovelha tresmalhou.
+tresnoitar|v|Passar a noite em claro.||Tresnoitou lendo.
+trespasse|m|Morte; transferência.|falecimento|Lamentou o trespasse.
+trevas|f|Escuridão.|breu|Sumiu nas trevas.
+trevo|m|Planta de três folhas; cruzamento.||Achou um trevo de quatro folhas.
+treze|s|Doze mais um.||Tinha treze anos.
+trezentos|s|Três vezes cem.||Leu trezentas páginas.
+tríade|f|Conjunto de três.|trio|Formavam uma tríade.
+triagem|f|Seleção.|separação|Fez a triagem dos papéis.
+triângulo|m|Figura de três lados.||Desenhou um triângulo.
+tribo|f|Grupo que vive junto, com os mesmos costumes.|clã|A tribo se reuniu.
+tribulação|f|Sofrimento.|provação|Passou por tribulações.
+tribuna|f|Lugar alto de discursar.|púlpito|Subiu à tribuna.
+tribunal|m|Lugar onde se julga.|fórum|Foi ao tribunal.
+tribuno|m|Orador que defende o povo.|orador|Era um tribuno inflamado.
+tributar|v|Cobrar imposto; render homenagem.|taxar|Tributaram o vinho.
+tributo|m|Imposto; homenagem.|preito|Prestou tributo ao mestre.
+tricô|m|Tecido feito com duas agulhas.||A avó fazia tricô.
+tricolor|a|De três cores.||Hastearam a bandeira tricolor.
+tríduo|m|Três dias de festa ou reza.||Houve um tríduo ao santo.
+trienal|a|De três em três anos.||A mostra é trienal.
+triênio|m|Três anos.||Cumpriu um triênio.
+trigésimo|a|Que vem depois do vigésimo nono.||Chegou ao trigésimo capítulo.
+trigo|m|Cereal de que se faz o pão.||Colheram o trigo.
+trigueiro|a|Moreno.|moreno|Tinha o rosto trigueiro.
+trilha|f|Caminho estreito.|picada|Seguiu a trilha.
+trilhar|v|Percorrer.|seguir|Trilhou o próprio caminho.
+trilho|m|Barra do trem; caminho.|carril|O trem saiu dos trilhos.
+trilogia|f|Obra em três partes.||Leu a trilogia inteira.
+trimestral|a|De três em três meses.||É um boletim trimestral.
+trimestre|m|Três meses.||Estudou um trimestre.
+trinar|v|Cantar trinados.|gorjear|O canário trinava.
+trinca|f|Grupo de três; rachadura.|fenda|A parede tinha uma trinca.
+trincar|v|Rachar; morder.|rachar|O copo trincou.
+trinchar|v|Cortar carne à mesa.|retalhar|Trinchou o peru.
+trincheira|f|Vala de abrigo na guerra.|fosso|Escrevia na trincheira.
+trinco|m|Fecho de porta.|ferrolho|Girou o trinco.
+trindade|f|Grupo de três; o Deus em três pessoas.|tríade|Falou da Trindade.
+trino|m|Canto trêmulo.|gorjeio|Soou o trino.
+trinta|s|Três vezes dez.||Tinha trinta anos.
+trio|m|Grupo de três.|trinca|Um trio tocava.
+tripa|f|Intestino.|intestino|Limpou as tripas do peixe.
+tripé|m|Apoio de três pés.||Montou o tripé.
+triplicar|v|Multiplicar por três.||O preço triplicou.
+tríplice|a|Triplo.|triplo|Fizeram uma tríplice aliança.
+triplo|m|Três vezes a quantidade.||Pagou o triplo.
+tripudiar|v|Humilhar o vencido.|escarnecer|Tripudiou sobre o rival.
+tripulação|f|Os que trabalham num navio ou avião.|equipagem|A tripulação dormia.
+tripulante|s|Membro da tripulação.||Um tripulante avisou.
+tripular|v|Conduzir embarcação com equipe.|guarnecer|Tripularam o barco.
+trisavô|m|Pai do bisavô.||O trisavô veio de navio.
+triste|a|Sem alegria.|melancólico|Ficou triste.
+tristeza|f|Falta de alegria.|melancolia|A tristeza passou.
+tritão|m|Ser do mar metade homem, metade peixe.||O tritão soprava o búzio.
+triturar|v|Moer.|moer|Triturou o milho.
+triunfal|a|De vitória.|apoteótico|Teve entrada triunfal.
+triunfante|a|Vitorioso.|vitorioso|Voltou triunfante.
+triunfar|v|Vencer.|vencer|A justiça triunfou.
+triunfo|m|Grande vitória.|vitória|Saboreou o triunfo.
+triunvirato|m|Governo de três.||Roma teve um triunvirato.
+trivial|a|Comum, sem novidade.|banal|Era um assunto trivial.
+trivialidade|f|Coisa banal.|banalidade|Conversaram trivialidades.
+triz|m|Usado em "por um triz": por muito pouco.||Escapou por um triz.
+troar|v|Soar como trovão.|retumbar|Os canhões troavam.
+troca|f|Ato de dar e receber.|permuta|Fizeram uma troca de livros.
+troça|f|Zombaria.|chacota|Fez troça do primo.
+trocadilho|m|Jogo com o som das palavras.||Adorava trocadilhos.
+trocado|m|Dinheiro miúdo.|miúdos|Não tinha trocado.
+trocar|v|Dar uma coisa por outra.|permutar|Trocou de livro.
+troçar|v|Zombar.|caçoar|Troçaram do chapéu.
+troco|m|Dinheiro que volta; resposta.||Recebeu o troco.
+troço|m|Coisa; parte de tropa.|coisa|Que troço é esse?
+troféu|m|Prêmio de vitória.|taça|Ergueu o troféu.
+troglodita|s|Homem das cavernas; pessoa rude.|bruto|Agiu como um troglodita.
+trolha|f|Pá de pedreiro.|colher|Alisou o reboco com a trolha.
+tromba|f|Nariz comprido do elefante.||O elefante ergueu a tromba.
+trombada|f|Batida.|colisão|Houve uma trombada.
+trombeta|f|Instrumento de sopro.|clarim|A trombeta anunciou o rei.
+trombone|m|Instrumento de sopro de vara.||Tocava trombone.
+trombudo|a|De cara fechada.|carrancudo|Ficou trombudo.
+trompa|f|Instrumento de sopro enrolado.|corneta|Soou a trompa de caça.
+tronar|v|Trovejar.|troar|Tronava ao longe.
+troncho|a|Cortado, torto.|torto|A árvore ficou troncha.
+tronco|m|Caule de árvore; meio do corpo.|caule|Encostou no tronco.
+trono|m|Cadeira de rei.|sólio|Sentou no trono.
+tropa|f|Grupo de soldados.|batalhão|A tropa avançou.
+tropeçar|v|Bater o pé ao andar.|esbarrar|Tropeçou na raiz.
+trôpego|a|Que anda com dificuldade.|vacilante|Vinha com passo trôpego.
+tropeiro|m|Quem conduz tropa de mulas.|arrieiro|O tropeiro pousou na vila.
+tropel|m|Ruído de muita gente ou cavalos.|estrépito|Ouviu um tropel.
+tropical|a|Dos trópicos; quente.||Fazia um calor tropical.
+tropo|m|Figura de linguagem.|metáfora|O poeta abusa dos tropos.
+trotar|v|Andar o cavalo depressa.||O potro trotava.
+trote|m|Andar rápido do cavalo; brincadeira.|brincadeira|Passaram um trote.
+trouxa|f|Embrulho de roupa; pessoa enganada.|embrulho|Amarrou a trouxa.
+trova|f|Poema curto cantado.|quadra|Fez uma trova.
+trovador|m|Poeta cantor da Idade Média.|menestrel|O trovador cantava o amor.
+trovão|m|Estrondo do raio.|estrondo|Um trovão sacudiu a casa.
+trovejar|v|Soar trovões.|troar|Trovejou a noite toda.
+trovoada|f|Série de trovões.|tempestade|Vinha trovoada.
+truão|m|Bobo da corte.|bufão|O truão fez o rei rir.
+trucidar|v|Matar com crueldade.|massacrar|Trucidaram os prisioneiros.
+truculência|f|Brutalidade.|violência|Condenou a truculência.
+trufa|f|Cogumelo raro; doce de chocolate.||Comeu uma trufa.
+truísmo|m|Verdade óbvia.|obviedade|Disse um truísmo.
+truque|m|Artifício.|ardil|Descobriu o truque.
+truta|f|Peixe de rio.||Pescou uma truta.
+tu|s|A pessoa com quem se fala.|você|Tu sabes a resposta.
+tuba|f|Grande instrumento de sopro.||A tuba soava grave.
+tubarão|m|Peixe grande e feroz.|cação|Viram um tubarão.
+tubérculo|m|Raiz ou caule grosso, como a batata.||A batata é um tubérculo.
+tuberculose|f|Doença dos pulmões.|tísica|Curou-se da tuberculose.
+tubo|m|Cano.|canudo|A água passa pelo tubo.
+tucano|m|Ave de bico grande e colorido.||Um tucano pousou.
+tudo|s|Todas as coisas.||Contou tudo.
+tufão|m|Vento violento.|furacão|O tufão arrasou a ilha.
+tufo|m|Moita de pelos ou capim.|moita|Arrancou um tufo.
+tugir|v|Falar baixinho; usado em "sem tugir nem mugir".|sussurrar|Saiu sem tugir nem mugir.
+tule|m|Tecido fino em rede.|filó|O véu era de tule.
+tulha|f|Depósito de grãos.|celeiro|A tulha estava cheia.
+tulipa|f|Flor em forma de taça.||Plantou tulipas.
+tumba|f|Sepultura.|túmulo|Abriram a tumba.
+tumor|m|Inchaço ou massa no corpo.|neoplasia|O médico retirou o tumor.
+túmulo|m|Sepultura.|jazigo|Visitou o túmulo.
+tumulto|m|Confusão de gente.|alvoroço|Houve tumulto na porta.
+tumultuar|v|Causar confusão.|agitar|Tumultuaram a sessão.
+tumultuoso|a|Agitado.|turbulento|Teve uma juventude tumultuosa.
+tuna|f|Grupo musical de estudantes.||A tuna tocou na praça.
+túnel|m|Passagem por baixo da terra.|galeria|O trem entrou no túnel.
+tupi|m|Povo e língua indígena do Brasil.||Muitos nomes vêm do tupi.
+turbação|f|Perturbação.|inquietação|Não escondeu a turbação.
+turbante|m|Pano enrolado na cabeça.||Usava um turbante.
+turbar|v|Perturbar.|turvar|Nada turbava sua calma.
+turbina|f|Máquina que gira com água ou vapor.||A turbina gera energia.
+turbulência|f|Agitação.|alvoroço|O avião passou por turbulência.
+turbulento|a|Agitado.|revolto|Foi um ano turbulento.
+turco|a|Da Turquia.||Tomou café turco.
+turfa|f|Matéria vegetal que queima.||Aqueciam-se com turfa.
+turfe|m|Corrida de cavalos.|hipismo|Gostava de turfe.
+turíbulo|m|Vaso de queimar incenso.|incensário|O padre agitou o turíbulo.
+turismo|m|Viagem de passeio.||Fez turismo na serra.
+turista|s|Quem viaja a passeio.|viajante|Os turistas fotografavam.
+turma|f|Grupo de pessoas.|grupo|Era da mesma turma.
+turno|m|Período de trabalho; vez.|vez|Trabalhava no turno da noite.
+turquesa|f|Pedra azul-esverdeada.||O anel tinha uma turquesa.
+turvar|v|Tirar a clareza.|toldar|A lama turvou a água.
+tutano|m|Recheio mole do osso; inteligência.|medula|Chupou o tutano.
+tutela|f|Proteção legal de um menor.|guarda|Ficou sob a tutela do tio.
+tutor|m|Responsável por um menor.|curador|O tutor cuidava da herança.
+tutu|m|Feijão com farinha; saia de bailarina.||Serviu tutu à mineira.
+tabla|f|Tábua fina.|lâmina|Pintou sobre uma tabla.
+tablado|m|Palco ou estrado de madeira.|estrado|Os atores subiram ao tablado.
+tabuado|m|Conjunto de tábuas.|assoalho|O tabuado rangia.
+tabuleta|f|Placa com aviso.|letreiro|A tabuleta dizia fechado.
+tacão|m|Salto do sapato.|salto|Bateu os tacões.
+tafetá|m|Tecido fino de seda.||O vestido era de tafetá.
+talássico|a|Do mar.|marinho|O poeta amava as cores talássicas.
+taleiga|f|Saco pequeno.|sacola|Levava moedas na taleiga.
+tamis|m|Peneira fina.|crivo|Passou o pó no tamis.
+tapona|f|Bofetada.|tabefe|Levou uma tapona.
+tapulho|m|O que serve para tapar.|tampão|Pôs um tapulho no buraco.
+tarambola|f|Ave da beira d'água.||Uma tarambola corria na praia.
+tarraxa|f|Parafuso ou ferramenta de fazer rosca.|rosca|Apertou a tarraxa.
+taumaturgo|m|Quem faz milagres.|milagreiro|Era tido como taumaturgo.
+tecedeira|f|Mulher que tece.|tecelã|A tecedeira não erguia os olhos.
+tecedura|f|Trama de um tecido; enredo.|trama|Admirou a tecedura da história.
+tejadilho|m|Teto de um veículo.|capota|A mala ia no tejadilho.
+telintim|m|Som de metal ou vidro.|tinido|Ouviu o telintim das taças.
+tendeiro|m|Dono de venda.|vendeiro|O tendeiro pesou o açúcar.
+tênia|f|Verme comprido do intestino.|solitária|O exame achou uma tênia.
+tentame|m|Tentativa.|ensaio|Foi um primeiro tentame.
+terebrante|a|Que perfura; dor aguda.|lancinante|Sentiu uma dor terebrante.
+terminante|a|Que não admite discussão.|categórico|Deu ordem terminante.
+terreal|a|Da terra.|terrestre|Falou do paraíso terreal.
+terrífico|a|Que causa terror.|aterrador|Viu um espetáculo terrífico.
+testilha|f|Briga.|rixa|Andavam em testilha.
+tijoleira|f|Piso de barro cozido.|ladrilho|A cozinha tinha tijoleira.
+timbale|m|Espécie de tambor.||Os timbales soaram.
+tinido|m|Som de metal.|tilintar|Ouviu o tinido das espadas.
+tique-taque|m|Som do relógio.||Ouvia o tique-taque.
+tolerância|f|Aceitação do que é diferente.|indulgência|Pediu tolerância.
+tolhido|a|Paralisado, impedido.|travado|Ficou tolhido de susto.
+tônica|f|Sílaba forte; o ponto principal.|ênfase|A saudade é a tônica do livro.
+tontice|f|Tolice.|bobagem|Disse uma tontice.
+topada|f|Batida do pé.|tropeção|Deu uma topada.
+torça|f|Peça torcida.|cordão|Prendeu com uma torça.
+tormentoso|a|Agitado, sofrido.|tempestuoso|Teve uma vida tormentosa.
+torneado|a|Bem-feito de forma.|arredondado|Tinha pernas torneadas.
+torreta|f|Torre pequena.||A torreta vigiava a estrada.
+tosão|m|Lã do carneiro.|velo|Buscavam o tosão de ouro.
+tostadela|f|Leve queimado.|tosta|Deu uma tostadela no pão.
+tostado|a|Levemente queimado.|torrado|O pão estava tostado.
+toucar|v|Enfeitar a cabeça.|adornar|Toucou-se de flores.
+tradicionalismo|m|Apego ao antigo.|conservadorismo|Criticava o tradicionalismo.
+tragada|f|Ato de aspirar fumaça.|fumada|Deu uma tragada.
+traineira|f|Barco de pesca.||A traineira voltou cheia.
+trambolhão|m|Queda aos rolos.|tombo|Deu um trambolhão.
+transbordo|m|Mudança de um veículo a outro.|baldeação|Fez transbordo.
+transcendental|a|Muito acima do comum.|sublime|Falou de coisas transcendentais.
+transcurso|m|Passagem do tempo.|decurso|No transcurso do mês, mudou.
+transluzir|v|Deixar ver através.|transparecer|A alegria transluzia no rosto.
+transmigração|f|Passagem da alma a outro corpo.||Acreditava na transmigração.
+transmudar|v|Transformar.|converter|O tempo transmuda tudo.
+transviar|v|Desviar do bom caminho.|corromper|Más companhias o transviaram.
+trapeira|f|Janela no telhado.|água-furtada|A luz vinha da trapeira.
+traumatizar|v|Causar trauma.|abalar|A guerra o traumatizou.
+travação|f|Ligação de peças.|amarração|Reforçou a travação do telhado.
+travanca|f|Obstáculo.|estorvo|Pôs travancas no plano.
+travão|m|Freio.|freio|Pisou no travão.
+travejamento|m|Armação de vigas.|vigamento|O travejamento estava podre.
+tremebundo|a|Que treme; assustador.|temível|Fez voz tremebunda.
+tremido|a|Que treme.|trêmulo|A letra estava tremida.
+tremura|f|Tremor.|tremor|Tinha tremuras nas mãos.
+tresandar|v|Cheirar mal.|feder|O porão tresandava a mofo.
+tridente|m|Forquilha de três pontas.||Netuno erguia o tridente.
+trigal|m|Plantação de trigo.|seara|O vento ondulava o trigal.
+trinado|m|Canto de pássaro.|gorjeio|Ouviu o trinado.
+tripla|f|Três vezes; grupo de três.||Apostou na tripla.
+tropeção|m|Passo em falso.|topada|Deu um tropeção.
+trópico|m|Linha imaginária da zona quente.||Cruzaram o trópico.
+truncar|v|Cortar uma parte.|mutilar|Truncaram o texto.
+trunfo|m|Carta que vence; vantagem.|vantagem|Guardou o trunfo.
+tumefacto|a|Inchado.|intumescido|Tinha o olho tumefacto.
+túnica|f|Veste larga e comprida.|manto|Usava uma túnica branca.
+turra|f|Cabeçada; teimosia, briga.|briga|Viviam às turras.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
