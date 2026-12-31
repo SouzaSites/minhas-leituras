@@ -10375,6 +10375,751 @@ trunfo|m|Carta que vence; vantagem.|vantagem|Guardou o trunfo.
 tumefacto|a|Inchado.|intumescido|Tinha o olho tumefacto.
 túnica|f|Veste larga e comprida.|manto|Usava uma túnica branca.
 turra|f|Cabeçada; teimosia, briga.|briga|Viviam às turras.
+úbere|a|Muito fértil.|fecundo|Plantaram num vale úbere.
+ubíquo|a|Que está em toda parte.|onipresente|O celular tornou-se ubíquo.
+ubiquidade|f|Estar em toda parte.|onipresença|Parecia ter o dom da ubiquidade.
+ucraniano|a|Da Ucrânia.||Leu um autor ucraniano.
+ufanismo|m|Orgulho exagerado do país.||O texto é puro ufanismo.
+uísque|m|Bebida forte de cereais.||Serviu um uísque.
+uivar|v|Soltar um grito longo como o do lobo.|ulular|O cão uivava para a lua.
+uivo|m|Grito longo de lobo ou cão.|ulo|Um uivo cortou a noite.
+úlcera|f|Ferida que custa a fechar.|chaga|Sofria de úlcera no estômago.
+ulcerar|v|Abrir ferida; magoar.|chagar|A pele ulcerou.
+ultimar|v|Concluir.|finalizar|Ultimou os preparativos.
+ultimato|m|Última exigência antes de agir.|intimação|Deu um ultimato.
+último|a|Que vem no fim.|derradeiro|Leu a última página.
+ultramar|m|Terras além do mar.||Viveu no ultramar.
+ultramontano|a|Muito fiel à autoridade do papa.||Era um jornal ultramontano.
+ultrapassado|a|Antiquado.|obsoleto|A ideia estava ultrapassada.
+ultrapassar|v|Passar além.|exceder|Ultrapassou o limite.
+ulular|v|Uivar, gritar de dor.|uivar|O vento ululava.
+um|s|O primeiro número; artigo indefinido.||Só li um.
+umbigo|m|Marca no meio da barriga.||Só olhava o próprio umbigo.
+umbral|m|Entrada da porta.|soleira|Parou no umbral.
+umbroso|a|Cheio de sombra.|sombrio|Descansou num bosque umbroso.
+umedecer|v|Molhar de leve.|molhar|Umedeceu os lábios.
+úmero|m|Osso do braço.||Fraturou o úmero.
+umidade|f|Presença de água no ar ou nas coisas.||A umidade mofou os livros.
+úmido|a|Levemente molhado.|molhado|A toalha estava úmida.
+unânime|a|De acordo entre todos.|geral|A decisão foi unânime.
+unanimidade|f|Acordo de todos.|consenso|Aprovaram por unanimidade.
+unção|f|Ato de ungir; fervor.|fervor|Lia os versos com unção.
+undoso|a|Com ondas.|ondulante|Cantou o mar undoso.
+ungir|v|Passar óleo sagrado.|consagrar|Ungiram o rei.
+unha|f|Placa dura na ponta dos dedos.||Roía as unhas.
+união|f|Ato de juntar; concórdia.|junção|A união faz a força.
+único|a|Só um; sem igual.|singular|Era o único filho.
+unicórnio|m|Cavalo lendário de um chifre.||O unicórnio bebia na fonte.
+unidade|f|Um só; acordo.|coesão|Faltava unidade ao grupo.
+unido|a|Junto, ligado.|ligado|Era uma família unida.
+unificar|v|Tornar um só.|unir|Unificaram os reinos.
+uniforme|m|Roupa igual de um grupo.|farda|Vestiu o uniforme.
+uniformidade|f|Falta de variação.|igualdade|Havia uniformidade de estilo.
+uniformizar|v|Tornar igual.|padronizar|Uniformizaram as regras.
+unigênito|a|Filho único.||Era o herdeiro unigênito.
+unilateral|a|De um lado só.|parcial|Foi uma decisão unilateral.
+unir|v|Juntar.|ligar|A dor uniu os irmãos.
+uníssono|m|Som ou voz em conjunto.||Responderam em uníssono.
+unitário|a|Que forma uma unidade; de cada um.|individual|Qual o preço unitário?
+universal|a|De todos.|geral|É um tema universal.
+universalidade|f|Qualidade do que é de todos.|totalidade|Admirou a universalidade da obra.
+universidade|f|Escola superior.|faculdade|Entrou na universidade.
+universo|m|Tudo o que existe.|cosmos|O universo é imenso.
+univalve|a|De uma só concha.||O caracol é univalve.
+unívoco|a|De um só sentido.|inequívoco|O termo não é unívoco.
+untar|v|Passar gordura.|engordurar|Untou a forma.
+unto|m|Gordura de porco.|banha|Usava unto na panela.
+untuoso|a|Gorduroso; meloso.|oleoso|Tinha voz untuosa.
+urbanismo|m|Planejamento das cidades.||Estudou urbanismo.
+urbanizar|v|Dar estrutura de cidade.||Urbanizaram o bairro.
+urbano|a|Da cidade; cortês.|citadino|Preferia a vida urbana.
+urbe|f|Cidade.|cidade|A urbe dormia.
+urdidura|f|Fios ao comprido no tear; enredo.|trama|A urdidura do romance é fina.
+ureia|f|Substância eliminada na urina.||O exame mediu a ureia.
+urgência|f|Pressa necessária.|premência|Pediu urgência.
+urgente|a|Que não pode esperar.|premente|É um assunto urgente.
+urgir|v|Ser necessário já.|premer|Urge decidir.
+urina|f|Líquido que os rins filtram.||Fez exame de urina.
+urna|f|Caixa de votos ou de cinzas.||Depositou o voto na urna.
+urrar|v|Soltar urros.|bramir|A fera urrava.
+urro|m|Grito forte de animal.|rugido|Ouviu um urro.
+urso|m|Animal grande e peludo.||O urso dormia no inverno.
+urticária|f|Coceira com placas na pele.||O camarão lhe dava urticária.
+urtiga|f|Planta que arde ao tocar.||Roçou na urtiga.
+urubu|m|Ave preta que come carniça.||Um urubu circulava no alto.
+urze|f|Arbusto de flores pequenas.||A urze cobria o monte.
+usado|a|Que já serviu.|gasto|Comprou um livro usado.
+usança|f|Costume.|hábito|Era antiga usança.
+usar|v|Empregar, vestir.|utilizar|Usava óculos.
+usina|f|Fábrica grande.|fábrica|Trabalhava na usina.
+uso|m|Ato de usar; costume.|emprego|A palavra caiu em desuso e voltou ao uso.
+usual|a|Comum.|costumeiro|Fez o pedido usual.
+usufruir|v|Aproveitar.|desfrutar|Usufruiu do sossego.
+usufruto|m|Direito de usar o que é de outro.|desfrute|Tinha o usufruto da casa.
+usura|f|Juro abusivo.|agiotagem|Vivia da usura.
+usurário|a|Que empresta com juro alto.|agiota|O velho era usurário.
+usurpação|f|Tomada do que não é seu.|apropriação|Denunciou a usurpação.
+usurpador|m|Quem toma o que não é seu.||O usurpador ocupou o trono.
+utensílio|m|Objeto de uso prático.|apetrecho|Lavou os utensílios.
+útero|m|Órgão onde o bebê se forma.|ventre|O bebê cresce no útero.
+útil|a|Que serve.|proveitoso|Deu uma informação útil.
+utilidade|f|Serventia.|préstimo|Não vi utilidade naquilo.
+utilitário|a|Voltado para o uso prático.|prático|Era um objeto utilitário.
+utilitarismo|m|Ideia de que o valor está no que é útil.||Criticou o utilitarismo.
+utilizar|v|Usar.|empregar|Utilizou o mapa.
+utopia|f|Sonho de um mundo perfeito.|quimera|A paz total parecia utopia.
+utópico|a|Irrealizável, idealizado.|quimérico|Era um plano utópico.
+uva|f|Fruto da videira.||Comeu um cacho de uvas.
+úvula|f|A campainha no fundo da boca.|campainha|A úvula estava inflamada.
+uxoricida|m|Quem mata a própria esposa.||O julgamento do uxoricida chocou a cidade.
+uxório|a|Da mulher casada.||O termo se refere ao afeto uxório.
+vaca|f|Fêmea do boi.||A vaca mugia.
+vacância|f|Cargo vago.|vaga|Houve vacância na presidência.
+vacante|a|Que está vago.|vago|O trono ficou vacante.
+vacilação|f|Hesitação.|dúvida|Respondeu sem vacilação.
+vacilante|a|Que hesita ou treme.|hesitante|Caminhou vacilante.
+vacina|f|Substância que protege de doença.||Tomou a vacina.
+vacinar|v|Aplicar vacina.|imunizar|Vacinaram as crianças.
+vacuidade|f|Vazio, falta de sentido.|futilidade|Irritou-se com a vacuidade da conversa.
+vácuo|m|Espaço vazio.|vazio|O som não passa no vácuo.
+vadear|v|Atravessar rio a pé.||Vadearam o riacho.
+vadiagem|f|Vida sem trabalho.|ociosidade|Foi preso por vadiagem.
+vadiar|v|Andar à toa.|vagabundear|Passava o dia a vadiar.
+vadio|a|Que não quer trabalhar.|vagabundo|Era um cão vadio.
+vaga|f|Lugar livre; onda grande.|onda|Uma vaga cobriu o barco.
+vagabundear|v|Andar sem destino.|vaguear|Vagabundeou pelo porto.
+vagabundo|a|Que vive sem rumo ou não trabalha.|vadio|Era um poeta vagabundo.
+vaga-lume|m|Inseto que brilha à noite.|pirilampo|Os vaga-lumes piscavam.
+vagão|m|Carro de trem.||Entrou no último vagão.
+vagareza|f|Lentidão.|vagar|Andava com vagareza.
+vagaroso|a|Lento.|demorado|Tinha gestos vagarosos.
+vagem|f|Capa das sementes; feijão verde.||Picou as vagens.
+vagido|m|Choro de recém-nascido.|choro|Ouviu o primeiro vagido.
+vagir|v|Chorar o recém-nascido.|chorar|A criança vagia.
+vago|a|Impreciso; desocupado.|indefinido|Deu uma resposta vaga.
+vaguear|v|Andar à toa.|perambular|Vagueava pelo cais.
+vaia|f|Gritos de desaprovação.|apupo|Levou uma vaia.
+vaiar|v|Gritar contra.|apupar|Vaiaram o orador.
+vaidoso|a|Cheio de vaidade.|presunçoso|Era muito vaidoso.
+vaivém|m|Movimento de ida e volta.|balanço|Olhava o vaivém das ondas.
+vala|f|Buraco comprido no chão.|fosso|Abriram uma vala.
+vale|m|Terreno baixo entre montes.||O rio corta o vale.
+valeira|f|Vala para água.|valeta|Limpou a valeira.
+valentão|m|Quem se mostra bravo.|fanfarrão|O valentão fugiu primeiro.
+valentia|f|Coragem.|bravura|Mostrou valentia.
+valer|v|Ter valor; ajudar.|custar|Quanto vale?
+valeriana|f|Erva usada para acalmar.||Tomou chá de valeriana.
+valeta|f|Pequena vala.|sarjeta|A roda caiu na valeta.
+valete|m|Carta do baralho; criado.|criado|Baixou um valete de copas.
+valhacouto|m|Esconderijo, refúgio.|covil|A gruta era valhacouto de ladrões.
+valia|f|Valor, utilidade.|préstimo|Foi de grande valia.
+validade|f|Condição de ter valor; prazo.|vigência|O remédio passou da validade.
+validar|v|Tornar válido.|confirmar|Validaram o documento.
+valido|m|Favorito de um rei.|favorito|O valido mandava na corte.
+válido|a|Que tem valor.|legítimo|É um argumento válido.
+valioso|a|De muito valor.|precioso|Deu um conselho valioso.
+valise|f|Mala pequena.|maleta|Levava uma valise.
+valo|m|Fosso de defesa.|fosso|O valo cercava o forte.
+valor|m|Preço; importância; coragem.|mérito|Reconheceu o valor dele.
+valorizar|v|Dar valor.|prezar|Valorizava a amizade.
+valoroso|a|Corajoso.|bravo|Era um soldado valoroso.
+valsa|f|Dança em compasso de três.||Dançaram uma valsa.
+válvula|f|Peça que abre e fecha a passagem.||A válvula falhou.
+vampiro|m|Ser lendário que suga sangue.||Lia um romance de vampiro.
+vandalismo|m|Destruição gratuita.|depredação|Rasgar livros é vandalismo.
+vândalo|m|Quem destrói por maldade.|depredador|Os vândalos quebraram o banco.
+vanglória|f|Vaidade do que se fez.|jactância|Falava sem vanglória.
+vanguarda|f|A linha da frente; o que é novo.|dianteira|Era um artista de vanguarda.
+vantagem|f|Ganho, superioridade.|proveito|Tirou vantagem.
+vantajoso|a|Que traz vantagem.|proveitoso|Fez um acordo vantajoso.
+vão|a|Inútil; vazio.|inútil|Foi um esforço vão.
+vapor|m|Gás de água quente; navio antigo.||O vapor embaçou o vidro.
+vaporizar|v|Virar vapor.|evaporar|O calor vaporizou a água.
+vaqueiro|m|Quem cuida de gado.|boiadeiro|O vaqueiro reuniu o rebanho.
+vara|f|Haste fina e comprida.|bastão|Pescava com uma vara.
+varado|a|Atravessado; espantado.|atônito|Chegou varado de fome.
+varal|m|Corda de secar roupa.||Pendurou no varal.
+varanda|f|Espaço aberto coberto da casa.|alpendre|Lia na varanda.
+varão|m|Homem adulto; barra.|homem|Teve um filho varão.
+varar|v|Atravessar.|trespassar|Varou a noite lendo.
+varejar|v|Sacudir com vara; vasculhar.|vasculhar|Varejaram a casa.
+varejo|m|Venda em pequena quantidade.|retalho|Vendia no varejo.
+vareta|f|Vara fina.|haste|A vareta do leque quebrou.
+varga|f|Planície à beira de rio.|várzea|O gado pastava na varga.
+variação|f|Mudança.|alteração|Houve variação de preço.
+variado|a|Diverso.|sortido|Leu autores variados.
+variante|f|Forma diferente da mesma coisa.|versão|O poema tem variantes.
+variar|v|Mudar; delirar.|alternar|O tempo variava.
+variável|a|Que muda.|instável|O humor dele era variável.
+varicela|f|Catapora.|catapora|Teve varicela.
+variedade|f|Diversidade.|diversidade|Havia grande variedade.
+variegado|a|De cores ou tipos variados.|matizado|Era um jardim variegado.
+vário|a|Diverso.|diverso|Li em vários lugares.
+varíola|f|Doença que deixa marcas na pele.|bexiga|A varíola foi erradicada.
+varizes|f|Veias dilatadas.||Tinha varizes nas pernas.
+varja|f|Várzea.|várzea|Plantaram arroz na varja.
+varonil|a|Próprio de homem forte.|viril|Tinha voz varonil.
+varredor|m|Quem varre.|gari|O varredor juntava folhas.
+varrer|v|Limpar com vassoura.||Varreu a sala.
+várzea|f|Planície baixa junto a rio.|veiga|A várzea alagava no inverno.
+vasa|f|Lodo do fundo da água.|lodo|A âncora saiu coberta de vasa.
+vascular|a|Dos vasos do sangue.||Tinha um problema vascular.
+vasculhar|v|Procurar em tudo.|revistar|Vasculhou o sótão.
+vasculho|m|Vassoura de cabo longo.|vassoura|Tirou as teias com o vasculho.
+vaselina|f|Pomada de petróleo.||Passou vaselina.
+vasilha|f|Recipiente.|recipiente|Pôs o leite numa vasilha.
+vasilhame|m|Conjunto de vasilhas.|louça|Lavou o vasilhame.
+vaso|m|Recipiente de flores; veia.|jarro|Regou o vaso.
+vassalagem|f|Submissão a um senhor.|submissão|Prestava vassalagem ao rei.
+vassalo|m|Quem serve a um senhor.|súdito|O vassalo jurou fidelidade.
+vassoura|f|Objeto de varrer.||Pegou a vassoura.
+vastidão|f|Extensão enorme.|imensidão|Olhava a vastidão do mar.
+vate|m|Poeta, profeta.|bardo|O vate cantou a pátria.
+vaticinar|v|Profetizar.|predizer|Vaticinou a queda.
+vau|m|Trecho raso de um rio.||Cruzaram pelo vau.
+vazante|f|Maré baixa.|refluxo|Pescavam na vazante.
+vazão|f|Saída de um líquido.|escoamento|Deu vazão à raiva.
+vazar|v|Escapar líquido ou segredo.|escoar|O balde vazava.
+vazio|a|Sem nada dentro.|oco|A sala estava vazia.
+veação|f|Carne de caça.|caça|Serviram veação.
+veado|m|Animal de chifres, parente do cervo.|cervo|Um veado cruzou a mata.
+vedação|f|Ato de fechar; proibição.|interdição|Trocou a vedação da janela.
+vedar|v|Fechar; proibir.|proibir|Vedaram a entrada.
+vedeta|f|Artista famoso.|estrela|Era a vedeta do teatro.
+veemência|f|Força no falar.|ardor|Negou com veemência.
+vegetação|f|Conjunto de plantas.|flora|A vegetação era densa.
+vegetal|m|Planta.|planta|Estudava os vegetais.
+vegetar|v|Viver sem fazer nada.||Vegetava numa poltrona.
+vegetariano|a|Que não come carne.||Ele é vegetariano.
+vegetativo|a|Sem consciência ou ação.|inerte|O doente está em estado vegetativo.
+veia|f|Canal do sangue; inclinação.|vocação|Tinha veia poética.
+veiga|f|Várzea fértil.|várzea|O trigo cobria a veiga.
+veículo|m|Meio de transporte ou de divulgação.||O veículo parou.
+veio|m|Faixa no interior de rocha ou madeira.|filão|Acharam um veio de ouro.
+vela|f|Peça de cera com pavio; pano do barco.|círio|Acendeu a vela.
+velame|m|Conjunto das velas do navio.||O vento enchia o velame.
+veleidade|f|Desejo passageiro.|capricho|Teve veleidades de poeta.
+veleiro|m|Barco a vela.|barco|O veleiro sumiu no horizonte.
+velejar|v|Navegar a vela.|navegar|Velejavam aos domingos.
+velhacaria|f|Trapaça.|patifaria|Não perdoou a velhacaria.
+velhaco|a|Trapaceiro.|patife|O velhaco sumiu com o dinheiro.
+velharia|f|Coisa antiga e sem uso.|antigualha|O porão guardava velharias.
+velhice|f|Fase final da vida.|ancianidade|Escreveu na velhice.
+velho|a|De muita idade; antigo.|idoso|Abriu um velho livro.
+velo|m|Lã do carneiro.|tosão|O herói buscava o velo de ouro.
+velocidade|f|Rapidez.|presteza|Passou em alta velocidade.
+velocímetro|m|Aparelho que marca a velocidade.||Olhou o velocímetro.
+velocino|m|Pele de carneiro com lã.|velo|A lenda fala do velocino de ouro.
+velódromo|m|Pista de bicicleta.||Treinava no velódromo.
+velório|m|Vigília junto ao morto.|guardamento|Foi ao velório.
+veloz|a|Muito rápido.|ligeiro|O cavalo era veloz.
+veludo|m|Tecido macio de pelo curto.||A poltrona era de veludo.
+venatório|a|Da caça.||Tinha gosto venatório.
+vencedor|m|Quem ganha.|campeão|Aplaudiram o vencedor.
+vencer|v|Ganhar; superar.|triunfar|Venceu o medo.
+vencilho|m|Laço de palha para atar.|atilho|Amarrou o feixe com vencilho.
+vencimento|m|Fim de um prazo; salário.|prazo|Passou o vencimento.
+venda|f|Ato de vender; loja; pano nos olhos.|mercearia|Puseram-lhe uma venda.
+vendagem|f|Quantidade vendida.|venda|A vendagem foi boa.
+vendar|v|Cobrir os olhos.|tapar|Vendaram o prisioneiro.
+vendaval|m|Vento muito forte.|ventania|O vendaval destelhou a casa.
+vendável|a|Que se vende bem.||Era um produto vendável.
+vendedor|m|Quem vende.||O vendedor sorriu.
+vender|v|Trocar por dinheiro.|comerciar|Vendeu o piano.
+veneno|m|Substância que faz mal ou mata.|peçonha|Cuidado com o veneno.
+venenoso|a|Que tem veneno.|peçonhento|Era um cogumelo venenoso.
+venerando|a|Digno de veneração.|venerável|Entrou um venerando ancião.
+venerar|v|Respeitar muito.|reverenciar|Venerava a mãe.
+venerável|a|Digno de respeito.|respeitável|Era um mestre venerável.
+venéreo|a|Transmitido pelo sexo.||O médico tratava doenças venéreas.
+veneta|f|Impulso repentino.|capricho|Deu-lhe na veneta viajar.
+vênia|f|Licença, permissão.|licença|Com a devida vênia, discordo.
+venial|a|Perdoável, leve.|leve|Foi um pecado venial.
+venta|f|Narina.|narina|O touro abriu as ventas.
+ventana|f|Janela, na gíria.|janela|Pulou pela ventana.
+ventania|f|Vento forte.|vendaval|A ventania fechou as portas.
+ventar|v|Soprar o vento.|soprar|Ventou a noite toda.
+ventilação|f|Circulação de ar.|arejamento|Faltava ventilação.
+ventilar|v|Arejar; levantar um assunto.|arejar|Ventilou a ideia.
+ventilador|m|Aparelho que faz vento.||Ligou o ventilador.
+vento|m|Ar em movimento.|aragem|O vento virou a página.
+ventoinha|f|Cata-vento; hélice pequena.|cata-vento|A ventoinha girava.
+ventosa|f|Peça que gruda por sucção.||O polvo tem ventosas.
+ventoso|a|Com muito vento.|ventado|Fazia um dia ventoso.
+ventre|m|Barriga.|abdome|O bebê chutava no ventre.
+ventríloquo|m|Quem fala sem mexer os lábios.||O ventríloquo dava voz ao boneco.
+ventura|f|Boa sorte, felicidade.|dita|Teve a ventura de amar.
+ver|v|Perceber com os olhos.|enxergar|Quero ver o mar.
+veracidade|f|Qualidade do que é verdadeiro.|verdade|Duvidou da veracidade.
+verão|m|Estação mais quente.|estio|Leu muito no verão.
+veras|f|Coisas verdadeiras; usado em "deveras".|verdade|Falou com todas as veras.
+veraz|a|Que diz a verdade.|verídico|Era um relato veraz.
+verba|f|Dinheiro destinado.|dotação|Faltou verba.
+verbal|a|Falado; do verbo.|oral|Fizeram um acordo verbal.
+verbalizar|v|Dizer em palavras.|expressar|Não sabia verbalizar o que sentia.
+verbena|f|Erva de flores perfumadas.||Fez chá de verbena.
+verbete|m|Cada entrada de um dicionário.|entrada|Leu o verbete.
+verbo|m|Palavra que indica ação.||"Ler" é um verbo.
+verbosidade|f|Excesso de palavras.|prolixidade|A verbosidade estragou o texto.
+verboso|a|Que usa palavras demais.|prolixo|Era um orador verboso.
+verdade|f|O que de fato é.|realidade|Disse a verdade.
+verdadeiro|a|Que é real.|autêntico|Era um amigo verdadeiro.
+verde|a|Cor das folhas; não maduro.||A fruta ainda está verde.
+verdejante|a|Coberto de verde.|viçoso|Era um vale verdejante.
+verdejar|v|Ficar verde.|reverdecer|Os campos verdejavam.
+verdelhão|m|Pássaro esverdeado.||Um verdelhão cantava.
+verdoengo|a|Ainda meio verde.||Colheu frutos verdoengos.
+verdor|m|Cor verde; vigor.|viço|Admirou o verdor da mata.
+verdugo|m|Carrasco.|carrasco|O verdugo cobriu o rosto.
+verdura|f|Hortaliça; a cor verde.|hortaliça|Comprou verduras.
+vereação|f|Cargo de vereador.||Cumpriu a vereação.
+vereador|m|Quem faz leis na cidade.||O vereador propôs a lei.
+veredicto|m|Decisão do júri.|sentença|Saiu o veredicto.
+verga|f|Vara flexível; viga sobre a porta.|vara|A verga da porta rachou.
+vergalho|m|Chicote.|açoite|Levou uma surra de vergalho.
+vergar|v|Curvar.|dobrar|O peso vergou o galho.
+vergasta|f|Vara de açoitar.|chibata|Ergueu a vergasta.
+vergastar|v|Açoitar; criticar.|açoitar|O vento vergastava o rosto.
+vergel|m|Pomar, jardim.|pomar|Passeou pelo vergel.
+vergôntea|f|Ramo novo.|rebento|Brotou uma vergôntea.
+vergonha|f|Sentimento de ter feito feio.|pudor|Ficou com vergonha.
+vergonhoso|a|Que causa vergonha.|indigno|Foi um ato vergonhoso.
+verídico|a|Verdadeiro.|real|É uma história verídica.
+verificação|f|Conferência.|exame|Fez uma verificação.
+verificar|v|Conferir.|checar|Verificou a data.
+verme|m|Bicho mole e comprido.||A fruta tinha verme.
+vermelho|a|Da cor do sangue.|encarnado|A capa era vermelha.
+vermute|m|Bebida de vinho com ervas.||Serviu um vermute.
+vernal|a|Da primavera.|primaveril|Havia um ar vernal.
+vernissage|f|Abertura de uma exposição.|inauguração|Foi à vernissage.
+verniz|m|Líquido que dá brilho; aparência fina.|polimento|Passou verniz na mesa.
+vero|a|Verdadeiro.|real|Contou um caso vero.
+verônica|f|Imagem do rosto de Cristo num pano.||A procissão levava a verônica.
+verossímil|a|Que parece verdade.|plausível|O enredo é verossímil.
+verossimilhança|f|Aparência de verdade.|plausibilidade|Faltava verossimilhança.
+verrina|f|Discurso violento contra alguém.|diatribe|Publicou uma verrina.
+verruga|f|Carocinho na pele.||Tinha uma verruga no dedo.
+verruma|f|Ferramenta de furar.|broca|Furou com a verruma.
+versado|a|Que entende muito.|entendido|Era versado em história.
+versão|f|Modo de contar; tradução.|interpretação|Ouviu outra versão.
+versar|v|Tratar de um assunto.|abordar|O livro versa sobre o mar.
+versátil|a|Que se adapta a muita coisa.|polivalente|Era um ator versátil.
+versículo|m|Pequeno trecho numerado da Bíblia.||Citou um versículo.
+versificar|v|Pôr em versos.||Versificou a lenda.
+verso|m|Linha de poema; lado de trás.|estrofe|Decorou os versos.
+versus|s|Contra.|contra|É o homem versus a natureza.
+vértebra|f|Cada osso da coluna.||Deslocou uma vértebra.
+vertebrado|m|Animal com coluna.||O peixe é um vertebrado.
+vertente|f|Encosta; linha de pensamento.|encosta|Há duas vertentes no debate.
+verter|v|Derramar; traduzir.|entornar|Verteu lágrimas.
+vertical|a|De pé, de cima para baixo.|ereto|Traçou uma linha vertical.
+vértice|m|Ponto onde lados se encontram; topo.|cume|Marcou o vértice do ângulo.
+vertiginoso|a|Muito rápido.|estonteante|Cresceu em ritmo vertiginoso.
+vesânia|f|Loucura.|demência|O crime nasceu da vesânia.
+vesgo|a|Estrábico.|estrábico|O gato era vesgo.
+vesícula|f|Bolsa que guarda a bile; bolha.||Operou a vesícula.
+vespa|f|Inseto que ferroa.|marimbondo|Uma vespa rodeava o copo.
+véspera|f|O dia anterior.||Chegou na véspera.
+vesperal|a|Da tarde.|vespertino|Assistiu à sessão vesperal.
+vespertino|a|Da tarde.|vesperal|Lia o jornal vespertino.
+vestal|f|Sacerdotisa romana; mulher muito pura.||A vestal cuidava do fogo.
+veste|f|Roupa.|traje|Rasgou as vestes.
+vestíbulo|m|Sala de entrada.|saguão|Esperou no vestíbulo.
+vestido|m|Roupa feminina de peça única.||Usava um vestido azul.
+vestimenta|f|Roupa.|vestuário|Era uma vestimenta antiga.
+vestir|v|Pôr roupa.|trajar|Vestiu o casaco.
+vestuário|m|Roupas.|indumentária|Descreveu o vestuário da época.
+vetar|v|Proibir, recusar.|barrar|Vetou o projeto.
+veterano|a|Antigo e experiente.|experiente|Era um leitor veterano.
+veterinário|m|Médico de animais.||Levou o cão ao veterinário.
+veto|m|Proibição.|recusa|Recebeu o veto.
+véu|m|Pano fino que cobre.|mantilha|Ergueu o véu.
+vexame|m|Vergonha pública.|humilhação|Passou um vexame.
+vexar|v|Envergonhar.|humilhar|Vexou-se com o erro.
+vez|f|Ocasião; turno.||Era a sua vez.
+vezeiro|a|Que tem o costume.|habituado|Era vezeiro em mentir.
+vezo|m|Mau costume.|vício|Tinha o vezo de interromper.
+via|f|Caminho.|rota|Seguiu por outra via.
+viabilidade|f|Possibilidade de dar certo.|exequibilidade|Estudou a viabilidade.
+viabilizar|v|Tornar possível.|possibilitar|O apoio viabilizou o livro.
+viação|f|Sistema de estradas ou empresa de ônibus.|transporte|A viação mudou os horários.
+viaduto|m|Ponte sobre uma rua ou vale.||O trem passou no viaduto.
+viageiro|a|Que viaja.|viajante|Era um espírito viageiro.
+viagem|f|Ida de um lugar a outro.|jornada|Fez uma longa viagem.
+viajante|s|Quem viaja.|peregrino|O viajante pediu pouso.
+viajar|v|Ir a outros lugares.|percorrer|Viajou pelo mundo.
+vianda|f|Carne; alimento.|comida|Serviram viandas.
+viandante|s|Quem anda por caminhos.|caminhante|O viandante descansou.
+viatura|f|Veículo.|carro|A viatura chegou.
+viável|a|Que pode dar certo.|possível|O plano é viável.
+víbora|f|Cobra venenosa; pessoa maldosa.|serpente|Fugiu da víbora.
+vibração|f|Tremor.|oscilação|Sentiu a vibração do trem.
+vibrante|a|Que vibra; animado.|entusiasmado|Fez um discurso vibrante.
+vibrar|v|Tremer; emocionar-se.|oscilar|O vidro vibrou.
+viciado|a|Que tem um vício.||Era viciado em romances.
+viciar|v|Criar vício; adulterar.|corromper|Viciaram os dados.
+vício|m|Mau hábito difícil de largar.|dependência|Lutou contra o vício.
+vicioso|a|Que tem defeito; que se repete mal.||Caiu num círculo vicioso.
+viço|m|Vigor, frescor.|frescor|A flor perdeu o viço.
+viçoso|a|Cheio de vida.|verdejante|Era um jardim viçoso.
+vida|f|O tempo entre nascer e morrer.|existência|Contou sua vida.
+vidar|v|Fazer os furos onde se plantam videiras.||Vidaram a encosta.
+vide|f|Videira; ramo de videira.|sarmento|Podou a vide.
+videira|f|Planta da uva.|parreira|A videira deu cachos.
+vidência|f|Poder de ver o futuro.|adivinhação|Dizia ter vidência.
+vidente|s|Quem diz ver o futuro.|profeta|Consultou um vidente.
+vídeo|m|Imagem em movimento gravada.||Gravou um vídeo.
+vidraça|f|Vidro de janela.||A chuva batia na vidraça.
+vidraceiro|m|Quem trabalha com vidro.||O vidraceiro trocou o vidro.
+vidrado|a|Com brilho de vidro; apaixonado.|fascinado|Ficou vidrado na história.
+vidro|m|Material transparente.|cristal|Quebrou o vidro.
+viela|f|Rua estreita.|beco|Sumiu numa viela.
+viés|m|Direção oblíqua; inclinação.|tendência|O relato tem um viés.
+vieira|f|Molusco de concha em leque.||Serviram vieiras.
+viga|f|Barra que sustenta.|trave|A viga aguentou o peso.
+vigarice|f|Trapaça.|golpe|Caiu numa vigarice.
+vigário|m|Padre de uma paróquia.|pároco|O vigário tocou o sino.
+vigarista|s|Golpista.|trapaceiro|O vigarista fugiu.
+vigência|f|Tempo em que algo vale.|validade|A lei está em vigência.
+vigente|a|Que está valendo.|atual|Segue a regra vigente.
+vigésimo|a|Que vem depois do décimo nono.||Leu o vigésimo capítulo.
+vigia|s|Quem vigia.|sentinela|O vigia cochilou.
+vigiar|v|Observar para guardar.|velar|Vigiava o portão.
+vigilância|f|Cuidado atento.|atenção|Dobraram a vigilância.
+vigilante|a|Atento.|alerta|Ficou vigilante.
+vigor|m|Força.|energia|Recuperou o vigor.
+vigorar|v|Estar valendo.|viger|A lei passa a vigorar.
+vila|f|Povoado maior que aldeia; casa de campo.|povoado|A vila acordou cedo.
+vilanagem|f|Ato de vilão.|infâmia|Denunciou a vilanagem.
+vilancete|m|Antigo poema curto para cantar.||Compôs um vilancete.
+vilania|f|Baixeza.|vileza|Não perdoou a vilania.
+vilão|m|O malvado da história.|patife|O vilão fugiu.
+vilegiatura|f|Temporada no campo.|veraneio|Partiram em vilegiatura.
+vileza|f|Baixeza.|torpeza|Envergonhou-se da vileza.
+vilipêndio|m|Grande desprezo.|desonra|Sofreu vilipêndio.
+vime|m|Haste flexível para cestos.||A cadeira era de vime.
+vinagre|m|Líquido azedo de tempero.||Pôs vinagre na salada.
+vinagreira|f|Vasilha de vinagre.||Encheu a vinagreira.
+vincar|v|Fazer vincos.|enrugar|Vincou a calça.
+vinco|m|Marca de dobra.|dobra|O papel tinha um vinco.
+vinculação|f|Ligação.|vínculo|Negou vinculação ao grupo.
+vincular|v|Ligar.|atrelar|Vinculou o nome à causa.
+vínculo|m|Laço que une.|ligação|Criaram um vínculo.
+vinda|f|Chegada.|chegada|Esperava a vinda dela.
+vindicar|v|Reclamar um direito.|reivindicar|Vindicou a herança.
+vindicta|f|Vingança.|desforra|Jurou vindicta.
+vindima|f|Colheita das uvas.||Chegou a vindima.
+vindimar|v|Colher uvas.||Vindimaram o dia todo.
+vingador|m|Quem vinga.|justiceiro|O vingador voltou.
+vingar|v|Tirar desforra; dar certo.|desforrar|A planta vingou.
+vingativo|a|Que quer vingança.|rancoroso|Era vingativo.
+vinha|f|Plantação de uvas.|vinhedo|Trabalhava na vinha.
+vinhaça|f|Muito vinho ruim; resíduo da destilação.||Bebeu uma vinhaça.
+vinhedo|m|Plantação de videiras.|vinha|O vinhedo dourava ao sol.
+vinheta|f|Desenho pequeno de enfeite num livro.|ornato|Cada capítulo tem uma vinheta.
+vinho|m|Bebida de uva fermentada.||Abriu um vinho.
+vinicultura|f|Produção de vinho.||Vivia da vinicultura.
+vinte|s|Duas vezes dez.||Tinha vinte anos.
+vintém|m|Moeda de pouco valor.|tostão|Não valia um vintém.
+vintena|f|Grupo de vinte.||Havia uma vintena de pessoas.
+viola|f|Instrumento de cordas.|violão|Tocou viola.
+violação|f|Desrespeito de uma regra.|infração|Houve violação do contrato.
+violáceo|a|Cor de violeta.|arroxeado|O céu ficou violáceo.
+violão|m|Instrumento de seis cordas.|viola|Afinou o violão.
+violar|v|Desrespeitar; abrir sem direito.|infringir|Violou a carta.
+violeiro|m|Quem toca viola.||O violeiro cantou a noite toda.
+violência|f|Uso da força para ferir.|brutalidade|Condenou a violência.
+violentar|v|Forçar com violência.|forçar|Não quis violentar a própria consciência.
+violento|a|Que usa a força; intenso.|brutal|Veio um vento violento.
+violeta|f|Flor roxa pequena.||Colheu violetas.
+violinista|s|Quem toca violino.||A violinista fechou os olhos.
+violino|m|Instrumento de quatro cordas com arco.|rabeca|O violino chorava.
+violoncelo|m|Instrumento de cordas grande.||Tocava violoncelo.
+viperino|a|De víbora; maldoso.|venenoso|Tinha língua viperina.
+vir|v|Chegar.|chegar|Disse que vai vir.
+viração|f|Brisa.|aragem|Soprava uma viração fresca.
+viral|a|De vírus.||Teve uma infecção viral.
+virar|v|Mudar de lado.|voltar|Virou a página.
+virgem|a|Que nunca foi usado ou tocado.|intacto|Havia mata virgem.
+virgindade|f|Estado de virgem.|pureza|O romance trata do valor antigo da virgindade.
+vírgula|f|Sinal de pausa curta.||Faltou uma vírgula.
+viril|a|Próprio de homem.|másculo|Tinha um porte viril.
+virilha|f|Dobra entre a coxa e a barriga.||Sentiu dor na virilha.
+virose|f|Doença causada por vírus.||Pegou uma virose.
+virtual|a|Que existe em potência ou no computador.|potencial|Era o virtual vencedor.
+virtude|f|Qualidade moral.|mérito|A paciência é uma virtude.
+virtuoso|a|Cheio de virtude.|íntegro|Era um homem virtuoso.
+virulência|f|Força nociva; violência verbal.|agressividade|Atacou com virulência.
+virulento|a|Muito nocivo ou agressivo.|mordaz|Fez um ataque virulento.
+vírus|m|Agente minúsculo que causa doenças.||O vírus se espalhou.
+visagem|f|Careta; assombração.|careta|Fez uma visagem.
+visão|f|Sentido de ver; aparição.|vista|Teve uma visão.
+visar|v|Ter em vista; pôr visto.|objetivar|Visava o cargo.
+visconde|m|Título de nobreza abaixo de conde.||O visconde chegou.
+viscosidade|f|Qualidade do que é pegajoso.||O óleo tem viscosidade.
+viscoso|a|Pegajoso.|grudento|Era um líquido viscoso.
+viseira|f|Parte do elmo ou boné que protege os olhos.|pala|Baixou a viseira.
+visgo|m|Cola de planta; o que prende.|goma|O pássaro ficou preso no visgo.
+visibilidade|f|Condição de ser visto.||A neblina tirou a visibilidade.
+visionário|a|Que vê além do seu tempo.|sonhador|Era um autor visionário.
+visita|f|Ida para ver alguém.||Recebeu uma visita.
+visitante|s|Quem visita.|hóspede|O visitante bateu.
+visitar|v|Ir ver.||Visitou a avó.
+visível|a|Que se vê.|aparente|O erro era visível.
+vislumbrar|v|Ver de leve.|entrever|Vislumbrou uma saída.
+viso|m|Aparência, ar.|ar|Tinha um viso de verdade.
+vison|m|Animal de pele valiosa.||Usava um casaco de vison.
+visor|m|Peça por onde se olha.||Olhou pelo visor.
+vista|f|Visão; paisagem.|panorama|A vista era linda.
+visto|m|Autorização num passaporte; rubrica.|rubrica|Pediu o visto.
+vistoria|f|Inspeção.|exame|Fizeram a vistoria.
+vistoriar|v|Inspecionar.|examinar|Vistoriaram o carro.
+vistoso|a|Que chama a atenção.|chamativo|Usava um lenço vistoso.
+visual|a|Da visão.||Tinha memória visual.
+visualizar|v|Imaginar ou ver a imagem.|imaginar|Visualizou a cena.
+vital|a|Da vida; essencial.|essencial|A água é vital.
+vitalício|a|Para a vida toda.|perpétuo|Tinha um cargo vitalício.
+vitalidade|f|Energia de viver.|vigor|Aos oitenta, tinha vitalidade.
+vitamina|f|Substância necessária ao corpo.||A laranja tem vitamina C.
+vitela|f|Novilha; sua carne.||Serviram vitela.
+vitelo|m|Bezerro.|bezerro|O vitelo mamava.
+vítima|f|Quem sofre um mal.||Socorreram a vítima.
+vitimar|v|Fazer vítima.|matar|A febre vitimou muitos.
+vitória|f|Triunfo.|triunfo|Comemorou a vitória.
+vitoriano|a|Da época da rainha Vitória.||Lia um romance vitoriano.
+vitorioso|a|Que venceu.|triunfante|Saiu vitorioso.
+vitral|m|Janela de vidros coloridos.||A luz passava pelo vitral.
+vítreo|a|De vidro ou parecido.|cristalino|Tinha o olhar vítreo.
+vitrine|f|Vidro de loja onde se expõe.|vitrina|Os livros novos estavam na vitrine.
+vitrola|f|Aparelho antigo de tocar discos.|gramofone|Ligou a vitrola.
+vitualhas|f|Alimentos.|mantimentos|Levaram vitualhas.
+vituperar|v|Insultar.|injuriar|Vituperou o rival.
+viúva|f|Mulher cujo cônjuge morreu.||A viúva vestia preto.
+viúvo|m|Homem cujo cônjuge morreu.||O viúvo cuidava das filhas.
+viva|s|Grito de alegria.||Deram um viva ao noivo.
+vivacidade|f|Animação.|vida|Falava com vivacidade.
+vivaz|a|Cheio de vida.|vivo|Tinha olhos vivazes.
+viveiro|m|Lugar de criar plantas ou animais.|criadouro|Cuidava do viveiro.
+vivência|f|Experiência vivida.|experiência|Escreveu sobre suas vivências.
+vivenda|f|Casa.|moradia|Era uma bela vivenda.
+vivente|s|Ser vivo, pessoa.|criatura|Nenhum vivente passava ali.
+viver|v|Ter vida.|existir|Viveu cem anos.
+víveres|m|Mantimentos.|provisões|Faltaram víveres.
+viveza|f|Vivacidade, esperteza.|vivacidade|Respondeu com viveza.
+vivo|a|Que tem vida; esperto.|esperto|O peixe estava vivo.
+vizinhança|f|Os arredores e quem mora neles.|arredores|A vizinhança comentava.
+vizinho|m|Quem mora perto.||O vizinho bateu à porta.
+voador|a|Que voa.|alado|O conto fala de um tapete voador.
+voar|v|Mover-se no ar.|planar|O pássaro voou.
+vocabular|a|Das palavras.|lexical|Tinha riqueza vocabular.
+vocabulário|m|Conjunto de palavras.|léxico|Ampliou o vocabulário.
+vocábulo|m|Palavra.|termo|Procurou o vocábulo.
+vocação|f|Inclinação para algo.|pendor|Tinha vocação para ensinar.
+vocal|a|Da voz.||Cuidava das cordas vocais.
+vocalizar|v|Treinar a voz com vogais.|solfejar|A cantora vocalizava.
+vociferar|v|Falar aos gritos.|bradar|Vociferou contra todos.
+vodca|f|Bebida forte.||Bebeu vodca.
+voejar|v|Voar em voltas curtas.|esvoaçar|Borboletas voejavam.
+voga|f|Moda; ato de remar.|moda|O romance está em voga.
+vogal|f|Som aberto como a, e, i, o, u.||"Ai" tem duas vogais.
+vogar|v|Navegar; estar em uso.|navegar|O barco vogava devagar.
+volante|m|Roda que dirige o carro.||Segurou o volante.
+volantim|m|Equilibrista.|funâmbulo|O volantim andou na corda.
+volátil|a|Que evapora ou muda depressa.|instável|O álcool é volátil.
+volatilizar|v|Virar vapor; sumir.|evaporar|O dinheiro se volatilizou.
+volição|f|Ato de querer.|vontade|O gesto foi de pura volição.
+volitivo|a|Da vontade.||Foi um ato volitivo.
+volta|f|Retorno; giro.|regresso|Deu uma volta na praça.
+voltagem|f|Tensão elétrica.|tensão|Confira a voltagem.
+voltar|v|Regressar.|retornar|Voltou para casa.
+volubilidade|f|Inconstância.|instabilidade|Sua volubilidade cansava.
+volume|m|Livro; tamanho; altura do som.|tomo|Leu o primeiro volume.
+volumoso|a|Grande, que ocupa espaço.|corpulento|Era um pacote volumoso.
+voluntariado|m|Trabalho de voluntários.||Fez voluntariado.
+voluntariedade|f|Capricho, teimosia.|capricho|Agiu com voluntariedade.
+voluntário|a|Feito por vontade própria.|espontâneo|Foi um gesto voluntário.
+voluptuoso|a|Que dá ou busca prazer.|sensual|Era uma música voluptuosa.
+vomitar|v|Pôr para fora pela boca.|expelir|Enjoou e vomitou.
+vômito|m|Ato de vomitar.||Teve febre e vômitos.
+vontade|f|Desejo, disposição.|desejo|Teve vontade de chorar.
+voo|m|Ato de voar.||O voo atrasou.
+vórtice|m|Redemoinho.|turbilhão|O barco caiu no vórtice.
+vos|s|Forma de "a vós".||Eu vos agradeço.
+vós|s|A segunda pessoa do plural.|vocês|Vós sois testemunhas.
+vosso|s|Que pertence a vós.||Aceito o vosso convite.
+votação|f|Ato de votar.|eleição|A votação foi rápida.
+votar|v|Dar o voto; consagrar.|eleger|Votou cedo.
+votivo|a|Oferecido por promessa.||Acendeu uma vela votiva.
+voto|m|Escolha numa eleição; promessa.|promessa|Fez voto de silêncio.
+vovó|f|Avó, com carinho.|avó|A vovó fez bolo.
+vovô|m|Avô, com carinho.|avô|O vovô cochilava.
+voz|f|Som que a pessoa emite.|fala|Reconheceu a voz.
+vozear|v|Falar alto.|gritar|A multidão vozeava.
+vozearia|f|Gritaria.|algazarra|Ouviu a vozearia.
+vozeirão|m|Voz muito forte.||Tinha um vozeirão.
+vozerio|m|Muitas vozes juntas.|burburinho|O vozerio enchia a feira.
+vulcão|m|Montanha que solta lava.||O vulcão despertou.
+vulcânico|a|De vulcão; impetuoso.|explosivo|Tinha gênio vulcânico.
+vulgar|a|Comum; grosseiro.|banal|Usou um termo vulgar.
+vulgaridade|f|Grosseria, banalidade.|trivialidade|Detestava vulgaridade.
+vulgarizar|v|Tornar comum.|popularizar|Vulgarizou a ciência.
+vulgo|m|O povo comum.|plebe|Era o que dizia o vulgo.
+vulnerável|a|Que pode ser ferido.|frágil|Sentiu-se vulnerável.
+vulpino|a|De raposa; esperto.|astuto|Deu um sorriso vulpino.
+vultoso|a|De grande valor ou volume.|considerável|Fez um investimento vultoso.
+vurmo|m|Pus das feridas.|pus|A chaga soltava vurmo.
+xá|m|Antigo título do rei da Pérsia.|soberano|O xá fugiu do país.
+xácara|f|Poema narrativo popular.|romance|Cantou uma xácara.
+xadrez|m|Jogo de tabuleiro; padrão de quadrados.||Jogavam xadrez.
+xairel|m|Pano que cobre o cavalo sob a sela.|manta|O cavalo levava um xairel bordado.
+xale|m|Manta que cobre os ombros.|echarpe|Enrolou-se no xale.
+xampu|m|Sabão para o cabelo.||Acabou o xampu.
+xará|s|Quem tem o mesmo nome.|homônimo|Encontrei meu xará.
+xarope|m|Remédio doce e grosso; pessoa chata.||Tomou xarope para tosse.
+xaveco|m|Antigo barco de guerra; conversa de conquista.|lábia|Caiu no xaveco dele.
+xenofobia|f|Aversão a estrangeiros.||O livro denuncia a xenofobia.
+xenófobo|a|Que rejeita estrangeiros.||Fez um discurso xenófobo.
+xeque|m|Ataque ao rei no xadrez; chefe árabe.|perigo|Pôs o rei em xeque.
+xeque-mate|m|Jogada final do xadrez.||Deu xeque-mate.
+xerez|m|Vinho forte da Espanha.||Serviu um cálice de xerez.
+xerife|m|Chefe de polícia local.|delegado|O xerife entrou no bar.
+xícara|f|Recipiente de café com asa.|chávena|Tomou uma xícara de café.
+xilofone|m|Instrumento de lâminas de madeira.||A criança tocou xilofone.
+xilogravura|f|Gravura feita na madeira.|gravura|O cordel tem capa em xilogravura.
+xingar|v|Insultar.|ofender|Não xingue ninguém.
+xingamento|m|Insulto.|injúria|Ouviu xingamentos.
+xisto|m|Rocha em lâminas.||O muro era de xisto.
+zabumba|f|Tambor grande.|bumbo|A zabumba marcava o compasso.
+zagal|m|Pastor jovem.|pastor|O zagal tocava flauta.
+zagaia|f|Lança curta de arremesso.|azagaia|O guerreiro atirou a zagaia.
+zagueiro|m|Jogador de defesa.|beque|O zagueiro cortou o lance.
+zaino|a|Cavalo castanho-escuro.||Montava um cavalo zaino.
+zambujeiro|m|Oliveira brava.||Sentou sob o zambujeiro.
+zanga|f|Irritação.|raiva|A zanga passou logo.
+zangado|a|Irritado.|bravo|Ficou zangado.
+zangão|m|Macho da abelha.||O zangão não faz mel.
+zangar|v|Irritar.|aborrecer|Zangou-se com a demora.
+zangarrear|v|Tocar mal um instrumento de cordas.|arranhar|Zangarreava a viola.
+zarabatana|f|Tubo de soprar dardos.||Caçavam com zarabatana.
+zarpar|v|Partir o navio.|partir|O navio zarpou.
+zebra|f|Animal listrado; resultado inesperado.||Deu zebra no jogo.
+zebu|m|Boi com corcova.||Criavam zebu.
+zelador|m|Quem cuida de um prédio.|porteiro|O zelador apagou as luzes.
+zelar|v|Cuidar com atenção.|velar|Zelava pelos livros.
+zeloso|a|Cuidadoso.|diligente|Era um guardião zeloso.
+zelote|m|Fanático.|extremista|Falava como um zelote.
+zênite|m|O ponto do céu sobre a cabeça; o auge.|apogeu|A fama chegou ao zênite.
+zepelim|m|Balão dirigível.|dirigível|Um zepelim cruzou o céu.
+zerar|v|Voltar a zero.||Zerou a conta.
+zero|m|Número que indica nada.|nada|Começou do zero.
+zibelina|f|Animal de pele muito rica.||O manto era de zibelina.
+zigue-zague|m|Linha quebrada de um lado a outro.||Andava em zigue-zague.
+zimbrar|v|Açoitar; balançar o navio.|açoitar|O vento zimbrava as velas.
+zimbro|m|Arbusto de bagas aromáticas.||O gim leva zimbro.
+zimbório|m|Cúpula.|cúpula|O sol dourava o zimbório.
+zinco|m|Metal cinzento de telhas.||O telhado era de zinco.
+zoar|v|Fazer ruído; caçoar.|zumbir|As abelhas zoavam.
+zodíaco|m|Faixa do céu com os doze signos.||Conhecia o zodíaco.
+zoilo|m|Crítico maldoso.|detrator|Não ligava para os zoilos.
+zombador|a|Que zomba.|escarnecedor|Deu um riso zombador.
+zona|f|Área, região.|região|Morava na zona rural.
+zoneamento|m|Divisão em zonas.||Mudou o zoneamento.
+zoologia|f|Estudo dos animais.||Estudou zoologia.
+zoológico|m|Parque com animais.||Foram ao zoológico.
+zorra|f|Confusão; carro baixo de carga.|bagunça|A sala virou uma zorra.
+zotismo|m|Ignorância tola.|estupidez|Riu do zotismo alheio.
+zumbido|m|Ruído contínuo de inseto.|zunido|Ouvia um zumbido.
+zumbir|v|Fazer ruído de inseto.|zunir|O mosquito zumbia.
+zunir|v|Soar agudo e contínuo.|sibilar|O vento zunia.
+zunzum|m|Boato.|rumor|Correu um zunzum na vila.
+zurrapa|f|Vinho ruim.|vinhaça|Serviram uma zurrapa.
+zurrar|v|Fazer o som do burro.|ornejar|O jumento zurrou.
+zurro|m|A voz do burro.|ornejo|Ouviu-se um zurro.
+zurzir|v|Açoitar; criticar duramente.|fustigar|O crítico zurziu o livro.
+uberdade|f|Fertilidade, abundância.|fartura|Louvou a uberdade da terra.
+ufanar-se|v|Orgulhar-se com exagero.|vangloriar-se|Ufanava-se da sua vila.
+uivante|a|Que uiva.||Ouvia o vento uivante.
+unhada|f|Arranhão de unha.|arranhão|Levou uma unhada do gato.
+urbanidade|f|Boa educação.|cortesia|Tratou-o com urbanidade.
+useiro|a|Que costuma fazer algo.|habituado|Era useiro em chegar tarde.
+utopista|s|Quem sonha mundos perfeitos.|idealista|Era um utopista.
+vagamundo|m|Andarilho.|errante|Era um vagamundo.
+valetudinário|a|De saúde fraca.|enfermiço|Era um velho valetudinário.
+vangloriar-se|v|Gabar-se.|jactar-se|Vangloriava-se das conquistas.
+vaporoso|a|Leve como vapor.|etéreo|Usava um vestido vaporoso.
+vaqueta|f|Couro macio.||A bolsa era de vaqueta.
+varejeira|f|Mosca grande.|mosca|Uma varejeira zumbia.
+varrido|a|Limpo com vassoura; louco completo.||Era um doido varrido.
+vasca|f|Grande aflição, náusea.|ânsia|Sofria as vascas da morte.
+vasquear|v|Ficar raro.|escassear|O pão começou a vasquear.
+vassourada|f|Golpe de vassoura.||Deu uma vassourada na barata.
+vazadouro|m|Lugar de despejo.|despejo|O terreno virou vazadouro.
+velhada|f|Os velhos, em tom de brincadeira.|velharia|A velhada jogava dominó.
+venábulo|m|Lança curta de caça.|dardo|O caçador ergueu o venábulo.
+vendeiro|m|Dono de venda.|tendeiro|O vendeiro anotou a conta.
+vendilhão|m|Vendedor ambulante; quem vende o que não se vende.|mascate|Expulsaram os vendilhões.
+venefício|m|Envenenamento.|envenenamento|O crime foi por venefício.
+veneziana|f|Janela de tiras de madeira.|persiana|Abriu as venezianas.
+ventarola|f|Leque.|abano|Abanava-se com a ventarola.
+ventrículo|m|Cavidade do coração.||O sangue passa pelo ventrículo.
+veranear|v|Passar o verão fora.||Veraneavam na praia.
+verberar|v|Censurar com força.|condenar|Verberou a injustiça.
+verdureiro|m|Quem vende verduras.||O verdureiro passou cedo.
+vergão|m|Marca inchada de pancada.|vinco|Ficou um vergão no braço.
+vermelhão|m|Cor vermelha intensa.|rubor|Subiu-lhe um vermelhão ao rosto.
+versejar|v|Fazer versos.|poetar|Vivia a versejar.
+vestiário|m|Lugar de trocar roupa.||Trocou-se no vestiário.
+vibrátil|a|Que pode vibrar.||A corda vibrátil soou.
+vibrião|m|Bactéria em forma de vírgula.||O vibrião causa a cólera.
+vicenal|a|De vinte em vinte anos.||Fez o balanço vicenal.
+vicinal|a|Vizinho; estrada secundária.|local|Seguiu pela estrada vicinal.
+vidala|f|Canção popular dos Andes.||Cantaram uma vidala.
+vidrar|v|Cobrir com esmalte; encantar-se.|esmaltar|Vidrou o pote.
+vigamento|m|Conjunto de vigas.|madeirame|O vigamento era de cedro.
+vilela|f|Vila pequena.|vilarejo|Passaram por uma vilela.
+vilificar|v|Tornar desprezível.|aviltar|Vilificaram o adversário.
+vindicativo|a|Vingativo.|rancoroso|Era um homem vindicativo.
+vindiço|a|Que veio de fora.|forasteiro|Desconfiavam dos vindiços.
+vindoiro|a|Que há de vir.|futuro|Pensava nos tempos vindoiros.
+vinícola|a|Do vinho.||É uma região vinícola.
+viravolta|f|Giro; mudança brusca.|reviravolta|A história deu uma viravolta.
+virente|a|Verde, viçoso.|verdejante|Cantou os prados virentes.
+virginal|a|Puro.|imaculado|Vestia um branco virginal.
+viridente|a|Verdejante.|virente|Atravessou campos viridentes.
+virilidade|f|Vigor masculino.|masculinidade|Gabava-se da virilidade.
+virola|f|Aro que reforça uma peça.|aro|A faca tinha virola de prata.
+virtuose|s|Artista de técnica perfeita.|mestre|Era um virtuose do piano.
+virtuosismo|m|Grande domínio técnico.|maestria|Tocou com virtuosismo.
+vísceras|f|Órgãos de dentro do corpo.|entranhas|Limpou as vísceras.
+vitoriar|v|Aclamar.|ovacionar|Vitoriaram o campeão.
+vitrina|f|Vidro de loja onde se expõe.|mostruário|Parou diante da vitrina.
+viuvez|f|Estado de viúvo.||Escreveu durante a viuvez.
+vivalma|f|Alguma pessoa; usado em "nem vivalma".|ninguém|Não havia vivalma na rua.
+vivandeira|f|Mulher que vendia mantimentos aos soldados.||A vivandeira seguia a tropa.
+vivificar|v|Dar vida.|reanimar|A chuva vivificou o campo.
+vizir|m|Ministro de um sultão.||O vizir aconselhava o sultão.
+voltear|v|Andar em círculos.|rodear|As aves volteavam.
+volteio|m|Giro.|rodopio|Deu um volteio na dança.
+voluntarioso|a|Que só faz o que quer.|caprichoso|Era um menino voluntarioso.
+voluta|f|Enfeite em espiral.|espiral|A coluna terminava em volutas.
+volver|v|Voltar, virar.|voltar|Volveu os olhos.
+vólvulo|m|Torção do intestino.||Operou de um vólvulo.
+voracidade|f|Fome ou avidez enorme.|avidez|Lia com voracidade.
+vulcanizar|v|Endurecer a borracha com calor.||Vulcanizaram o pneu.
+vulnerar|v|Ferir.|lesar|A crítica o vulnerou.
+vulturino|a|De abutre; ganancioso.|rapace|Tinha um perfil vulturino.
+xerga|f|Tecido grosseiro.|burel|Vestia uma túnica de xerga.
+xerófilo|a|Que vive em lugar seco.||O cacto é xerófilo.
+xifoide|a|Em forma de espada; osso do fim do peito.||O médico apalpou o apêndice xifoide.
+zarzuela|f|Opereta espanhola.||Assistiu a uma zarzuela.
+zás|s|Som de golpe ou de ato rápido.||Zás! Fechou o livro.
+zebrado|a|Com listras.|listrado|Usava um casaco zebrado.
+zíngaro|m|Músico errante.|andarilho|Um zíngaro tocava violino.
+zínia|f|Flor de cores vivas.||Plantou zínias.
+zoada|f|Barulho confuso.|zumbido|A zoada não parava.
+zonzo|a|Tonto.|atordoado|Acordou zonzo.
+zorrilho|m|Animal que solta mau cheiro.|gambá|Um zorrilho cruzou o campo.
+zumbaia|f|Cumprimento exageradamente servil.|mesura|Cansou-se de tantas zumbaias.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
