@@ -15508,6 +15508,623 @@ cruzada|f|Guerra religiosa; campanha.|campanha|Iniciou uma cruzada pela leitura.
 cumulativo|a|Que se vai somando.|acumulado|O efeito é cumulativo.
 cupom|m|Papel que dá desconto ou sorteio.|vale|Usou um cupom.
 curato|m|Povoado cuidado por um padre.|paróquia|Morava num curato.
+dado|m|Informação; cubo de jogar.|informação|Falta um dado importante.
+dador|s|Quem dá.|doador|É dador de sangue.
+daí|d|Desse lugar ou desse momento.||Daí em diante tudo mudou.
+dalém|d|Do lado de lá.||Veio dalém do mar.
+dália|f|Flor de muitas pétalas.||Plantou dálias.
+dálmata|m|Cão branco de pintas pretas.||O dálmata correu no parque.
+daltônico|a|Que confunde certas cores.||Meu pai é daltônico.
+daltonismo|m|Dificuldade de distinguir cores.||Descobriu o daltonismo cedo.
+dama|f|Senhora; peça do jogo de cartas.|senhora|A dama entrou no salão.
+damas|f|Jogo de tabuleiro com peças redondas.||Jogaram damas à tarde.
+danado|a|Esperto, travesso ou muito grande.|levado|É um menino danado.
+danar|v|Estragar; ficar furioso.|estragar|A festa parecia que ia se danar.
+dança|f|Movimento do corpo ao som de música.|baile|Gosta de dança.
+dançante|a|Que dança ou convida a dançar.||Foram a um chá dançante.
+dançarino|s|Quem dança.|bailarino|A dançarina girou.
+dândi|m|Homem que se veste com exagerada elegância.|janota|O dândi usava luvas.
+danificar|v|Causar estrago.|estragar|A umidade pode danificar o livro.
+danoso|a|Que prejudica.|prejudicial|É um hábito danoso.
+dantes|d|Antigamente.|outrora|Nada é como dantes.
+dantesco|a|Horrível como o inferno descrito por Dante.|medonho|Era um cenário dantesco.
+dar|v|Entregar, oferecer.|entregar|Vou dar um livro a ela.
+dardo|m|Pequena lança de arremessar.|seta|Atirou o dardo no alvo.
+data|f|Dia, mês e ano.||Anote a data.
+datilografar|v|Escrever à máquina.|digitar|Passou a noite a datilografar o conto.
+datilógrafo|s|Quem escreve à máquina.||A datilógrafa era veloz.
+deambular|v|Andar sem rumo.|vaguear|Saiu a deambular pela cidade.
+debaixo|d|Na parte inferior.|sob|O gato está debaixo da mesa.
+debandada|f|Fuga desordenada.|fuga|Houve uma debandada.
+debate|m|Discussão de ideias.|discussão|O clube fez um debate.
+debilidade|f|Fraqueza.|fragilidade|A febre deixou debilidade.
+debilitar|v|Enfraquecer.|abater|A doença pode debilitar o corpo.
+debique|m|Zombaria.|troça|Falou em tom de debique.
+debitar|v|Lançar como dívida.|descontar|Vão debitar o valor na conta.
+débito|m|Dívida.|dívida|Pagou o débito.
+debochado|a|Que zomba de tudo.|zombeteiro|Deu um riso debochado.
+deboche|m|Zombaria.|escárnio|Falou com deboche.
+debruar|v|Costurar uma tira na borda.|orlar|Pôs-se a debruar a toalha.
+debrum|m|Tira costurada na borda.|orla|O casaco tem debrum azul.
+debutante|s|Moça que estreia na sociedade aos quinze anos.||A debutante dançou a valsa.
+debuxar|v|Fazer um esboço.|esboçar|Começou a debuxar o rosto.
+debuxo|m|Desenho inicial.|esboço|Guardou o debuxo.
+década|f|Período de dez anos.|decênio|Escreveu por uma década.
+decadente|a|Que está em declínio.||Vivia num hotel decadente.
+decálogo|m|Os dez mandamentos ou dez regras.||Escreveu o decálogo do leitor.
+decano|s|O mais antigo de um grupo.|veterano|É o decano dos professores.
+decapitar|v|Cortar a cabeça.|degolar|Mandaram decapitar o rei.
+decência|f|Comportamento correto.|decoro|Agiu com decência.
+decênio|m|Dez anos.|década|Passou um decênio fora.
+decente|a|Correto, digno.|digno|Quer um salário decente.
+decepção|f|Frustração do que se esperava.|desilusão|O final foi uma decepção.
+decepcionar|v|Frustrar.|desiludir|Não quero decepcionar você.
+decerto|d|Com certeza.|certamente|Decerto ele vem.
+decibel|m|Unidade de medida do som.||O som passou de cem decibéis.
+decimal|a|De base dez.||Usa o sistema decimal.
+décimo|a|Que está no lugar dez.||Está no décimo capítulo.
+decisão|f|Escolha feita.|resolução|Tomou uma decisão.
+decisivo|a|Que define o resultado.|determinante|Foi um momento decisivo.
+declamação|f|Ato de recitar.|recitação|A declamação emocionou.
+declamar|v|Recitar em voz alta.|recitar|Foi declamar um poema.
+declaração|f|Afirmação feita.|depoimento|Fez uma declaração de amor.
+declínio|m|Queda.|decadência|O império entrou em declínio.
+declive|m|Terreno em descida.|ladeira|O carro parou no declive.
+decolagem|f|Ato de o avião subir.||A decolagem atrasou.
+decolar|v|Levantar voo.||O avião vai decolar.
+decompor|v|Separar em partes; apodrecer.|desfazer|As folhas vão se decompor.
+decomposição|f|Apodrecimento.|putrefação|O fruto está em decomposição.
+decoração|f|Enfeite de um lugar.|ornamentação|Gostei da decoração.
+decorador|s|Quem decora ambientes.||A decoradora mudou a sala.
+decorativo|a|Que enfeita.|ornamental|É um objeto decorativo.
+decoroso|a|Digno.|decente|Teve uma saída decorosa.
+decorrência|f|Consequência.|resultado|Foi em decorrência da chuva.
+decotado|a|De gola muito aberta.||Usava um vestido decotado.
+decote|m|Abertura da roupa no pescoço.||O decote é discreto.
+decrescente|a|Que vai diminuindo.||Arrume em ordem decrescente.
+decrescer|v|Diminuir.|minguar|A febre começou a decrescer.
+decréscimo|m|Diminuição.|redução|Houve um decréscimo.
+decúbito|m|Posição de quem está deitado.||Ficou em decúbito dorsal.
+décuplo|a|Dez vezes maior.||Recebeu o décuplo.
+decurso|m|Passagem do tempo.|decorrer|No decurso do ano, leu muito.
+dedal|m|Proteção do dedo para costurar.||Usou o dedal.
+dedão|m|O dedo mais grosso.|polegar|Bateu o dedão do pé.
+dedicação|f|Entrega a algo.|empenho|Trabalha com dedicação.
+dedo|m|Cada parte fina da mão e do pé.||Apontou com o dedo.
+dedução|f|Conclusão a partir de pistas; desconto.|inferência|O detetive fez uma dedução.
+dedurar|v|Delatar, em linguagem informal.|delatar|Não vá dedurar o amigo.
+defasado|a|Atrasado em relação a algo.|ultrapassado|O mapa está defasado.
+defeito|m|Falha.|imperfeição|O aparelho tem um defeito.
+defeituoso|a|Com falha.|imperfeito|Trocou a peça defeituosa.
+defender|v|Proteger.|proteger|Vou defender a tese.
+defensor|s|Quem defende.|protetor|É defensora da leitura.
+defesa|f|Proteção.|resguardo|Saiu em defesa do amigo.
+deficiência|f|Falta ou limitação.|carência|Há deficiência de vitaminas.
+deficiente|a|Que tem falha ou limitação.|insuficiente|A luz é deficiente.
+déficit|m|Falta, o que se deve a mais.|carência|A conta fechou com déficit.
+definição|f|Explicação do sentido.|conceito|Procurou a definição.
+definido|a|Claro, marcado.|nítido|Tem um estilo definido.
+definir|v|Explicar o que é.|conceituar|É difícil definir o amor.
+deflação|f|Queda geral dos preços.||Houve deflação no mês.
+defletir|v|Desviar da direção.|desviar|O escudo faz a luz defletir.
+defluir|v|Escorrer; vir como consequência.|decorrer|Disso vem defluir o resto.
+defluxo|m|Nariz escorrendo.|coriza|Pegou um defluxo.
+deformação|f|Alteração da forma.|distorção|O calor causou deformação.
+defronte|d|Em frente.|diante|Mora defronte da praça.
+defumado|a|Curado na fumaça.||Comprou queijo defumado.
+defumar|v|Expor à fumaça.||Iam defumar a carne.
+degelar|v|Derreter o gelo.|descongelar|A neve começou a degelar.
+degeneração|f|Perda das qualidades.|decadência|Falava da degeneração dos costumes.
+degenerado|a|Que perdeu as qualidades.|corrompido|Era um sujeito degenerado.
+degenerar|v|Piorar, estragar-se.|deteriorar|A discussão pode degenerar em briga.
+degradação|f|Estrago ou rebaixamento.|deterioração|Há degradação da mata.
+degradante|a|Que humilha.|aviltante|Viviam em condições degradantes.
+degrau|m|Cada passo de uma escada.||Sentou no degrau.
+degredado|s|Condenado a viver longe.|exilado|Os degredados foram para a África.
+degredar|v|Expulsar da terra como castigo.|desterrar|Mandaram degredar o poeta.
+degringolar|v|Desandar, ir mal.|desandar|O plano começou a degringolar.
+degustação|f|Prova de comida ou bebida.|prova|Fez uma degustação de queijos.
+degustar|v|Provar com atenção.|saborear|Parou para degustar o vinho.
+deificar|v|Tornar divino.|endeusar|Passaram a deificar o imperador.
+deitado|a|Estendido.||Lê deitado.
+deitar|v|Pôr na horizontal.|estender|Vou deitar cedo.
+deixa|f|Palavra que avisa a fala de outro ator.||Perdeu a deixa.
+dejeto|m|Resíduo eliminado.|excremento|Tratam os dejetos.
+delação|f|Denúncia.|denúncia|Houve uma delação.
+delator|s|Quem denuncia.|denunciante|O delator sumiu.
+delegação|f|Grupo que representa outros.|comitiva|A delegação chegou.
+delegacia|f|Posto de polícia.||Registrou na delegacia.
+delegado|s|Autoridade da polícia; representante.||O delegado ouviu a testemunha.
+delegar|v|Passar uma tarefa a outro.|incumbir|Saiba delegar.
+deleitoso|a|Que dá prazer.|delicioso|Teve um descanso deleitoso.
+deletar|v|Apagar em computador.|apagar|Não vá deletar o arquivo.
+delfim|m|Golfinho; herdeiro do trono francês.|golfinho|O delfim saltou.
+deliberação|f|Decisão pensada.|resolução|Após deliberação, votaram.
+deliberado|a|Feito de propósito.|intencional|Foi um silêncio deliberado.
+delicadeza|f|Gentileza; fragilidade.|finura|Tratou com delicadeza.
+delícia|f|Grande prazer.|deleite|O bolo está uma delícia.
+deliciar|v|Dar muito prazer.|deleitar|Pôs-se a se deliciar com o doce.
+delicioso|a|Muito gostoso.|saboroso|É um livro delicioso.
+delimitar|v|Marcar limites.|demarcar|Precisa delimitar o tema.
+delineamento|m|Traçado geral.|esboço|Apresentou o delineamento do plano.
+delinquência|f|Prática de crimes.|criminalidade|Estuda a delinquência.
+delinquente|s|Quem comete delitos.|criminoso|Prenderam o delinquente.
+delinquir|v|Cometer delito.|transgredir|Voltou a delinquir.
+delirante|a|Que delira; muito animado.|frenético|Recebeu aplausos delirantes.
+delta|m|Foz de rio em vários braços.||Visitou o delta do Parnaíba.
+demagogia|f|Promessa enganosa para agradar o povo.||Era pura demagogia.
+demagogo|s|Quem engana o povo com promessas.||O demagogo discursava.
+demais|d|Em excesso.|muito|Falou demais.
+demandar|v|Exigir; processar.|requerer|A tarefa vai demandar tempo.
+demão|f|Camada de tinta.|camada|Passou duas demãos.
+demarcação|f|Marcação de limites.||Fizeram a demarcação da terra.
+demente|a|Que perdeu a razão.|louco|Agia como um demente.
+demérito|m|Falta de mérito.|desmerecimento|Errar não é demérito.
+demissão|f|Saída do emprego.|exoneração|Pediu demissão.
+demiurgo|m|Criador do mundo em certas filosofias.|criador|O escritor é um demiurgo.
+democracia|f|Governo escolhido pelo povo.||Defende a democracia.
+democrata|s|Quem defende a democracia.||Era um democrata.
+democrático|a|Da democracia; aberto a todos.|popular|O clube é democrático.
+democratizar|v|Tornar acessível a todos.|popularizar|Querem democratizar a leitura.
+demografia|f|Estudo da população.||Estudou demografia.
+demolição|f|Ato de derrubar.|derrubada|A demolição começou.
+demoníaco|a|Do demônio.|diabólico|Deu uma risada demoníaca.
+demônio|m|Espírito do mal.|diabo|O conto fala de um demônio.
+demonstração|f|Prova ou mostra.|exibição|Deu demonstração de afeto.
+demora|f|Atraso.|delonga|Desculpe a demora.
+demorado|a|Que leva muito tempo.|lento|Foi um processo demorado.
+demorar|v|Levar tempo.|tardar|Não vá demorar.
+denegar|v|Negar, recusar.|indeferir|Vão denegar o pedido.
+dengo|m|Manha carinhosa.|manha|A criança está cheia de dengo.
+dengoso|a|Cheio de manha.|manhoso|É um gato dengoso.
+dengue|f|Doença transmitida por mosquito.||Teve dengue.
+denodado|a|Corajoso.|intrépido|Foi um denodado defensor.
+denominação|f|Nome.|designação|Mudou a denominação.
+denominador|m|Número de baixo da fração.||Ache o denominador comum.
+denominar|v|Dar nome.|chamar|Resolveram denominar a rua.
+densidade|f|Grau de concentração.|espessura|A densidade da neblina aumentou.
+dentadura|f|Conjunto de dentes, natural ou postiço.||O avô tirou a dentadura.
+dentar|v|Morder; fazer dentes em algo.|morder|A serra foi dentar a madeira.
+dente|m|Peça dura da boca.||Escovou os dentes.
+dentição|f|Nascimento ou conjunto dos dentes.||O bebê está na dentição.
+dentista|s|Quem trata dos dentes.||Foi ao dentista.
+dentro|d|No interior.||A carta está dentro do livro.
+dentuço|a|De dentes grandes para a frente.||O coelho dentuço sorria.
+denúncia|f|Acusação.|delação|Fez uma denúncia.
+departamento|m|Setor de uma instituição.|seção|Trabalha no departamento de letras.
+dependência|f|Necessidade de outro; cômodo.|sujeição|Há dependência do celular.
+dependente|a|Que depende.|subordinado|É dependente dos pais.
+dependurar|v|Pendurar.|suspender|Foi dependurar o quadro.
+depenicar|v|Comer aos bocadinhos.|beliscar|Ficou a depenicar o pão.
+depois|d|Mais tarde.|após|Leio depois.
+deportação|f|Expulsão do país.|expulsão|Temia a deportação.
+deposição|f|Retirada de um cargo.|destituição|Houve a deposição do rei.
+depósito|m|Armazém; dinheiro guardado.|armazém|Fez um depósito.
+depravação|f|Corrupção dos costumes.|devassidão|O sermão atacava a depravação.
+depravar|v|Corromper.|perverter|O poder pode depravar.
+deprecar|v|Suplicar.|rogar|Pôs-se a deprecar o perdão.
+depreciação|f|Perda de valor.|desvalorização|O carro sofre depreciação.
+depreciativo|a|Que desvaloriza.|pejorativo|Usou um tom depreciativo.
+depredação|f|Destruição de bens.|vandalismo|Houve depredação.
+depreender|v|Concluir.|deduzir|Dá para depreender do texto.
+depressão|f|Tristeza profunda; baixa no terreno.|abatimento|Tratou a depressão.
+deprimente|a|Que entristece.|desanimador|Era um quarto deprimente.
+deputado|s|Representante eleito para fazer leis.||O deputado discursou.
+derivação|f|Origem de uma palavra em outra; desvio.|ramificação|Estudou a derivação.
+derivado|a|Que vem de outro.|proveniente|Queijo é derivado do leite.
+derivar|v|Vir de; desviar.|originar|A palavra vem a derivar do latim.
+derme|f|Camada da pele.||A derme fica sob a epiderme.
+dermatologista|s|Médico da pele.||Consultou a dermatologista.
+derrame|m|Vazamento de sangue no corpo.|hemorragia|Sofreu um derrame.
+derrapagem|f|Escorregão de veículo.||Houve uma derrapagem.
+derrapar|v|Escorregar de lado.|deslizar|O carro pôde derrapar.
+derredor|d|Em volta.|redor|Olhou em derredor.
+derretido|a|Líquido pelo calor; apaixonado.|enternecido|Ficou todo derretido.
+derriça|f|Namoro, chamego.|namorico|Estavam de derriça no portão.
+derrocar|v|Derrubar.|arruinar|Iam derrocar a muralha.
+derrota|f|Perda de uma disputa.|revés|Aceitou a derrota.
+derrotar|v|Vencer o outro.|vencer|Conseguiu derrotar o rival.
+derruir|v|Desmoronar.|desabar|O muro começou a derruir.
+desabafo|m|Alívio de falar.|expansão|O diário é um desabafo.
+desabituar|v|Perder o costume.|desacostumar|Quis se desabituar do celular.
+desabono|m|Descrédito.|desdouro|Nada disse em desabono dele.
+desabotoar|v|Abrir os botões.|abrir|Foi desabotoar o casaco.
+desabrigado|a|Sem casa.|desalojado|A enchente deixou desabrigados.
+desabusado|a|Atrevido.|insolente|Era um menino desabusado.
+desacatar|v|Faltar com o respeito.|afrontar|Não vá desacatar o juiz.
+desacompanhado|a|Sozinho.|só|Chegou desacompanhado.
+desaconselhar|v|Aconselhar a não fazer.|dissuadir|Vou desaconselhar a viagem.
+desacordado|a|Sem sentidos.|desmaiado|Ficou desacordado.
+desacordo|m|Falta de acordo.|divergência|Há desacordo.
+desacostumar|v|Perder o hábito.|desabituar|Vai desacostumar do frio.
+desacreditar|v|Tirar ou perder o crédito.|desprestigiar|Tentaram desacreditar a testemunha.
+desafeição|f|Falta de afeto.|frieza|Notou a desafeição.
+desafiador|a|Que desafia.|instigante|É um livro desafiador.
+desafinar|v|Sair do tom.|destoar|O cantor veio a desafinar.
+desafogar|v|Aliviar.|aliviar|Foi desafogar as mágoas.
+desaforado|a|Atrevido.|insolente|Deu uma resposta desaforada.
+desagradar|v|Não agradar.|aborrecer|Pode desagradar a alguns.
+desagradável|a|Que incomoda.|incômodo|Senti um cheiro desagradável.
+desagrado|m|Descontentamento.|desgosto|Mostrou desagrado.
+desagravar|v|Reparar uma ofensa.|reparar|Fizeram um ato para desagravar o mestre.
+desagregar|v|Separar as partes.|desunir|A briga veio desagregar o grupo.
+desajuizado|a|Sem juízo.|insensato|Era um rapaz desajuizado.
+desalinhado|a|Desarrumado.|desgrenhado|Tinha o cabelo desalinhado.
+desamor|m|Falta de amor.|desafeição|O poema fala de desamor.
+desamparar|v|Deixar sem apoio.|abandonar|Não vá desamparar o amigo.
+desanimado|a|Sem vontade.|abatido|Estava desanimado.
+desânimo|m|Falta de vontade.|desalento|Bateu um desânimo.
+desaparecimento|m|Sumiço.|sumiço|Investigam o desaparecimento.
+desapercebido|a|Desprevenido.|despreparado|Foi pego desapercebido.
+desapiedado|a|Sem piedade.|cruel|Foi um golpe desapiedado.
+desapontamento|m|Decepção.|frustração|Não escondeu o desapontamento.
+desapossar|v|Tirar a posse.|despojar|Iam desapossar o colono.
+desapropriar|v|Tirar um bem por lei, pagando.|expropriar|Vão desapropriar o terreno.
+desaprovação|f|Reprovação.|censura|Olhou com desaprovação.
+desaprovar|v|Não aprovar.|reprovar|Parece desaprovar a ideia.
+desaproveitado|a|Não usado.|desperdiçado|É um talento desaproveitado.
+desarmamento|m|Retirada das armas.||Debatem o desarmamento.
+desarmonia|f|Falta de acordo.|discórdia|Há desarmonia na casa.
+desarranjar|v|Desarrumar.|desordenar|Não vá desarranjar os papéis.
+desarrolhar|v|Tirar a rolha.|abrir|Foi desarrolhar a garrafa.
+desarrumar|v|Tirar da ordem.|bagunçar|Não vá desarrumar a cama.
+desarticular|v|Separar, desfazer.|desmontar|Conseguiram desarticular o bando.
+desassossegar|v|Tirar a calma.|inquietar|O ruído veio desassossegar o bebê.
+desastre|m|Acidente grave.|catástrofe|Houve um desastre.
+desastroso|a|Que causa grande mal.|funesto|Foi um erro desastroso.
+desatavio|m|Falta de enfeite.|simplicidade|Escreve com desatavio.
+desatenção|f|Falta de atenção.|distração|Errou por desatenção.
+desatencioso|a|Sem cortesia.|descortês|Foi um atendimento desatencioso.
+desatender|v|Não atender.|ignorar|Não convém desatender o pedido.
+desatinado|a|Sem juízo.|desvairado|Saiu como um desatinado.
+desatinar|v|Perder o juízo.|desvairar|A dor o fez desatinar.
+desatracar|v|Afastar o barco do cais.|zarpar|O navio vai desatracar.
+desatrelar|v|Soltar o que está preso ao carro.|soltar|Foi desatrelar os bois.
+desavergonhado|a|Sem vergonha.|descarado|Era um desavergonhado.
+desbancar|v|Tomar o lugar de outro.|superar|Conseguiu desbancar o campeão.
+desbarato|m|Venda por preço muito baixo.||Vendeu tudo ao desbarato.
+desbloquear|v|Liberar.|liberar|Preciso desbloquear a tela.
+desbragado|a|Sem freio.|desregrado|Riu de modo desbragado.
+desbravador|s|Quem explora terras novas.|pioneiro|Os desbravadores abriram a mata.
+descansado|a|Sem pressa ou cansaço.|tranquilo|Pode ficar descansado.
+descanso|m|Repouso.|folga|Precisa de descanso.
+descaramento|m|Falta de vergonha.|cinismo|Que descaramento!
+descarga|f|Tiro, choque ou jato de água.||Deu a descarga.
+descaroçar|v|Tirar o caroço.||Foi descaroçar as azeitonas.
+descarrilar|v|Sair dos trilhos.|desencarrilhar|O trem pôde descarrilar.
+descartar|v|Jogar fora, rejeitar.|dispensar|Não vá descartar a hipótese.
+descartável|a|Que se usa e joga fora.||Evita copo descartável.
+descarte|m|Ato de jogar fora.|eliminação|Faça o descarte correto.
+descascar|v|Tirar a casca.|pelar|Foi descascar a laranja.
+descendente|s|Quem vem de um antepassado.|sucessor|É descendente de italianos.
+descentralizar|v|Tirar do centro.|distribuir|Querem descentralizar o poder.
+descer|v|Ir para baixo.|baixar|Vou descer a escada.
+descida|f|Ato de descer; ladeira.|declive|A descida é íngreme.
+desclassificar|v|Tirar de uma disputa.|eliminar|Vão desclassificar o atleta.
+descoberta|f|O que se achou.|achado|Fez uma descoberta.
+descobridor|s|Quem descobre.|explorador|O descobridor deu nome à ilha.
+descobrimento|m|Ato de descobrir.|descoberta|Estudou o descobrimento.
+descolar|v|Soltar o que está colado.|despegar|O selo vai descolar.
+descolorir|v|Tirar a cor.|desbotar|O sol vai descolorir o pano.
+descompasso|m|Falta de ritmo ou acordo.|desacerto|Há um descompasso entre eles.
+descompor|v|Desarrumar; xingar.|repreender|Saiu a descompor o criado.
+descompostura|f|Bronca forte.|reprimenda|Levou uma descompostura.
+desconcertante|a|Que desorienta.|embaraçoso|Fez uma pergunta desconcertante.
+desconcerto|m|Desordem, embaraço.|desarranjo|O poeta fala do desconcerto do mundo.
+desconfiar|v|Suspeitar.|suspeitar|Começo a desconfiar.
+desconforme|a|Diferente; desproporcionado.|discrepante|Está desconforme a regra.
+descongelar|v|Tirar o gelo.|degelar|Deixe descongelar.
+desconhecido|a|Que não se conhece.|ignorado|É um autor desconhecido.
+desconjuntar|v|Separar as juntas.|desarticular|A queda pôde desconjuntar a cadeira.
+desconsideração|f|Falta de respeito.|descaso|Foi uma desconsideração.
+desconsiderar|v|Não levar em conta.|ignorar|Pode desconsiderar o aviso.
+descontar|v|Tirar uma parte.|abater|Vão descontar do salário.
+desconto|m|Redução do preço.|abatimento|Ganhou um desconto.
+descontraído|a|À vontade.|solto|Foi uma conversa descontraída.
+descontrair|v|Relaxar.|distrair|Leia para descontrair.
+descontrolado|a|Sem controle.|desgovernado|Ficou descontrolado.
+desconversar|v|Mudar de assunto.|esquivar-se|Tratou de desconversar.
+descorado|a|Sem cor.|pálido|Tinha o rosto descorado.
+descorar|v|Perder a cor.|empalidecer|Viu a moça descorar.
+descrédito|m|Perda de crédito.|desprestígio|Caiu em descrédito.
+descrente|a|Que não acredita.|cético|Ficou descrente.
+descrição|f|Retrato em palavras.|relato|A descrição é linda.
+descritivo|a|Que descreve.||É um texto descritivo.
+descuidado|a|Sem cuidado.|relaxado|Foi descuidado.
+desculpa|f|Pedido de perdão ou justificativa.|escusa|Pediu desculpa.
+desculpável|a|Que se pode perdoar.|perdoável|É um erro desculpável.
+descurar|v|Não dar atenção.|descuidar|Não convém descurar os detalhes.
+desdenhoso|a|Que mostra desprezo.|altivo|Deu um sorriso desdenhoso.
+desdentado|a|Sem dentes.|banguela|O velho desdentado riu.
+desdobramento|m|Consequência; abertura do dobrado.|consequência|Acompanhe os desdobramentos.
+desdouro|m|Mancha na honra.|desonra|Não é desdouro pedir ajuda.
+desejável|a|Que se quer.|conveniente|É desejável chegar cedo.
+desejo|m|Vontade.|anseio|Realizou um desejo.
+desejoso|a|Que deseja.|ansioso|Estava desejoso de voltar.
+desemaranhar|v|Desfazer um emaranhado.|desembaraçar|Tentou desemaranhar a linha.
+desembaraço|m|Facilidade de agir.|desenvoltura|Falou com desembaraço.
+desembarque|m|Saída de um veículo.||O desembarque é à direita.
+desembargador|s|Juiz de tribunal superior do estado.||O desembargador votou.
+desembolsar|v|Pagar.|gastar|Teve de desembolsar muito.
+desembuchar|v|Dizer o que escondia.|confessar|Pode desembuchar.
+desempacotar|v|Tirar do pacote.|desembrulhar|Foi desempacotar os livros.
+desempenar|v|Endireitar o que está torto.|aprumar|Mandou desempenar a porta.
+desempenhar|v|Cumprir um papel.|exercer|Vai desempenhar o papel principal.
+desempregado|a|Sem emprego.||Está desempregado.
+desemprego|m|Falta de trabalho.||O desemprego caiu.
+desencaixar|v|Tirar do encaixe.|soltar|A peça vai desencaixar.
+desencorajar|v|Tirar o ânimo.|desanimar|Não vá desencorajar o aluno.
+desenganar|v|Tirar a esperança ou o engano.|desiludir|Vou desenganar você.
+desengraçado|a|Sem graça.|insosso|Contou uma piada desengraçada.
+desenhar|v|Fazer traços que formam figuras.|traçar|Adora desenhar.
+desenhista|s|Quem desenha.|ilustrador|A desenhista fez a capa.
+desenho|m|Figura traçada.|traçado|Fez um desenho.
+desenrolar|v|Abrir o rolo; acontecer.|desdobrar|Foi desenrolar o tapete.
+desentender|v|Não se entender, brigar.|brigar|Vieram a se desentender.
+desentranhar|v|Tirar de dentro.|arrancar|Quis desentranhar a verdade.
+desentupir|v|Tirar o que entope.|desobstruir|Vai desentupir a pia.
+desenvolver|v|Fazer crescer.|ampliar|Quer desenvolver o hábito.
+desenvolvimento|m|Crescimento.|progresso|Acompanha o desenvolvimento.
+desequilíbrio|m|Falta de equilíbrio.|instabilidade|Há um desequilíbrio.
+deserção|f|Abandono do posto.|abandono|Foi punido por deserção.
+desertor|s|Quem abandona o posto.|fugitivo|O desertor se escondeu.
+desesperança|f|Falta de esperança.|desalento|O tom é de desesperança.
+desfalcar|v|Tirar parte.|reduzir|A lesão veio desfalcar o time.
+desfalecimento|m|Desmaio.|delíquio|Teve um desfalecimento.
+desfavorável|a|Contrário.|adverso|O vento está desfavorável.
+desfavorecido|a|Sem vantagens.|carente|Ajuda os desfavorecidos.
+desfeito|a|Desmanchado.|desmanchado|A cama está desfeita.
+desfile|m|Passagem em cortejo.|parada|Assistiu ao desfile.
+desfrute|m|Proveito, gozo.|gozo|Deixou para desfrute de todos.
+desgalhar|v|Cortar os galhos.|podar|Foi desgalhar a mangueira.
+desgarrado|a|Perdido do grupo.|extraviado|Achou uma ovelha desgarrada.
+desgaste|m|Gasto, cansaço.|erosão|Há desgaste na capa.
+desgostar|v|Não gostar; magoar.|desagradar|Nada o faz desgostar do autor.
+desgostoso|a|Magoado.|triste|Ficou desgostoso.
+desgoverno|m|Má administração.|desordem|O país vivia em desgoverno.
+desgraçado|a|Muito infeliz.|miserável|O herói desgraçado partiu.
+desiderato|m|Aquilo que se deseja.|aspiração|Alcançou seu desiderato.
+designação|f|Nome ou nomeação.|denominação|Recebeu a designação.
+desigualdade|f|Diferença injusta.|disparidade|Há desigualdade social.
+desiludir|v|Tirar a ilusão.|desenganar|Não quero desiludir você.
+desilusão|f|Perda da ilusão.|decepção|Sofreu uma desilusão.
+desimpedir|v|Liberar a passagem.|desobstruir|Foi desimpedir o caminho.
+desinência|f|Final variável da palavra.|terminação|Estude as desinências do verbo.
+desinfetante|m|Produto que mata germes.||Passou desinfetante.
+desinfetar|v|Limpar de germes.|esterilizar|Vá desinfetar o corte.
+desinibido|a|Sem vergonha de se expressar.|solto|É um rapaz desinibido.
+desintegrar|v|Desfazer em pedaços.|desmanchar|A rocha vai se desintegrar.
+desinteresse|m|Falta de interesse.|apatia|Mostrou desinteresse.
+deslanchar|v|Começar a ir bem.|decolar|O livro demora a deslanchar.
+deslealdade|f|Falta de lealdade.|traição|Não perdoou a deslealdade.
+desligado|a|Fora de funcionamento; distraído.|avoado|Sou meio desligado.
+deslizamento|m|Escorregamento de terra.|desabamento|Houve um deslizamento.
+deslize|m|Pequeno erro.|falha|Cometeu um deslize.
+deslocamento|m|Mudança de lugar.|movimento|O deslocamento levou horas.
+deslumbramento|m|Encanto que ofusca.|fascínio|Olhou com deslumbramento.
+desmaiado|a|Sem sentidos; de cor fraca.|pálido|Caiu desmaiado.
+desmaio|m|Perda dos sentidos.|desfalecimento|Teve um desmaio.
+desmamar|v|Tirar do peito.||Vão desmamar o bezerro.
+desmame|m|Fim da amamentação.||O desmame foi tranquilo.
+desmanchar|v|Desfazer.|desfazer|Foi desmanchar o nó.
+desmanche|m|Desmontagem de veículos.||Levaram o carro ao desmanche.
+desmarcar|v|Cancelar o combinado.|cancelar|Precisei desmarcar.
+desmascarar|v|Revelar a verdade sobre alguém.|denunciar|Vai desmascarar o impostor.
+desmembrar|v|Separar em partes.|dividir|Vão desmembrar o terreno.
+desmiolado|a|Sem juízo.|avoado|É um menino desmiolado.
+desmistificar|v|Mostrar como é de verdade.|esclarecer|Quer desmistificar a poesia.
+desmontar|v|Separar as peças; descer do cavalo.|desarmar|Foi desmontar o armário.
+desmoralizar|v|Tirar o respeito ou o ânimo.|desacreditar|Tentaram desmoralizar o rival.
+desnatado|a|Sem a gordura do leite.|magro|Toma leite desnatado.
+desnaturado|a|Que não age como a natureza pede.|desumano|Foi chamado de pai desnaturado.
+desnecessário|a|Que não é preciso.|supérfluo|É um detalhe desnecessário.
+desnortear|v|Deixar sem rumo.|desorientar|A notícia veio desnortear a todos.
+desnutrição|f|Falta de alimento no corpo.|inanição|Combatem a desnutrição.
+desobedecer|v|Não obedecer.|transgredir|Ousou desobedecer.
+desobediência|f|Falta de obediência.|insubordinação|Foi punido por desobediência.
+desobediente|a|Que não obedece.|rebelde|O cão é desobediente.
+desobrigar|v|Livrar de um dever.|dispensar|Vão desobrigar o aluno.
+desobstruir|v|Liberar o que está fechado.|desimpedir|Foi desobstruir o bueiro.
+desocupado|a|Vazio ou sem o que fazer.|ocioso|O quarto está desocupado.
+desocupar|v|Deixar vago.|esvaziar|Tem de desocupar a casa.
+desodorante|m|Produto contra o cheiro do corpo.||Passou desodorante.
+desonesto|a|Sem honestidade.|corrupto|Foi um ato desonesto.
+desonestidade|f|Falta de honestidade.|improbidade|Não tolera desonestidade.
+desonra|f|Perda da honra.|vergonha|Preferiu morrer à desonra.
+desonrar|v|Tirar a honra.|envergonhar|Não quis desonrar a família.
+desopilar|v|Desobstruir; alegrar o espírito.|divertir|A comédia serve para desopilar.
+desoras|f|Usa-se em "a desoras": muito tarde.||Chegou a desoras.
+desordenar|v|Tirar da ordem.|bagunçar|Não vá desordenar as fichas.
+desorganizar|v|Desfazer a organização.|desordenar|A mudança vai desorganizar tudo.
+desorientar|v|Fazer perder o rumo.|desnortear|A neblina pode desorientar.
+desossar|v|Tirar os ossos.||Aprendeu a desossar frango.
+desova|f|Postura de ovos dos peixes.||Os peixes sobem para a desova.
+desovar|v|Pôr ovos, como peixe ou tartaruga.||A tartaruga vem desovar na praia.
+despachado|a|Expedito, desembaraçado.|ágil|É uma moça despachada.
+despacho|m|Decisão escrita; envio.|resolução|O juiz assinou o despacho.
+despedir|v|Dizer adeus ou demitir.|demitir|Foi se despedir.
+despejo|m|Expulsão de um imóvel.||Recebeu ordem de despejo.
+despenhar|v|Cair do alto.|precipitar|O carro foi se despenhar.
+despensa|f|Lugar de guardar mantimentos.||Buscou arroz na despensa.
+despenteado|a|De cabelo em desordem.|descabelado|Saiu despenteado.
+desperceber|v|Não notar.|ignorar|O erro pode se desperceber.
+desperdício|m|Gasto inútil.|esbanjamento|Há desperdício de comida.
+desperto|a|Acordado.|alerta|Ficou desperto a noite toda.
+despesa|f|Gasto.|dispêndio|Cortou despesas.
+despir|v|Tirar a roupa.|desnudar|Foi despir o casaco.
+despojado|a|Simples, sem luxo.|singelo|Tem um estilo despojado.
+desportista|s|Quem pratica esporte.|esportista|É um bom desportista.
+desporto|m|Esporte.|esporte|Pratica desporto.
+despótico|a|Tirânico.|autoritário|Foi um governo despótico.
+despotismo|m|Poder absoluto e abusivo.|tirania|Lutou contra o despotismo.
+despovoado|a|Sem moradores.|ermo|Cruzou uma região despovoada.
+despovoar|v|Deixar sem habitantes.|esvaziar|A seca veio despovoar o sertão.
+desprazer|m|Desgosto.|dissabor|Teve o desprazer de ouvir.
+despreocupado|a|Sem preocupação.|tranquilo|Andava despreocupado.
+desprestígio|m|Perda de prestígio.|descrédito|Caiu em desprestígio.
+desprezível|a|Que merece desprezo.|vil|É um ato desprezível.
+despropositado|a|Fora de propósito.|descabido|Fez uma pergunta despropositada.
+desproteger|v|Deixar sem proteção.|expor|Tirar a capa vai desproteger o livro.
+desprovido|a|Que não tem.|carente|É desprovido de vaidade.
+desquitar|v|Separar o casal sem desfazer o casamento.|separar|Resolveram se desquitar.
+desrespeitar|v|Faltar com o respeito.|desacatar|Não vá desrespeitar a fila.
+desrespeito|m|Falta de respeito.|desconsideração|Foi um desrespeito.
+dessalinizar|v|Tirar o sal da água.||Querem dessalinizar a água do mar.
+dessecar|v|Secar por completo.|ressecar|O vento pode dessecar a terra.
+destacamento|m|Grupo de soldados em missão.|pelotão|Um destacamento guardava a ponte.
+destapar|v|Descobrir.|descobrir|Foi destapar o poço.
+destaque|m|Aquilo que sobressai.|relevo|Ganhou destaque.
+destarte|d|Desse modo.|assim|Destarte, encerrou a carta.
+desterrar|v|Expulsar da terra.|exilar|Mandaram desterrar o poeta.
+destilaria|f|Fábrica de bebidas destiladas.||Visitou a destilaria.
+destinatário|s|Quem recebe a carta.||O destinatário mudou.
+destrancar|v|Abrir a tranca.|abrir|Foi destrancar a porta.
+destratar|v|Tratar mal.|ofender|Não vá destratar o garçom.
+destrinchar|v|Explicar em detalhes; cortar em partes.|esmiuçar|Vamos destrinchar o poema.
+destroço|m|Resto de algo destruído.|escombro|Acharam destroços.
+destruição|f|Ato de destruir.|devastação|O fogo causou destruição.
+destrutivo|a|Que destrói.|arrasador|Fez uma crítica destrutiva.
+desunir|v|Separar.|afastar|Nada os pode desunir.
+desusado|a|Que não se usa mais.|antiquado|É um termo desusado.
+desuso|m|Falta de uso.|abandono|A palavra caiu em desuso.
+desvalorizar|v|Perder valor.|depreciar|A moeda pode desvalorizar.
+desvão|m|Espaço sob o telhado ou escondido.|sótão|Guardou o baú no desvão.
+desvencilhar|v|Soltar-se.|livrar|Conseguiu se desvencilhar.
+desvio|m|Mudança de rota.|atalho|Pegou um desvio.
+desvirtuar|v|Tirar o sentido ou a virtude.|deturpar|Não vá desvirtuar a ideia.
+detalhar|v|Contar em minúcias.|pormenorizar|Pode detalhar o plano?
+detalhe|m|Pequena parte de um todo.|pormenor|Note o detalhe.
+detalhista|a|Atento aos detalhes.|minucioso|É um autor detalhista.
+detectar|v|Perceber o que está oculto.|identificar|Tentaram detectar o erro.
+detetive|s|Quem investiga.|investigador|O detetive achou a pista.
+detector|m|Aparelho que descobre algo.||O detector apitou.
+detenção|f|Prisão curta.|prisão|Cumpriu detenção.
+detento|s|Preso.|prisioneiro|O detento lia muito.
+detentor|s|Quem tem a posse.|possuidor|É detentor do recorde.
+detergente|m|Produto que limpa gordura.||Pingou detergente.
+deterioração|f|Estrago.|decomposição|Há deterioração do papel.
+deteriorar|v|Estragar.|apodrecer|A umidade vai deteriorar o livro.
+determinação|f|Firmeza ou ordem.|resolução|Mostrou determinação.
+determinado|a|Decidido; certo.|resoluto|É uma pessoa determinada.
+determinar|v|Fixar, ordenar.|estabelecer|Vão determinar a data.
+determinismo|m|Ideia de que tudo já tem causa certa.||O romance segue o determinismo.
+detestável|a|Muito desagradável.|abominável|Que sujeito detestável!
+detido|a|Preso ou demorado.|retido|Ficou detido.
+detonação|f|Explosão.|estouro|Ouviu a detonação.
+detonar|v|Explodir.|estourar|Iam detonar a pedreira.
+detratar|v|Falar mal.|difamar|Gostava de detratar os colegas.
+detrás|d|Na parte de trás.|atrás|Saiu detrás da porta.
+detrimento|m|Prejuízo.|dano|Estudou em detrimento do sono.
+detrito|m|Resto, lixo.|resíduo|O rio tem detritos.
+deturpação|f|Distorção.|falseamento|Houve deturpação da fala.
+deturpar|v|Distorcer o sentido.|falsear|Não vá deturpar o que eu disse.
+deus|m|Ser superior que se adora.|divindade|Era o deus do mar.
+deusa|f|Divindade feminina.|divindade|A deusa da sabedoria.
+devanear|v|Sonhar acordado.|fantasiar|Ficou a devanear.
+devassa|f|Investigação rigorosa.|inquérito|Abriram uma devassa.
+devassidão|f|Vida sem moral.|libertinagem|O sermão atacava a devassidão.
+devasso|a|Entregue aos vícios.|libertino|O personagem é devasso.
+devastação|f|Destruição ampla.|ruína|Viu a devastação.
+devastador|a|Que arrasa.|arrasador|Foi um golpe devastador.
+devedor|s|Quem deve.||O devedor sumiu.
+dever|v|Ter obrigação ou dívida.|precisar|Vou dever um favor.
+deveras|d|De verdade.|realmente|Gostei deveras.
+devidamente|d|Como se deve.||Foi devidamente avisado.
+devido|a|Que se deve; adequado.|justo|Fez no devido tempo.
+devolução|f|Ato de devolver.|restituição|Fez a devolução.
+devolver|v|Entregar de volta.|restituir|Vou devolver o livro.
+dez|a|Nove mais um.||Leu dez livros.
+dezembro|m|Último mês do ano.||Volta em dezembro.
+dezena|f|Grupo de dez.||Vieram uma dezena.
+danação|f|Condenação ao inferno; desgraça.|perdição|O personagem teme a danação.
+decalcar|v|Copiar um desenho por cima.|copiar|Foi decalcar o mapa.
+decíduo|a|Que cai, como folha ou dente de leite.|caduco|A árvore é decídua.
+decrepitude|f|Velhice extrema.|senilidade|Temia a decrepitude.
+dedicatória|f|Frase que oferece um livro.||Leu a dedicatória.
+defecção|f|Abandono de um grupo.|deserção|Houve defecção no partido.
+defensável|a|Que se pode defender.|sustentável|É uma ideia defensável.
+defensiva|f|Posição de quem só se defende.||Ficou na defensiva.
+deglutir|v|Engolir.|engolir|Custou a deglutir o remédio.
+délfico|a|De Delfos; obscuro como um oráculo.|enigmático|Deu uma resposta délfica.
+demudar|v|Alterar, mudar a expressão.|alterar|Viu o rosto se demudar.
+depoente|s|Quem dá depoimento.|testemunha|O depoente jurou.
+depositante|s|Quem deposita.||O depositante assinou.
+depositário|s|Quem guarda algo de outro.|guardião|É depositário do segredo.
+derreado|a|Muito cansado.|exausto|Chegou derreado.
+derrisório|a|Que merece riso; insignificante.|ridículo|Ofereceu um preço derrisório.
+derrotista|a|Que só espera o pior.|pessimista|Deixe o tom derrotista.
+desabalado|a|Muito apressado.|desenfreado|Saiu em corrida desabalada.
+desabonar|v|Tirar o crédito.|desacreditar|Nada vem desabonar sua conduta.
+desaçaimar|v|Tirar a focinheira.|soltar|Foi desaçaimar o cão.
+desacelerar|v|Ir mais devagar.|frear|Precisa desacelerar.
+desaferrar|v|Soltar o que está preso.|desprender|Custou a desaferrar a âncora.
+desafortunado|a|Sem sorte.|infeliz|É um herói desafortunado.
+desagasalhado|a|Sem roupa de frio.||O menino estava desagasalhado.
+desaguisado|m|Briga.|rixa|Teve um desaguisado com o vizinho.
+desamarrar|v|Soltar o que está atado.|desatar|Foi desamarrar o barco.
+desapegar|v|Soltar o apego.|desprender|Precisa se desapegar.
+desarborizar|v|Tirar as árvores.||Não vão desarborizar a praça.
+desatarraxar|v|Desparafusar.|desenroscar|Custou a desatarraxar a tampa.
+desautorizar|v|Tirar a autoridade.|desmentir|Vieram desautorizar o porta-voz.
+desavindo|a|Que brigou.|brigado|Eram irmãos desavindos.
+desavisado|a|Sem saber.|incauto|O leitor desavisado se assusta.
+desbocado|a|Que fala palavrões.|boca-suja|O papagaio é desbocado.
+descalçar|v|Tirar o calçado.||Foi descalçar os sapatos.
+descerrar|v|Abrir.|abrir|Foi descerrar as cortinas.
+descoloração|f|Perda de cor.||Houve descoloração.
+descontinuar|v|Parar de fazer.|interromper|Vão descontinuar o produto.
+descontrole|m|Perda do controle.|desgoverno|Teve um momento de descontrole.
+descortesia|f|Falta de educação.|grosseria|Cometeu uma descortesia.
+descoser|v|Desfazer a costura.|descosturar|A bainha começou a descoser.
+descosturar|v|Desfazer a costura.|descoser|Teve de descosturar o forro.
+desembocadura|f|Foz.|foz|A vila fica na desembocadura.
+desembrulhar|v|Tirar o embrulho.|abrir|Foi desembrulhar o presente.
+desencantar|v|Desiludir; quebrar o feitiço.|desiludir|O beijo veio desencantar o príncipe.
+desencardir|v|Limpar o que está sujo.|clarear|Tentou desencardir a toalha.
+desencontrado|a|Contrário, diferente.|divergente|Há notícias desencontradas.
+desencontrar|v|Não se achar.|divergir|Podemos nos desencontrar.
+desencontro|m|Falha em se encontrar.|desacerto|Houve um desencontro.
+desencostar|v|Afastar do encosto.|afastar|Peça para desencostar a cadeira.
+desenfrear|v|Soltar o freio.|soltar|A raiva se veio a desenfrear.
+desengonçado|a|Desajeitado, sem firmeza.|desajeitado|Andava desengonçado.
+desenroscar|v|Soltar a rosca.|desatarraxar|Foi desenroscar a tampa.
+desenrugar|v|Tirar as rugas.|alisar|O ferro vai desenrugar a camisa.
+desentorpecer|v|Tirar a dormência.|reanimar|Andou para desentorpecer as pernas.
+desequilibrar|v|Tirar o equilíbrio.|desestabilizar|O peso pode desequilibrar o barco.
+deserdar|v|Tirar a herança.|excluir|Ameaçou deserdar o filho.
+desértico|a|Como um deserto.|árido|É uma região desértica.
+desfavor|m|Prejuízo.|desserviço|A nota foi um desfavor.
+desfear|v|Tornar feio.|enfear|A placa vem desfear a praça.
+desfechar|v|Disparar, dar golpe.|desferir|Foi desfechar o golpe.
+desforra|f|Vingança, revanche.|vingança|Quer a desforra.
+desforrar|v|Vingar-se de uma perda.|vingar|Quis se desforrar.
+desgastante|a|Que cansa.|exaustivo|Foi um dia desgastante.
+deslavado|a|Descarado.|atrevido|Contou uma mentira deslavada.
+deslustrar|v|Tirar o brilho ou a honra.|manchar|Nada veio deslustrar sua fama.
+desmemoriado|a|Que esquece tudo.|esquecido|O velho andava desmemoriado.
+desmentido|m|Negação de uma notícia.|negação|Publicaram um desmentido.
+desmoronamento|m|Queda de uma construção ou terra.|desabamento|O desmoronamento fechou a estrada.
+desnível|m|Diferença de altura.|degrau|Há um desnível no piso.
+desparafusar|v|Tirar parafusos.|desatarraxar|Foi desparafusar a porta.
+despersonalizar|v|Tirar a personalidade.||O uniforme pode despersonalizar.
+despetalar|v|Tirar as pétalas.|desfolhar|O vento veio despetalar a rosa.
+despique|m|Vingança, desforra.|desforra|Fez aquilo por despique.
+despregar|v|Soltar o que está pregado.|soltar|Não conseguia despregar os olhos.
+despreparado|a|Sem preparo.|inapto|Sentiu-se despreparado.
+desquite|m|Antiga separação de casal.|separação|Pediu o desquite.
+desserviço|m|Ato que prejudica.|desfavor|Espalhar boato é um desserviço.
+destemperar|v|Perder a calma; diluir.|exaltar-se|Não vá se destemperar.
+destempero|m|Falta de controle.|descontrole|Teve um destempero.
+destorcer|v|Desfazer a torção.|endireitar|Foi destorcer o arame.
+destrambelhado|a|Sem juízo ou ordem.|amalucado|É um sujeito destrambelhado.
+destravar|v|Soltar a trava.|liberar|Precisa destravar o freio.
+destronar|v|Tirar do trono.|depor|Tentaram destronar o rei.
+destroncar|v|Deslocar um membro.|luxar|Caiu e quase veio a destroncar o pé.
+desvairio|m|Loucura.|delírio|Foi um momento de desvairio.
+desventurado|a|Infeliz.|desditoso|O desventurado rei chorou.
+detração|f|Difamação.|maledicência|Vivia de detração.
+devotado|a|Muito dedicado.|dedicado|É um leitor devotado.
+devotar|v|Dedicar com fervor.|consagrar|Quis devotar a vida à arte.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
