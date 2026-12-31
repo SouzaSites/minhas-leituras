@@ -12885,6 +12885,788 @@ auto-de-fé|m|Cerimônia da Inquisição.||Queimaram livros num auto-de-fé.
 automatismo|m|Ato feito sem pensar.||Respondeu por automatismo.
 aventuroso|a|Cheio de aventuras.|arriscado|Teve uma vida aventurosa.
 azeitonado|a|Cor de azeitona.|esverdeado|Tinha a pele azeitonada.
+babá|f|Mulher que cuida de crianças pequenas.||A babá levou o menino ao parque.
+babado|m|Tira franzida que enfeita roupa ou cortina.|folho|O vestido tem um babado na barra.
+babão|a|Que deixa a saliva escorrer.||O cachorro babão molhou o sofá.
+babaçu|m|Palmeira que dá cocos ricos em óleo.||O óleo de babaçu vem do Norte.
+babar|v|Deixar cair saliva pela boca.||O bebê começou a babar no travesseiro.
+babel|f|Confusão de vozes em que ninguém se entende.|balbúrdia|A reunião virou uma babel.
+babosa|f|Planta de folhas grossas com um gel por dentro.|aloé|Passou babosa na queimadura.
+baboseira|f|Coisa boba que se diz.|bobagem|Pare de falar baboseira.
+babuíno|m|Macaco grande de focinho comprido.||O babuíno mostrou os dentes.
+babugem|f|Espuma que sai da boca ou fica na beira da água.|baba|A onda deixou babugem na areia.
+bacalhau|m|Peixe de águas frias, vendido salgado e seco.||Fizemos bacalhau na Sexta-Feira Santa.
+bacalhoada|f|Prato feito com bacalhau, batata e azeite.||A avó preparou uma bacalhoada.
+bacamarte|m|Arma de fogo antiga, de cano curto e boca larga.||O pirata carregava um bacamarte.
+bacana|a|Muito bom ou agradável.|legal|Que livro bacana!
+bacanal|f|Festa desregrada, cheia de excessos.|orgia|O banquete terminou em bacanal.
+bacante|f|Mulher que celebrava o deus do vinho.||A pintura mostra uma bacante dançando.
+bacharel|s|Quem concluiu um curso superior.||Ele é bacharel em Direito.
+bacharelado|m|Curso superior que dá o título de bacharel.||Ela fez bacharelado em Letras.
+bacharelar|v|Formar-se como bacharel.||Ele vai bacharelar em Direito este ano.
+bacia|f|Vasilha larga e rasa.||Encha a bacia com água morna.
+bacilo|m|Bactéria em forma de bastão.||O médico explicou o que é um bacilo.
+bacon|m|Toucinho defumado.||Fritou bacon para o café.
+bácoro|m|Porco ainda novo.|leitão|O bácoro corria pelo quintal.
+bactéria|f|Ser vivo muito pequeno, de uma só célula.||A bactéria causou a infecção.
+bactericida|a|Que mata bactérias.||Use um sabão bactericida.
+bacteriologia|f|Estudo das bactérias.||Ela se especializou em bacteriologia.
+báculo|m|Cajado usado por bispos.|cajado|O bispo ergueu o báculo.
+bacurau|m|Ave noturna de bico pequeno.||O bacurau cantou a noite toda.
+bacuri|m|Fruta amarela e azeda do Norte.||Tomei suco de bacuri em Belém.
+badalada|f|Cada batida do sino ou do relógio.||Ouviu as doze badaladas.
+badalado|a|De que muita gente fala.|famoso|Fomos ao bar mais badalado da cidade.
+badalar|v|Soar o sino.|repicar|Os sinos começaram a badalar.
+badalo|m|Peça pendurada que bate dentro do sino.||O badalo do sino quebrou.
+badejo|m|Peixe do mar de carne branca e saborosa.||Comemos badejo assado.
+baderna|f|Bagunça barulhenta.|tumulto|A torcida fez baderna na rua.
+badulaque|m|Objeto pequeno de pouco valor.|bugiganga|A gaveta está cheia de badulaques.
+bafo|m|Ar quente que sai da boca.|hálito|Sentiu o bafo do cavalo no rosto.
+bafômetro|m|Aparelho que mede o álcool no ar soprado.||O motorista soprou o bafômetro.
+baforada|f|Sopro de fumaça ou de ar quente.||Soltou uma baforada do cachimbo.
+baga|f|Fruto pequeno, redondo e carnudo.||O pássaro comia bagas vermelhas.
+bagaceira|f|Aguardente feita das sobras da uva.||Serviu um cálice de bagaceira.
+bagaço|m|O que sobra depois de espremer uma fruta ou cana.|resto|O bagaço da cana vira adubo.
+bagageiro|m|Parte de um veículo onde vão as malas.|porta-malas|As malas vão no bagageiro.
+bagagem|f|Conjunto de malas de uma viagem.||Perdi a bagagem no aeroporto.
+bago|m|Cada fruto de um cacho de uva.|grão|Caiu um bago de uva no chão.
+bagre|m|Peixe de água doce com bigodes.||Pescou um bagre no açude.
+bagual|a|Que não foi domado.|xucro|O peão montou um cavalo bagual.
+bagulho|m|Objeto sem valor ou velho.|traste|Tire esses bagulhos da sala.
+bagunça|f|Falta de ordem.|desordem|Seu quarto está uma bagunça.
+bagunçar|v|Tirar as coisas do lugar.|desarrumar|O vento vai bagunçar os papéis.
+bagunceiro|a|Que faz desordem.||O gato bagunceiro derrubou tudo.
+baía|f|Parte do mar que entra na terra.|enseada|Os barcos ancoraram na baía.
+baila|f|Usa-se em "vir à baila": ser lembrado numa conversa.||O assunto veio à baila no jantar.
+bailado|m|Dança apresentada como espetáculo.|balé|O bailado encantou a plateia.
+bailar|v|Dançar.||As folhas pareciam bailar no ar.
+bailarino|s|Quem dança como profissão.|dançarino|O bailarino deu um salto alto.
+baile|m|Festa para dançar.||Conheceram-se num baile.
+bainha|f|Dobra costurada na ponta de um tecido.||Fez a bainha da calça.
+baio|a|De pelo amarelado, falando de cavalo.||O cavalo baio disparou.
+bairrismo|m|Defesa exagerada do lugar onde se vive.||A rivalidade vinha do bairrismo.
+bairrista|a|Que só elogia o próprio lugar.||Ele é bairrista demais.
+bairro|m|Cada uma das partes de uma cidade.||Moro num bairro tranquilo.
+baita|a|Muito grande ou muito bom.|enorme|Levei um baita susto.
+baiuca|f|Bar ou casa pequena e pobre.|espelunca|Almoçou numa baiuca da estrada.
+baixada|f|Terreno mais baixo que o que está em volta.|várzea|A chuva alagou a baixada.
+baixa-mar|f|Maré no ponto mais baixo.||Na baixa-mar dá para andar até as pedras.
+baixela|f|Conjunto de louça e talheres para servir a mesa.||Usaram a baixela de prata.
+baixio|m|Banco de areia onde a água é rasa.||O barco encalhou no baixio.
+baixista|s|Quem toca contrabaixo.||O baixista afinou o instrumento.
+baixo|a|De pouca altura.||O muro é baixo.
+bajulação|f|Elogio exagerado para conseguir vantagem.|adulação|O chefe adorava bajulação.
+bajulador|a|Que elogia só por interesse.|puxa-saco|Ninguém confiava no colega bajulador.
+bala|f|Projétil de arma de fogo.||A bala acertou a parede.
+balada|f|Poema ou canção que conta uma história.||Cantou uma balada triste.
+balaio|m|Cesto grande de palha.|cesto|Trouxe o milho num balaio.
+balança|f|Instrumento que mede o peso.||Colocou a fruta na balança.
+balanço|m|Assento pendurado para ir e vir.||A menina brincava no balanço.
+balanceado|a|Com as partes em boa proporção.|equilibrado|Faça uma refeição balanceada.
+balancear|v|Deixar em equilíbrio.|equilibrar|Mandou balancear as rodas.
+balangandã|m|Enfeite que se pendura e balança.|penduricalho|A baiana usava balangandãs de prata.
+balão|m|Saco cheio de ar ou gás que flutua.|bexiga|O balão subiu devagar.
+balaústre|m|Cada coluninha de um corrimão.||Um balaústre da escada quebrou.
+balbucio|m|Fala mal articulada.||O balbucio do bebê alegrou a casa.
+balcânico|a|Dos Bálcãs.||Ele estuda a história balcânica.
+balcão|m|Móvel comprido onde se atende o público.||Pediu um café no balcão.
+balconista|s|Quem atende no balcão de uma loja.|vendedor|A balconista embrulhou o presente.
+balda|f|Defeito ou mania que se repete.|mania|Todo mundo tem sua balda.
+baldar|v|Fazer com que não dê certo.|frustrar|A chuva veio baldar os planos.
+balde|m|Vasilha com alça para carregar água.||Encheu o balde no poço.
+baldear|v|Passar de um veículo para outro.||Tivemos que baldear na estação central.
+baldeação|f|Troca de condução no meio da viagem.||Há uma baldeação até o centro.
+baldio|a|Sem uso nem construção.||Os meninos jogavam num terreno baldio.
+baldo|a|Que não tem algo necessário.|carente|Estava baldo de recursos.
+balé|m|Dança clássica apresentada em teatro.||Ela estuda balé desde pequena.
+balear|v|Atingir com bala.||Tentaram balear o fugitivo.
+baleeira|f|Barco leve, pontudo na frente e atrás.||Desceram a baleeira ao mar.
+baleeiro|s|Quem caça baleias.||O romance acompanha um baleeiro.
+baleia|f|Enorme mamífero que vive no mar.||A baleia saltou fora da água.
+baleiro|m|Pote ou vendedor de balas doces.||Havia um baleiro no balcão.
+balela|f|Notícia falsa ou conversa sem fundamento.|boato|Essa história é balela.
+balestra|f|Arma antiga que dispara setas, parecida com um arco deitado.|besta|O guarda apontou a balestra.
+balido|m|Voz da ovelha ou do cordeiro.||Ouviu um balido no pasto.
+balir|v|Soltar a voz como a ovelha.|balar|O cordeiro começou a balir.
+balística|f|Estudo do caminho das balas.||A balística analisou o tiro.
+baliza|f|Marca que indica um limite ou caminho.|marco|Os barcos seguem as balizas.
+balizar|v|Marcar os limites.|demarcar|Vão balizar o canal.
+balneário|m|Lugar de banhos, à beira d'água.||Passaram o verão num balneário.
+balofo|a|Inchado e sem firmeza.|fofo|O pão ficou balofo.
+baloiço|m|Assento suspenso para se balançar.|balanço|O baloiço rangia com o vento.
+balsa|f|Embarcação larga que atravessa rios.|jangada|Atravessamos o rio de balsa.
+balsâmico|a|Que tem cheiro agradável e acalma.||Sentiu o ar balsâmico do pinhal.
+bálsamo|m|Algo que alivia a dor ou o sofrimento.|alívio|Sua visita foi um bálsamo.
+báltico|a|Do mar Báltico ou dos países em volta.||Visitou os países bálticos.
+balzaquiano|a|Que tem por volta de trinta anos ou mais.||A heroína é uma mulher balzaquiana.
+bamba|s|Quem é muito bom em algo.|craque|Ele é bamba no violão.
+bambear|v|Ficar frouxo ou sem firmeza.|fraquejar|Senti as pernas bambearem.
+bambo|a|Frouxo, sem firmeza.|frouxo|Andava na corda bamba.
+bambolê|m|Aro que se gira na cintura.||A menina girava o bambolê.
+bambolear|v|Balançar o corpo ao andar.|gingar|Ela saiu a bambolear os quadris.
+bambu|m|Planta de caule comprido e oco.|taquara|Fizeram a cerca de bambu.
+bambual|m|Lugar cheio de bambus.||O vento assobiava no bambual.
+banalidade|f|Coisa comum e sem importância.|trivialidade|Falaram só banalidades.
+banalizar|v|Tornar comum demais.|vulgarizar|Não se pode banalizar a violência.
+bananada|f|Doce de banana.||Levou um pote de bananada.
+bananal|m|Plantação de bananas.||A trilha atravessa um bananal.
+bananeira|f|Planta que dá bananas.||A bananeira deu um cacho enorme.
+banca|f|Mesa ou barraca onde se vende algo.||Comprou o jornal na banca.
+bancada|f|Mesa comprida de trabalho.||Cortou a madeira na bancada.
+bancar|v|Pagar as despesas.|custear|Os pais vão bancar o curso.
+bancário|a|Relativo a bancos.||Passe os dados bancários com cuidado.
+bancarrota|f|Ruína de quem não consegue pagar o que deve.|falência|A empresa foi à bancarrota.
+banco|m|Assento comprido, ou casa que guarda dinheiro.||Sentou no banco da praça.
+banda|f|Grupo de músicos que tocam juntos.||A banda passou pela rua.
+bandagem|f|Faixa que envolve um ferimento.|atadura|A enfermeira trocou a bandagem.
+bandalheira|f|Ato desonesto ou indecente.|patifaria|Aquilo é uma bandalheira.
+bandeira|f|Pano com cores que representa um país ou grupo.|pavilhão|Hastearam a bandeira.
+bandeirante|s|Quem explorava o interior do Brasil antigamente.|sertanista|Os bandeirantes buscavam ouro.
+bandeirola|f|Bandeira pequena.||A rua estava cheia de bandeirolas.
+bandeja|f|Tabuleiro para servir comida e bebida.|tabuleiro|O garçom trouxe a bandeja.
+bandido|s|Quem vive fora da lei.|criminoso|O bandido fugiu pela janela.
+banditismo|m|Ação de bandidos.||O banditismo assustava os viajantes.
+bandó|m|Cortininha que cobre o alto de uma janela.||Costurou um bandó florido.
+bandoleira|f|Correia para carregar uma arma no ombro.||Levava o rifle na bandoleira.
+bandoleiro|s|Ladrão que ataca em grupo nas estradas.|salteador|Bandoleiros assaltaram a diligência.
+bandolim|m|Instrumento de cordas pequeno, em forma de pera.||Tocou uma valsa no bandolim.
+bandurra|f|Antigo instrumento de cordas parecido com a viola.||O menestrel dedilhava a bandurra.
+bangalô|m|Casa pequena e térrea com varanda.|chalé|Alugaram um bangalô na praia.
+banguê|m|Antigo engenho de açúcar.|engenho|O avô trabalhou num banguê.
+banguela|a|Sem dentes na frente.|desdentado|O menino banguela sorriu.
+banha|f|Gordura de porco derretida.|gordura|Fritou o torresmo na banha.
+banhado|m|Terreno alagado.|brejo|Garças caçavam no banhado.
+banhar|v|Molhar o corpo ou cercar de água.|lavar|O rio vem banhar a cidade.
+banheira|f|Grande recipiente para tomar banho.||Encheu a banheira de água quente.
+banheiro|m|Lugar da casa para banho e necessidades.|lavabo|O banheiro fica no corredor.
+banhista|s|Quem toma banho de mar ou piscina.||O salva-vidas avisou os banhistas.
+banho|m|Ato de lavar o corpo.||Tomou um banho antes de dormir.
+banho-maria|m|Modo de aquecer uma vasilha dentro de outra com água quente.||Derreta o chocolate em banho-maria.
+banimento|m|Expulsão de um lugar.|exílio|O rei decretou o banimento do traidor.
+banjo|m|Instrumento de cordas de caixa redonda.||O banjo animava o salão.
+banqueiro|s|Dono ou diretor de banco.||O banqueiro negou o empréstimo.
+banquetear|v|Comer fartamente numa festa.|regalar|Passaram a noite a banquetear os convidados.
+banzeiro|m|Agitação das águas de um rio.||O banzeiro balançou a canoa.
+banzo|m|Saudade triste que abatia os africanos escravizados.|nostalgia|O poema fala do banzo.
+baobá|m|Árvore africana de tronco muito grosso.||O Pequeno Príncipe temia os baobás.
+baqueta|f|Vareta para tocar tambor.||O baterista girou as baquetas.
+baralhar|v|Misturar e confundir.|embaralhar|Não vá baralhar as ideias.
+baralho|m|Conjunto de cartas de jogar.||Trouxe um baralho novo.
+barão|m|Título de nobreza abaixo de visconde.||O barão morava num casarão.
+barata|f|Inseto escuro que vive em lugares sujos.||Uma barata saiu do ralo.
+barateamento|m|Queda de preço.||Houve um barateamento dos livros digitais.
+baratear|v|Tornar mais barato.|baixar|A safra vai baratear o café.
+barateiro|a|Que vende por pouco.||Achei uma loja barateira.
+barato|a|De preço baixo.||O pão está barato hoje.
+baraço|m|Corda ou laço.|corda|O condenado tinha um baraço no pescoço.
+barafunda|f|Grande confusão.|balbúrdia|A feira era uma barafunda.
+barba|f|Pelos do queixo e das faces.||Deixou a barba crescer.
+barbada|f|Coisa muito fácil.|moleza|A prova foi uma barbada.
+barbante|m|Cordão fino para amarrar.|cordão|Amarrou o pacote com barbante.
+barbaridade|f|Ato cruel ou absurdo.|atrocidade|A guerra trouxe barbaridades.
+barbarismo|m|Erro no uso das palavras.||O professor corrigiu um barbarismo.
+bárbaro|a|Cruel, selvagem.|brutal|Foi um crime bárbaro.
+barbatana|f|Parte que o peixe usa para nadar.|nadadeira|Viu a barbatana do tubarão.
+barbear|v|Cortar a barba.||Vou barbear o rosto antes de sair.
+barbearia|f|Loja onde se corta barba e cabelo.||Esperou a vez na barbearia.
+barbeiro|s|Quem corta barba e cabelo.||O barbeiro afiou a navalha.
+barbela|f|Pele que pende do pescoço do boi.|papada|O touro balançava a barbela.
+barbicha|f|Barba curta e rala no queixo.||O velho coçava a barbicha.
+barbudo|a|De barba grande.||Um homem barbudo acenou.
+barca|f|Barco largo de transporte.|balsa|Pegamos a barca para Niterói.
+barcaça|f|Barco grande e chato de carga.|chata|A barcaça desceu o rio.
+barco|m|Veículo que anda sobre a água.|embarcação|O barco voltou cheio de peixe.
+bardo|m|Poeta que cantava seus versos.|trovador|O bardo cantou os feitos do herói.
+barga|f|Pequena rede de pesca.||Lançou a barga no igarapé.
+barganhar|v|Negociar preço ou troca.|regatear|Tentou barganhar na feira.
+bário|m|Metal usado em exames de imagem.||Bebeu o contraste de bário.
+barítono|m|Cantor de voz entre o grave e o agudo.||O barítono emocionou o teatro.
+barlavento|m|Lado de onde vem o vento.||A ilha apareceu a barlavento.
+barman|s|Quem prepara bebidas num bar.||O barman sacudiu a coqueteleira.
+barnabé|s|Funcionário público de cargo modesto.||O personagem é um barnabé cansado.
+barômetro|m|Aparelho que mede a pressão do ar.||O barômetro anunciava tempestade.
+baronato|m|Título de barão.||Comprou um baronato.
+baronesa|f|Mulher do barão ou com esse título.||A baronesa deu um sarau.
+barqueiro|s|Quem conduz um barco.||Pagou o barqueiro na outra margem.
+barra|f|Peça comprida e rígida.|vara|Segurou na barra do ônibus.
+barraca|f|Abrigo de lona desmontável.|tenda|Armamos a barraca perto do rio.
+barracão|m|Construção simples e grande.|galpão|As ferramentas ficam no barracão.
+barraco|m|Casa pobre e improvisada.|casebre|O vento destelhou o barraco.
+barragem|f|Parede que segura a água de um rio.|represa|A barragem encheu com as chuvas.
+barranco|m|Terreno cortado quase em pé.|ribanceira|O carro caiu no barranco.
+barrar|v|Impedir a passagem.|bloquear|O porteiro tentou barrar o intruso.
+barrela|f|Água com cinza usada para clarear roupa.||A lavadeira fazia barrela.
+barrento|a|Cheio de barro.|lamacento|O rio ficou barrento.
+barrete|m|Gorro mole sem aba.|gorro|O marinheiro usava um barrete.
+barricada|f|Barreira improvisada para se defender.|trincheira|Ergueram barricadas na rua.
+barriga|f|Parte do corpo abaixo do peito.|ventre|Comeu até doer a barriga.
+barrigudo|a|De barriga grande.|pançudo|O pote barrigudo guardava mel.
+barril|m|Vasilha de madeira arredondada para líquidos.|tonel|O vinho descansa no barril.
+barro|m|Terra molhada e mole.|argila|Fez um vaso de barro.
+barroco|a|De estilo de arte cheio de detalhes e contrastes.||Visitou uma igreja barroca.
+barrote|m|Viga de madeira que sustenta o piso.|viga|O cupim roeu o barrote.
+barulheira|f|Barulho forte e contínuo.|algazarra|A obra faz uma barulheira.
+barulho|m|Som alto ou incômodo.|ruído|Não faça barulho.
+basal|a|Que serve de base; o mínimo do corpo em repouso.|básico|Mediu o metabolismo basal.
+basalto|m|Rocha escura e dura que vem de vulcão.||A calçada é de basalto.
+basco|a|Do País Basco.||Ele aprendeu o idioma basco.
+báscula|f|Balança para pesos grandes.||Pesaram o caminhão na báscula.
+basculante|a|Que abre girando para cima.||Abriu a janela basculante.
+base|f|Parte que sustenta.|alicerce|A base da estátua é de pedra.
+basear|v|Usar como apoio ou fundamento.|fundamentar|Decidiu basear o conto em fatos.
+básico|a|Essencial, que vem primeiro.|fundamental|Aprendeu o básico de violão.
+basílica|f|Igreja grande e importante.|santuário|A romaria chegou à basílica.
+basilisco|m|Monstro lendário que matava com o olhar.||O herói evitou olhar o basilisco.
+basquete|m|Esporte de acertar a bola na cesta.||Joga basquete aos sábados.
+basta|f|Ordem para parar; um limite.||Deu um basta nas fofocas.
+bastante|d|Em quantidade suficiente ou grande.|muito|Choveu bastante ontem.
+bastão|m|Pau roliço que se segura na mão.|cajado|O mago ergueu o bastão.
+bastardo|a|Nascido fora do casamento.|ilegítimo|O rei tinha um filho bastardo.
+bastidor|m|Armação que estica o tecido para bordar.||Prendeu o pano no bastidor.
+bastidores|m|O que acontece por trás do palco.|coxia|Os atores esperam nos bastidores.
+bata|f|Blusa solta e comprida.|túnica|A médica vestiu a bata.
+batalhão|m|Grupo grande de soldados.|tropa|O batalhão avançou pela ponte.
+batalhar|v|Lutar ou se esforçar muito.|pelejar|Teve que batalhar pela vaga.
+batata|f|Raiz grossa que se come cozida ou frita.||Descascou as batatas.
+bate-boca|m|Discussão em voz alta.|briga|Houve um bate-boca na fila.
+batedeira|f|Aparelho que mistura massas.||Ligou a batedeira.
+batedor|s|Quem vai na frente para explorar o caminho.|explorador|O batedor avisou do perigo.
+bátega|f|Chuva forte e repentina.|aguaceiro|Uma bátega nos pegou na rua.
+bateia|f|Bacia usada para separar ouro da areia.||O garimpeiro girava a bateia.
+batel|m|Barco pequeno.|canoa|Remaram num batel até a praia.
+batelada|f|Grande quantidade de uma vez.|porção|Assou uma batelada de biscoitos.
+batente|m|Parte onde a porta encosta ao fechar.|umbral|Encostou-se no batente.
+bate-papo|m|Conversa sem compromisso.|prosa|Ficaram no bate-papo até tarde.
+bater|v|Dar golpes ou pancadas.|golpear|Alguém vai bater à porta.
+bateria|f|Peça que guarda energia elétrica.||A bateria do celular acabou.
+baterista|s|Quem toca bateria.||O baterista marcou o ritmo.
+batida|f|Choque ou pancada.|colisão|Ouviu a batida dos carros.
+batido|a|Muito usado, sem novidade.|manjado|Essa desculpa já está batida.
+batina|f|Veste comprida de padre.|sotaina|O padre usava batina preta.
+batismo|m|Cerimônia que recebe alguém numa religião.||O batismo será no domingo.
+batizado|m|Festa ou ato do batismo.||Fomos ao batizado da sobrinha.
+batizar|v|Dar o sacramento ou dar um nome.|nomear|Vão batizar o barco de Aurora.
+batom|m|Cosmético para colorir os lábios.||Passou um batom vermelho.
+batoque|m|Rolha que tampa um barril.|rolha|Tirou o batoque do tonel.
+batota|f|Trapaça no jogo.|trapaça|Pegaram o rapaz fazendo batota.
+batráquio|m|Animal como o sapo e a rã.|anfíbio|O brejo está cheio de batráquios.
+batucada|f|Ritmo de instrumentos de percussão.||A batucada animou a praça.
+batucar|v|Bater com ritmo em algo.|tamborilar|Começou a batucar na mesa.
+batuque|m|Som de tambores ou dança ao som deles.||O batuque vinha do terreiro.
+batuta|f|Varinha com que o maestro rege.||O maestro ergueu a batuta.
+baú|m|Caixa grande com tampa para guardar coisas.|arca|Achou cartas num baú.
+baunilha|f|Essência doce tirada de uma orquídea.||Pingou baunilha na massa.
+bauxita|f|Mineral de onde se tira o alumínio.||A região extrai bauxita.
+bávaro|a|Da Baviera, na Alemanha.||Visitou um castelo bávaro.
+bazar|m|Loja ou feira de objetos variados.|feira|A igreja fez um bazar.
+bazuca|f|Arma comprida que dispara foguetes do ombro.||O soldado carregava uma bazuca.
+beata|f|Mulher muito devota.|carola|A beata rezava toda tarde.
+beatificar|v|Declarar alguém bem-aventurado na Igreja.||O papa vai beatificar a religiosa.
+beato|a|Muito religioso.|devoto|Era um homem beato.
+bêbado|a|Que bebeu álcool demais.|embriagado|O homem bêbado cambaleava.
+bebê|m|Criança de poucos meses.|neném|O bebê dormiu no colo.
+bebedouro|m|Lugar ou aparelho para beber água.||Os bois foram ao bebedouro.
+beber|v|Engolir um líquido.|tomar|Precisa beber mais água.
+bebericar|v|Beber em pequenos goles.||Ficou a bebericar o chá.
+bebida|f|Líquido próprio para beber.||Serviram bebidas geladas.
+beca|f|Veste longa de formatura ou de juiz.|toga|Vestiu a beca na formatura.
+bechamel|m|Molho branco feito de leite, farinha e manteiga.||Cobriu a massa com bechamel.
+bedel|s|Funcionário que cuida da disciplina numa escola.|inspetor|O bedel tocou o sinal.
+bedelho|m|Usa-se em "meter o bedelho": intrometer-se.||Não meta o bedelho na conversa.
+bege|a|De cor entre o branco e o marrom claro.||Comprou um casaco bege.
+beicinho|m|Cara de quem vai chorar, com o lábio para fora.||A menina fez beicinho.
+beiço|m|Lábio.|lábio|Mordeu o beiço de raiva.
+beija-flor|m|Passarinho que paira e suga o néctar.|colibri|Um beija-flor visitou a varanda.
+beijo|m|Toque dos lábios.||Deu um beijo de boa noite.
+beijoca|f|Beijo estalado.||A tia deu uma beijoca no menino.
+beijoqueiro|a|Que gosta muito de beijar.||É um cachorro beijoqueiro.
+beijinho|m|Docinho de coco com cravo.||Fizeram beijinho e brigadeiro.
+beiju|m|Bolinho fino de massa de mandioca.|tapioca|Comeu beiju no café.
+beira|f|Parte que fica na borda.|margem|Sentou à beira do lago.
+beirada|f|Borda de alguma coisa.|borda|Não pise na beirada.
+beisebol|m|Jogo de rebater a bola com um bastão.||O filme é sobre beisebol.
+beladona|f|Planta venenosa usada em remédios.||A feiticeira colheu beladona.
+belas-artes|f|Artes como pintura e escultura.||Estudou na escola de belas-artes.
+belchior|m|Vendedor de coisas usadas.|brechó|Achou o relógio num belchior.
+beldade|f|Pessoa muito bonita.|beleza|A beldade chamou atenção no salão.
+beldroega|f|Planta rasteira que se come em salada.||Colheu beldroega no quintal.
+beleza|f|Qualidade do que é belo.|formosura|A beleza do lugar impressiona.
+belga|a|Da Bélgica.||Provou um chocolate belga.
+beliche|m|Cama em cima de outra.||Dormi na parte de cima do beliche.
+bélico|a|De guerra.|militar|O país aumentou o poder bélico.
+belicismo|m|Gosto ou defesa da guerra.||O discurso era de puro belicismo.
+belicista|a|Que defende a guerra.||O ministro era belicista.
+beligerância|f|Estado de guerra ou de hostilidade.|hostilidade|A beligerância entre os vizinhos cresceu.
+beliscão|m|Aperto na pele com os dedos.||Levou um beliscão do irmão.
+beliscar|v|Apertar a pele, ou comer um pouquinho.|petiscar|Ficou a beliscar os salgados.
+belisco|m|Pequeno aperto com os dedos.|beliscão|Deu um belisco no braço.
+belonave|f|Navio de guerra.|couraçado|A belonave entrou no porto.
+beltrano|m|Nome dado a alguém que não se quer citar.||Fulano disse que beltrano já sabia.
+bem-amado|a|Muito querido.|adorado|Era o filho bem-amado.
+bem-aventurado|a|Muito feliz, abençoado.|ditoso|Bem-aventurado quem tem um amigo.
+bem-bom|m|Vida confortável, sem esforço.|conforto|Vive no bem-bom.
+bem-educado|a|Que tem boas maneiras.|cortês|O menino é bem-educado.
+bem-estar|m|Sensação de conforto e saúde.|conforto|A leitura traz bem-estar.
+bem-humorado|a|De bom humor.|alegre|Acordou bem-humorado.
+bem-me-quer|m|Margarida usada para brincar de adivinhar o amor.||Desfolhou um bem-me-quer.
+bemol|m|Sinal que abaixa a nota musical.||A canção é em si bemol.
+bem-querer|m|Sentimento de afeição.|carinho|Olhava o neto com bem-querer.
+bem-sucedido|a|Que teve êxito.|vitorioso|É um autor bem-sucedido.
+bem-te-vi|m|Pássaro de peito amarelo que canta o próprio nome.||Um bem-te-vi cantou no fio.
+bem-vindo|a|Recebido com alegria.||Você é sempre bem-vindo.
+bênção|f|Pedido de proteção de Deus.|graça|O neto pediu a bênção.
+bendito|a|Abençoado.|santo|Bendita a hora em que chegou.
+beneficência|f|Prática de ajudar quem precisa.|caridade|Organizou um bazar de beneficência.
+beneficiado|a|Que recebeu um benefício.||A família beneficiada agradeceu.
+beneficiar|v|Trazer vantagem.|favorecer|A chuva vai beneficiar a lavoura.
+beneficiário|s|Quem recebe um benefício.||Ela é a beneficiária do seguro.
+benefício|m|Vantagem ou ajuda recebida.|proveito|Ler traz muitos benefícios.
+benéfico|a|Que faz bem.|saudável|O descanso é benéfico.
+benemérito|a|Que merece honra pelo bem que fez.|ilustre|Foi um cidadão benemérito.
+benfeitoria|f|Melhoria feita num imóvel.|melhoria|O sítio recebeu benfeitorias.
+bengala|f|Bastão que apoia quem anda.|cajado|O avô usa bengala.
+benjamim|m|O filho mais novo; ou peça que liga vários aparelhos.|caçula|Pedro é o benjamim da família.
+benquerença|f|Estima por alguém.|afeição|Havia benquerença entre eles.
+benquisto|a|Querido por todos.|estimado|Era um homem benquisto na vila.
+benzer|v|Fazer o sinal da cruz ou abençoar.|abençoar|O padre veio benzer a casa.
+beque|s|Jogador de defesa no futebol.|zagueiro|O beque cortou o cruzamento.
+berbere|a|De um povo antigo do norte da África.||Visitou uma aldeia berbere.
+berçário|m|Sala de cuidar de recém-nascidos.||O bebê está no berçário.
+bergamota|f|Fruta cítrica; no Sul, a tangerina.|mexerica|Comeu bergamota ao sol.
+bergantim|m|Antigo navio leve de dois mastros.||O bergantim fugiu da frota.
+berílio|m|Metal leve e duro.||A liga leva berílio.
+berilo|m|Pedra preciosa da família da esmeralda.||O anel tinha um berilo azul.
+berimbau|m|Instrumento de uma corda usado na capoeira.||O berimbau deu o ritmo.
+berinjela|f|Legume roxo e alongado.||Assou a berinjela com azeite.
+berlinda|f|Posição de quem é alvo de comentários.||O ministro está na berlinda.
+bermuda|f|Calça curta até o joelho.||Usava bermuda e chinelo.
+berrar|v|Gritar muito alto.|bradar|O bezerro começou a berrar.
+berreiro|m|Choro alto e insistente.|choradeira|O menino abriu um berreiro.
+berro|m|Grito forte.|brado|Deu um berro de susto.
+besouro|m|Inseto de asas duras.|escaravelho|Um besouro bateu na lâmpada.
+besta|a|Tolo ou convencido.|bobo|Deixe de ser besta.
+bestial|a|Próprio de animal feroz.|brutal|Teve uma fúria bestial.
+bestialidade|f|Ato de grande brutalidade.|selvageria|O cronista narrou a bestialidade da guerra.
+bestificar|v|Deixar muito espantado.|pasmar|A cena veio bestificar a todos.
+bestiário|m|Livro antigo sobre animais reais e inventados.||Folheou um bestiário medieval.
+besteira|f|Coisa boba ou sem importância.|bobagem|Não diga besteira.
+besuntar|v|Cobrir de gordura ou substância pegajosa.|lambuzar|Vá besuntar a forma com manteiga.
+beta|a|Versão de teste de um produto.||Usou o aplicativo em versão beta.
+betão|m|Mistura de cimento, areia e pedra.|concreto|O muro é de betão.
+beterraba|f|Raiz roxa e doce.||Ralou beterraba na salada.
+betoneira|f|Máquina que mistura concreto.||A betoneira girava na obra.
+betume|m|Massa escura para vedar.|piche|Calafetaram o casco com betume.
+bétula|f|Árvore de casca clara das regiões frias.||A trilha passa entre bétulas.
+bexiga|f|Órgão que guarda a urina; ou balão de festa.|balão|Encheu as bexigas da festa.
+bezerro|m|Filhote da vaca.|novilho|O bezerro mamava.
+bibelô|m|Pequeno objeto de enfeite.|enfeite|A estante tem bibelôs de louça.
+bíblia|f|Livro sagrado dos cristãos.||Leu um salmo na Bíblia.
+bíblico|a|Da Bíblia.||Contou uma história bíblica.
+bibliofilia|f|Amor aos livros, sobretudo raros.||A bibliofilia encheu a casa dele.
+bibliófilo|s|Quem ama e coleciona livros.||O bibliófilo achou uma primeira edição.
+bibliografia|f|Lista dos livros consultados.|referências|O trabalho traz a bibliografia no fim.
+bibliotecário|s|Quem cuida de uma biblioteca.||A bibliotecária indicou um romance.
+biblioteconomia|f|Estudo da organização de bibliotecas.||Ela cursa biblioteconomia.
+bica|f|Cano por onde a água jorra.|torneira|Bebeu água na bica.
+bicada|f|Golpe com o bico.||Levou uma bicada do ganso.
+bicar|v|Ferir ou pegar com o bico.|picar|O galo tentou bicar o menino.
+bicarbonato|m|Pó branco usado em receitas e contra azia.||Juntou bicarbonato à massa.
+bicéfalo|a|De duas cabeças.||O brasão tem uma águia bicéfala.
+bicentenário|m|Comemoração de duzentos anos.||Festejaram o bicentenário da cidade.
+bíceps|m|Músculo da frente do braço.||Mostrou o bíceps.
+bichado|a|Comido por bichos.|carcomido|A goiaba estava bichada.
+bichano|m|Gato.|gato|O bichano ronronava no colo.
+bicicleta|f|Veículo de duas rodas movido a pedal.||Foi de bicicleta à livraria.
+bico|m|Boca dura das aves.||O tucano tem um bico grande.
+bicudo|a|Que tem bico ou ponta comprida.|pontudo|O sapato era bicudo.
+bidê|m|Peça de banheiro para higiene íntima.||O banheiro antigo tinha bidê.
+bidimensional|a|Que só tem largura e altura.|plano|O desenho é bidimensional.
+biela|f|Peça do motor que transmite o movimento.||A biela quebrou na estrada.
+bienal|a|Que acontece a cada dois anos.||Fomos à Bienal do Livro.
+biênio|m|Período de dois anos.||Foi eleito para o biênio seguinte.
+bife|m|Fatia de carne.||Fritou um bife com cebola.
+bifurcar|v|Dividir em dois.|dividir|A estrada vai bifurcar adiante.
+bigamia|f|Estar casado com duas pessoas ao mesmo tempo.||Foi acusado de bigamia.
+bígamo|a|Que está casado duas vezes ao mesmo tempo.||O personagem era bígamo.
+bigode|m|Pelos acima do lábio.||Torceu a ponta do bigode.
+bigodudo|a|De bigode grande.||O guarda bigodudo riu.
+bigorna|f|Bloco de ferro onde se molda o metal.||O ferreiro malhava na bigorna.
+bijuteria|f|Enfeite de imitação, sem metal ou pedra preciosa.||Vendia bijuteria na praça.
+bilateral|a|Dos dois lados.||Fizeram um acordo bilateral.
+bilboquê|m|Brinquedo de encaixar uma bola num cabo.||O avô jogava bilboquê.
+bile|f|Líquido do fígado que ajuda na digestão; mau humor.|fel|Destilava bile nas críticas.
+bilhar|m|Jogo de bolas sobre uma mesa com tacos.|sinuca|Jogavam bilhar no clube.
+bilhete|m|Recado curto escrito.|recado|Deixou um bilhete na porta.
+bilheteria|f|Lugar onde se vendem ingressos.||Fez fila na bilheteria.
+bilhão|m|Mil milhões.||O filme rendeu um bilhão.
+biliar|a|Da bile.||Operou as vias biliares.
+bilíngue|a|Que fala ou usa duas línguas.||É uma edição bilíngue.
+bilontra|s|Espertalhão que vive de golpes.|malandro|O romance retrata um bilontra.
+bimestral|a|De dois em dois meses.||A revista é bimestral.
+bimestre|m|Período de dois meses.||As notas saem a cada bimestre.
+binário|a|Feito de dois elementos.||O computador usa o sistema binário.
+bingo|m|Jogo de marcar números sorteados.||Ganhou uma panela no bingo.
+binóculo|m|Aparelho para ver longe com os dois olhos.||Olhou os pássaros de binóculo.
+binômio|m|Expressão de dois termos.||Resolveu o binômio.
+biodiversidade|f|Variedade de seres vivos.||A floresta guarda grande biodiversidade.
+biografar|v|Escrever a vida de alguém.||Quis biografar o compositor.
+biografia|f|História da vida de uma pessoa.||Li a biografia da pintora.
+biográfico|a|Sobre a vida de alguém.||É um romance biográfico.
+biógrafo|s|Quem escreve biografias.||O biógrafo entrevistou a família.
+biologia|f|Estudo dos seres vivos.||Adora as aulas de biologia.
+biológico|a|Da vida ou dos seres vivos.||Conheceu o pai biológico.
+biólogo|s|Quem estuda os seres vivos.||A bióloga estuda sapos.
+biombo|m|Divisória móvel.|anteparo|Trocou-se atrás do biombo.
+biópsia|f|Exame de um pedaço de tecido do corpo.||O médico pediu uma biópsia.
+bioquímica|f|Química dos seres vivos.||Estuda bioquímica.
+biosfera|f|Parte da Terra onde há vida.||A poluição afeta a biosfera.
+bípede|a|Que anda em dois pés.||O ser humano é bípede.
+biplano|m|Avião com duas asas sobrepostas.||O piloto voava num biplano.
+bipolar|a|Que tem dois polos opostos.||O mundo era bipolar na Guerra Fria.
+biqueira|f|Reforço na ponta do calçado.||A bota tem biqueira de aço.
+biquíni|m|Roupa de banho de duas peças.||Comprou um biquíni azul.
+birosca|f|Venda ou bar muito pequeno.|bodega|Parou numa birosca da estrada.
+birra|f|Teimosia com raiva.|pirraça|A criança fez birra no mercado.
+biruta|a|Meio doido.|maluco|O inventor era biruta.
+bis|m|Repetição pedida pela plateia.||O público pediu bis.
+bisavó|f|Mãe do avô ou da avó.||A receita é da minha bisavó.
+bisavô|m|Pai do avô ou da avó.||Meu bisavô veio de navio.
+bisbilhotice|f|Curiosidade indiscreta.|intromissão|Perguntou por pura bisbilhotice.
+bisca|f|Jogo de cartas; ou pessoa de mau caráter.|patife|Aquele sujeito é uma boa bisca.
+biscate|m|Serviço avulso para ganhar um dinheiro.|bico|Vive de biscates.
+biscoito|m|Massa pequena assada e crocante.|bolacha|Molhou o biscoito no café.
+bisnaga|f|Tubo mole que se aperta; ou pão comprido.|tubo|Apertou a bisnaga de tinta.
+bisneto|s|Filho do neto ou da neta.||Conheceu a bisneta recém-nascida.
+bispado|m|Território governado por um bispo.|diocese|O bispado cobre dez cidades.
+bispo|m|Chefe religioso de uma região.|prelado|O bispo celebrou a missa.
+bissemanal|a|Que acontece duas vezes por semana.||É um jornal bissemanal.
+bissetriz|f|Linha que divide um ângulo ao meio.||Trace a bissetriz do ângulo.
+bissexto|a|Ano que tem um dia a mais.||Nasceu num ano bissexto.
+bisteca|f|Fatia de carne com osso.|costeleta|Grelhou uma bisteca.
+bisturi|m|Faca fina de cirurgião.||O médico pediu o bisturi.
+bitola|f|Medida padrão, como a distância entre trilhos.|medida|A ferrovia usa bitola estreita.
+bitolado|a|De visão muito estreita.|limitado|É um sujeito bitolado.
+bivaque|m|Acampamento provisório ao ar livre.|acampamento|A tropa fez um bivaque no vale.
+bivalve|a|De concha com duas partes.||A ostra é um molusco bivalve.
+bizarrice|f|Coisa muito estranha.|esquisitice|O conto é cheio de bizarrices.
+blasfemar|v|Falar contra o que é sagrado.|praguejar|Começou a blasfemar de raiva.
+blasfemo|a|Que ofende o sagrado.|ímpio|Disse palavras blasfemas.
+blecaute|m|Falta geral de energia.|apagão|O blecaute parou a cidade.
+blefar|v|Fingir ter o que não tem para enganar.|enganar|Gosta de blefar no pôquer.
+blefe|m|Fingimento para enganar o outro.|engodo|A ameaça era um blefe.
+blindado|a|Protegido por chapas resistentes.|couraçado|Saiu num carro blindado.
+blindagem|f|Proteção reforçada.|couraça|A blindagem resistiu ao tiro.
+blindar|v|Proteger com material resistente.|couraçar|Mandou blindar o carro.
+bloco|m|Pedaço grande e sólido; ou grupo de carnaval.|pedaço|Esculpiu um bloco de mármore.
+bloqueio|m|Aquilo que impede a passagem.|obstrução|O escritor teve um bloqueio.
+bloquear|v|Impedir a passagem.|obstruir|A neve vai bloquear a estrada.
+blusa|f|Roupa leve que cobre o tronco.||Vestiu uma blusa branca.
+boa-fé|f|Intenção honesta.|sinceridade|Agiu de boa-fé.
+boas-vindas|f|Saudação a quem chega.||Deu as boas-vindas aos visitantes.
+boate|f|Casa noturna para dançar.||Dançaram na boate.
+bobagem|f|Coisa tola.|tolice|Chorou por uma bobagem.
+bobina|f|Rolo de fio ou papel.|carretel|Trocou a bobina da máquina.
+bobo|a|Sem juízo ou ingênuo.|tolo|Deu um sorriso bobo.
+boboca|a|Muito bobo.|pateta|Que ideia boboca!
+boca-aberta|s|Quem se espanta com tudo.|basbaque|Não fique aí feito um boca-aberta.
+bocado|m|Pedaço que se põe na boca.|porção|Comeu um bocado de pão.
+bocal|m|Abertura ou encaixe em forma de boca.||Rosqueou a lâmpada no bocal.
+bocejo|m|Abertura involuntária da boca por sono.||O bocejo passou para todos.
+bocha|f|Jogo de lançar bolas perto de um alvo.||Os aposentados jogam bocha.
+bochecha|f|Parte mole do rosto.|face|Beijou a bochecha do bebê.
+bochechar|v|Agitar líquido na boca.||Mandou bochechar com água e sal.
+boda|f|Festa de casamento ou de aniversário dele.|núpcias|Comemoraram as bodas de ouro.
+bode|m|Macho da cabra.||O bode comeu o chapéu.
+bodega|f|Venda pequena e simples.|birosca|Comprou cachaça na bodega.
+bodoque|m|Arco que atira pedrinhas.|estilingue|Caçava com um bodoque.
+boêmia|f|Vida de festas noturnas sem preocupação.|farra|O poeta vivia na boêmia.
+bofe|m|Pulmão de animal.|pulmão|Preparou um guisado com bofe.
+bofetada|f|Tapa no rosto.|tapa|Levou uma bofetada.
+boi|m|Macho castrado do gado bovino.||O boi puxava o carro.
+boiada|f|Rebanho de bois.|manada|A boiada atravessou o rio.
+boiadeiro|s|Quem conduz o gado.|vaqueiro|O boiadeiro tocou a tropa.
+boia|f|Objeto que flutua.||Jogaram uma boia ao náufrago.
+boiar|v|Ficar na superfície da água.|flutuar|Aprendeu a boiar no mar.
+boicotar|v|Recusar-se a comprar ou participar como protesto.||Resolveram boicotar a loja.
+boicote|m|Recusa em protesto.||O boicote durou um mês.
+boina|f|Gorro redondo e achatado.|gorro|O pintor usava boina.
+boiuna|f|Cobra lendária enorme da Amazônia.|sucuri|A lenda fala da boiuna.
+bojudo|a|Arredondado e cheio.|abaulado|Havia um vaso bojudo na mesa.
+bolacha|f|Biscoito achatado.|biscoito|Abriu um pacote de bolacha.
+bolada|f|Grande soma de dinheiro; ou pancada de bola.|fortuna|Ganhou uma bolada na loteria.
+bolar|v|Inventar um plano.|planejar|Vamos bolar uma surpresa.
+bolero|m|Dança e canção lenta e romântica.||Dançaram um bolero.
+boletim|m|Publicação curta com notícias ou notas.|informe|A mãe assinou o boletim.
+boleto|m|Papel para pagar uma conta.||Pagou o boleto no banco.
+bolha|f|Pequena bola de ar ou líquido.||A criança fazia bolhas de sabão.
+boliche|m|Jogo de derrubar pinos com uma bola.||Fomos jogar boliche.
+bólide|m|Meteoro muito brilhante que explode no céu.|meteoro|Um bólide cruzou a noite.
+boliviano|a|Da Bolívia.||Conheceu um autor boliviano.
+bolo|m|Doce assado de massa fofa.||Fez um bolo de laranja.
+bolorento|a|Coberto de mofo.|mofado|O porão tinha um cheiro bolorento.
+bolota|f|Fruto do carvalho.|glande|O esquilo guardou a bolota.
+bolsa|f|Saco com alça para levar objetos.|sacola|Guardou o livro na bolsa.
+bolso|m|Saquinho costurado na roupa.|algibeira|Enfiou a mão no bolso.
+bombardear|v|Atacar com bombas.||Os aviões foram bombardear a ponte.
+bombardeio|m|Ataque com bombas.||O bombardeio durou a noite toda.
+bombardeiro|m|Avião que lança bombas.||Um bombardeiro cruzou o céu.
+bombazina|f|Tecido de algodão com riscas em relevo.|veludo|Usava calça de bombazina.
+bombear|v|Puxar ou empurrar líquido com bomba.||O coração vai bombear o sangue.
+bombeiro|s|Quem apaga incêndios e salva pessoas.||O bombeiro resgatou o gato.
+bombom|m|Docinho de chocolate.||Ganhou uma caixa de bombons.
+bombordo|m|Lado esquerdo do navio.||A terra surgiu a bombordo.
+bondade|f|Qualidade de quem faz o bem.|generosidade|Agradeceu a bondade do estranho.
+bonde|m|Veículo que corre sobre trilhos na rua.||Ia ao trabalho de bonde.
+boné|m|Chapéu mole com pala.||Virou o boné para trás.
+boneca|f|Brinquedo com forma de pessoa.||A menina ninava a boneca.
+boneco|m|Figura que imita uma pessoa.|fantoche|Fez um boneco de neve.
+bonificação|f|Valor a mais dado como prêmio.|gratificação|Recebeu uma bonificação no fim do ano.
+bonifrate|m|Boneco movido por cordéis; pessoa sem vontade própria.|fantoche|Era um bonifrate nas mãos do tio.
+bonina|f|Flor pequena do campo.|margarida|Colheu boninas no prado.
+bonito|a|Agradável de ver.|belo|Que dia bonito!
+bonsai|m|Árvore miniatura cultivada em vaso.||Poda o bonsai com cuidado.
+bônus|m|Vantagem extra.|prêmio|O livro traz um capítulo bônus.
+bonzo|m|Monge budista.|monge|O bonzo meditava no templo.
+boquiaberto|a|Muito espantado, de boca aberta.|pasmo|Ficou boquiaberto com o final.
+boquilha|f|Peça por onde se sopra ou se fuma.|piteira|Trocou a boquilha do clarinete.
+boquirroto|a|Que não guarda segredo.|linguarudo|O primo boquirroto contou tudo.
+boquinha|f|Lanche leve.|merenda|Fizeram uma boquinha antes da sessão.
+borboleta|f|Inseto de asas coloridas.||A borboleta pousou na flor.
+borbotão|m|Jorro forte e aos saltos.|golfada|A água saía aos borbotões.
+borbulha|f|Pequena bolha num líquido.|bolha|Subiam borbulhas na taça.
+borda|f|Parte que termina um objeto ou lugar.|beira|Sentou na borda da piscina.
+bordado|m|Enfeite feito com linha no tecido.||A toalha tem um bordado fino.
+bordadeira|f|Mulher que borda.||A bordadeira fez o enxoval.
+bordão|m|Frase que se repete muito; ou cajado.|refrão|O humorista tinha um bordão.
+bordar|v|Enfeitar tecido com linha.||Aprendeu a bordar com a avó.
+bordejar|v|Navegar mudando de rumo; andar pela beira.|margear|O veleiro pôs-se a bordejar a costa.
+bordo|m|Lado ou interior de um navio ou avião.||Subiu a bordo ao amanhecer.
+boreal|a|Do norte.|setentrional|Sonha ver a aurora boreal.
+borgonha|m|Vinho da região francesa da Borgonha.||Abriu um borgonha antigo.
+borla|f|Enfeite de fios pendurados.|pompom|A cortina tem borlas douradas.
+bornal|m|Saco de pano levado a tiracolo.|embornal|Pôs o queijo no bornal.
+borra|f|Resíduo que fica no fundo de um líquido.|sedimento|Jogou fora a borra do café.
+borracha|f|Material elástico; objeto que apaga o lápis.||Apagou com a borracha.
+borracho|a|Que está embriagado.|bêbado|O marujo borracho cantava.
+borrada|f|Erro grosseiro.|trapalhada|Fez uma borrada no serviço.
+borralho|m|Cinza quente do fogão.|cinzas|A batata assava no borralho.
+borralheira|f|Lugar da cinza; a Gata Borralheira.||Contou a história da Borralheira.
+borrão|m|Mancha de tinta.|nódoa|A carta tinha um borrão.
+borrar|v|Manchar ou sujar.|manchar|A chuva vai borrar a tinta.
+borrego|m|Cordeiro novo.|anho|O borrego balia no curral.
+borrifar|v|Molhar com gotinhas.|salpicar|Vá borrifar água nas folhas.
+borrifo|m|Gotinhas espalhadas.|salpico|Sentiu o borrifo das ondas.
+borzeguim|m|Bota curta antiga, amarrada com cordões.|botina|Calçou os borzeguins.
+bosquejar|v|Fazer um primeiro traçado.|esboçar|Começou a bosquejar o retrato.
+bosquejo|m|Primeiro desenho ou resumo de uma obra.|esboço|Mostrou um bosquejo do romance.
+bossa|f|Jeito especial; ou inchaço arredondado.|ginga|O cantor tem muita bossa.
+bosta|f|Excremento de gado.|esterco|Adubou a horta com bosta de vaca.
+bota|f|Calçado que cobre o pé e parte da perna.||Calçou as botas para a trilha.
+botânica|f|Estudo das plantas.||Ela adora botânica.
+botânico|a|Das plantas.||Fomos ao Jardim Botânico.
+botão|m|Flor ainda fechada; peça que abotoa.||A roseira está cheia de botões.
+botar|v|Pôr ou colocar.|colocar|Vá botar a mesa.
+bote|m|Barco pequeno; ou salto para atacar.|canoa|A cobra armou o bote.
+boteco|m|Bar simples.|botequim|Encontraram-se no boteco.
+botequim|m|Bar popular e pequeno.|boteco|A conversa do botequim durou horas.
+botica|f|Antiga farmácia.|farmácia|Comprou o unguento na botica.
+boticário|s|Antigo farmacêutico.|farmacêutico|O boticário preparou o xarope.
+botija|f|Vaso de barro de boca estreita.|jarro|Achou uma botija de moedas.
+botina|f|Bota de cano curto.||Engraxou a botina.
+boto|m|Golfinho de rio.|tucuxi|A lenda diz que o boto vira homem.
+botoeira|f|Casa do botão, na lapela.||Pôs um cravo na botoeira.
+bovino|a|Do boi.||Cria gado bovino.
+boxe|m|Luta com os punhos e luvas.|pugilismo|Treina boxe duas vezes por semana.
+boxeador|s|Lutador de boxe.|pugilista|O boxeador caiu no último assalto.
+braça|f|Antiga medida de cerca de dois metros.||A água tinha três braças de fundo.
+braçada|f|Movimento dos braços ao nadar.||Atravessou a piscina em poucas braçadas.
+braçadeira|f|Faixa ou peça que prende no braço.||O capitão usa uma braçadeira.
+braçal|a|Feito com a força dos braços.|manual|Era um trabalho braçal.
+bracejar|v|Agitar os braços.|gesticular|Pôs-se a bracejar pedindo socorro.
+braço|m|Membro do corpo do ombro à mão.||Quebrou o braço.
+bradar|v|Gritar com força.|clamar|Ergueu-se para bradar por justiça.
+braguilha|f|Abertura da frente da calça.||Fechou a braguilha.
+brâmane|m|Sacerdote da casta mais alta na Índia.||O conto fala de um sábio brâmane.
+bramido|m|Grito forte de fera ou do mar.|rugido|O bramido das ondas assustava.
+branco|a|Da cor da neve.|alvo|Vestia um terno branco.
+brandura|f|Suavidade no trato.|mansidão|Falou com brandura.
+branquear|v|Tornar branco.|alvejar|O sabão vai branquear o lençol.
+brânquia|f|Órgão com que o peixe respira.|guelra|O peixe abria as brânquias.
+brasa|f|Carvão aceso sem chama.|tição|Assou o peixe na brasa.
+braseiro|m|Recipiente com brasas para aquecer.|fogareiro|Aqueceram as mãos no braseiro.
+brasileirismo|m|Palavra ou expressão própria do Brasil.||O dicionário marca os brasileirismos.
+bravatear|v|Gabar-se de valente.|vangloriar-se|Ficou a bravatear na taverna.
+bravo|a|Corajoso ou irritado.|valente|O bravo marinheiro não recuou.
+breca|f|Usa-se em "levado da breca": muito travesso.||O menino é levado da breca.
+brecha|f|Abertura estreita.|fenda|Espiou pela brecha do muro.
+brechó|m|Loja de coisas usadas.|belchior|Achou um casaco no brechó.
+brenha|f|Mata fechada.|matagal|Sumiu nas brenhas da serra.
+breque|m|Freio; ou parada brusca na música.|freio|O maquinista puxou o breque.
+breviário|m|Livro de orações; ou resumo.|compêndio|O padre abriu o breviário.
+brevidade|f|Curta duração.|concisão|Escreveu com brevidade.
+bricabraque|m|Loja ou conjunto de objetos antigos e variados.|antiquário|Achou o candelabro num bricabraque.
+bridge|m|Jogo de cartas em duplas.||Jogavam bridge à tarde.
+brigada|f|Grupo organizado para uma tarefa.|corporação|A brigada de incêndio agiu rápido.
+brigadeiro|m|Doce de chocolate enrolado; ou posto militar.||Fizemos brigadeiro para a festa.
+brigão|a|Que vive arrumando briga.|briguento|O primo é brigão.
+brigar|v|Discutir ou lutar.|lutar|Não quero brigar com você.
+brigue|m|Antigo navio de dois mastros.||O brigue levantou âncora.
+briguento|a|Que gosta de briga.|encrenqueiro|Era um galo briguento.
+brilhantina|f|Pasta para dar brilho ao cabelo.|gel|O galã usava brilhantina.
+brilhar|v|Emitir ou refletir luz.|reluzir|As estrelas voltaram a brilhar.
+brilho|m|Luz que algo solta ou reflete.|fulgor|O brilho do lago encantava.
+brim|m|Tecido forte de algodão.||Usava calça de brim.
+brincadeira|f|Atividade para divertir.|folguedo|Era só uma brincadeira.
+brincalhão|a|Que gosta de brincar.|folgazão|O cachorro é brincalhão.
+brincar|v|Divertir-se.|folgar|As crianças foram brincar na rua.
+brinco|m|Enfeite preso na orelha.||Perdeu um brinco.
+brindar|v|Erguer os copos em homenagem.|saudar|Vamos brindar ao ano novo.
+brinde|m|Gesto de erguer a taça; ou presente de cortesia.|saudação|Fez um brinde aos noivos.
+brinquedo|m|Objeto para brincar.||Guardou os brinquedos.
+brioche|m|Pão fofo e amanteigado.||Serviu brioche no café.
+brioso|a|Que tem brio.|altivo|Era um soldado brioso.
+britar|v|Quebrar pedra em pedaços.|triturar|Vão britar a rocha.
+britânico|a|Do Reino Unido.||Lê autores britânicos.
+broa|f|Pão de milho.||Assou uma broa.
+broca|f|Peça que fura; praga que rói a planta.|verruma|Trocou a broca da furadeira.
+broche|m|Enfeite preso à roupa com alfinete.|alfinete|Usava um broche de prata.
+brócolis|m|Verdura de flores verdes em cabeça.||Refogou o brócolis com alho.
+brodo|m|Caldo de carne ou galinha.|caldo|Tomou um brodo quente.
+bronca|f|Repreensão.|reprimenda|Levou uma bronca do pai.
+bronquite|f|Inflamação dos canais do pulmão.||A criança teve bronquite.
+brônquio|m|Cada canal que leva ar ao pulmão.||O remédio abre os brônquios.
+bronze|m|Liga de cobre e estanho.||A estátua é de bronze.
+bronzeado|a|De pele queimada de sol.|moreno|Voltou bronzeado da praia.
+bronzear|v|Escurecer a pele ao sol.|tostar|Deitou-se para bronzear o corpo.
+broto|m|Parte nova que nasce na planta.|rebento|Surgiu um broto no galho.
+brotoeja|f|Bolinhas na pele por causa do calor.|assadura|O bebê está com brotoeja.
+brucelose|f|Doença que o gado passa ao homem.||O leite cru pode transmitir brucelose.
+bruços|m|Usa-se em "de bruços": deitado de barriga para baixo.||Dormia de bruços.
+brunir|v|Dar brilho esfregando.|polir|Pôs-se a brunir a prata.
+brutalidade|f|Violência ou grosseria.|selvageria|Tratou o animal com brutalidade.
+brutamontes|s|Pessoa grande e grosseira.|troglodita|Um brutamontes barrou a porta.
+bruto|a|Rude; ou ainda não trabalhado.|tosco|Achou um diamante bruto.
+bruxa|f|Mulher que faz feitiços nas histórias.|feiticeira|A bruxa mexia o caldeirão.
+bruxaria|f|Prática de feitiços.|feitiçaria|Acusaram a velha de bruxaria.
+bruxo|m|Homem que faz feitiços.|feiticeiro|O bruxo leu o futuro.
+bubônico|a|Que causa ínguas inchadas, como certa peste.||A peste bubônica arrasou a Europa.
+bucal|a|Da boca.||Cuide da higiene bucal.
+bucha|f|Planta que vira esponja; peça que segura o parafuso.|esponja|Lavou-se com bucha vegetal.
+buço|m|Penugem sobre o lábio.|penugem|Já lhe nascia o buço.
+budismo|m|Religião fundada por Buda.||Estuda o budismo.
+budista|s|Quem segue o budismo.||O monge budista sorriu.
+bueiro|m|Abertura para escoar água da rua.|sarjeta|A folha entupiu o bueiro.
+búfalo|m|Animal parecido com o boi, de chifres grandes.||Os búfalos se banhavam no rio.
+bufão|m|Quem faz graça, como o bobo da corte.|palhaço|O bufão fez o rei rir.
+bufar|v|Soprar com força, de raiva ou cansaço.|resfolegar|Saiu a bufar de raiva.
+bufê|m|Mesa com comidas para servir-se.||O bufê estava farto.
+bugalho|m|Bolota que nasce no carvalho por causa de um inseto.||Não confunda alhos com bugalhos.
+bugia|f|Fêmea do macaco; vela pequena.|macaca|A bugia carregava o filhote.
+bugiganga|f|Objeto de pouco valor.|quinquilharia|Vendia bugigangas na praça.
+bugio|m|Macaco que ronca alto.|guariba|O bugio roncou na mata.
+bujão|m|Recipiente de gás.|botijão|Trocou o bujão de gás.
+bula|f|Folha que explica o remédio; carta do papa.||Leia a bula antes.
+bulbo|m|Parte arredondada de certas plantas, como a cebola.|cebola|Plantou bulbos de tulipa.
+buldogue|m|Cão forte de focinho achatado.||O buldogue roncava no tapete.
+buldôzer|m|Trator com lâmina para empurrar terra.|trator|O buldôzer derrubou o muro.
+bule|m|Vasilha com bico para café ou chá.|chaleira|Encheu o bule de café.
+búlgaro|a|Da Bulgária.||Ela lê um poeta búlgaro.
+bulha|f|Barulho e confusão.|algazarra|Fizeram grande bulha na escada.
+buliçoso|a|Que não para quieto.|irrequieto|Era um menino buliçoso.
+bumba|m|Usa-se em "bumba meu boi": festa popular com um boi enfeitado.||Vimos o bumba meu boi no Maranhão.
+bumbo|m|Tambor grande de som grave.|zabumba|O bumbo marcava a marcha.
+bumerangue|m|Peça curva que volta a quem a lança.||O bumerangue voltou à sua mão.
+buquê|m|Ramo de flores; aroma do vinho.|ramalhete|A noiva jogou o buquê.
+buraco|m|Abertura funda ou furo.|cova|A meia está com um buraco.
+burel|m|Tecido grosso de lã, usado por frades.||O monge vestia burel.
+burgo|m|Cidade pequena antiga.|povoado|O castelo dominava o burgo.
+burgomestre|s|Prefeito em certos países.|prefeito|O burgomestre abriu a festa.
+burguês|a|Da classe média ou rica das cidades.||O romance critica a família burguesa.
+burguesia|f|Classe média e rica das cidades.||A burguesia enriqueceu com o comércio.
+burilar|v|Aperfeiçoar com cuidado.|lapidar|Passou meses a burilar os versos.
+burla|f|Engano para tirar vantagem.|fraude|Descobriram a burla nas contas.
+burlão|a|Que engana os outros.|trapaceiro|O burlão vendeu o mesmo terreno duas vezes.
+burocracia|f|Excesso de papéis e regras.||A burocracia atrasou tudo.
+burocrata|s|Funcionário preso a regras e papéis.||O burocrata pediu outro carimbo.
+burocrático|a|Cheio de formalidades.|formal|Foi um processo burocrático.
+burrada|f|Erro bobo.|asneira|Fiz uma burrada.
+burrice|f|Falta de inteligência ou de cuidado.|estupidez|Insistir foi burrice.
+burro|m|Animal de carga, parente do cavalo.|jumento|O burro empacou na estrada.
+busca|f|Ato de procurar.|procura|Saiu em busca do irmão.
+buscar|v|Procurar ou ir pegar.|procurar|Vou buscar o livro.
+busto|m|Escultura da cabeça e do peito.||Há um busto do poeta na praça.
+butique|f|Loja pequena e elegante de roupas.|loja|Comprou o vestido numa butique.
+butim|m|O que se toma do inimigo na guerra.|pilhagem|Os piratas dividiram o butim.
+buzina|f|Aparelho que faz som de alerta.|corneta|Apertou a buzina.
+buzinar|v|Tocar a buzina.||Pare de buzinar.
+búzio|m|Concha em espiral.|concha|Ouviu o mar no búzio.
+babador|m|Pano preso ao pescoço do bebê para não sujar a roupa.||Coloque o babador antes da papinha.
+baderneiro|a|Que provoca bagunça.|arruaceiro|Expulsaram o aluno baderneiro.
+baiacu|m|Peixe que incha quando se sente em perigo.||O baiacu inchou como uma bola.
+baixote|a|De pequena estatura.||Um homem baixote abriu a porta.
+balancete|m|Resumo parcial das contas.||O contador entregou o balancete.
+baldaquim|m|Cobertura de tecido sobre um altar ou trono.|dossel|O trono ficava sob um baldaquim.
+balonismo|m|Esporte de voar de balão.||Praticou balonismo no interior.
+bandear|v|Passar para outro lado ou partido.||Resolveu bandear para os rivais.
+banqueta|f|Banco pequeno sem encosto.|tamborete|Subiu na banqueta para alcançar.
+baquear|v|Cair ou enfraquecer de repente.|fraquejar|A notícia o fez baquear.
+báquico|a|De festa e vinho.||O poema tem um tom báquico.
+barbárie|f|Estado de violência e falta de civilização.|selvageria|A cidade caiu na barbárie.
+barbitúrico|m|Remédio forte para acalmar ou dormir.||O laudo apontou um barbitúrico.
+barcarola|f|Canção de barqueiro.||Cantarolava uma barcarola.
+barométrico|a|Ligado à pressão do ar.||Houve queda barométrica.
+batalhador|a|Que luta muito pelo que quer.|lutador|É uma mãe batalhadora.
+batavo|a|Da Holanda.|holandês|Os navios batavos chegaram ao Recife.
+bebedor|a|Que costuma beber.||É um grande bebedor de café.
+beça|f|Usa-se em "à beça": em grande quantidade.||Rimos à beça.
+beduíno|s|Árabe que vive no deserto mudando de lugar.|nômade|Os beduínos armaram as tendas.
+begônia|f|Planta de folhas enfeitadas e flores delicadas.||Regou a begônia da janela.
+beiçudo|a|De lábios grossos.||Desenhou um peixe beiçudo.
+bel|a|Usa-se em "a seu bel-prazer": como quiser.||Muda as regras a seu bel-prazer.
+bem-intencionado|a|Com boas intenções.||Foi um conselho bem-intencionado.
+beneditino|a|Da ordem de São Bento; muito paciente.||Fez um trabalho de paciência beneditina.
+benzedeira|f|Mulher que reza para curar.|rezadeira|A benzedeira usou um ramo de arruda.
+benzina|f|Líquido que tira manchas.||Limpou a gola com benzina.
+bestalhão|a|Muito bobo.|tolo|O vilão era um bestalhão.
+bicame|m|Calha suspensa que leva água.|calha|A água descia pelo bicame.
+bicharada|f|Grupo de muitos bichos.|fauna|A bicharada fugiu do fogo.
+bicolor|a|De duas cores.||Usava um sapato bicolor.
+bifocal|a|Com duas distâncias de visão na mesma lente.||Usa óculos bifocais.
+bilioso|a|Irritado, de mau humor.|rabugento|O crítico bilioso atacou o livro.
+bimotor|m|Avião de dois motores.||Voou num bimotor.
+bipartir|v|Dividir em duas partes.|dividir|Decidiram bipartir o terreno.
+birrento|a|Que faz birra.|teimoso|O menino é birrento.
+bisbilhoteiro|a|Que quer saber de tudo dos outros.|xereta|A vizinha é bisbilhoteira.
+blenda|f|Mistura de tipos diferentes, como de café.|mescla|Provou uma blenda da casa.
+blusão|m|Casaco curto.|jaqueta|Levou um blusão por causa do frio.
+boa-nova|f|Notícia feliz.|novidade|Trouxe uma boa-nova.
+boa-pinta|a|De boa aparência.|bonito|O galã era boa-pinta.
+boataria|f|Muitos boatos ao mesmo tempo.|falatório|A boataria tomou a vila.
+boateiro|a|Que espalha boatos.|fofoqueiro|Não dê ouvidos ao boateiro.
+boazinha|a|De bom coração.|bondosa|A professora era boazinha.
+boçalidade|f|Grosseria e ignorância.|estupidez|A boçalidade dele espantava.
+boca-livre|f|Festa em que se come de graça.||Apareceu só por causa da boca-livre.
+bochecho|m|Líquido usado para limpar a boca.||Fez um bochecho antes de dormir.
+bochechudo|a|De bochechas cheias.|rechonchudo|É um bebê bochechudo.
+bodum|m|Mau cheiro de bode ou de suor.|fedor|A roupa estava com bodum.
+bofetão|m|Tapa forte.|sopapo|O vilão deu um bofetão na mesa.
+bolsista|s|Quem recebe auxílio para estudar.||Ela é bolsista na faculdade.
+bombástico|a|Que causa grande impacto.|estrondoso|Fez uma revelação bombástica.
+bonitão|a|Muito bonito.||O novo vizinho é bonitão.
+borboletear|v|Andar de um lado para outro sem parar.|esvoaçar|Gostava de borboletear pelas festas.
+borco|m|Usa-se em "de borco": virado para baixo.||Deixou o copo de borco.
+bordoada|f|Pancada com pau.|paulada|Levou uma bordoada nas costas.
+boricado|a|Que leva ácido bórico.||Lavou o olho com água boricada.
+borracheiro|s|Quem conserta pneus.||Levou o pneu ao borracheiro.
+bota-fora|m|Festa de despedida; liquidação.|despedida|Fizemos um bota-fora para ela.
+bracelete|m|Enfeite usado no pulso.|pulseira|A rainha usava braceletes de ouro.
+brilhantismo|m|Qualidade de quem se destaca.|esplendor|Defendeu a tese com brilhantismo.
+britadeira|f|Máquina que quebra pedra e asfalto.||A britadeira não parava.
+brochura|f|Livro de capa mole.|folheto|Saiu a edição em brochura.
+bruxulear|v|Brilhar tremendo, como chama fraca.|tremeluzir|A vela começou a bruxulear.
+bufante|a|Cheio, com volume.|fofo|O vestido tem mangas bufantes.
+bufonaria|f|Atitude de palhaço.|palhaçada|A cena virou bufonaria.
+burrico|m|Burro pequeno.|jumentinho|O menino montava um burrico.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
