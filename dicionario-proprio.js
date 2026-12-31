@@ -16589,6 +16589,622 @@ entrosar|v|Ajustar-se bem.|integrar|Demorou a se entrosar.
 envasar|v|Pôr em vasilha.|engarrafar|Vão envasar o azeite.
 envernizar|v|Passar verniz.|lustrar|Foi envernizar a mesa.
 enviuvar|v|Ficar viúvo.||Veio a enviuvar cedo.
+epicentro|m|Ponto da superfície onde o terremoto é mais forte.|centro|O epicentro ficou no mar.
+epicurismo|m|Filosofia que busca o prazer com moderação.||Estudou o epicurismo.
+epidemia|f|Doença que atinge muitos de uma vez.|surto|A epidemia fechou as escolas.
+epidêmico|a|Que se espalha depressa.||A doença tornou-se epidêmica.
+epiderme|f|Camada de fora da pele.|pele|O corte só atingiu a epiderme.
+epiglote|f|Peça que fecha a passagem do ar ao engolir.||A epiglote protege a traqueia.
+epígrafe|f|Frase curta no começo de um livro.||A epígrafe é de um poeta.
+epigrama|m|Poema curto e espirituoso.||Escreveu um epigrama mordaz.
+epilepsia|f|Doença que causa crises convulsivas.||Tratava a epilepsia.
+episcopado|m|Cargo ou conjunto dos bispos.||O episcopado se reuniu.
+episcopal|a|Do bispo.||Visitou o palácio episcopal.
+episódio|m|Parte de uma série ou acontecimento.|capítulo|Vi o último episódio.
+epístola|f|Carta.|missiva|Leu as epístolas de Paulo.
+equação|f|Igualdade matemática com incógnita.||Resolveu a equação.
+equacionar|v|Organizar um problema para resolver.|formular|Precisa equacionar a questão.
+equador|m|Linha que divide a Terra ao meio.||A cidade fica no equador.
+equanimidade|f|Serenidade para julgar.|imparcialidade|Ouviu com equanimidade.
+equatorial|a|Do equador.||O clima é equatorial.
+equatoriano|a|Do Equador.||Leu um autor equatoriano.
+equestre|a|De cavalo.|hípico|Há uma estátua equestre.
+equídeo|m|Animal como o cavalo e o burro.||A zebra é um equídeo.
+equidistante|a|À mesma distância.||Os pontos são equidistantes.
+equilátero|a|De lados iguais.||Desenhou um triângulo equilátero.
+equilibrado|a|Que tem equilíbrio.|sensato|É uma pessoa equilibrada.
+equilibrar|v|Manter firme, em igualdade.|compensar|Tentou equilibrar a pilha.
+equilibrista|s|Quem faz números de equilíbrio.||A equilibrista andou na corda.
+equino|a|De cavalo.|cavalar|Cria rebanho equino.
+equinócio|m|Data em que dia e noite são iguais.||O equinócio marca a primavera.
+equipa|f|Time.|equipe|A equipa venceu.
+equipagem|f|Tripulação ou equipamento.|tripulação|A equipagem embarcou.
+equipamento|m|Conjunto de instrumentos.|aparelhagem|Levou o equipamento.
+equiparar|v|Igualar.|nivelar|Não se pode equiparar os dois.
+equipe|f|Grupo que trabalha junto.|time|A equipe comemorou.
+equitação|f|Arte de montar a cavalo.||Faz aulas de equitação.
+equivalência|f|Igualdade de valor.|correspondência|Há equivalência entre os cursos.
+equivalente|a|De mesmo valor.|correspondente|É um prêmio equivalente.
+equivaler|v|Ter o mesmo valor.|corresponder|Isso vem a equivaler a um sim.
+equivocado|a|Enganado.|errado|Você está equivocado.
+eremita|s|Quem vive isolado.|solitário|O eremita morava numa gruta.
+ergonomia|f|Estudo do conforto no trabalho.||A cadeira segue a ergonomia.
+erisipela|f|Infecção que avermelha a pele.||Teve erisipela na perna.
+erótico|a|Ligado ao desejo amoroso.|sensual|É um poema erótico.
+errado|a|Que não está certo.|incorreto|A conta está errada.
+errôneo|a|Errado.|falso|Tirou uma conclusão errônea.
+erva-mate|f|Planta do chimarrão.|mate|Plantam erva-mate no Sul.
+ervilha|f|Grão verde e redondo.||Pôs ervilha no arroz.
+esbanjador|a|Que gasta à toa.|perdulário|Era um herdeiro esbanjador.
+esbirro|m|Capanga de quem manda.|capanga|Os esbirros do tirano chegaram.
+esbranquiçado|a|Quase branco.|alvacento|O céu estava esbranquiçado.
+esbugalhar|v|Abrir muito os olhos.|arregalar|O susto o fez esbugalhar os olhos.
+esbulhar|v|Tirar a posse à força.|despojar|Queriam esbulhar o posseiro.
+escabeche|m|Molho de vinagre e temperos.||Fez sardinha em escabeche.
+escabelo|m|Banquinho para os pés.|banqueta|Pôs os pés no escabelo.
+escadaria|f|Grande escada.||A escadaria é de mármore.
+escafandro|m|Traje fechado de mergulhador antigo.||O mergulhador vestiu o escafandro.
+escalafobético|a|Muito esquisito.|extravagante|Usava um chapéu escalafobético.
+escalão|m|Nível numa hierarquia.|nível|É do primeiro escalão.
+escalar|v|Subir; escolher quem joga.|subir|Vão escalar o monte.
+escalavrar|v|Arranhar a pele.|esfolar|A queda veio escalavrar o joelho.
+escaldado|a|Que aprendeu a desconfiar.|precavido|Gato escaldado tem medo de água.
+escaler|m|Barco pequeno de navio.|bote|Desceram o escaler.
+escalpelo|m|Bisturi.|bisturi|Analisou o texto como com um escalpelo.
+escamar|v|Tirar as escamas.|descamar|Foi escamar o peixe.
+escandaloso|a|Que choca.|chocante|Foi um caso escandaloso.
+escandinavo|a|Da Escandinávia.||Lê romances escandinavos.
+escandir|v|Separar as sílabas de um verso.||Aprendeu a escandir versos.
+escangalhar|v|Quebrar, desmantelar.|estragar|O menino vai escangalhar o rádio.
+escaninho|m|Compartimento pequeno.|gaveta|Guardou a chave num escaninho.
+escanteio|m|Cobrança no canto do campo.|córner|O gol saiu de um escanteio.
+escapamento|m|Cano por onde saem os gases.|escape|O escapamento fez barulho.
+escape|m|Fuga ou alívio.|válvula|Ler é seu escape.
+escápula|f|Osso das costas, junto ao ombro.|omoplata|Machucou a escápula.
+escapulário|m|Objeto de devoção usado no pescoço.||Trazia um escapulário.
+escapulir|v|Escapar.|fugir|O gato quis escapulir.
+escaravelho|m|Besouro.|besouro|No Egito o escaravelho era sagrado.
+escarificar|v|Fazer cortes superficiais.|arranhar|Foi escarificar a terra.
+escarmentar|v|Aprender com o castigo.|emendar|Depois do susto, veio a escarmentar.
+escarmento|m|Lição tirada de um castigo.|lição|Serviu de escarmento.
+escarradeira|f|Vaso antigo para cuspir.||Havia uma escarradeira no canto.
+escarrapachar|v|Sentar-se de pernas abertas.|refestelar-se|Foi se escarrapachar no sofá.
+escarro|m|Catarro cuspido.|catarro|O exame é do escarro.
+escassear|v|Faltar, ficar raro.|rarear|A água começa a escassear.
+escavação|f|Abertura de buracos na terra.||A escavação achou moedas.
+escavadeira|f|Máquina que cava.||A escavadeira abriu a vala.
+escaveirado|a|Magro como caveira.|descarnado|Tinha o rosto escaveirado.
+esclarecido|a|Instruído, informado.|culto|É um leitor esclarecido.
+esclerosado|a|Endurecido; com a mente fraca.|caduco|Temia ficar esclerosado.
+esclerose|f|Endurecimento de um tecido.||A esclerose atinge os nervos.
+esclerótica|f|O branco do olho.||A esclerótica ficou vermelha.
+escoamento|m|Saída de líquido ou produto.|vazão|Melhoraram o escoamento.
+escocês|a|Da Escócia.||Leu um poeta escocês.
+escoicear|v|Dar coices.||A mula pôs-se a escoicear.
+escola|f|Lugar onde se ensina.|colégio|Foi à escola.
+escolar|a|Da escola.||Comprou material escolar.
+escolha|f|Opção.|seleção|Fez uma boa escolha.
+escolhido|a|Selecionado.|eleito|Foi o escolhido.
+escoliose|f|Desvio da coluna.||Tem escoliose.
+escoltar|v|Acompanhar para proteger.|comboiar|Vão escoltar o preso.
+esconjuro|m|Fórmula para afastar o mal.|exorcismo|Murmurou um esconjuro.
+esconso|a|Escondido ou inclinado.|oculto|Guardou num canto esconso.
+escopeta|f|Espingarda curta.|espingarda|Carregava uma escopeta.
+escopro|m|Ferramenta de talhar pedra ou madeira.|cinzel|Bateu no escopro.
+escorbuto|m|Doença por falta de vitamina C.||Os marujos sofriam de escorbuto.
+escore|m|Placar.|contagem|O escore foi alto.
+escoriação|f|Arranhão na pele.|esfolado|Teve só escoriações.
+escorpião|m|Bicho de ferrão venenoso.|lacrau|Achou um escorpião no sapato.
+escorrega|m|Brinquedo de deslizar.|escorregador|A menina desceu no escorrega.
+escorregadio|a|Que faz escorregar.|liso|O chão está escorregadio.
+escorregador|m|Brinquedo em rampa.|escorrega|Subiu no escorregador.
+escorregão|m|Queda ao deslizar; deslize.|tropeço|Levou um escorregão.
+escorregar|v|Deslizar.|resvalar|Cuidado para não escorregar.
+escoteiro|s|Membro do escotismo.||O escoteiro armou a barraca.
+escotismo|m|Movimento dos escoteiros.||Entrou no escotismo.
+escovar|v|Limpar com escova.|esfregar|Vá escovar os dentes.
+escravatura|f|Sistema de ter pessoas como posse.|escravidão|Lutou contra a escravatura.
+escravidão|f|Condição de escravo.|cativeiro|O livro trata da escravidão.
+escravo|s|Pessoa mantida como propriedade de outra.|cativo|O romance narra a fuga de um escravo.
+escrever|v|Pôr em letras.|redigir|Quero escrever um diário.
+escrínio|m|Caixinha para joias.|cofre|Abriu o escrínio.
+escrita|f|Arte ou modo de escrever.|letra|Tem uma escrita delicada.
+escrito|m|Texto.|texto|Guardou os escritos do avô.
+escritor|s|Quem escreve livros.|autor|É um grande escritor.
+escritório|m|Sala de trabalho.|gabinete|Lê no escritório.
+escriturar|v|Registrar contas.|lançar|Cabia-lhe escriturar o caixa.
+escriturário|s|Funcionário de escritório.|amanuense|Era um escriturário.
+escroque|m|Vigarista.|trapaceiro|O escroque sumiu.
+escrutinar|v|Examinar; contar votos.|apurar|Vão escrutinar os votos.
+esculachar|v|Desmoralizar, avacalhar.|ridicularizar|Não precisa esculachar.
+escultura|f|Obra esculpida.|estátua|Admirou a escultura.
+escumadeira|f|Colher furada para tirar espuma.||Virou o ovo com a escumadeira.
+escumalha|f|Ralé, gente ruim.|corja|Xingou a escumalha.
+escuna|f|Barco a vela de dois mastros.||Passearam de escuna.
+escuro|a|Sem luz.|sombrio|O quarto está escuro.
+escusa|f|Desculpa.|justificativa|Apresentou suas escusas.
+escusado|a|Desnecessário.|dispensável|É escusado insistir.
+escusar|v|Desculpar ou dispensar.|desculpar|Queira me escusar.
+escuta|f|Ato de ouvir com atenção.|audição|Ficou à escuta.
+esfacelar|v|Despedaçar.|desintegrar|O grupo começou a se esfacelar.
+esfarrapar|v|Rasgar em trapos.|rasgar|O vento pode esfarrapar a bandeira.
+esférico|a|Em forma de bola.|redondo|O vaso é esférico.
+esferográfica|f|Caneta de bolinha.|caneta|Escreveu com esferográfica.
+esfoliar|v|Tirar as células mortas da pele.|descamar|Usa creme para esfoliar.
+esforçar|v|Fazer força ou empenho.|empenhar-se|Vou me esforçar.
+esfregão|m|Pano ou escova de limpar.|rodilha|Passou o esfregão.
+esfriamento|m|Perda de calor.|arrefecimento|Houve um esfriamento.
+esfumaçar|v|Encher de fumaça.|defumar|O fogão vai esfumaçar a cozinha.
+esfumar|v|Suavizar traços.|esbater|Vá esfumar o contorno.
+esfuziar|v|Zunir como projétil.|sibilar|As balas punham-se a esfuziar.
+esgadanhar|v|Arranhar com as unhas.|unhar|O gato quis esgadanhar o sofá.
+esgalgado|a|Magro e comprido.|esguio|Um cão esgalgado passou.
+esgaravatar|v|Remexer com as unhas ou ponta.|revolver|A galinha foi esgaravatar o chão.
+esgazeado|a|De olhar espantado.|alucinado|Tinha os olhos esgazeados.
+esgoelar|v|Gritar muito.|berrar|Pôs-se a esgoelar.
+esgotado|a|Acabado ou muito cansado.|exausto|A edição está esgotada.
+esgoto|m|Canal de águas sujas.|cloaca|O esgoto transbordou.
+esgrimir|v|Manejar a espada; usar argumentos.|brandir|Soube esgrimir as palavras.
+esguelha|f|Usa-se em "de esguelha": de lado.|soslaio|Olhou de esguelha.
+esguichar|v|Lançar líquido em jato.|jorrar|A mangueira começou a esguichar.
+eslovaco|a|Da Eslováquia.||Conheceu um poeta eslovaco.
+esmaltar|v|Cobrir de esmalte.||Mandou esmaltar o vaso.
+esmeril|m|Pedra de afiar e polir.|rebolo|Passou a faca no esmeril.
+esmerilhar|v|Polir ou afiar.|afiar|Foi esmerilhar a lâmina.
+esmo|m|Usa-se em "a esmo": sem rumo.|acaso|Andou a esmo.
+esnobar|v|Desprezar com ar superior.|menosprezar|Não precisa esnobar ninguém.
+esnobe|a|Que se acha superior.|pedante|É um crítico esnobe.
+esnobismo|m|Ar de superioridade.|afetação|Criticou o esnobismo.
+esôfago|m|Canal que leva a comida ao estômago.||A azia queima o esôfago.
+esotérico|a|Reservado a iniciados.|oculto|Lê livros esotéricos.
+esoterismo|m|Doutrinas ocultas.|ocultismo|Interessou-se por esoterismo.
+espaçar|v|Deixar mais distantes.|afastar|Vá espaçar as mudas.
+espacial|a|Do espaço.|sideral|Fez uma viagem espacial.
+espaço|m|Extensão ou lugar livre.|lugar|Falta espaço na estante.
+espadana|f|Jato de líquido; planta de folhas em espada.|jato|A água subia em espadanas.
+espádua|f|Ombro.|ombro|Tinha as espáduas largas.
+espaguete|m|Macarrão fino e comprido.||Fez espaguete.
+espalhar|v|Lançar para vários lados.|dispersar|O vento vai espalhar as folhas.
+espanador|m|Objeto de tirar pó.||Passou o espanador.
+espanhol|a|Da Espanha.||Aprende espanhol.
+espantado|a|Surpreso ou assustado.|pasmo|Olhou espantado.
+espantar|v|Assustar ou admirar.|assombrar|O grito vai espantar os pássaros.
+esparadrapo|m|Fita que prende curativos.||Colou um esparadrapo.
+esparrela|f|Armadilha, cilada.|logro|Caiu na esparrela.
+espartilho|m|Peça que apertava a cintura.|corpete|O espartilho a sufocava.
+espátula|f|Lâmina sem corte para espalhar ou abrir.||Abriu as folhas com uma espátula.
+especial|a|Fora do comum.|particular|É um dia especial.
+especialidade|f|Ramo em que se é perito.|área|A poesia é sua especialidade.
+especialista|s|Quem domina um assunto.|perito|Consultou um especialista.
+especializar|v|Aprofundar-se numa área.|aprimorar|Quer se especializar.
+especificação|f|Descrição detalhada.|discriminação|Leia a especificação.
+especificar|v|Detalhar.|discriminar|Pode especificar o pedido?
+específico|a|Próprio de algo.|particular|Procura um livro específico.
+espécime|m|Exemplar de uma espécie.|amostra|Guardou um espécime raro.
+espectador|s|Quem assiste.|assistente|Os espectadores aplaudiram.
+espectral|a|Como um fantasma.|fantasmagórico|Surgiu uma figura espectral.
+especulação|f|Suposição; aposta nos preços.|conjetura|É pura especulação.
+especulador|s|Quem negocia esperando a alta.||O especulador quebrou.
+especulativo|a|Baseado em suposição.|teórico|É um raciocínio especulativo.
+espelhado|a|Que reflete como espelho.||O prédio é espelhado.
+espelho|m|Vidro que reflete imagens.||Olhou-se no espelho.
+esperançoso|a|Cheio de esperança.|otimista|Voltou esperançoso.
+esperar|v|Aguardar.|aguardar|Vou esperar você.
+espernear|v|Agitar as pernas; protestar.|reclamar|O menino começou a espernear.
+espertalhão|a|Que engana com esperteza.|malandro|O espertalhão levou o troco.
+espetáculo|m|Apresentação ou cena notável.|show|O espetáculo começou.
+espetada|f|Picada; comida no espeto.|picada|Levou uma espetada.
+espeto|m|Haste pontuda de assar carne.||Virou o espeto.
+espevitar|v|Avivar o pavio; atiçar.|atiçar|Foi espevitar a vela.
+espia|s|Quem observa escondido.|espião|O espia avisou a tropa.
+espiada|f|Olhada rápida.|espiadela|Deu uma espiada.
+espigado|a|Alto e magro.|esguio|O menino ficou espigado.
+espinafre|m|Verdura de folhas escuras.||Refogou o espinafre.
+espingarda|f|Arma de cano longo.|carabina|O caçador carregava a espingarda.
+espinha|f|Osso do peixe; bolinha na pele; coluna.||Engasgou com uma espinha.
+espinhal|a|Da coluna.|vertebral|A lesão foi espinhal.
+espinho|m|Ponta aguda de planta.|acúleo|A rosa tem espinhos.
+espionagem|f|Ato de espiar segredos.||É um romance de espionagem.
+espírita|s|Quem segue o espiritismo.||A avó era espírita.
+espiritismo|m|Doutrina sobre os espíritos.||Leu sobre espiritismo.
+espiritual|a|Do espírito.||Buscava paz espiritual.
+espiritualidade|f|Vida do espírito.||O livro fala de espiritualidade.
+espirro|m|Sopro brusco pelo nariz.||Deu um espirro.
+esplendoroso|a|Brilhante.|radioso|Foi uma festa esplendorosa.
+espojar|v|Rolar no chão.|rolar|O cavalo foi se espojar.
+espoleta|f|Peça que dispara a carga; criança travessa.||Essa menina é uma espoleta.
+esponja|f|Material macio que absorve água.||Lavou com a esponja.
+esponjoso|a|Como esponja.|poroso|O pão ficou esponjoso.
+esponsais|m|Promessa de casamento; núpcias.|noivado|Celebraram os esponsais.
+espontaneidade|f|Jeito natural.|naturalidade|Encanta pela espontaneidade.
+espora|f|Peça de metal na bota para picar o cavalo.||Cravou a espora.
+esporão|m|Saliência pontuda no pé do galo.||O galo tem esporão.
+esporo|m|Célula de reprodução dos fungos.||O mofo espalha esporos.
+esporte|m|Atividade física com regras.|desporto|Pratica esporte.
+esportista|s|Quem pratica esporte.|atleta|É um esportista.
+esportivo|a|De esporte.||Usa roupa esportiva.
+esposo|s|Marido ou mulher.|cônjuge|A esposa chegou.
+espreguiçadeira|f|Cadeira de deitar.|cadeira de sol|Leu na espreguiçadeira.
+espremedor|m|Aparelho de tirar suco.||Usou o espremedor.
+espumante|a|Que faz espuma.|efervescente|Abriu um vinho espumante.
+esquadria|f|Moldura de portas e janelas.|caixilho|A esquadria é de alumínio.
+esquadrinhar|v|Examinar cada canto.|vasculhar|Foi esquadrinhar a casa.
+esquadro|m|Instrumento para traçar ângulo reto.||Usou o esquadro.
+esquecido|a|Que não lembra; abandonado.|olvidado|Achou um livro esquecido.
+esquelético|a|Muito magro.|descarnado|O cavalo estava esquelético.
+esquemático|a|Simplificado em linhas gerais.|sintético|É um desenho esquemático.
+esquentado|a|Que se irrita fácil.|irritadiço|O tio é esquentado.
+esquerdo|a|Do lado do coração.|canhoto|Levantou o braço esquerdo.
+esqui|m|Prancha para deslizar na neve.||Calçou os esquis.
+esquiar|v|Deslizar de esqui.||Aprendeu a esquiar.
+esquilo|m|Pequeno roedor de cauda peluda.|serelepe|O esquilo roeu a noz.
+esquimó|s|Povo das regiões geladas do norte.|inuíte|O livro fala dos esquimós.
+esquipático|a|Esquisito.|excêntrico|Era um sujeito esquipático.
+esquisitice|f|Mania estranha.|excentricidade|Cada um com sua esquisitice.
+esquiva|f|Desvio de um golpe.|finta|Fez uma esquiva.
+esquizofrenia|f|Doença que afeta a percepção da realidade.||O romance trata da esquizofrenia.
+esse|a|Aquele perto de quem ouve.||Gosto desse.
+estabelecimento|m|Casa de comércio ou instituição.|loja|O estabelecimento fechou.
+estabilidade|f|Firmeza, segurança.|solidez|Busca estabilidade.
+estabilizar|v|Tornar estável.|firmar|O preço vai estabilizar.
+estacada|f|Cerca de estacas.|paliçada|Ergueram uma estacada.
+estação|f|Parada de trem; parte do ano.|temporada|O outono é sua estação.
+estacionamento|m|Lugar para parar o carro.||O estacionamento lotou.
+estacionário|a|Que não muda.|parado|O quadro está estacionário.
+estádio|m|Campo de esportes; fase.|arena|Lotaram o estádio.
+estado|m|Condição; divisão de um país.|situação|O livro está em bom estado.
+estadual|a|Do estado.||Estuda numa escola estadual.
+estadunidense|a|Dos Estados Unidos.|norte-americano|Leu um poeta estadunidense.
+estagiário|s|Quem aprende trabalhando.|aprendiz|A estagiária revisou o texto.
+estágio|m|Fase; período de aprendizado.|etapa|Está num estágio inicial.
+estagnação|f|Falta de avanço.|paralisia|Há estagnação.
+estalactite|f|Ponta de pedra que desce do teto da gruta.||A gruta tem estalactites.
+estalagmite|f|Ponta de pedra que sobe do chão da gruta.||Viu uma estalagmite enorme.
+estalajadeiro|s|Dono de estalagem.|hospedeiro|O estalajadeiro serviu vinho.
+estalo|m|Ruído seco; ideia repentina.|estalido|Deu um estalo com os dedos.
+estande|m|Espaço de exposição numa feira.|balcão|Visitou o estande da editora.
+estanque|a|Que não deixa passar líquido.|vedado|O tanque é estanque.
+estapear|v|Dar tapas.|esbofetear|Quiseram estapear o atrevido.
+estar|v|Achar-se num lugar ou estado.|achar-se|Vou estar em casa.
+estatal|a|Do Estado.|público|Trabalha numa empresa estatal.
+estatística|f|Números que descrevem um fato.||Veja as estatísticas de leitura.
+estatueta|f|Estátua pequena.||Ganhou uma estatueta.
+estatuir|v|Determinar por regra.|estabelecer|Vão estatuir normas.
+este|a|O que está perto de quem fala.||Este livro é meu.
+estela|f|Pedra com inscrição antiga.||Decifraram a estela.
+estelionatário|s|Quem aplica golpes.|vigarista|O estelionatário fugiu.
+estelionato|m|Golpe para obter vantagem.|fraude|Responde por estelionato.
+estenografia|f|Escrita rápida por sinais.|taquigrafia|Aprendeu estenografia.
+estentóreo|a|De voz muito forte.|retumbante|Deu um grito estentóreo.
+estéreo|a|Com som em dois canais.||Ouviu em estéreo.
+estereótipo|m|Ideia fixa e simplificada.|clichê|Fugiu do estereótipo.
+esterilizar|v|Matar os germes; tornar infértil.|desinfetar|Vá esterilizar o vidro.
+esterno|m|Osso do meio do peito.||O golpe atingiu o esterno.
+estertorar|v|Agonizar respirando com ruído.|agonizar|O ferido começou a estertorar.
+esteta|s|Quem cultiva a beleza.||O autor era um esteta.
+esteticista|s|Quem cuida da beleza da pele.||Marcou com a esteticista.
+estético|a|Da beleza.|artístico|Tem senso estético.
+estetoscópio|m|Aparelho de ouvir o peito.||O médico usou o estetoscópio.
+esticado|a|Bem puxado.|tenso|A corda está esticada.
+esticar|v|Puxar para alongar.|estender|Vá esticar o lençol.
+estilha|f|Lasca.|estilhaço|Uma estilha voou.
+estilingue|m|Forquilha com elástico que atira pedras.|atiradeira|Guardou o estilingue.
+estilista|s|Quem cria moda; escritor de estilo apurado.||É um fino estilista.
+estilístico|a|Do estilo.||Fez uma análise estilística.
+estilizar|v|Representar de forma simplificada.||Foi estilizar o logotipo.
+estilo|m|Modo próprio de fazer.|maneira|Tem um estilo leve.
+estima|f|Apreço.|consideração|Tenho grande estima por você.
+estimado|a|Querido.|prezado|Estimado leitor.
+estimável|a|Digno de estima.|respeitável|É um homem estimável.
+estimulante|a|Que anima.|excitante|Foi uma conversa estimulante.
+estirada|f|Longa caminhada.|caminhada|Foi uma boa estirada.
+estirão|m|Trecho longo; crescimento rápido.||O menino deu um estirão.
+estivador|s|Quem carrega navios.||O estivador ergueu o saco.
+estival|a|Do verão.||Fazia um calor estival.
+estocar|v|Guardar em quantidade.|armazenar|Foram estocar arroz.
+estofado|m|Móvel forrado e macio.|sofá|Limpou o estofado.
+estofar|v|Forrar e encher.|acolchoar|Mandou estofar a cadeira.
+estólido|a|Tolo.|parvo|Fez um ar estólido.
+estomacal|a|Do estômago.|gástrico|Sentiu um mal estomacal.
+estômago|m|Órgão que digere os alimentos.|bucho|Está com dor de estômago.
+estontear|v|Atordoar.|aturdir|A luz pode estontear.
+estopa|f|Fios grossos usados para limpar.||Limpou as mãos com estopa.
+estoque|m|Mercadoria guardada; espada fina.|reserva|O estoque acabou.
+estorno|m|Devolução de um valor lançado.|reembolso|Pediu o estorno.
+estorricar|v|Secar demais.|torrar|O sol vai estorricar a horta.
+estourado|a|Que explode fácil de raiva.|esquentado|É um homem estourado.
+estouro|m|Explosão.|estampido|Ouviu um estouro.
+estrabismo|m|Desvio dos olhos.||Operou o estrabismo.
+estragado|a|Que não presta mais.|deteriorado|O leite está estragado.
+estrambótico|a|Extravagante.|excêntrico|Usava um traje estrambótico.
+estrangeirismo|m|Palavra de outra língua.||"Show" é um estrangeirismo.
+estranheza|f|Sensação de algo esquisito.|surpresa|Olhou com estranheza.
+estranho|a|Fora do comum; desconhecido.|esquisito|É um sonho estranho.
+estratégia|f|Plano para vencer.|tática|Mudou de estratégia.
+estratégico|a|Bem pensado.||Ocupa um ponto estratégico.
+estratificar|v|Dispor em camadas.||A rocha se veio estratificar.
+estrato|m|Camada.|camada|Há estratos sociais.
+estratosfera|f|Camada alta da atmosfera.||O balão chegou à estratosfera.
+estreia|f|Primeira apresentação.|inauguração|A estreia lotou.
+estreiteza|f|Falta de largura ou de visão.|limitação|Criticou a estreiteza de ideias.
+estrelar|v|Atuar no papel principal; fritar ovo.|protagonizar|Vai estrelar o filme.
+estremunhado|a|Meio dormindo.|sonolento|Acordou estremunhado.
+estrepe|m|Lasca pontuda.|farpa|Entrou um estrepe no pé.
+estrepitar|v|Fazer grande ruído.|estrondar|Os cascos punham-se a estrepitar.
+estresse|m|Tensão que desgasta.|tensão|Ler alivia o estresse.
+estribeira|f|Usa-se em "perder as estribeiras": perder a calma.||Ele perdeu as estribeiras.
+estrito|a|Rigoroso, exato.|rigoroso|No sentido estrito, está certo.
+estrondar|v|Soar como trovão.|retumbar|O canhão começou a estrondar.
+estruturar|v|Organizar as partes.|ordenar|Vá estruturar o texto.
+estudante|s|Quem estuda.|aluno|A estudante leu o conto.
+estudar|v|Aplicar-se a aprender.|aprender|Vou estudar.
+estúdio|m|Sala de trabalho artístico ou gravação.|ateliê|Gravou no estúdio.
+estudioso|a|Que gosta de estudar.|aplicado|É um rapaz estudioso.
+estudo|m|Ato de aprender ou pesquisa.|pesquisa|Publicou um estudo.
+estupefação|f|Grande espanto.|assombro|Olhou com estupefação.
+estúpido|a|Tolo ou grosseiro.|bronco|Deu uma resposta estúpida.
+estuque|m|Massa de revestir paredes e tetos.|reboco|O teto é de estuque.
+esturjão|m|Peixe de que se tira o caviar.||O esturjão vive em rios frios.
+esturrar|v|Queimar até secar.|torrar|O arroz pode esturrar.
+etapa|f|Fase.|estágio|Venceu a primeira etapa.
+etário|a|De idade.||É outra faixa etária.
+éter|m|Líquido que evapora; o céu dos antigos.||O quarto cheirava a éter.
+eternidade|f|Tempo sem fim.|infinito|Esperou uma eternidade.
+eternizar|v|Tornar eterno.|perpetuar|O poema vem eternizar o amor.
+ética|f|Princípios do que é certo.|moral|Age com ética.
+ético|a|De acordo com a moral.|íntegro|Foi um gesto ético.
+etimologia|f|Origem das palavras.||Pesquisou a etimologia.
+etíope|a|Da Etiópia.||Provou um café etíope.
+etiqueta|f|Rótulo; regras de boas maneiras.|rótulo|Colou uma etiqueta.
+etnia|f|Grupo de mesma cultura e origem.|povo|Há várias etnias no país.
+étnico|a|De um povo.||Há diversidade étnica.
+etrusco|a|De antigo povo da Itália.||Viu um vaso etrusco.
+eucalipto|m|Árvore alta e cheirosa.||Plantaram eucaliptos.
+eucaristia|f|Sacramento da comunhão.||Recebeu a eucaristia.
+eufonia|f|Som agradável.|harmonia|Há eufonia no verso.
+eufórico|a|Muito animado.|exultante|Estava eufórico.
+eugenia|f|Teoria de "melhorar" a raça, hoje condenada.||O livro critica a eugenia.
+eunuco|m|Homem castrado que servia em cortes.||O eunuco guardava o palácio.
+europeu|a|Da Europa.||Estudou a arte europeia.
+eutanásia|f|Morte provocada para acabar o sofrimento.||Debatem a eutanásia.
+evacuar|v|Esvaziar um lugar.|desocupar|Mandaram evacuar o prédio.
+evadir|v|Fugir.|escapar|Tentou se evadir.
+evangelho|m|Narrativa da vida de Jesus.||Leu o Evangelho.
+evangélico|a|Do Evangelho ou dessa religião.||É de família evangélica.
+evangelizar|v|Pregar o Evangelho.|catequizar|Saíram a evangelizar.
+evaporação|f|Passagem de líquido a vapor.||O sol causa a evaporação.
+evaporar|v|Virar vapor; sumir.|dissipar|A água vai evaporar.
+evasão|f|Fuga.|escape|Ler é uma evasão.
+evasiva|f|Resposta que foge do assunto.|desculpa|Saiu com evasivas.
+evento|m|Acontecimento.|acontecimento|O evento lotou.
+eventual|a|Que pode acontecer.|possível|Há um eventual atraso.
+eventualidade|f|Acaso, possibilidade.|contingência|Prepare-se para a eventualidade.
+evicção|f|Perda de um bem por decisão judicial.||O contrato prevê a evicção.
+evidência|f|Prova clara.|indício|Não há evidência.
+evitável|a|Que se pode evitar.||Foi um acidente evitável.
+evo|m|Eternidade, longo tempo.|era|Atravessou os evos.
+evolar|v|Subir voando, desfazer-se.|exalar|O perfume começou a se evolar.
+evolução|f|Transformação gradual.|progresso|Acompanhe sua evolução.
+evoluir|v|Transformar-se, progredir.|progredir|O personagem vai evoluir.
+evolutivo|a|Que evolui.||É um processo evolutivo.
+exagerado|a|Que passa da medida.|excessivo|O elogio foi exagerado.
+exagero|m|Excesso.|excesso|Sem exagero.
+exalação|f|Cheiro ou vapor que se solta.|emanação|Sentiu a exalação do pântano.
+exaltação|f|Louvor ou agitação.|louvor|O poema é uma exaltação da vida.
+exame|m|Prova ou observação atenta.|análise|Fez um exame.
+exarar|v|Registrar por escrito.|lavrar|Vai exarar o parecer.
+exatidão|f|Precisão.|rigor|Mediu com exatidão.
+exato|a|Preciso, correto.|preciso|É a hora exata.
+exaustão|f|Cansaço extremo.|esgotamento|Caiu de exaustão.
+exaustivo|a|Cansativo ou completo.|esgotante|Fez um estudo exaustivo.
+exceção|f|O que foge à regra.|ressalva|Sem exceção.
+excedente|m|O que sobra.|sobra|Doou o excedente.
+excelência|f|Qualidade superior.|primor|É um modelo de excelência.
+excelente|a|Muito bom.|ótimo|O livro é excelente.
+excentricidade|f|Esquisitice.|extravagância|Tinha excentricidades.
+excepcional|a|Fora do comum, ótimo.|extraordinário|É um talento excepcional.
+excerto|m|Trecho de uma obra.|fragmento|Leu um excerto.
+excesso|m|Sobra, exagero.|demasia|Evite o excesso.
+exceto|d|Menos, salvo.|salvo|Todos, exceto um.
+excetuar|v|Deixar de fora.|excluir|Vou excetuar os contos.
+excipiente|m|Substância que leva o remédio.||A bula cita o excipiente.
+excisão|f|Corte e retirada.|extirpação|Fez a excisão do sinal.
+excitação|f|Agitação.|alvoroço|Falava com excitação.
+excitante|a|Que estimula.|estimulante|Foi uma leitura excitante.
+excitar|v|Estimular, agitar.|estimular|O mistério vai excitar a curiosidade.
+exclamação|f|Grito de emoção; o sinal "!".|grito|Soltou uma exclamação.
+exclamar|v|Dizer em tom forte.|bradar|Teve de exclamar de alegria.
+excluir|v|Deixar de fora.|eliminar|Não quero excluir ninguém.
+exclusão|f|Ato de deixar de fora.|eliminação|Protestou contra a exclusão.
+exclusividade|f|Direito só de um.|privilégio|Tem exclusividade.
+exclusivo|a|Só de um.|único|É um acesso exclusivo.
+excomungar|v|Expulsar da Igreja; amaldiçoar.|anatematizar|Iam excomungar o herege.
+excomunhão|f|Expulsão da Igreja.|anátema|Sofreu a excomunhão.
+excreção|f|Eliminação de resíduos do corpo.||O rim faz a excreção.
+excremento|m|Fezes.|dejeto|Limpou o excremento das aves.
+excrescência|f|Saliência anormal.|protuberância|O tronco tem uma excrescência.
+excretar|v|Eliminar do corpo.|expelir|A pele ajuda a excretar.
+excruciante|a|Que tortura.|lancinante|Sentiu uma dor excruciante.
+excursão|f|Passeio em grupo.|viagem|Fez uma excursão.
+execração|f|Ódio e reprovação.|abominação|Foi alvo de execração.
+execução|f|Realização; pena de morte.|cumprimento|A execução do plano falhou.
+executar|v|Fazer, cumprir.|realizar|Vai executar a tarefa.
+executivo|s|Dirigente de empresa.|diretor|O executivo viajou.
+executor|s|Quem executa.||É o executor do testamento.
+exegeta|s|Quem interpreta textos.|intérprete|O exegeta comentou o salmo.
+exemplar|m|Cada cópia de um livro.|volume|Comprei um exemplar.
+exemplificar|v|Dar exemplo.|ilustrar|Pode exemplificar?
+exemplo|m|Caso que serve de modelo.|modelo|Deu um exemplo.
+exercer|v|Desempenhar.|praticar|Vai exercer a profissão.
+exercício|m|Prática, treino.|treino|Fez exercício.
+exercitar|v|Praticar.|treinar|Ler faz exercitar a mente.
+exército|m|Força armada de terra.|tropa|O exército marchou.
+exibição|f|Mostra.|apresentação|A exibição do filme é hoje.
+exibicionismo|m|Mania de se mostrar.|ostentação|Era puro exibicionismo.
+exibido|a|Que gosta de aparecer.|metido|É um menino exibido.
+exigência|f|O que se exige.|requisito|Atendeu à exigência.
+exigir|v|Reclamar como direito; pedir.|requerer|O livro vai exigir atenção.
+exilado|s|Quem vive no exílio.|desterrado|O exilado escreveu cartas.
+exílio|m|Vida forçada fora da pátria.|desterro|Voltou do exílio.
+existência|f|Vida, o fato de existir.|vida|Refletiu sobre a existência.
+existir|v|Ter vida ou realidade.|haver|Fantasmas parecem existir.
+êxito|m|Sucesso.|triunfo|Teve êxito.
+êxodo|m|Saída em massa.|debandada|Houve o êxodo do campo.
+exoneração|f|Saída de um cargo.|demissão|Pediu exoneração.
+exorar|v|Suplicar.|implorar|Pôs-se a exorar clemência.
+exorbitar|v|Passar dos limites.|extrapolar|Não pode exorbitar do cargo.
+exorcismo|m|Rito para expulsar demônios.|esconjuro|O filme mostra um exorcismo.
+exorcizar|v|Expulsar demônios; afastar o mal.|esconjurar|Escreveu para exorcizar o medo.
+exórdio|m|Começo de um discurso.|introdução|O exórdio foi longo.
+exortação|f|Incentivo solene.|apelo|Fez uma exortação à paz.
+expandir|v|Aumentar, alargar.|ampliar|Quer expandir a coleção.
+expansão|f|Crescimento.|ampliação|O universo está em expansão.
+expectativa|f|Esperança do que virá.|esperança|Superou a expectativa.
+expectorar|v|Lançar catarro pela boca.|escarrar|O xarope ajuda a expectorar.
+expedição|f|Viagem de exploração; envio.|jornada|A expedição chegou ao polo.
+expedicionário|a|Que participa de expedição.||Era um soldado expedicionário.
+expediente|m|Horário de trabalho; recurso.|recurso|Saiu no fim do expediente.
+expedir|v|Enviar, emitir.|despachar|Vão expedir o diploma.
+expender|v|Gastar; expor ideias.|expor|Vai expender suas razões.
+expensas|f|Usa-se em "a expensas de": por conta de.||Viajou a expensas do tio.
+experiência|f|Saber pela prática; teste.|vivência|Tem muita experiência.
+experimental|a|Feito como teste.||É um romance experimental.
+experimentar|v|Provar, testar.|provar|Vale experimentar.
+experimento|m|Teste científico.|ensaio|Fez um experimento.
+expiação|f|Pagamento por uma culpa.|penitência|Viveu em expiação.
+expiatório|a|Que serve para expiar.||Foi o bode expiatório.
+expiração|f|Saída do ar; fim de prazo.|término|Avisou a expiração do prazo.
+expirar|v|Soltar o ar; terminar; morrer.|vencer|O prazo vai expirar.
+explanação|f|Explicação.|exposição|Fez uma explanação.
+explanar|v|Explicar.|expor|Vou explanar o tema.
+explicação|f|Esclarecimento.|elucidação|Deu uma explicação.
+explicar|v|Fazer entender.|esclarecer|Pode me explicar?
+explicativo|a|Que explica.|elucidativo|Leia a nota explicativa.
+explícito|a|Claro, dito abertamente.|expresso|Fez um pedido explícito.
+explodir|v|Estourar.|rebentar|A bomba vai explodir.
+exploração|f|Viagem de descoberta; abuso.|pesquisa|A exploração da gruta durou dias.
+explorador|s|Quem explora.|desbravador|O explorador fez um mapa.
+explorar|v|Percorrer para conhecer; abusar.|desbravar|Vamos explorar a biblioteca.
+explosão|f|Estouro violento.|detonação|Houve uma explosão.
+explosivo|a|Que pode explodir.||Tem um gênio explosivo.
+expoente|m|Pessoa de destaque.|destaque|É um expoente da poesia.
+expor|v|Mostrar, explicar.|exibir|Vai expor as ideias.
+exportação|f|Venda para fora do país.||A exportação cresceu.
+exportar|v|Vender para o exterior.||Vão exportar café.
+exposição|f|Mostra de obras; relato.|mostra|Visitou a exposição.
+expositor|s|Quem expõe.||O expositor vendeu tudo.
+exposto|a|À mostra, sem proteção.|descoberto|O quadro está exposto.
+expressão|f|Modo de dizer ou de se mostrar.|locução|Tem uma expressão triste.
+expressar|v|Manifestar.|exprimir|É difícil expressar o que sinto.
+expressivo|a|Que diz muito.|eloquente|Tem olhos expressivos.
+expresso|a|Claro; rápido.|explícito|Tomou um café expresso.
+exprimir|v|Dizer, manifestar.|expressar|Não sabe exprimir a dor.
+exprobrar|v|Censurar com dureza.|repreender|Veio exprobrar o filho.
+expropriar|v|Tirar a propriedade.|desapropriar|Vão expropriar o terreno.
+expugnar|v|Tomar pela força.|conquistar|Tentaram expugnar a fortaleza.
+expulsão|f|Ato de pôr para fora.|banimento|Recorreu da expulsão.
+expulsar|v|Pôr para fora.|enxotar|Vão expulsar o intruso.
+expungir|v|Apagar.|riscar|Quis expungir a mancha do passado.
+expurgo|m|Limpeza, retirada.|depuração|Houve um expurgo no partido.
+exsudar|v|Sair em gotas.|transpirar|A casca vem exsudar resina.
+êxtase|m|Encanto que arrebata.|arroubo|Ouviu em êxtase.
+extasiar|v|Encantar ao extremo.|enlevar|A vista vai extasiar.
+extensão|f|Tamanho; ampliação.|amplitude|Mediu a extensão.
+extensivo|a|Que se estende a outros.|abrangente|O convite é extensivo à família.
+extenso|a|Longo, amplo.|comprido|É um capítulo extenso.
+extenuar|v|Cansar ao extremo.|esgotar|O trabalho pode extenuar.
+exterior|a|De fora.|externo|Pintou a parte exterior.
+exteriorizar|v|Mostrar o que sente.|manifestar|Não sabe exteriorizar o afeto.
+exterminar|v|Acabar com todos.|aniquilar|A praga pode exterminar a lavoura.
+extermínio|m|Destruição total.|aniquilação|O livro relata o extermínio.
+externar|v|Manifestar.|expressar|Quis externar a opinião.
+externo|a|De fora.|exterior|É um aluno externo.
+extinção|f|Desaparecimento.|fim|A ave está em extinção.
+extinguir|v|Apagar, acabar.|aniquilar|Vão extinguir o cargo.
+extinto|a|Que não existe mais.||É uma língua extinta.
+extintor|m|Aparelho de apagar fogo.||Usou o extintor.
+extorsão|f|Exigência sob ameaça.|chantagem|Foi preso por extorsão.
+extra|a|Além do comum.|adicional|Ganhou um capítulo extra.
+extração|f|Retirada.|remoção|Fez a extração do dente.
+extraditar|v|Entregar um preso a outro país.|repatriar|Vão extraditar o réu.
+extrair|v|Tirar de dentro.|arrancar|Vão extrair o óleo.
+extraterrestre|a|De fora da Terra.|alienígena|O filme tem um ser extraterrestre.
+extrato|m|Essência; resumo de conta.|essência|Pingou extrato de baunilha.
+extravagância|f|Excesso esquisito.|capricho|Fez uma extravagância.
+extravasar|v|Transbordar; soltar o que sente.|desabafar|Precisa extravasar.
+extraviar|v|Perder no caminho.|desencaminhar|A carta pode se extraviar.
+extravio|m|Perda.|sumiço|Houve extravio da mala.
+extremado|a|Levado ao extremo.|radical|Tem um zelo extremado.
+extremidade|f|Ponta.|ponta|Segurou pela extremidade.
+extremismo|m|Posição radical.|radicalismo|Condenou o extremismo.
+extremo|a|Máximo; o último ponto.|máximo|Fazia um frio extremo.
+extrínseco|a|De fora, não essencial.|externo|É um fator extrínseco.
+extroversão|f|Jeito expansivo.||A extroversão ajuda.
+extrovertido|a|Expansivo.|comunicativo|É muito extrovertido.
+exultação|f|Grande alegria.|júbilo|Houve exultação na praça.
+epicurista|a|Que aprecia os prazeres.|hedonista|Era um velho epicurista.
+epígono|m|Seguidor sem originalidade.|imitador|Era um epígono do mestre.
+epiléptico|a|Que tem epilepsia.||O autor era epiléptico.
+episódico|a|Que acontece de vez em quando.|ocasional|Foi um fato episódico.
+equitativo|a|Justo na divisão.|imparcial|Fez uma partilha equitativa.
+equivocar|v|Enganar-se.|errar|Posso me equivocar.
+erradio|a|Que anda sem rumo.|errante|Era um cão erradio.
+esbagaçar|v|Fazer em pedaços.|despedaçar|A queda vai esbagaçar a fruta.
+esbarrão|m|Choque sem querer.|encontrão|Deu um esbarrão na moça.
+esbater|v|Suavizar cores e contornos.|atenuar|O pintor quis esbater o fundo.
+esbofar|v|Cansar muito.|extenuar|A corrida o fez esbofar.
+esbordar|v|Transbordar.|derramar|O leite pode esbordar.
+esboroar|v|Desfazer em pó.|desmoronar|O muro velho começou a se esboroar.
+esbraseado|a|Vermelho como brasa.|afogueado|Tinha o rosto esbraseado.
+esbravejar|v|Gritar de raiva.|vociferar|Saiu a esbravejar.
+escafeder|v|Fugir depressa.|sumir|O ladrão tratou de se escafeder.
+escaldante|a|Muito quente.|abrasador|Fazia um sol escaldante.
+escalonar|v|Distribuir em etapas.|graduar|Vão escalonar os pagamentos.
+escandalizar|v|Chocar.|chocar|O livro chegou a escandalizar a cidade.
+escanzelado|a|Muito magro.|esquálido|Um cão escanzelado passou.
+escapada|f|Saída rápida e furtiva.|fuga|Deu uma escapada.
+escapatória|f|Saída para um aperto.|saída|Não há escapatória.
+escarlatina|f|Doença com manchas vermelhas.||A criança teve escarlatina.
+escoadouro|m|Lugar por onde escorre a água.|ralo|O escoadouro entupiu.
+escoimar|v|Limpar de defeitos.|depurar|Tratou de escoimar o texto.
+escombro|m|Resto de construção caída.|destroço|Acharam um gato nos escombros.
+escorchante|a|Que cobra demais.|exorbitante|Cobrou um preço escorchante.
+escorpiano|a|De quem nasceu sob o signo de Escorpião.||Ela é escorpiana.
+escorraçar|v|Expulsar com desprezo.|enxotar|Tentaram escorraçar o mendigo.
+escrevente|s|Quem copia e registra em cartório.|escriturário|O escrevente lavrou o ato.
+escrevinhador|s|Mau escritor.|rabiscador|Chamava-se de escrevinhador.
+escrevinhar|v|Escrever sem capricho.|rabiscar|Ficou a escrevinhar no guardanapo.
+esfaquear|v|Ferir com faca.|apunhalar|Na peça, tentam esfaquear o rei.
+esfiapar|v|Desfazer em fios.|desfiar|A toalha começou a esfiapar.
+esfregaço|m|Material espalhado em lâmina para exame.||Fizeram um esfregaço.
+esfuziante|a|Muito alegre.|radiante|Estava esfuziante.
+esgrimista|s|Quem pratica esgrima.||O esgrimista atacou.
+esmoler|a|Que dá esmolas.|caridoso|Era um rei esmoler.
+esmorecimento|m|Desânimo.|desalento|Sentiu um esmorecimento.
+espavento|m|Ostentação, alarde.|pompa|Chegou com espavento.
+espedaçar|v|Fazer em pedaços.|despedaçar|O golpe pode espedaçar o vidro.
+espeloteado|a|Desmiolado.|avoado|É um rapaz espeloteado.
+espigão|m|Prédio muito alto; cume de serra.|arranha-céu|Ergueram um espigão.
+espiolhar|v|Catar piolhos; investigar.|esquadrinhar|Gostava de espiolhar a vida alheia.
+estafermo|m|Pessoa inútil e parada.|paspalho|Fique esperto, estafermo.
+esterilidade|f|Falta de fertilidade.|infertilidade|O tema é a esterilidade.
+esterlino|a|Da moeda inglesa.||Pagou em libras esterlinas.
+esterqueira|f|Lugar de juntar esterco.||A esterqueira cheirava mal.
+estigmatizar|v|Marcar com má fama.|rotular|Não vá estigmatizar ninguém.
+estremecimento|m|Tremor; abalo numa amizade.|abalo|Houve um estremecimento entre eles.
+estrilar|v|Reclamar alto.|protestar|O tio começou a estrilar.
+estrompar|v|Estragar pelo uso.|gastar|Vai estrompar o sapato.
+estucar|v|Revestir com estuque.|rebocar|Vão estucar o teto.
+estultice|f|Tolice.|insensatez|Riu da própria estultice.
+esvanecer|v|Desfazer-se no ar.|dissipar|O sonho vai esvanecer.
+evocação|f|Lembrança trazida de volta.|recordação|O livro é uma evocação da infância.
+exânime|a|Sem vida ou desmaiado.|desfalecido|Caiu exânime.
+excogitar|v|Imaginar, inventar.|cogitar|Pôs-se a excogitar um plano.
+excursionista|s|Quem faz excursão.|turista|Os excursionistas chegaram.
+executante|s|Quem executa uma obra ou música.|intérprete|O executante afinou.
+expansivo|a|Comunicativo.|efusivo|É uma pessoa expansiva.
+exuberância|f|Abundância, vigor.|fartura|Admirou a exuberância da mata.
+ex-voto|m|Objeto oferecido por uma graça.||A igreja guarda ex-votos.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
