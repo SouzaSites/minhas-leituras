@@ -14261,6 +14261,622 @@ cavalheirismo|m|Gentileza e boas maneiras.|cortesia|Cedeu o lugar por cavalheiri
 cavaquear|v|Conversar à toa.|prosear|Ficaram a cavaquear na porta.
 cavilação|f|Argumento enganoso.|artimanha|Cansou-se das cavilações.
 caxias|a|Que cumpre tudo à risca.|rigoroso|O professor é caxias.
+cear|v|Fazer a última refeição da noite.|jantar|Vamos cear depois da missa.
+cearense|a|Do Ceará.||Leu um romance cearense.
+cebola|f|Bulbo de gosto forte usado na cozinha.||Cortou a cebola chorando.
+cebolinha|f|Erva de folhas finas usada como tempero.||Picou cebolinha no feijão.
+cecear|v|Falar com a língua entre os dentes.||O menino ainda costumava cecear.
+cedente|a|Que entrega um direito a outro.||Assinaram o cedente e o comprador.
+ceder|v|Dar ou deixar de resistir.|entregar|Teve que ceder o lugar.
+cedilha|f|Sinal colocado embaixo do C.||Faltou a cedilha.
+cédula|f|Nota de dinheiro ou papel de votar.|nota|Achou uma cédula dentro do livro.
+cefaleia|f|Dor de cabeça.||Sofria de cefaleia.
+cego|a|Que não enxerga.||O cego tocava sanfona.
+cegonha|f|Ave grande de pernas e bico compridos.||A cegonha fez ninho na torre.
+cegueira|f|Falta de visão.||A cegueira não o impediu de escrever.
+ceia|f|Refeição da noite.|jantar|A ceia de Natal foi farta.
+ceifa|f|Colheita de cereais.|colheita|Chegou o tempo da ceifa.
+ceifeiro|s|Quem colhe cereais.|segador|O ceifeiro afiou a foice.
+cela|f|Quarto de preso ou de monge.|cubículo|Escrevia na cela.
+celebração|f|Festa ou cerimônia.|comemoração|Houve uma celebração simples.
+celebrante|s|Quem conduz uma cerimônia.|oficiante|O celebrante abençoou os noivos.
+celebrar|v|Festejar.|comemorar|Vamos celebrar o fim do livro.
+celebridade|f|Pessoa famosa.||Virou uma celebridade.
+celebrizar|v|Tornar famoso.|consagrar|O poema veio celebrizar o autor.
+celerado|a|Que comete crimes graves.|facínora|Prenderam o celerado.
+celeste|a|Do céu.|celestial|Admirou a abóbada celeste.
+celestial|a|Do céu ou que lembra o céu.|divino|Ouviu uma música celestial.
+celibatário|a|Que não se casou.|solteiro|Era um velho celibatário.
+celta|a|De um povo antigo da Europa.||Estuda mitos celtas.
+célula|f|A menor parte viva de um ser.||O corpo tem bilhões de células.
+celular|m|Telefone que se leva no bolso.|telemóvel|Deixou o celular de lado para ler.
+celulite|f|Ondulações na pele causadas por gordura.||Falou sobre celulite.
+celulose|f|Matéria das plantas com que se faz papel.||O papel vem da celulose.
+cem|a|Dez vezes dez.|cento|Leu cem páginas.
+cena|f|Parte de um filme, peça ou história.||A última cena emociona.
+cenário|m|Lugar onde se passa a ação.|ambiente|O cenário é uma vila antiga.
+cênico|a|Do palco.|teatral|Tem boa presença cênica.
+cenobita|s|Monge que vive em comunidade.||Os cenobitas rezavam juntos.
+cenógrafo|s|Quem cria cenários.||O cenógrafo montou uma floresta.
+cenotáfio|m|Túmulo de homenagem, sem o corpo.||Ergueram um cenotáfio ao poeta.
+cenoura|f|Raiz alaranjada que se come.||Ralou cenoura.
+censo|m|Contagem da população.|recenseamento|O censo mostrou o crescimento.
+censor|s|Quem proíbe ou corta obras.||O censor vetou o capítulo.
+censura|f|Proibição de divulgar ideias; reprovação.|veto|O livro sofreu censura.
+centauro|m|Ser lendário metade homem, metade cavalo.||O centauro ensinou o herói.
+centavo|m|Centésima parte do real.||Não tinha um centavo.
+centeio|m|Cereal usado em pães.||Comprou pão de centeio.
+centena|f|Grupo de cem.|cento|Vieram uma centena de pessoas.
+centenário|a|Que tem cem anos.|secular|A árvore é centenária.
+centésimo|a|Que ocupa o lugar número cem.||Leu o centésimo livro.
+centígrado|m|Grau da escala Celsius.||Fez trinta graus centígrados.
+centímetro|m|A centésima parte do metro.||Cresceu um centímetro.
+cento|m|Cem unidades.|centena|Comprou um cento de salgados.
+centopeia|f|Bicho comprido de muitas patas.|lacraia|A centopeia saiu debaixo da pedra.
+central|a|Que fica no meio; principal.|principal|É o tema central.
+centralizar|v|Juntar num só ponto.|concentrar|Quis centralizar as decisões.
+centrar|v|Colocar no meio.|focar|O autor vai centrar a história na mãe.
+centro|m|Ponto do meio.|meio|Mora no centro.
+cêntuplo|a|Cem vezes maior.||Recebeu o cêntuplo.
+centurião|m|Oficial romano que comandava cem soldados.||O centurião deu a ordem.
+cepa|f|Tronco da videira; origem.|linhagem|É um escritor de boa cepa.
+cepo|m|Pedaço de tronco cortado.|toco|Sentou-se num cepo.
+cepticismo|m|Atitude de duvidar.|descrença|Ouviu com cepticismo.
+cera|f|Substância das abelhas que derrete.||A vela é de cera.
+cerâmica|f|Arte de fazer objetos de barro cozido.|olaria|Fez um curso de cerâmica.
+ceramista|s|Quem faz cerâmica.|oleiro|A ceramista moldou o vaso.
+cerca|f|Barreira que contorna um terreno.|cercado|Pulou a cerca.
+cercado|m|Terreno fechado.|curral|Os cabritos estão no cercado.
+cercar|v|Rodear.|circundar|Mandou cercar o sítio.
+cerce|d|Rente, pela raiz.|rente|Cortou o galho cerce.
+cerco|m|Ato de rodear um lugar.|assédio|O cerco durou meses.
+cerda|f|Pelo duro, como o da escova.||A escova tem cerdas macias.
+cerdo|m|Porco.|porco|Criava cerdos no quintal.
+cereal|m|Grão que serve de alimento.|grão|O arroz é um cereal.
+cerebral|a|Do cérebro; muito racional.|racional|É um romance cerebral.
+cérebro|m|Órgão da cabeça que comanda o corpo.||Ler exercita o cérebro.
+cereja|f|Fruta pequena e vermelha.||Pôs uma cereja no bolo.
+cerejeira|f|Árvore que dá cereja.||As cerejeiras floriram.
+cerimônia|f|Ato solene; excesso de formalidade.|solenidade|A cerimônia foi curta.
+cerimonial|m|Conjunto de regras de uma solenidade.|protocolo|Seguiram o cerimonial.
+cerimonioso|a|Cheio de formalidades.|formal|Foi muito cerimonioso.
+ceroula|f|Antiga roupa de baixo comprida.||O avô usava ceroulas.
+cerro|m|Morro pequeno.|colina|Avistou um cerro ao longe.
+certidão|f|Documento que comprova um fato.|atestado|Pediu a certidão de nascimento.
+certificado|m|Documento que confirma algo.|diploma|Recebeu o certificado.
+certificar|v|Confirmar.|assegurar|Vá certificar-se da data.
+certo|a|Sem erro; combinado.|correto|A resposta está certa.
+cerveja|f|Bebida de cevada fermentada.||Pediu uma cerveja.
+cerviz|f|Parte de trás do pescoço.|nuca|Curvou a cerviz.
+cervo|m|Veado.|veado|O cervo fugiu para o mato.
+cesariana|f|Parto feito com cirurgia.||O bebê nasceu de cesariana.
+césio|m|Metal radioativo em certas formas.||O acidente com césio marcou Goiânia.
+cessação|f|Fim de algo.|interrupção|Esperava a cessação do barulho.
+cessão|f|Ato de ceder um direito.|transferência|Assinou a cessão dos direitos.
+cesta|f|Recipiente de palha ou vime.|cesto|Levou uma cesta de frutas.
+cesto|m|Recipiente trançado.|balaio|Jogou o papel no cesto.
+cesura|f|Pausa no meio de um verso.||Marque a cesura do verso.
+cetáceo|m|Animal marinho como a baleia e o golfinho.||A baleia é um cetáceo.
+cético|a|Que duvida.|descrente|Continuo cético.
+céu|m|Espaço sobre a terra.|firmamento|O céu estava estrelado.
+cevada|f|Cereal usado na cerveja.||Plantou cevada.
+cevar|v|Engordar um animal; preparar o chimarrão.|engordar|Foi cevar o mate.
+chá|m|Bebida de folhas em água quente.|infusão|Tomou chá lendo.
+chã|f|Terreno plano.|planície|A casa fica numa chã.
+chacal|m|Animal selvagem parecido com o cão.||O chacal uivou no deserto.
+chácara|f|Pequena propriedade no campo.|sítio|Passaram o domingo na chácara.
+chacina|f|Matança de várias pessoas.|massacre|O jornal noticiou a chacina.
+chacoalhar|v|Sacudir com força.|balançar|Vá chacoalhar o frasco.
+chafariz|m|Fonte com jatos de água.|fonte|Sentaram perto do chafariz.
+chalé|m|Casa pequena no estilo suíço.|bangalô|Alugaram um chalé na serra.
+chaleira|f|Vasilha com bico para ferver água.||A chaleira apitou.
+chalupa|f|Barco pequeno a vela ou remo.||A chalupa aproximou-se.
+chamada|f|Ligação ou convocação.|apelo|Não atendeu a chamada.
+chamado|m|Convite ou apelo.|convocação|Ouviu o chamado da aventura.
+chamamento|m|Ato de chamar.|convocação|Atendeu ao chamamento.
+chamar|v|Dizer o nome de alguém para que venha.|convocar|Vou chamar o médico.
+chamariz|m|Coisa que atrai.|atrativo|A capa é um chamariz.
+chamativo|a|Que chama atenção.|vistoso|Usava um chapéu chamativo.
+champanhe|m|Vinho branco com bolhas.|espumante|Abriram um champanhe.
+chance|f|Oportunidade.|ocasião|Dê uma chance ao livro.
+chanceler|m|Ministro das relações exteriores ou chefe de governo.||O chanceler assinou o tratado.
+chanchada|f|Comédia popular e exagerada.||Assistiu a uma chanchada antiga.
+chantagear|v|Exigir algo com ameaça.|extorquir|Tentaram chantagear o juiz.
+chantagem|f|Ameaça para obter vantagem.|extorsão|Não cedeu à chantagem.
+chantagista|s|Quem faz chantagem.||O chantagista mandou um bilhete.
+chão|m|Superfície onde se pisa.|solo|Caiu no chão.
+chapa|f|Peça plana e fina.|lâmina|Assou o pão na chapa.
+chapada|f|Planalto de topo plano.|planalto|Visitou a Chapada Diamantina.
+chapado|a|Liso, sem relevo.|plano|O desenho é chapado.
+chapeleiro|s|Quem faz ou vende chapéus.||O Chapeleiro Maluco serviu o chá.
+chapinhar|v|Bater os pés ou as mãos na água.|patinhar|As crianças foram chapinhar na poça.
+charanga|f|Pequena banda de sopros.|fanfarra|A charanga animou o jogo.
+charge|f|Desenho que critica com humor.|caricatura|O jornal publicou uma charge.
+charla|f|Conversa fiada.|palestra|Ficaram de charla.
+charlatanismo|m|Ato de enganar fingindo conhecimento.|impostura|Denunciaram o charlatanismo.
+charme|m|Capacidade de encantar.|encanto|A cidade tem charme.
+charmoso|a|Que tem encanto.|atraente|É um café charmoso.
+charque|m|Carne salgada e seca ao sol.||Fez arroz com charque.
+charrete|f|Carroça leve de duas rodas.||Passearam de charrete.
+charrua|f|Arado.|arado|O boi puxava a charrua.
+charuto|m|Rolo de folhas de tabaco para fumar.||Acendeu um charuto.
+chassi|m|Estrutura que sustenta o veículo.||O chassi entortou.
+chata|f|Barco largo de fundo plano.|barcaça|A chata levava areia.
+chateação|f|Aborrecimento.|incômodo|Que chateação!
+chatear|v|Aborrecer.|irritar|Não quero chatear você.
+chatice|f|Coisa aborrecida.|tédio|A reunião foi uma chatice.
+chato|a|Aborrecido; ou plano.|maçante|O capítulo é chato.
+chauvinismo|m|Patriotismo exagerado.|xenofobia|Criticou o chauvinismo.
+chavão|m|Frase repetida demais.|clichê|O texto é cheio de chavões.
+chave|f|Objeto que abre fechaduras.||Perdeu a chave.
+chaveiro|m|Enfeite ou argola das chaves.||Ganhou um chaveiro.
+chávena|f|Xícara.|xícara|Serviu o chá numa chávena.
+checar|v|Conferir.|verificar|Precisa checar a data.
+chefe|s|Quem comanda.|líder|O chefe saiu cedo.
+chefia|f|Cargo de chefe.|comando|Assumiu a chefia.
+chefiar|v|Comandar.|liderar|Vai chefiar a equipe.
+chegado|a|Próximo, íntimo.|íntimo|É um amigo chegado.
+chegar|v|Alcançar um lugar.|vir|O livro vai chegar amanhã.
+cheia|f|Enchente.|inundação|A cheia cobriu a várzea.
+cheio|a|Sem espaço vazio.|repleto|A estante está cheia.
+cheirar|v|Sentir o odor.|farejar|Parou para cheirar a flor.
+cheiro|m|Sensação do olfato.|odor|Adoro o cheiro de livro novo.
+cheiroso|a|Que cheira bem.|perfumado|O lençol está cheiroso.
+cheque|m|Ordem de pagamento em papel.||Pagou com cheque.
+chiado|m|Som agudo e contínuo.|zumbido|O rádio fazia um chiado.
+chiclete|m|Goma de mascar.|goma|Grudou chiclete no banco.
+chicória|f|Verdura de folhas amargas.||Refogou a chicória.
+chicotada|f|Golpe de chicote.|açoite|Levou uma chicotada.
+chicotear|v|Bater com chicote.|açoitar|O vento parecia chicotear o rosto.
+chifre|m|Ponta dura na cabeça de certos animais.|corno|O touro tem chifres grandes.
+chileno|a|Do Chile.||Leu um poeta chileno.
+chilique|m|Ataque de nervos.|faniquito|Teve um chilique.
+chilreio|m|Canto de passarinhos.|gorjeio|Acordou com o chilreio.
+chimarrão|m|Bebida de erva-mate em água quente.|mate|Tomam chimarrão à tarde.
+chimpanzé|m|Macaco muito inteligente.||O chimpanzé usou um galho.
+china|f|Louça fina de porcelana.||Guardava a china da avó.
+chinelo|m|Calçado leve e aberto.|sandália|Calçou o chinelo.
+chinês|a|Da China.||Leu um conto chinês.
+chinfrim|a|Sem valor.|reles|Era um hotel chinfrim.
+chio|m|Som agudo.|guincho|Ouviu o chio do rato.
+chique|a|Elegante.|elegante|Vestiu algo chique.
+chiqueiro|m|Lugar onde se criam porcos; lugar imundo.|pocilga|O quarto virou um chiqueiro.
+chispar|v|Sair muito depressa; soltar faíscas.|disparar|O gato saiu a chispar.
+chita|f|Tecido barato e estampado.||Usava uma saia de chita.
+chocalhar|v|Agitar fazendo barulho.|sacudir|Ouviu as moedas a chocalhar.
+chocalho|m|Objeto que faz barulho ao sacudir.|guizo|O bebê agitava o chocalho.
+chocante|a|Que causa choque.|impactante|O final é chocante.
+chocar|v|Bater; espantar; aquecer os ovos.|colidir|A galinha foi chocar.
+chocho|a|Sem graça ou vazio.|insosso|A festa foi chocha.
+chocolate|m|Alimento doce de cacau.||Comeu chocolate lendo.
+chofer|s|Motorista.|motorista|O chofer abriu a porta.
+chope|m|Cerveja tirada direto do barril.||Pediu um chope.
+choque|m|Batida forte; descarga; susto.|impacto|Levou um choque.
+choramingar|v|Chorar baixinho.|lamuriar|O menino pôs-se a choramingar.
+chorão|a|Que chora muito.||É um bebê chorão.
+chorar|v|Derramar lágrimas.|prantear|O final fez muita gente chorar.
+choro|m|Ato de chorar; gênero musical.|pranto|Ouviu um choro.
+choupo|m|Árvore alta e fina.|álamo|A estrada é ladeada de choupos.
+chouriço|m|Embutido feito com sangue ou carne.|linguiça|Fritou chouriço.
+chover|v|Cair água das nuvens.||Vai chover.
+chuchu|m|Legume verde de gosto suave.||Refogou chuchu.
+chucro|a|Não domado; rude.|xucro|Montou um cavalo chucro.
+chumaço|m|Porção de algodão ou tecido.|punhado|Pôs um chumaço de algodão.
+chumbada|f|Peso de pescaria ou carga de chumbo.||Prendeu a chumbada na linha.
+chumbo|m|Metal pesado e cinzento.||O céu tinha cor de chumbo.
+chupar|v|Sugar.|sorver|Parou para chupar uma laranja.
+chupeta|f|Bico de borracha para o bebê.||O bebê perdeu a chupeta.
+churrasco|m|Carne assada na brasa.||Fez um churrasco.
+churrasqueira|f|Lugar de assar carne.||Acendeu a churrasqueira.
+chutar|v|Bater com o pé; arriscar um palpite.||Resolveu chutar a resposta.
+chute|m|Golpe com o pé.|pontapé|Deu um chute na bola.
+chuteira|f|Calçado de jogar futebol.||Amarrou a chuteira.
+chuva|f|Água que cai das nuvens.||A chuva batia no vidro.
+chuveiro|m|Aparelho de tomar banho.|ducha|Ligou o chuveiro.
+chuviscar|v|Chover fininho.|garoar|Começou a chuviscar.
+chuvoso|a|Com muita chuva.|pluvioso|Era um dia chuvoso.
+cibernética|f|Estudo do controle em máquinas e seres vivos.||Leu sobre cibernética.
+cicatrizar|v|Fechar uma ferida.|sarar|O corte vai cicatrizar.
+cíclico|a|Que se repete em ciclos.|periódico|É um movimento cíclico.
+ciclismo|m|Esporte de andar de bicicleta.||Pratica ciclismo.
+ciclista|s|Quem anda de bicicleta.||O ciclista passou veloz.
+ciclo|m|Série de fatos que se repete.|período|Encerrou um ciclo.
+ciclone|m|Vento muito forte em redemoinho.|furacão|O ciclone atingiu o litoral.
+ciclope|m|Gigante lendário de um olho só.||Ulisses enfrentou o ciclope.
+cicuta|f|Planta muito venenosa.||Sócrates bebeu cicuta.
+cidadania|f|Condição de quem tem direitos e deveres.||Ensinam cidadania na escola.
+cidadão|s|Pessoa com direitos num país.||Todo cidadão pode votar.
+cidade|f|Lugar com muitas casas e ruas.|urbe|Voltou para a cidade.
+cidra|f|Fruta cítrica de casca grossa.||Fez doce de cidra.
+cieiro|m|Rachadura na pele causada pelo frio.|frieira|O frio deu cieiro nos lábios.
+ciência|f|Conhecimento obtido por estudo.|saber|Adora livros de ciência.
+científico|a|Da ciência.||É uma pesquisa científica.
+cientista|s|Quem faz ciência.|pesquisador|A cientista explicou o fenômeno.
+cifra|f|Número ou código secreto.|código|Decifrou a cifra.
+cifrado|a|Escrito em código.|codificado|Recebeu um bilhete cifrado.
+cifrar|v|Escrever em código.|codificar|Resolveu cifrar a mensagem.
+cigano|s|Povo de vida tradicionalmente itinerante.||A cigana leu a mão.
+cigarra|f|Inseto que canta no calor.||A cigarra cantou a tarde toda.
+cigarreira|f|Estojo de cigarros.||Abriu a cigarreira de prata.
+cigarro|m|Rolo de tabaco em papel.||Apagou o cigarro.
+cilha|f|Cinta que prende a sela.|cinta|Apertou a cilha.
+cilíndrico|a|Em forma de tubo.|tubular|A lata é cilíndrica.
+cilindro|m|Sólido em forma de tubo.|rolo|Encheu o cilindro de gás.
+cílio|m|Pelo da pálpebra.|pestana|Caiu um cílio.
+cima|f|A parte mais alta.|topo|O gato está em cima.
+címbalo|m|Antigo instrumento de pratos.|pratos|Soaram os címbalos.
+cimeira|f|Parte mais alta; reunião de chefes.|cúpula|Houve uma cimeira de países.
+cimentar|v|Cobrir de cimento; firmar.|consolidar|O tempo veio cimentar a amizade.
+cimento|m|Pó que vira massa dura.||Misturou o cimento.
+cimitarra|f|Espada curva oriental.||O pirata ergueu a cimitarra.
+cinamomo|m|Árvore de flores cheirosas.||O cinamomo floriu.
+cinco|a|Quatro mais um.||Leu cinco capítulos.
+cindir|v|Separar em partes.|dividir|A briga veio cindir o grupo.
+cineasta|s|Quem faz filmes.|diretor|O cineasta adaptou o romance.
+cinegrafista|s|Quem filma.||O cinegrafista ligou a câmera.
+cinema|m|Arte ou sala de filmes.||Foi ao cinema.
+cinemática|f|Estudo do movimento.||Estudou cinemática.
+cinéfilo|s|Quem ama cinema.||É um cinéfilo.
+cinegética|f|Arte da caça.||O tratado é sobre cinegética.
+cínico|a|Que mente ou zomba sem vergonha.|descarado|Deu um sorriso cínico.
+cinismo|m|Descaramento.|desfaçatez|Respondeu com cinismo.
+cinquenta|a|Cinco vezes dez.||Tem cinquenta anos.
+cinquentão|a|Que está na casa dos cinquenta anos.||O herói é um cinquentão.
+cinta|f|Faixa que aperta a cintura.|faixa|Usava uma cinta.
+cintilante|a|Que brilha piscando.|faiscante|Viu estrelas cintilantes.
+cintilação|f|Brilho que treme.|fulgor|A cintilação das águas.
+cinto|m|Tira que prende a calça.|correia|Apertou o cinto.
+cintura|f|Parte do corpo entre o peito e os quadris.||Amarrou o casaco na cintura.
+cinturão|m|Cinto largo; faixa em volta de algo.|faixa|Há um cinturão de asteroides.
+cinza|f|Pó que sobra do fogo.||A cinza voou com o vento.
+cinzeiro|m|Recipiente para cinza de cigarro.||Esvaziou o cinzeiro.
+cinzelar|v|Esculpir com cinzel.|talhar|Levou meses para cinzelar a pedra.
+cinzento|a|De cor de cinza.|gris|O céu estava cinzento.
+cioso|a|Muito cuidadoso com o que é seu.|zeloso|É cioso da sua biblioteca.
+cipó|m|Planta trepadeira de caule flexível.|liana|Balançou num cipó.
+cipreste|m|Árvore alta e pontuda.||Há ciprestes no cemitério.
+ciranda|f|Dança de roda.|roda|Brincaram de ciranda.
+circense|a|Do circo.||É uma família de tradição circense.
+circo|m|Espetáculo sob uma lona.||Levou as crianças ao circo.
+circuito|m|Caminho fechado.|percurso|Fez o circuito das cidades históricas.
+circulação|f|Movimento contínuo.|trânsito|O livro saiu de circulação.
+circular|v|Andar em volta ou passar de mão em mão.|rodar|O boato começou a circular.
+círculo|m|Figura redonda; grupo.|roda|Sentaram em círculo.
+circunferência|f|Linha que forma um círculo.||Mediu a circunferência.
+circunflexo|m|Acento em forma de chapéu.||A palavra leva circunflexo.
+circunlóquio|m|Rodeio para dizer algo.|rodeio|Falou sem circunlóquios.
+circunscrever|v|Limitar.|restringir|Não se pode circunscrever o tema.
+circunscrição|f|Divisão de um território.|distrito|Vota em outra circunscrição.
+circunstância|f|Condição em que algo acontece.|situação|Nas circunstâncias, fez bem.
+circunstancial|a|Que depende do momento.|ocasional|Foi uma aliança circunstancial.
+circunstante|s|Quem está presente.|assistente|Os circunstantes aplaudiram.
+círio|m|Vela grande de cera.|vela|Acendeu um círio.
+cirrose|f|Doença grave do fígado.||Morreu de cirrose.
+cirurgia|f|Operação médica.|operação|A cirurgia correu bem.
+cirurgião|m|Médico que opera.||O cirurgião saiu da sala.
+cirúrgico|a|De cirurgia; muito preciso.|preciso|Fez um corte cirúrgico no texto.
+cisalhar|v|Cortar como tesoura.|cortar|A máquina vai cisalhar a chapa.
+cisão|f|Divisão.|ruptura|Houve uma cisão no partido.
+ciscar|v|Revolver a terra como a galinha.|esgravatar|A galinha foi ciscar no quintal.
+cisco|m|Pequeno grão de sujeira.|argueiro|Entrou um cisco no olho.
+cisne|m|Ave branca de pescoço longo.||O cisne deslizava no lago.
+citação|f|Trecho de outro autor repetido.|menção|O livro abre com uma citação.
+citar|v|Repetir o que outro disse; mencionar.|mencionar|Gosta de citar poetas.
+cítara|f|Antigo instrumento de cordas.||Tocou cítara.
+cítrico|a|Como limão ou laranja.||Sentiu um aroma cítrico.
+cível|a|Da justiça que trata de direitos entre pessoas.||Entrou com ação cível.
+cívico|a|Do cidadão e da pátria.|patriótico|Cumpriu um dever cívico.
+civil|a|Que não é militar nem religioso.||Casaram no civil.
+civilidade|f|Boa educação.|cortesia|Faltou civilidade.
+civilização|f|Modo de vida de um povo desenvolvido.|cultura|Estuda a civilização egípcia.
+civilizar|v|Tornar mais educado ou desenvolvido.|educar|Quiseram civilizar à força.
+civismo|m|Dedicação ao país.|patriotismo|Deu prova de civismo.
+clã|m|Grupo de famílias aparentadas.|tribo|O clã se reuniu.
+clangor|m|Som forte de trombeta.||Ouviu o clangor dos clarins.
+claque|f|Grupo pago para aplaudir.||A claque bateu palmas.
+claquete|f|Placa que marca o começo da filmagem.||Bateu a claquete.
+clara|f|Parte transparente do ovo.||Bateu a clara em neve.
+claraboia|f|Janela no teto.||A luz entrava pela claraboia.
+clarão|m|Luz forte e repentina.|lampejo|Um clarão iluminou o céu.
+clareza|f|Qualidade do que se entende bem.|nitidez|Escreve com clareza.
+claridade|f|Luz.|luminosidade|A claridade o acordou.
+clarinete|m|Instrumento de sopro de madeira.||Toca clarinete.
+clarividente|a|Que enxerga longe.|perspicaz|Era um líder clarividente.
+claro|a|Cheio de luz; fácil de entender.|nítido|O texto é claro.
+classe|f|Grupo de mesma categoria; turma.|categoria|A classe saiu para o recreio.
+clássico|a|Que serve de modelo e não envelhece.|consagrado|É um clássico da literatura.
+classificação|f|Ato de separar por grupos.|ordem|Veja a classificação.
+classificar|v|Separar em grupos.|catalogar|Vou classificar os livros.
+claudicar|v|Mancar ou vacilar.|coxear|O velho passou a claudicar.
+claustrofobia|f|Medo de lugares fechados.||Tem claustrofobia.
+cláusula|f|Cada item de um contrato.|artigo|Leia a cláusula três.
+clava|f|Pau grosso usado como arma.|porrete|O gigante ergueu a clava.
+clave|f|Sinal no começo da pauta musical.||Desenhou a clave de sol.
+clavicórdio|m|Antigo instrumento de teclado.||Tocava clavicórdio.
+clavícula|f|Osso entre o peito e o ombro.||Quebrou a clavícula.
+clérigo|m|Homem da Igreja.|sacerdote|Um clérigo leu o salmo.
+clero|m|Conjunto dos religiosos da Igreja.||O clero tinha muito poder.
+clichê|m|Ideia repetida demais.|chavão|O final é um clichê.
+cliente|s|Quem compra ou contrata.|freguês|A cliente voltou.
+clientela|f|Conjunto de clientes.|freguesia|A livraria tem boa clientela.
+clima|m|Condições do tempo; ambiente.|atmosfera|O clima é de suspense.
+climático|a|Do clima.||Falou das mudanças climáticas.
+clímax|m|Ponto mais alto da história.|auge|O clímax vem no fim.
+clínica|f|Lugar de atendimento médico.||Foi à clínica.
+clínico|a|Do tratamento de doentes.||Tem olho clínico.
+clipe|m|Peça que prende papéis; vídeo de música.||Prendeu as folhas com um clipe.
+clivagem|f|Divisão profunda.|separação|Há uma clivagem na sociedade.
+cloaca|f|Fossa ou esgoto.|esgoto|A rua era uma cloaca.
+clonar|v|Fazer cópia idêntica.|copiar|Tentaram clonar o cartão.
+cloro|m|Substância que desinfeta.||A piscina cheirava a cloro.
+clorofila|f|Substância verde das plantas.||A clorofila capta a luz.
+clube|m|Associação de pessoas com um interesse.|grêmio|Entrou num clube de leitura.
+coabitar|v|Morar junto.|conviver|Passaram a coabitar.
+coado|a|Passado pelo coador.|filtrado|Bebeu café coado.
+coador|m|Filtro de pano ou papel.|filtro|Trocou o coador.
+coagular|v|Engrossar, virar coalho.|coalhar|O sangue vai coagular.
+coágulo|m|Massa de sangue endurecido.||Formou-se um coágulo.
+coalhada|f|Leite engrossado.||Comeu coalhada com mel.
+coalho|m|Substância que faz o leite virar queijo.||Pôs coalho no leite.
+coalizão|f|União de grupos.|aliança|Formaram uma coalizão.
+coar|v|Passar por filtro.|filtrar|Vá coar o suco.
+coautor|s|Quem escreve junto com outro.||Ela é coautora do livro.
+coaxar|v|Fazer o som do sapo.||Os sapos começaram a coaxar.
+coaxo|m|Voz do sapo ou da rã.||Ouviu o coaxo no brejo.
+cobaia|f|Animal ou pessoa usados em testes.||Serviu de cobaia.
+cobalto|m|Metal usado para dar cor azul.||O vaso tem azul de cobalto.
+coberta|f|Pano que cobre a cama.|cobertor|Puxou a coberta.
+coberto|a|Protegido por algo em cima.|tapado|O pátio é coberto.
+cobertor|m|Pano grosso para aquecer.|manta|Leu debaixo do cobertor.
+cobertura|f|Aquilo que cobre; reportagem.|revestimento|O bolo tem cobertura de chocolate.
+cobiçoso|a|Cheio de cobiça.|ganancioso|Lançou um olhar cobiçoso.
+cobra|f|Réptil sem patas.|serpente|Viu uma cobra.
+cobrador|s|Quem cobra pagamento ou passagem.||O cobrador deu o troco.
+cobrança|f|Pedido de pagamento; exigência.|exigência|Recebeu a cobrança.
+cobrar|v|Pedir o que é devido.|exigir|Veio cobrar a dívida.
+cobre|m|Metal avermelhado.||O tacho é de cobre.
+cobro|m|Usa-se em "pôr cobro": acabar com algo.|fim|Quis pôr cobro à desordem.
+coca|f|Planta da América do Sul.||Mascavam folhas de coca.
+coça|f|Surra.|sova|Levou uma coça.
+cocada|f|Doce de coco.||Comprou cocada na feira.
+cocar|m|Enfeite de penas para a cabeça.||O cacique usava um cocar.
+coçar|v|Passar as unhas na pele.|esfregar|Começou a coçar a picada.
+cócegas|f|Sensação que faz rir ao toque.|titilação|Sente cócegas nos pés.
+coceira|f|Vontade de coçar.|comichão|O mosquito deixou coceira.
+coche|m|Carruagem antiga.|carruagem|O rei desceu do coche.
+cocheiro|s|Quem guia carruagem.||O cocheiro puxou as rédeas.
+cochicho|m|Fala em voz baixa.|sussurro|Ouviu cochichos.
+cochilo|m|Sono curto.|soneca|Tirou um cochilo.
+cocho|m|Vasilha comprida onde o gado come.||Encheu o cocho.
+cociente|m|Resultado de uma divisão.||O cociente é cinco.
+coco|m|Fruto do coqueiro.||Bebeu água de coco.
+cócoras|f|Posição agachada sobre os calcanhares.||Ficou de cócoras.
+cocorocó|m|Canto do galo.||O cocorocó acordou a vila.
+cocuruto|m|Alto da cabeça.|topo|Levou um tapa no cocuruto.
+codinome|m|Nome falso usado para esconder o verdadeiro.|pseudônimo|O espião tinha um codinome.
+código|m|Conjunto de sinais ou leis.|cifra|Decifrou o código.
+codorna|f|Ave pequena que põe ovos pintados.||Comeu ovos de codorna.
+coeficiente|m|Número que multiplica outro.|índice|Calcule o coeficiente.
+coelho|m|Animal de orelhas compridas.|lebre|O coelho entrou na toca.
+coerção|f|Ato de obrigar pela força.|repressão|Agiu sem coerção.
+coerência|f|Ligação lógica entre as partes.|nexo|A história tem coerência.
+coexistir|v|Existir ao mesmo tempo.|conviver|As duas versões podem coexistir.
+coevo|a|Da mesma época.|contemporâneo|É um autor coevo de Machado.
+cofiar|v|Alisar a barba com a mão.|alisar|Pôs-se a cofiar o bigode.
+cofre|m|Caixa forte para guardar valores.||Abriu o cofre.
+cognato|a|Que tem a mesma origem.|aparentado|Mar e marinho são cognatos.
+cognitivo|a|Do conhecimento e do pensamento.||Ler traz ganhos cognitivos.
+cognome|m|Apelido.|alcunha|Recebeu o cognome de Justo.
+cogumelo|m|Fungo com chapéu.||Colheu cogumelos.
+coice|m|Golpe com a pata traseira.||O burro deu um coice.
+coincidir|v|Acontecer ao mesmo tempo.|concordar|As datas vão coincidir.
+cola|f|Substância que gruda.|grude|Passou cola no papel.
+colaboração|f|Trabalho feito em conjunto.|parceria|Agradeceu a colaboração.
+colaborar|v|Trabalhar junto.|cooperar|Vai colaborar com a revista.
+colação|f|Ato de conceder grau.||Foi à colação de grau.
+colagem|f|Obra feita colando recortes.||Fez uma colagem.
+colapso|m|Queda ou falência repentina.|derrocada|A ponte entrou em colapso.
+colarinho|m|Gola da camisa.|gola|Abriu o colarinho.
+colateral|a|Que vem ao lado; indireto.|indireto|O remédio tem efeito colateral.
+colcha|f|Pano que enfeita a cama.|coberta|Estendeu a colcha de retalhos.
+colchão|m|Base macia da cama.||Virou o colchão.
+colcheia|f|Figura musical de curta duração.||Toque duas colcheias.
+colchete|m|Gancho de prender roupa; sinal de pontuação.||Pôs a nota entre colchetes.
+coldre|m|Estojo de arma na cintura.||Tirou o revólver do coldre.
+coleção|f|Conjunto de coisas reunidas.|acervo|Tem uma coleção de marcadores.
+colecionador|s|Quem junta coleções.||O colecionador achou o selo raro.
+colega|s|Quem estuda ou trabalha junto.|companheiro|O colega emprestou o livro.
+colégio|m|Escola.|escola|Estudou num colégio público.
+coleira|f|Tira no pescoço do animal.||O cão arrebentou a coleira.
+cólera|f|Raiva intensa; doença grave.|ira|Ficou tomado de cólera.
+colesterol|m|Gordura presente no sangue.||Mediu o colesterol.
+coleta|f|Ato de recolher.|recolha|Houve coleta de livros.
+colete|m|Peça sem mangas usada sobre a camisa.||Vestiu o colete.
+coletânea|f|Reunião de textos.|antologia|Saiu uma coletânea de contos.
+coletar|v|Recolher.|reunir|Foi coletar depoimentos.
+coletividade|f|Grupo como um todo.|comunidade|Pensa na coletividade.
+coletivo|a|De muitas pessoas.|comum|É um trabalho coletivo.
+coletor|s|Quem recolhe.||O coletor passou cedo.
+colheita|f|Ato de apanhar o que se plantou.|safra|A colheita foi boa.
+colherada|f|Quantidade que cabe numa colher.||Pôs uma colherada de mel.
+colibri|m|Beija-flor.|beija-flor|Um colibri visitou a flor.
+cólica|f|Dor forte na barriga.||Teve cólica.
+colidir|v|Bater um no outro.|chocar|Os carros quase vieram a colidir.
+coligação|f|União de partidos ou grupos.|aliança|Venceu a coligação.
+coligar|v|Unir para um fim.|aliar|Decidiram se coligar.
+colírio|m|Remédio em gotas para os olhos.||Pingou colírio.
+colmatar|v|Preencher uma falha.|preencher|Quis colmatar a lacuna.
+colmeia|f|Casa das abelhas.|cortiço|A colmeia está cheia de mel.
+colmilho|m|Dente canino grande.|presa|O lobo mostrou os colmilhos.
+colo|m|Parte das pernas de quem está sentado; pescoço.|regaço|A criança dormiu no colo.
+colocação|f|Posição; emprego.|posição|Ficou em boa colocação.
+colocar|v|Pôr em um lugar.|pôr|Vou colocar o livro na estante.
+colombiano|a|Da Colômbia.||García Márquez era colombiano.
+colônia|f|Território dominado; grupo de imigrantes; perfume.||O Brasil foi colônia.
+colonial|a|Da época da colônia.||Visitou um casarão colonial.
+colonizador|s|Quem ocupa e domina uma terra.||Os colonizadores chegaram pelo mar.
+colonizar|v|Ocupar e povoar uma terra.|povoar|Querem colonizar Marte.
+colono|s|Quem cultiva terra em colônia.|lavrador|O colono plantou café.
+coloquial|a|Da conversa do dia a dia.|informal|Escreve em tom coloquial.
+coloração|f|Cor que algo tem.|tonalidade|A folha mudou de coloração.
+colorido|a|Cheio de cores.|multicor|Fez um desenho colorido.
+colorir|v|Dar cor.|pintar|A menina foi colorir o mapa.
+colosso|m|Estátua ou coisa gigante.|gigante|O livro é um colosso.
+colubrina|f|Antigo canhão comprido e fino.||A nau tinha colubrinas.
+coluna|f|Pilar; texto fixo num jornal; espinha.|pilar|Escreve uma coluna semanal.
+colunista|s|Quem escreve coluna.|cronista|A colunista falou do livro.
+coma|f|Estado de inconsciência profunda.||Ficou em coma.
+comadre|f|Madrinha do filho de alguém.||A comadre trouxe um bolo.
+comandante|s|Quem comanda.|chefe|O comandante avisou a tripulação.
+comando|m|Ato de mandar.|chefia|Assumiu o comando.
+combalir|v|Enfraquecer.|abalar|A doença veio combalir o velho.
+combatente|s|Quem luta.|guerreiro|Os combatentes recuaram.
+combater|v|Lutar contra.|enfrentar|Precisam combater a fome.
+combinação|f|Junção; acordo; roupa de baixo.|arranjo|A combinação de cores é boa.
+combinar|v|Juntar ou acertar.|acordar|Vamos combinar um encontro.
+comboio|m|Fila de veículos; trem.|trem|O comboio partiu.
+comburente|a|Que ajuda a queimar.||O oxigênio é comburente.
+combustão|f|Ato de queimar.|queima|A combustão solta calor.
+combustível|m|O que se queima para dar energia.||Faltou combustível.
+começar|v|Dar início.|iniciar|Vou começar outro livro.
+começo|m|Início.|princípio|O começo é lento.
+comédia|f|Peça ou filme para fazer rir.||Assistiu a uma comédia.
+comediante|s|Quem faz comédia.|humorista|O comediante subiu ao palco.
+comedimento|m|Moderação.|sobriedade|Falou com comedimento.
+comediógrafo|s|Autor de comédias.||Estuda um comediógrafo grego.
+comemorar|v|Festejar.|celebrar|Vamos comemorar.
+comemorativo|a|Que celebra uma data.||Saiu uma edição comemorativa.
+comenda|f|Condecoração.|medalha|Recebeu uma comenda.
+comendador|s|Quem recebeu uma comenda.||O comendador deu um jantar.
+comentar|v|Dar opinião.|observar|Quero comentar o capítulo.
+comentário|m|Observação sobre algo.|observação|Deixou um comentário.
+comentarista|s|Quem comenta por profissão.||O comentarista analisou o jogo.
+comer|v|Mastigar e engolir.|alimentar-se|Parou para comer.
+comercial|a|Do comércio.|mercantil|Fica na rua comercial.
+comerciante|s|Quem compra e vende.|negociante|O comerciante abriu a loja.
+comercializar|v|Pôr à venda.|vender|Vão comercializar o livro.
+comércio|m|Compra e venda.|negócio|O comércio fechou cedo.
+comestível|a|Que se pode comer.|alimentício|Esse cogumelo é comestível.
+cometa|m|Astro com cauda luminosa.||Viu o cometa passar.
+cometer|v|Fazer um erro ou crime.|praticar|Não vá cometer o mesmo erro.
+cometimento|m|Empreendimento difícil.|façanha|Foi um grande cometimento.
+comichão|f|Coceira; desejo inquieto.|coceira|Sentiu comichão nas costas.
+comício|m|Reunião política ao ar livre.||Falou no comício.
+cômico|a|Que faz rir.|engraçado|Foi uma cena cômica.
+comida|f|O que se come.|alimento|A comida está pronta.
+comigo|d|Na minha companhia.||Venha comigo.
+comilança|f|Refeição exagerada.|banquete|Depois da comilança, dormiu.
+comilão|a|Que come muito.|glutão|É um gato comilão.
+cominho|m|Tempero de cheiro forte.||Pôs cominho no feijão.
+comiserar|v|Sentir pena.|compadecer|Veio a comiserar-se do preso.
+comissão|f|Grupo encarregado; pagamento por venda.|junta|A comissão decidiu.
+comissário|s|Quem tem um encargo; policial.|delegado|O comissário investigou o caso.
+comitê|m|Grupo que cuida de um assunto.|comissão|O comitê aprovou.
+comitiva|f|Grupo que acompanha alguém.|séquito|A comitiva chegou.
+cômoda|f|Móvel com gavetas.||Guardou a carta na cômoda.
+comodidade|f|Conforto.|conveniência|Escolheu pela comodidade.
+cômodo|m|Cada divisão de uma casa.|aposento|A casa tem cinco cômodos.
+comodoro|m|Chefe de um clube náutico ou de navios.||O comodoro abriu a regata.
+comovente|a|Que emociona.|tocante|É uma história comovente.
+compactar|v|Apertar para ocupar menos espaço.|comprimir|Vai compactar o arquivo.
+compacto|a|Apertado, pequeno.|denso|É uma edição compacta.
+compadecer|v|Sentir pena.|apiedar|Veio a se compadecer do mendigo.
+companheirismo|m|Laço de quem partilha a vida.|camaradagem|O companheirismo os uniu.
+companheiro|s|Quem acompanha.|parceiro|O cão é seu companheiro.
+companhia|f|Presença junto de alguém; empresa.|convívio|Gosta da companhia dos livros.
+comparação|f|Ato de ver semelhanças e diferenças.|paralelo|Fez uma comparação.
+comparar|v|Examinar lado a lado.|confrontar|Vamos comparar as versões.
+comparativo|a|Que compara.||Fez um estudo comparativo.
+comparsa|s|Cúmplice.|parceiro|O ladrão tinha um comparsa.
+compartimento|m|Divisão de um espaço.|repartição|A mala tem um compartimento secreto.
+compasso|m|Ritmo; instrumento de traçar círculos.|cadência|A música tem compasso lento.
+compatível|a|Que pode existir junto.|conciliável|Os horários são compatíveis.
+compatriota|s|Quem é do mesmo país.|conterrâneo|Encontrou um compatriota.
+compensação|f|Aquilo que equilibra uma perda.|recompensa|Recebeu uma compensação.
+competência|f|Capacidade de fazer bem.|aptidão|Mostrou competência.
+competente|a|Que sabe o que faz.|capaz|É um revisor competente.
+competição|f|Disputa.|concorrência|Entrou na competição.
+competir|v|Disputar.|concorrer|Vão competir pelo prêmio.
+compilação|f|Reunião de textos.|coletânea|É uma compilação de cartas.
+complementar|a|Que completa.|suplementar|Leu o material complementar.
+complemento|m|O que completa.|acréscimo|O mapa é um complemento.
+completo|a|Inteiro, sem falta.|total|É a obra completa.
+complexidade|f|Qualidade do que tem muitas partes.|intricamento|A trama tem complexidade.
+complicação|f|Dificuldade.|embaraço|Surgiu uma complicação.
+complicar|v|Tornar difícil.|dificultar|Não vá complicar.
+complô|m|Plano secreto contra alguém.|conspiração|Descobriram o complô.
+componente|s|Parte de um todo.|elemento|Cada componente do grupo falou.
+comporta|f|Porta que controla a água.|eclusa|Abriram as comportas.
+comportamento|m|Modo de agir.|conduta|Elogiou o comportamento.
+comportar|v|Admitir; agir de certo modo.|portar|Precisa se comportar.
+composição|f|Obra criada; modo como algo é formado.|redação|A composição ganhou nota dez.
+compositor|s|Quem cria músicas.|autor|O compositor tocou ao piano.
+composto|a|Formado de várias partes.|misto|É uma palavra composta.
+compota|f|Doce de fruta em calda.||Fez compota de figo.
+compra|f|Ato de adquirir pagando.|aquisição|Fez uma boa compra.
+comprador|s|Quem compra.|freguês|O comprador pechinchou.
+comprar|v|Adquirir pagando.|adquirir|Vou comprar o livro.
+comprazer|v|Sentir prazer em algo.|deleitar|Passou a comprazer-se na solidão.
+compreender|v|Entender.|entender|Custou a compreender.
+compreensão|f|Entendimento.|entendimento|Agradeceu a compreensão.
+compreensível|a|Que se entende.|inteligível|É um erro compreensível.
+compressão|f|Aperto.|pressão|A compressão reduz o volume.
+comprido|a|Longo.|extenso|O corredor é comprido.
+comprimento|m|Medida de ponta a ponta.|extensão|Mediu o comprimento.
+comprimido|m|Remédio em pastilha.|pílula|Tomou um comprimido.
+comprimir|v|Apertar.|espremer|Teve que comprimir o texto.
+comprometer|v|Obrigar-se; pôr em risco.|arriscar|O erro pode comprometer tudo.
+compromisso|m|Obrigação assumida.|acordo|Tenho um compromisso.
+comprovante|m|Papel que prova algo.|recibo|Guarde o comprovante.
+comprovar|v|Mostrar que é verdade.|confirmar|Foi comprovar os dados.
+compulsão|f|Impulso difícil de controlar.|obsessão|Comprar livros virou compulsão.
+compulsivo|a|Que age por impulso incontrolável.||É um leitor compulsivo.
+computador|m|Máquina que processa dados.||Ligou o computador.
+computar|v|Contar.|calcular|Faltava computar os votos.
+cômputo|m|Contagem.|cálculo|No cômputo geral, foi bom.
+comunhão|f|Sacramento; partilha.|união|Sentiu comunhão com o autor.
+comunicação|f|Troca de mensagens.|contato|Faltou comunicação.
+comunicado|m|Aviso oficial.|aviso|Publicaram um comunicado.
+comunicar|v|Fazer saber.|avisar|Vou comunicar a decisão.
+comunidade|f|Grupo que vive ou age junto.|sociedade|A comunidade ajudou.
+comunismo|m|Sistema em que os bens são de todos.||O livro discute o comunismo.
+comunista|s|Quem defende o comunismo.||O avô era comunista.
+comunitário|a|Da comunidade.|coletivo|Há uma biblioteca comunitária.
+cedro|m|Árvore de madeira cheirosa e durável.||A porta é de cedro.
+celofane|m|Papel fino e transparente.||Embrulhou a cesta em celofane.
+celuloide|m|Material usado em filmes antigos.||O filme era de celuloide.
+cenáculo|m|Grupo de artistas que se reúne; sala da ceia de Cristo.||Frequentava um cenáculo literário.
+censurável|a|Que merece reprovação.|reprovável|Teve um gesto censurável.
+centrífugo|a|Que se afasta do centro.||A força centrífuga empurra para fora.
+cercania|f|Arredores.|vizinhança|Mora nas cercanias da cidade.
+cervejaria|f|Lugar que faz ou vende cerveja.||Foram à cervejaria.
+chamejar|v|Soltar chamas ou brilhar muito.|flamejar|Os olhos pareciam chamejar.
+chaneza|f|Simplicidade no trato.|lhaneza|Falou com chaneza.
+chapelaria|f|Loja de chapéus.||A chapelaria fechou.
+chifrada|f|Golpe de chifre.|cornada|Levou uma chifrada.
+chuvarada|f|Chuva forte.|aguaceiro|Pegaram uma chuvarada.
+ciciar|v|Falar ou soprar baixinho.|sussurrar|O vento punha-se a ciciar.
+ciclópico|a|Gigantesco.|colossal|Era uma obra ciclópica.
+cientificar|v|Dar ciência, informar.|avisar|Vão cientificar os sócios.
+cilício|m|Peça áspera usada como penitência.||O monge usava cilício.
+cilindrada|f|Capacidade dos cilindros do motor.||A moto tem alta cilindrada.
+cinematografia|f|Arte de fazer filmes.||Admira a cinematografia francesa.
+circunvizinho|a|Que fica em volta.|próximo|Vieram das vilas circunvizinhas.
+citadino|a|Da cidade.|urbano|Tinha hábitos citadinos.
+clamoroso|a|Muito evidente e grave.|gritante|Foi uma injustiça clamorosa.
+colmado|m|Cabana coberta de palha.|choupana|Dormiu num colmado.
+colunata|f|Fileira de colunas.||O templo tem uma colunata.
+combalido|a|Enfraquecido.|abatido|Voltou combalido da viagem.
+combativo|a|Que gosta de lutar por ideias.|aguerrido|É um jornalista combativo.
+comedouro|m|Lugar onde os animais comem.|cocho|Encheu o comedouro.
+comodismo|m|Apego ao próprio conforto.|acomodação|Venceu o comodismo.
+comodista|a|Que evita esforço.|acomodado|É um sujeito comodista.
+compassivo|a|Que sente compaixão.|piedoso|Era um médico compassivo.
+compita|f|Usa-se em "à compita": disputando.||Aplaudiam à compita.
+compressa|f|Pano dobrado posto sobre o corpo.||Pôs uma compressa fria.
+compunção|f|Arrependimento sincero.|contrição|Confessou com compunção.
+compungir|v|Causar pena ou remorso.|afligir|A cena veio compungir a todos.
+comunicativo|a|Que conversa com facilidade.|expansivo|É uma menina comunicativa.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
