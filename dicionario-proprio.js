@@ -11884,6 +11884,1007 @@ amendoado|a|Em forma de amêndoa.||Tinha olhos amendoados.
 amigar-se|v|Juntar-se sem casar.|amancebar-se|O casal amigou-se.
 amiseração|f|Compaixão.|piedade|Olhou com amiseração.
 amostragem|f|Escolha de amostras.||Fizeram uma amostragem.
+amurar|v|Murar; prender a vela do navio.|murar|Amuraram o quintal.
+anã|f|Mulher de estatura muito baixa.||A anã do conto guardava a chave.
+anabatista|s|Quem segue a doutrina do novo batismo.||O livro fala dos anabatistas.
+anabólico|a|Que ajuda a construir tecidos.||Proibiram o anabólico.
+anacronismo|m|Erro de pôr algo na época errada.||Um relógio em Roma é anacronismo.
+anáfora|f|Repetição de palavra no início das frases.||O poema usa anáfora.
+anagrama|m|Palavra feita com as letras de outra.||Roma é anagrama de amor.
+anágua|f|Saia de baixo.|combinação|A anágua aparecia.
+anais|m|Registro de fatos ano a ano.|crônica|Ficou nos anais da cidade.
+analfabeto|a|Que não sabe ler.|iletrado|O avô era analfabeto.
+analgésico|m|Remédio contra a dor.||Tomou um analgésico.
+analisar|v|Examinar com atenção.|examinar|Analisou o poema.
+análise|f|Exame em partes.|exame|Fez uma análise do texto.
+analista|s|Quem analisa.||O analista deu o parecer.
+analítico|a|Que examina em partes.|minucioso|Tinha mente analítica.
+analogia|f|Comparação por semelhança.|semelhança|Fez uma analogia com o mar.
+ananás|m|Abacaxi.|abacaxi|Cortou o ananás.
+anão|m|Pessoa de estatura muito baixa.||O conto fala de sete anões.
+anarquia|f|Falta de governo; desordem.|caos|A vila caiu na anarquia.
+anarquista|s|Quem é contra todo governo.|libertário|O avô era anarquista.
+anatematizar|v|Condenar, amaldiçoar.|excomungar|Anatematizaram o herege.
+anatomia|f|Estudo das partes do corpo.||Estudou anatomia.
+anavalhado|a|Ferido com navalha.||Tinha o rosto anavalhado.
+anca|f|Quadril.|quadril|O cavalo sacudiu as ancas.
+ancho|a|Largo; vaidoso.|ufano|Saiu ancho com o elogio.
+anchova|f|Peixe pequeno salgado.||Pôs anchovas na pizza.
+ancinho|m|Ferramenta de dentes para juntar folhas.|rastelo|Juntou a palha com o ancinho.
+âncora|f|Peça que prende o navio ao fundo.||Lançaram a âncora.
+ancoradouro|m|Lugar de ancorar.|fundeadouro|O ancoradouro era seguro.
+andadura|f|Modo de andar.|passo|O cavalo tinha andadura macia.
+andaime|m|Estrado para trabalhar no alto.||O pintor subiu no andaime.
+andamento|m|O modo como algo avança.|marcha|Acompanhou o andamento.
+andante|a|Que anda sempre.|errante|Era um cavaleiro andante.
+andar|v|Caminhar.|caminhar|Andou a tarde toda.
+andarilho|m|Quem anda muito.|caminhante|Um andarilho pediu água.
+andas|f|Pernas de pau; padiola.|pernas de pau|O artista andava de andas.
+andino|a|Dos Andes.||Visitou uma aldeia andina.
+andor|m|Estrado que leva a imagem na procissão.||Carregaram o andor.
+andorinha|f|Ave de cauda em forquilha.||Uma andorinha só não faz verão.
+andrajoso|a|Vestido de trapos.|maltrapilho|Surgiu um homem andrajoso.
+androide|m|Robô com forma humana.||O romance tem um androide.
+andrógino|a|Com traços de homem e mulher.||Tinha beleza andrógina.
+anedota|f|Historinha engraçada.|piada|Contou uma anedota.
+anedótico|a|De anedota; sem prova.|curioso|É um relato anedótico.
+anel|m|Aro que se usa no dedo.|aliança|Perdeu o anel.
+anemia|f|Falta de sangue bom.||O médico achou anemia.
+anêmico|a|Com anemia; sem força.|débil|Fez um aplauso anêmico.
+anêmona|f|Flor ou animal do mar.||A anêmona ondulava.
+anestesia|f|Perda da sensação de dor.||Tomou anestesia.
+anestesiar|v|Tirar a dor ou a sensibilidade.|insensibilizar|O frio anestesiou os dedos.
+aneurisma|m|Dilatação de uma artéria.||Morreu de um aneurisma.
+anexim|m|Ditado popular.|provérbio|O avô tinha um anexim para tudo.
+anexo|m|O que vai junto.|apêndice|Leu o anexo.
+anfíbio|a|Que vive na água e na terra.||O sapo é anfíbio.
+anfiteatro|m|Teatro redondo com degraus.||Reuniram-se no anfiteatro.
+anfitrião|m|Quem recebe convidados.|hospedeiro|O anfitrião abriu a porta.
+ânfora|f|Vaso antigo de duas asas.||Guardavam vinho em ânforas.
+angélica|f|Flor branca muito cheirosa.||O quarto cheirava a angélica.
+angina|f|Dor no peito ou inflamação da garganta.||Sofria de angina.
+angústia|f|Aflição que aperta o peito.|ansiedade|Sentia angústia.
+angustiar|v|Causar angústia.|afligir|A demora o angustiava.
+anho|m|Cordeiro.|cordeiro|Assaram um anho.
+anil|m|Azul forte; corante.|índigo|O céu estava cor de anil.
+animação|f|Vida, entusiasmo.|vivacidade|Falava com animação.
+animado|a|Cheio de vida.|alegre|Era uma festa animada.
+animador|a|Que dá ânimo.|encorajador|Veio uma notícia animadora.
+animadversão|f|Censura, antipatia.|reprovação|Olhou com animadversão.
+animal|m|Ser vivo que se move e sente.|bicho|Gostava de animais.
+animalesco|a|De animal; brutal.|bestial|Soltou um grito animalesco.
+animar|v|Dar ânimo.|encorajar|A música o animou.
+anímico|a|Da alma.|psíquico|Vivia um conflito anímico.
+animismo|m|Crença em que tudo tem alma.||O ensaio trata do animismo.
+ânimo|m|Disposição, coragem.|alento|Perdeu o ânimo.
+animoso|a|Corajoso.|valente|Era um rapaz animoso.
+aninhar|v|Acomodar como em ninho.|abrigar|O gato se aninhou no colo.
+aniquilação|f|Destruição total.|extermínio|Temiam a aniquilação.
+anis|m|Planta de sementes perfumadas.|erva-doce|Fez licor de anis.
+anistia|f|Perdão dado pelo governo.|indulto|Pediram anistia.
+aniversariar|v|Fazer anos.||Aniversariou em maio.
+aniversário|m|Dia em que se completa um ano.|natalício|Ganhou um livro no aniversário.
+anjo|m|Ser celeste; pessoa muito boa.|querubim|Dormia como um anjo.
+ano|m|Doze meses.||Leu trinta livros no ano.
+anódino|a|Sem importância; que acalma a dor.|insípido|Fez um comentário anódino.
+anoitecer|v|Cair a noite.||Anoiteceu cedo.
+anojar|v|Enojar; pôr de luto.|enojar|O cheiro o anojava.
+anomalia|f|Algo fora do normal.|irregularidade|Notou uma anomalia.
+anômalo|a|Fora do normal.|irregular|Teve um comportamento anômalo.
+anonimato|m|Condição de não ter o nome conhecido.||Preferiu o anonimato.
+anorexia|f|Recusa doentia de comer.||O romance trata da anorexia.
+anormal|a|Fora da regra.|incomum|Fazia um calor anormal.
+anotação|f|Nota escrita.|apontamento|Fez uma anotação.
+anotar|v|Tomar nota.|apontar|Anotou a página.
+ânsia|f|Aflição, desejo ou enjoo.|avidez|Leu o final com ânsia.
+ansiedade|f|Inquietação pelo que virá.|aflição|A ansiedade tirou o sono.
+ansioso|a|Inquieto de espera.|impaciente|Ficou ansioso.
+anspeçada|m|Antigo posto abaixo de cabo.||O anspeçada montava guarda.
+anta|f|Grande mamífero do mato; monumento de pedra.||Uma anta cruzou o rio.
+antagonismo|m|Oposição.|rivalidade|Havia antagonismo entre eles.
+antagonista|s|Adversário; quem se opõe ao herói.|oponente|O antagonista é o capitão.
+antanho|d|Antigamente.|outrora|Lembrava costumes de antanho.
+antártico|a|Do polo sul.||Estudou o continente antártico.
+antebraço|m|Parte entre o cotovelo e o pulso.||Apoiou o antebraço na mesa.
+antecâmara|f|Sala antes da principal.|vestíbulo|Esperou na antecâmara.
+antecedência|f|Ato de vir antes.|anterioridade|Avisou com antecedência.
+antecedente|m|O que veio antes.|precedente|Investigaram os antecedentes.
+anteceder|v|Vir antes.|preceder|O trovão antecedeu a chuva.
+antecessor|m|Quem veio antes no cargo.|predecessor|Elogiou o antecessor.
+antecipação|f|Ato de fazer antes.||Comprou com antecipação.
+antediluviano|a|Muito antigo.|arcaico|Era um carro antediluviano.
+antegozar|v|Gozar de antemão.||Antegozava as férias.
+antemanhã|f|Pouco antes do amanhecer.|madrugada|Saiu na antemanhã.
+antemão|d|Usado em "de antemão": antes, já.|previamente|Sabia de antemão.
+antena|f|Peça que capta sinais; órgão de inseto.||A formiga mexia as antenas.
+anteontem|d|Antes de ontem.||Chegou anteontem.
+anteparar|v|Proteger, deter.|resguardar|Anteparou o golpe.
+anteparo|m|O que protege.|resguardo|Pôs um anteparo no fogo.
+antepasto|m|Entrada da refeição.|entrada|Serviram o antepasto.
+antepenúltimo|a|Que vem antes do penúltimo.||Leu o antepenúltimo capítulo.
+antepor|v|Pôr antes.|preferir|Antepôs o dever ao prazer.
+anteprojeto|m|Primeiro esboço de projeto.|esboço|Apresentou um anteprojeto.
+anterior|a|Que veio antes.|precedente|Releu a página anterior.
+anterioridade|f|Qualidade de vir antes.|precedência|Provou a anterioridade da ideia.
+antes|d|Em tempo anterior.||Cheguei antes.
+antessala|f|Sala de espera.|antecâmara|Aguardou na antessala.
+antevisão|f|Visão do futuro.|previsão|Teve uma antevisão.
+antialérgico|m|Remédio contra alergia.||Tomou um antialérgico.
+antibiótico|m|Remédio contra bactérias.||Receitaram antibiótico.
+anticlímax|m|Final que decepciona.|decepção|O desfecho foi um anticlímax.
+anticristo|m|O inimigo de Cristo.||O pregador falava do anticristo.
+antídoto|m|Remédio contra veneno.|contraveneno|Procurou o antídoto.
+antífona|f|Verso cantado antes de um salmo.||O coro entoou a antífona.
+antigamente|d|Em tempos passados.|outrora|Antigamente se escrevia à mão.
+antigo|a|De muito tempo.|velho|Achou um mapa antigo.
+antiguidade|f|Tempo remoto; objeto antigo.|velhice|Estudou a Antiguidade.
+anti-herói|m|Protagonista sem virtudes de herói.||O livro tem um anti-herói.
+antílope|m|Animal veloz de chifres.||Um antílope saltou.
+antinomia|f|Contradição entre duas ideias.|oposição|O ensaio expõe uma antinomia.
+antipatia|f|Aversão.|repulsa|Sentiu antipatia.
+antípoda|a|Do lado oposto; contrário.|oposto|Tinham gênios antípodas.
+antiquário|m|Quem vende coisas antigas.||Achou o relógio num antiquário.
+antiquíssimo|a|Muito antigo.|vetusto|É um costume antiquíssimo.
+antirrábico|a|Contra a raiva.||Tomou vacina antirrábica.
+antissemitismo|m|Ódio aos judeus.||O livro denuncia o antissemitismo.
+antisséptico|m|Que mata germes.|desinfetante|Passou antisséptico.
+antissocial|a|Que evita ou fere o convívio.|insociável|Tinha modos antissociais.
+antítese|f|Oposição de ideias.|contraste|O verso é uma antítese.
+antitético|a|Contrário.|oposto|Eram temas antitéticos.
+antojo|m|Enjoo ou desejo de grávida.|desejo|Teve antojos de fruta.
+antolhos|m|Peças que limitam a visão do cavalo.|viseiras|Vivia de antolhos.
+antologia|f|Coletânea de textos escolhidos.|coletânea|Leu uma antologia de contos.
+antonímia|f|Relação entre palavras contrárias.||Estudou antonímia.
+antônimo|m|Palavra de sentido contrário.||Alto é antônimo de baixo.
+antonomásia|f|Chamar alguém por um título.||"O Poeta" é antonomásia.
+antracite|f|Carvão de ótima qualidade.||Queimavam antracite.
+antropofagia|f|Comer carne humana.|canibalismo|Estudou a antropofagia.
+antropófago|m|Quem come carne humana.|canibal|O relato fala de antropófagos.
+antropologia|f|Estudo do ser humano e das culturas.||Cursou antropologia.
+antropólogo|m|Estudioso das culturas.||O antropólogo viveu na aldeia.
+antropomorfismo|m|Dar forma humana ao que não é.||A fábula usa antropomorfismo.
+anual|a|De cada ano.||Fez o balanço anual.
+anuência|f|Consentimento.|aprovação|Deu sua anuência.
+anulação|f|Ato de tornar sem valor.|cancelamento|Pediu a anulação.
+anular|v|Tornar sem efeito.|cancelar|Anularam o contrato.
+anunciação|f|Anúncio solene.||O quadro mostra a Anunciação.
+anunciador|a|Que anuncia.|precursor|Ouviu o sino anunciador.
+anunciar|v|Fazer saber.|noticiar|Anunciou o casamento.
+anúncio|m|Aviso, propaganda.|aviso|Leu o anúncio.
+anuviar|v|Cobrir de nuvens; entristecer.|nublar|O rosto se anuviou.
+anverso|m|A frente de uma moeda ou folha.|frente|O anverso tinha a efígie.
+anzol|m|Gancho de pescar.||O peixe mordeu o anzol.
+ao|s|Junção de "a" com "o".||Foi ao mercado.
+aonde|d|Para que lugar.||Aonde vais?
+aorta|f|A maior artéria do corpo.||A aorta sai do coração.
+apache|m|Indígena da América do Norte; malfeitor de rua.||Lia histórias de apaches.
+apagamento|m|Ato de apagar.|extinção|Temia o apagamento da memória.
+apagão|m|Falta geral de luz.|blecaute|Houve um apagão.
+apaixonado|a|Tomado de paixão.|enamorado|Ficou apaixonado.
+apaixonante|a|Que empolga.|arrebatador|É um romance apaixonante.
+apaixonar|v|Despertar paixão.|enamorar|Apaixonou-se pelo livro.
+apalavrar|v|Combinar de boca.|ajustar|Apalavraram o negócio.
+apalermado|a|Meio bobo.|aparvalhado|Ficou apalermado.
+apalpar|v|Tocar para conhecer.|tatear|Apalpou o bolso.
+apanha|f|Colheita.|colheita|Começou a apanha da azeitona.
+apanhado|m|Resumo.|síntese|Fez um apanhado da obra.
+apanhar|v|Pegar; levar surra.|colher|Apanhou uma flor.
+apaniguado|m|Protegido.|favorito|Deu cargos aos apaniguados.
+apaparicar|v|Mimar.|paparicar|Apaparicava o neto.
+apara|f|Sobra que se corta.|retalho|Juntou as aparas de papel.
+aparador|m|Móvel de sala para servir.||Pôs os pratos no aparador.
+aparafusar|v|Prender com parafusos.|parafusar|Aparafusou a estante.
+aparar|v|Cortar as pontas; segurar.|podar|Aparou o bigode.
+aparato|m|Pompa; conjunto de aparelhos.|luxo|Chegou com grande aparato.
+aparecer|v|Surgir.|surgir|A lua apareceu.
+aparecimento|m|Ato de surgir.|surgimento|Seu aparecimento causou espanto.
+aparelhado|a|Preparado, equipado.|equipado|Estava aparelhado para a viagem.
+aparelhar|v|Preparar, equipar.|equipar|Aparelharam o navio.
+aparelho|m|Máquina, instrumento.|instrumento|Ligou o aparelho.
+aparência|f|O que se vê por fora.|aspecto|As aparências enganam.
+aparentado|a|Que é parente.|parente|Era aparentado com o juiz.
+aparentar|v|Parecer.|parecer|Aparentava calma.
+aparente|a|Que parece; visível.|visível|Sem motivo aparente.
+aparição|f|Surgimento de um fantasma ou visão.|visão|Jurou ter visto uma aparição.
+apartado|a|Separado, afastado.|isolado|Vivia apartado de todos.
+apartamento|m|Moradia num prédio; separação.||Alugou um apartamento.
+apartar|v|Separar.|afastar|Apartou os briguentos.
+aparte|m|Interrupção num discurso.|interrupção|Pediu um aparte.
+aparvalhado|a|Abobado.|atônito|Olhou aparvalhado.
+apassivar|v|Pôr na voz passiva.||O pronome apassiva o verbo.
+apatetado|a|Meio pateta.|abobado|Ficou apatetado.
+apático|a|Indiferente.|indiferente|Estava apático.
+apátrida|a|Sem pátria.||Viveu como apátrida.
+apavorar|v|Encher de medo.|aterrorizar|O barulho o apavorou.
+apear|v|Descer do cavalo.|desmontar|Apeou à porta.
+apedrejar|v|Atirar pedras.|lapidar|Apedrejaram a vidraça.
+apegar|v|Afeiçoar.|afeiçoar|Apegou-se à casa.
+apelação|f|Recurso; apelo baixo.|recurso|Entrou com apelação.
+apelidar|v|Dar apelido.|alcunhar|Apelidaram-no de Dom.
+apelo|m|Chamado, súplica.|súplica|Fez um apelo.
+apenas|d|Só.|somente|Levou apenas um livro.
+apêndice|m|Parte acrescentada; órgão do intestino.|anexo|Leu o apêndice.
+apendicite|f|Inflamação do apêndice.||Operou a apendicite.
+apensar|v|Juntar um papel a outro.|anexar|Apensaram o laudo.
+apequenar|v|Diminuir.|amesquinhar|O rancor o apequenava.
+aperceber|v|Notar.|perceber|Apercebeu-se do erro.
+aperfeiçoamento|m|Melhoria.|aprimoramento|Fez um curso de aperfeiçoamento.
+aperfeiçoar|v|Melhorar.|aprimorar|Aperfeiçoou o estilo.
+aperitivo|m|Bebida ou petisco antes da comida.||Tomaram um aperitivo.
+aperrear|v|Importunar.|atormentar|Não me aperreie.
+apertado|a|Justo, estreito.|estreito|O sapato está apertado.
+apesar|d|Usado em "apesar de": embora.||Saiu apesar da chuva.
+apetecer|v|Dar vontade.|agradar|Não lhe apetecia sair.
+apetência|f|Vontade, desejo.|apetite|Tinha apetência por leitura.
+apetite|m|Vontade de comer.|fome|Perdeu o apetite.
+apetitoso|a|Que dá apetite.|gostoso|Era um prato apetitoso.
+apetrecho|m|Objeto útil para uma tarefa.|petrecho|Juntou os apetrechos.
+apiário|m|Criação de abelhas.||Cuidava do apiário.
+ápice|m|O ponto mais alto.|auge|Chegou ao ápice da carreira.
+apicultor|m|Criador de abelhas.||O apicultor colheu o mel.
+apicultura|f|Criação de abelhas.||Vivia da apicultura.
+apimentado|a|Com pimenta; picante.|picante|O molho estava apimentado.
+apinhar|v|Juntar muitos.|aglomerar|Apinharam-se à porta.
+apitar|v|Soprar o apito.||O juiz apitou.
+apito|m|Instrumento de sinal agudo.|assobio|Ouviu o apito do trem.
+aplainar|v|Deixar plano.|alisar|Aplainou a tábua.
+aplanar|v|Nivelar; facilitar.|nivelar|Aplanou as dificuldades.
+aplauso|m|Palmas, aprovação.|ovação|Recebeu aplausos.
+aplicação|f|Uso; dedicação.|empenho|Estudava com aplicação.
+aplicar|v|Pôr em prática.|empregar|Aplicou o método.
+aplique|m|Enfeite ou luminária de parede.||Instalou um aplique.
+apocalipse|m|Fim do mundo; o último livro da Bíblia.|catástrofe|Parecia o apocalipse.
+apócope|f|Queda de um som no fim da palavra.||"Grão" é apócope de grande.
+apodar|v|Dar apelido zombeteiro.|alcunhar|Apodaram-no de Fanfarrão.
+apoderar|v|Tomar posse.|apossar|O medo apoderou-se dele.
+apodo|m|Apelido zombeteiro.|alcunha|Não gostava do apodo.
+apodrecer|v|Ficar podre.|deteriorar|A fruta apodreceu.
+apodrecimento|m|Ato de apodrecer.|putrefação|Evitou o apodrecimento.
+apófise|f|Saliência de um osso.||O médico apalpou a apófise.
+apoiado|a|Sustentado.|escorado|Lia apoiado à parede.
+apoiar|v|Sustentar.|amparar|Apoiou o amigo.
+apoio|m|Sustento, ajuda.|amparo|Precisava de apoio.
+apólice|f|Documento de seguro ou título.||Guardou a apólice.
+apolíneo|a|Belo e equilibrado.|harmonioso|Tinha traços apolíneos.
+apolítico|a|Sem interesse pela política.||Declarava-se apolítico.
+apologia|f|Defesa, elogio.|louvor|Fez a apologia do ócio.
+apologista|s|Defensor.|partidário|Era apologista da leitura.
+apontador|m|Instrumento de fazer ponta.||Usou o apontador.
+apontamento|m|Nota breve.|anotação|Tomou apontamentos.
+apontar|v|Indicar; fazer ponta.|indicar|Apontou a estrela.
+apoplético|a|Com apoplexia; furioso.|colérico|Ficou apoplético.
+apoplexia|f|Derrame súbito.|derrame|Morreu de apoplexia.
+apor|v|Pôr sobre.|acrescentar|Apôs a assinatura.
+aportar|v|Chegar ao porto.|ancorar|As naus aportaram.
+aporte|m|Contribuição.|contribuição|Fez um aporte de dinheiro.
+aportuguesar|v|Adaptar ao português.||Aportuguesaram o nome.
+aposento|m|Quarto.|quarto|Recolheu-se aos aposentos.
+aposentado|a|Que parou de trabalhar com pensão.|reformado|É um professor aposentado.
+aposentadoria|f|Fim da vida de trabalho.|reforma|Pediu a aposentadoria.
+aposentar|v|Conceder ou pedir o descanso do trabalho.|reformar|Aposentou-se cedo.
+apossar|v|Tomar posse.|apoderar|Apossou-se do trono.
+aposta|f|Disputa sobre o que vai acontecer.||Fez uma aposta.
+apostar|v|Arriscar num resultado.||Aposto que chove.
+apostila|f|Caderno de lições.|caderno|Estudou pela apostila.
+aposto|m|Termo que explica outro.||Há um aposto entre vírgulas.
+apóstolo|m|Enviado; defensor de uma ideia.|discípulo|Foi um apóstolo da paz.
+apóstrofe|f|Invocação direta num texto.||O poema abre com uma apóstrofe.
+apóstrofo|m|Sinal que marca letra suprimida.||"D'água" leva apóstrofo.
+apoteótico|a|Grandioso.|triunfal|Teve recepção apoteótica.
+aprazar|v|Marcar prazo.|agendar|Aprazaram o encontro.
+apreçar|v|Perguntar ou dar o preço.|avaliar|Apreçou o livro.
+apreciação|f|Avaliação.|juízo|Fez uma apreciação.
+apreciar|v|Gostar; avaliar.|estimar|Apreciava bons vinhos.
+apreciável|a|Considerável.|notável|Juntou quantia apreciável.
+apreender|v|Tomar; compreender.|confiscar|Apreenderam os livros.
+apreensão|f|Preocupação; tomada.|receio|Esperou com apreensão.
+aprender|v|Adquirir saber.|instruir-se|Aprendeu a ler cedo.
+aprendiz|m|Quem está aprendendo.|novato|Era aprendiz de tipógrafo.
+aprendizado|m|Ato de aprender.|aprendizagem|Foi um longo aprendizado.
+aprendizagem|f|Processo de aprender.|aprendizado|A aprendizagem é lenta.
+apresar|v|Capturar.|capturar|Apresaram o navio.
+apresentação|f|Ato de mostrar ou apresentar.|exibição|Fez uma apresentação.
+apresentar|v|Mostrar; dar a conhecer.|exibir|Apresentou o amigo.
+apressado|a|Com pressa.|afobado|Saiu apressado.
+aprestar|v|Preparar.|aparelhar|Aprestaram as naus.
+aprimorado|a|Feito com esmero.|esmerado|Tinha um estilo aprimorado.
+apriorístico|a|Decidido antes dos fatos.|preconcebido|Foi um juízo apriorístico.
+aprisionar|v|Prender.|encarcerar|Aprisionaram o corsário.
+aproar|v|Virar a proa.|rumar|Aproaram para o sul.
+aprofundar|v|Ir mais fundo.||Aprofundou o estudo.
+aprontar|v|Preparar; fazer travessura.|preparar|Aprontou a mala.
+apropriação|f|Ato de tomar para si.|posse|Acusaram-no de apropriação.
+apropriado|a|Adequado.|conveniente|Usou a palavra apropriada.
+apropriar|v|Tornar próprio.|apossar|Apropriou-se da ideia.
+aprovação|f|Ato de aprovar.|consentimento|Buscava aprovação.
+aprovar|v|Dar por bom.|consentir|Aprovaram o projeto.
+aproveitador|m|Quem tira vantagem.|oportunista|Era um aproveitador.
+aproveitamento|m|Bom uso.|proveito|Teve bom aproveitamento.
+aproveitar|v|Tirar proveito.|desfrutar|Aproveitou o dia.
+aprovisionar|v|Abastecer.|abastecer|Aprovisionaram o forte.
+aproximação|f|Ato de chegar perto.|achegamento|Notou a aproximação.
+aproximado|a|Quase exato.|estimado|Deu o valor aproximado.
+aproximar|v|Chegar ou pôr perto.|achegar|Aproximou a cadeira.
+aprumado|a|Em pé, correto.|ereto|Andava aprumado.
+aprumar|v|Pôr a prumo.|endireitar|Aprumou o corpo.
+aprumo|m|Postura firme; altivez.|compostura|Manteve o aprumo.
+aptidão|f|Capacidade natural.|talento|Tinha aptidão para línguas.
+apto|a|Capaz.|habilitado|Estava apto ao cargo.
+apunhalar|v|Ferir com punhal; trair.|esfaquear|Apunhalou pelas costas.
+apupar|v|Vaiar.|vaiar|Apuparam o ator.
+apupo|m|Vaia.|vaia|Saiu sob apupos.
+apuração|f|Verificação, contagem.|averiguação|Aguardou a apuração.
+apurado|a|Refinado.|fino|Tinha ouvido apurado.
+aquarela|f|Pintura com tinta e água.|aguarela|Pintou uma aquarela.
+aquário|m|Tanque de vidro para peixes.||Limpou o aquário.
+aquartelar|v|Alojar em quartel.|acantonar|Aquartelaram a tropa.
+aquático|a|Da água.||Era uma planta aquática.
+aquecimento|m|Ato de aquecer.||Ligou o aquecimento.
+aqueduto|m|Canal que leva água.||Os romanos ergueram aquedutos.
+aquele|s|Indica o que está longe.||Quero aquele livro.
+aquém|d|Do lado de cá; abaixo.||Ficou aquém do esperado.
+aquentar|v|Aquecer.|aquecer|Aquentou o caldo.
+aqui|d|Neste lugar.|cá|Estou aqui.
+aquiescência|f|Consentimento.|anuência|Calou em aquiescência.
+aquietar|v|Acalmar.|sossegar|Aquietou a criança.
+aquilino|a|Curvo como bico de águia.|adunco|Tinha nariz aquilino.
+aquilo|s|Aquela coisa.||Aquilo me espantou.
+aquinhoar|v|Dar a parte de cada um.|contemplar|Aquinhoou os herdeiros.
+aquisição|f|Obtenção.|compra|Fez uma boa aquisição.
+ar|m|O que se respira; aparência.|atmosfera|Faltava ar.
+ara|f|Altar.|altar|Puseram a oferenda na ara.
+árabe|a|Dos povos árabes.||Leu um conto árabe.
+arabesco|m|Enfeite de linhas entrelaçadas.||A capa tinha arabescos.
+arábico|a|Da Arábia; números de 0 a 9.||Usou algarismos arábicos.
+arado|m|Instrumento de abrir sulcos.||Os bois puxavam o arado.
+aragem|f|Vento leve.|brisa|Entrou uma aragem.
+aramaico|m|Língua antiga do Oriente.||Jesus falava aramaico.
+arame|m|Fio de metal.||Cercou com arame.
+aranha|f|Animal de oito patas que faz teia.||A aranha teceu a teia.
+aranzel|m|Falação comprida.|arenga|Fez um longo aranzel.
+arar|v|Lavrar a terra.|lavrar|Arou o campo.
+arara|f|Ave grande e colorida.||Uma arara gritou.
+arável|a|Que se pode arar.|cultivável|Havia pouca terra arável.
+arbitragem|f|Julgamento por árbitro.|mediação|Aceitaram a arbitragem.
+arbitrar|v|Decidir como juiz.|julgar|Arbitrou a disputa.
+arbitrariedade|f|Ato sem base justa.|abuso|Protestou contra a arbitrariedade.
+árbitro|m|Quem decide.|juiz|O árbitro apitou.
+arbóreo|a|De árvore.||Era um jardim arbóreo.
+arborizar|v|Plantar árvores.||Arborizaram a avenida.
+arbusto|m|Planta baixa de ramos.|moita|Escondeu-se num arbusto.
+arca|f|Grande caixa com tampa.|baú|Guardava os lençóis na arca.
+arcabuz|m|Arma de fogo antiga.||O soldado carregou o arcabuz.
+arcada|f|Série de arcos.|abóbada|Passearam sob a arcada.
+arcaísmo|m|Palavra fora de uso.||"Vosmecê" é arcaísmo.
+arcanjo|m|Anjo de ordem superior.||O arcanjo ergueu a espada.
+arcar|v|Assumir o peso.|suportar|Arcou com as despesas.
+arcebispo|m|Bispo de categoria mais alta.||O arcebispo celebrou.
+archote|m|Tocha.|facho|Desceu com um archote.
+arcipreste|m|Título de um padre.||O arcipreste presidiu.
+arco|m|Curva; arma de atirar flechas.|curva|Retesou o arco.
+arco-íris|m|Faixa de cores no céu.||Surgiu um arco-íris.
+ardente|a|Que arde; intenso.|fervoroso|Tinha um desejo ardente.
+ardentia|f|Brilho do mar à noite.|fosforescência|Viu a ardentia das ondas.
+ardoroso|a|Entusiasmado.|fervoroso|Era um leitor ardoroso.
+ardósia|f|Pedra escura em placas.||O telhado era de ardósia.
+are|m|Medida de cem metros quadrados.||O lote tem um are.
+área|f|Extensão, superfície.|zona|Mediu a área.
+areal|m|Lugar de muita areia.|areeiro|Cruzaram o areal.
+areia|f|Grãos miúdos de pedra.||Pisou na areia quente.
+arejado|a|Com ar fresco; aberto.|ventilado|Era um quarto arejado.
+arejar|v|Deixar entrar ar.|ventilar|Abriu a janela para arejar.
+arena|f|Área de combate ou espetáculo.|picadeiro|O toureiro entrou na arena.
+arengar|v|Discursar muito.|discursar|Arengou ao povo.
+arenito|m|Rocha de areia.||A torre era de arenito.
+arenoso|a|Com areia.|areento|O solo é arenoso.
+arenque|m|Peixe do mar do norte.||Comeu arenque defumado.
+argamassa|f|Massa de cimento ou cal.|reboco|Preparou a argamassa.
+arganaz|m|Rato do campo.||O arganaz roeu o saco.
+argelino|a|Da Argélia.||Leu um autor argelino.
+argentino|a|Da Argentina; de som de prata.|argênteo|Soltou um riso argentino.
+argila|f|Barro fino.|barro|Moldou a argila.
+argiloso|a|Com argila.|barrento|Era um solo argiloso.
+argola|f|Aro de metal.|aro|Prendeu na argola.
+argonauta|m|Navegador lendário.||Jasão e os argonautas.
+arguição|f|Exame por perguntas.|interrogatório|Passou na arguição.
+arguir|v|Questionar, acusar.|interrogar|Arguiram a testemunha.
+argumentação|f|Conjunto de razões.|raciocínio|A argumentação convenceu.
+argumentar|v|Apresentar razões.|alegar|Argumentou bem.
+argumento|m|Razão; enredo.|razão|Faltou argumento.
+argutamente|d|Com esperteza.|sagazmente|Observou argutamente.
+ária|f|Canto solo de ópera.||A soprano cantou a ária.
+arianismo|m|Antiga doutrina cristã condenada.||O livro explica o arianismo.
+aríete|m|Tronco para arrombar muralhas.||Usaram um aríete.
+arisco|a|Que foge ao contato.|esquivo|O gato era arisco.
+aristocracia|f|A nobreza.|nobreza|A aristocracia perdeu poder.
+aristocrata|s|Pessoa da nobreza.|nobre|O aristocrata faliu.
+aristocrático|a|Nobre, distinto.|distinto|Tinha modos aristocráticos.
+aritmética|f|Ciência dos números.||Ensinava aritmética.
+arlequim|m|Palhaço de roupa em losangos.||O arlequim saltou.
+arma|f|Instrumento de ataque ou defesa.||Largou a arma.
+armada|f|Frota de guerra.|frota|A armada partiu.
+armado|a|Que tem arma.||Era um grupo armado.
+armador|m|Dono ou equipador de navios.||O armador pagou a viagem.
+armadura|f|Veste de metal do guerreiro.||Vestiu a armadura.
+armamento|m|Conjunto de armas.|arsenal|Recolheram o armamento.
+armar|v|Dar armas; montar.|equipar|Armou a barraca.
+armaria|f|Arte dos brasões; depósito de armas.|heráldica|Estudava armaria.
+armarinho|m|Loja de miudezas de costura.||Comprou linha no armarinho.
+armário|m|Móvel de guardar.|guarda-roupa|Abriu o armário.
+armazém|m|Depósito ou venda.|depósito|Guardou no armazém.
+armazenar|v|Guardar em depósito.|estocar|Armazenavam grãos.
+armeiro|m|Quem faz ou conserta armas.||O armeiro afiou a lâmina.
+armento|m|Rebanho grande.|rebanho|O armento pastava.
+armilar|a|Feito de aros.||A esfera armilar.
+arminho|m|Animal de pele branca.||O manto era de arminho.
+arnês|m|Armadura completa; arreios.|couraça|O cavaleiro vestiu o arnês.
+aro|m|Argola, círculo.|argola|O aro da roda entortou.
+aroeira|f|Árvore de madeira dura.||O mourão era de aroeira.
+aromático|a|Que cheira bem.|perfumado|Usava ervas aromáticas.
+arpão|m|Lança de caça no mar.||Atirou o arpão.
+arpejo|m|Notas de um acorde tocadas em sequência.||Ouviu um arpejo.
+arpéu|m|Gancho de ferro.|fateixa|Lançaram o arpéu.
+arpoador|m|Quem lança o arpão.||O arpoador esperou.
+arpoar|v|Fisgar com arpão.|fisgar|Arpoaram o peixe.
+arqueado|a|Curvado em arco.|curvo|Tinha as costas arqueadas.
+arquear|v|Curvar.|vergar|Arqueou as sobrancelhas.
+arqueiro|m|Quem atira com arco.||O arqueiro mirou.
+arquejar|v|Respirar com dificuldade.|ofegar|Arquejava na subida.
+arquejo|m|Respiração difícil.|ofego|Soltou um arquejo.
+arqueologia|f|Estudo de vestígios antigos.||Sonhava com arqueologia.
+arqueólogo|m|Quem estuda ruínas.||O arqueólogo achou o vaso.
+arquétipo|m|Modelo original.|protótipo|É o arquétipo do herói.
+arquiduque|m|Título acima de duque.||O arquiduque chegou.
+arquipélago|m|Conjunto de ilhas.||Visitou o arquipélago.
+arquitetar|v|Planejar.|tramar|Arquitetou a vingança.
+arquiteto|m|Quem projeta construções.||O arquiteto desenhou a casa.
+arquitetônico|a|Da arquitetura.||É um conjunto arquitetônico.
+arquitetura|f|Arte de projetar construções.||Estudou arquitetura.
+arquitrave|f|Viga sobre as colunas.|epistílio|A arquitrave rachou.
+arquivar|v|Guardar; encerrar.|guardar|Arquivaram o processo.
+arquivista|s|Quem cuida de arquivos.||O arquivista achou a carta.
+arquivo|m|Lugar de documentos.|cartório|Pesquisou no arquivo.
+arraia|f|Peixe achatado; pipa.|raia|Uma arraia deslizava.
+arraigar|v|Criar raízes.|enraizar|O costume se arraigou.
+arrais|m|Mestre de barco.|patrão|O arrais deu a ordem.
+arrancada|f|Partida brusca.|impulso|Deu uma arrancada.
+arranco|m|Impulso brusco.|solavanco|Saiu num arranco.
+arranha-céu|m|Prédio muito alto.||Ergueram um arranha-céu.
+arranhão|m|Ferida leve de unha.|unhada|Ficou com um arranhão.
+arranhar|v|Riscar com a unha; saber pouco.|agatanhar|Arranhava o francês.
+arranjar|v|Conseguir; arrumar.|obter|Arranjou emprego.
+arranque|m|Partida.|arrancada|O motor de arranque falhou.
+arras|f|Sinal dado num contrato.|penhor|Deu arras pelo terreno.
+arrasado|a|Destruído; muito triste.|devastado|Ficou arrasado.
+arrastado|a|Lento.|vagaroso|Falava arrastado.
+arrastão|m|Rede de arrasto; puxão.|puxão|Puxaram o arrastão.
+arrasto|m|Ato de arrastar.||Pescavam de arrasto.
+arrazoado|m|Exposição de razões.|alegação|Entregou um arrazoado.
+arrazoar|v|Expor razões.|argumentar|Arrazoou longamente.
+arre|s|Exclamação de impaciência.|irra|Arre, que demora!
+arrear|v|Pôr arreios; enfeitar.|selar|Arreou o cavalo.
+arreata|f|Corda de conduzir animal.|cabresto|Puxou pela arreata.
+arrebanhar|v|Juntar o rebanho.|reunir|Arrebanhou seguidores.
+arrebatado|a|Impetuoso; encantado.|impulsivo|Era um rapaz arrebatado.
+arrebatador|a|Que encanta.|empolgante|É um final arrebatador.
+arrebatamento|m|Entusiasmo forte.|êxtase|Falou com arrebatamento.
+arrebicado|a|Enfeitado demais.|afetado|Tinha estilo arrebicado.
+arrebique|m|Enfeite exagerado.|adorno|Escrevia sem arrebiques.
+arrebitado|a|Virado para cima.|empinado|Tinha nariz arrebitado.
+arrebitar|v|Virar para cima.|empinar|Arrebitou o nariz.
+arrebunhar|v|Arranhar.|arranhar|O gato arrebunhou a porta.
+arrecada|f|Brinco de argola.|brinco|Usava arrecadas de ouro.
+arrecadação|f|Ato de recolher dinheiro.|coleta|A arrecadação subiu.
+arrecadar|v|Recolher dinheiro.|angariar|Arrecadou donativos.
+arrecife|m|Recife.|recife|O barco bateu no arrecife.
+arredado|a|Afastado.|retirado|Vivia arredado.
+arredar|v|Afastar.|apartar|Não arredou o pé.
+arredondar|v|Tornar redondo.||Arredondou o valor.
+arredor|m|Vizinhança.|cercania|Morava nos arredores.
+arregaçar|v|Puxar a manga para cima.|dobrar|Arregaçou as mangas.
+arregalar|v|Abrir muito os olhos.|esbugalhar|Arregalou os olhos.
+arreganhar|v|Mostrar os dentes.|escancarar|O cão arreganhou os dentes.
+arregimentar|v|Juntar e organizar gente.|recrutar|Arregimentou voluntários.
+arreio|m|Peça de montar o cavalo.|jaez|Limpou os arreios.
+arrelia|f|Zanga, implicância.|birra|Fez aquilo por arrelia.
+arreliar|v|Irritar.|apoquentar|Vivia a arreliar o irmão.
+arrematar|v|Concluir; comprar em leilão.|rematar|Arrematou o quadro.
+arremedar|v|Imitar por zombaria.|macaquear|Arremedava o professor.
+arremedo|m|Imitação malfeita.|imitação|Era um arremedo de justiça.
+arremesso|m|Lançamento.|lançamento|Errou o arremesso.
+arremeter|v|Atacar com ímpeto.|investir|O touro arremeteu.
+arremetida|f|Investida.|ataque|Resistiu à arremetida.
+arrendamento|m|Aluguel de terra.|aluguel|Venceu o arrendamento.
+arrendar|v|Alugar.|alugar|Arrendou um sítio.
+arrendatário|m|Quem aluga a terra.|rendeiro|O arrendatário plantou.
+arrenegar|v|Renegar; detestar.|abjurar|Arrenegou a velha fé.
+arrepanhar|v|Puxar formando pregas.|franzir|Arrepanhou a saia.
+arrepelar|v|Puxar os cabelos.||Arrepelava-se de raiva.
+arrepender|v|Sentir pesar pelo que fez.||Arrependeu-se de ter saído.
+arrepiante|a|Que dá arrepios.|assustador|Ouviu um grito arrepiante.
+arrepio|m|Tremor da pele.|calafrio|Sentiu um arrepio.
+arresto|m|Apreensão judicial.|penhora|Pediram o arresto dos bens.
+arrevesado|a|Confuso, complicado.|intrincado|Falava de modo arrevesado.
+arrevesar|v|Complicar.|embaralhar|Arrevesou a frase.
+arriar|v|Baixar.|abaixar|Arriaram as velas.
+arriba|d|Para cima.|acima|Seguiu rio arriba.
+arribação|f|Migração de aves.|migração|São aves de arribação.
+arribar|v|Chegar ao porto; melhorar.|aportar|A nau arribou.
+arrieiro|m|Quem guia animais de carga.|almocreve|O arrieiro carregou as mulas.
+arrimar|v|Apoiar.|encostar|Arrimou-se à bengala.
+arriscado|a|Perigoso.|temerário|Era um plano arriscado.
+arriscar|v|Pôr em risco.|aventurar|Arriscou a vida.
+arritmia|f|Batida irregular do coração.||Sofria de arritmia.
+arroba|f|Quinze quilos; o sinal @.||Vendeu uma arroba de algodão.
+arrochar|v|Apertar muito.|apertar|Arrochou o nó.
+arrocho|m|Aperto.|aperto|Veio o arrocho salarial.
+arrogância|f|Orgulho insolente.|soberba|A arrogância o perdeu.
+arrogar|v|Atribuir a si.|usurpar|Arrogou-se o direito.
+arroio|m|Riacho.|ribeiro|Beberam no arroio.
+arrojar|v|Lançar com força.|arremessar|Arrojou-se ao mar.
+arrojo|m|Ousadia.|audácia|Admirou o arrojo.
+arrolhar|v|Tapar com rolha.|vedar|Arrolhou a garrafa.
+arrombar|v|Abrir à força.|forçar|Arrombaram a porta.
+arrostar|v|Enfrentar.|encarar|Arrostou o perigo.
+arrotar|v|Soltar gases pela boca; gabar-se.|blasonar|Arrotava valentia.
+arroxeado|a|Puxado a roxo.|violáceo|Os lábios estavam arroxeados.
+arroz|m|Cereal em grãos brancos.||Fez arroz.
+arrozal|m|Plantação de arroz.||Os arrozais brilhavam.
+arruaça|f|Desordem na rua.|tumulto|Houve arruaça.
+arruaceiro|m|Quem provoca desordem.|desordeiro|Prenderam o arruaceiro.
+arruamento|m|Traçado de ruas.||Planejaram o arruamento.
+arruda|f|Erva de cheiro forte.||Pôs arruda atrás da orelha.
+arruela|f|Disco furado sob o parafuso.||Faltou uma arruela.
+arrulho|m|Som de pombo.||Ouvia o arrulho.
+arrumação|f|Ordem.|organização|Fez a arrumação da estante.
+arrumar|v|Pôr em ordem.|ordenar|Arrumou os livros.
+arsenal|m|Depósito de armas; grande conjunto.|armaria|Tinha um arsenal de argumentos.
+arsênico|m|Veneno forte.||O crime foi com arsênico.
+arte|f|Criação com beleza; habilidade.|engenho|Amava a arte.
+artefato|m|Objeto feito à mão ou máquina.|peça|Acharam um artefato.
+arteiro|a|Travesso.|levado|Era um menino arteiro.
+artéria|f|Vaso que leva sangue do coração; via principal.|avenida|A artéria central parou.
+arterial|a|Das artérias.||Mediu a pressão arterial.
+artesanal|a|Feito à mão.|manual|É um queijo artesanal.
+artesanato|m|Trabalho manual.||Vendia artesanato.
+artesão|m|Quem faz trabalho manual.|artífice|O artesão talhou a peça.
+artesiano|a|Poço de água que sobe sozinha.||Perfuraram um poço artesiano.
+ártico|a|Do polo norte.|boreal|Cruzou o mar ártico.
+articulação|f|Junta; combinação.|junta|Doía a articulação.
+articulado|a|Que se exprime bem; com juntas.|fluente|Era um orador articulado.
+articular|v|Unir; pronunciar.|pronunciar|Mal articulava as palavras.
+articulista|s|Quem escreve artigos.|colunista|O articulista respondeu.
+artificial|a|Feito pelo homem; falso.|postiço|Era um sorriso artificial.
+artifício|m|Recurso engenhoso.|ardil|Usou um artifício.
+artigo|m|Texto de jornal; mercadoria.|texto|Leu o artigo.
+artilharia|f|Canhões e sua tropa.||A artilharia atirou.
+artilheiro|m|Soldado dos canhões; goleador.|goleador|Foi o artilheiro do torneio.
+artista|s|Quem cria arte.||A artista pintou o mural.
+artístico|a|Da arte.|estético|Tinha dom artístico.
+artrite|f|Inflamação das juntas.||Sofria de artrite.
+artrose|f|Desgaste das juntas.||Tinha artrose no joelho.
+arvorar|v|Erguer; atribuir-se.|hastear|Arvorou-se em juiz.
+árvore|f|Planta de tronco.||Leu sob a árvore.
+arvoredo|m|Conjunto de árvores.|bosque|Sumiu no arvoredo.
+ás|m|Carta de valor um; o craque.|craque|Era um ás do volante.
+asa|f|Membro de voo; alça.|alça|A xícara perdeu a asa.
+asbesto|m|Amianto.|amianto|O asbesto é perigoso.
+ascendência|f|Antepassados; influência.|linhagem|Tinha ascendência italiana.
+ascendente|a|Que sobe.|crescente|Estava em curva ascendente.
+ascensão|f|Subida.|elevação|Narra a ascensão do herói.
+ascensorista|s|Quem opera o elevador.||O ascensorista abriu a porta.
+ascese|f|Disciplina de renúncia.|austeridade|Vivia em ascese.
+ascético|a|De asceta.|austero|Levava vida ascética.
+ascetismo|m|Prática de renúncia.|austeridade|Pregava o ascetismo.
+asfaltar|v|Cobrir de asfalto.|pavimentar|Asfaltaram a rua.
+asfalto|m|Piche com pedra das ruas.||O asfalto fervia.
+asfixia|f|Falta de ar.|sufocação|Morreu por asfixia.
+asiático|a|Da Ásia.||Estudou arte asiática.
+asilar|v|Dar abrigo.|abrigar|Asilaram o perseguido.
+asma|f|Doença que dificulta respirar.||Tinha crise de asma.
+asneira|f|Bobagem.|tolice|Disse uma asneira.
+asno|m|Burro.|jumento|O asno empacou.
+aspa|f|Sinal de citação; cruz em X.||Pôs a frase entre aspas.
+aspargo|m|Broto comestível.||Cozinhou aspargos.
+aspecto|m|Aparência.|feição|Tinha aspecto cansado.
+áspero|a|Não liso; rude.|rugoso|Tinha as mãos ásperas.
+aspersão|f|Ato de borrifar.||Fez a aspersão da água.
+aspiração|f|Desejo; ato de puxar o ar.|anseio|Tinha grandes aspirações.
+aspirante|s|Quem almeja um posto.|candidato|Era um aspirante a escritor.
+asqueroso|a|Nojento.|repugnante|Era um cheiro asqueroso.
+assacar|v|Atribuir falsamente.|imputar|Assacaram-lhe calúnias.
+assado|a|Cozido no forno.||Serviu peixe assado.
+assadura|f|Irritação na pele; assado.|irritação|O bebê teve assadura.
+assalariado|m|Quem vive de salário.|empregado|Era um assalariado.
+assaltante|s|Quem assalta.|ladrão|O assaltante fugiu.
+assaltar|v|Atacar para roubar.|atacar|Uma dúvida o assaltou.
+assalto|m|Ataque.|investida|Tomaram o forte de assalto.
+assanhar|v|Excitar, irritar.|açular|Assanhou as abelhas.
+assar|v|Cozinhar no forno ou brasa.|tostar|Assou o pão.
+assassinar|v|Matar de propósito.|matar|Assassinaram o conde.
+assassinato|m|Morte provocada.|homicídio|O livro abre com um assassinato.
+assassino|m|Quem mata.|homicida|Descobriram o assassino.
+asseado|a|Limpo.|limpo|Era um rapaz asseado.
+assear|v|Limpar.|limpar|Asseou-se para a visita.
+assecla|s|Seguidor, em sentido ruim.|sequaz|Veio com seus asseclas.
+assédio|m|Cerco; insistência.|cerco|A cidade resistiu ao assédio.
+assegurar|v|Garantir.|afiançar|Assegurou que viria.
+asseio|m|Limpeza.|higiene|Cuidava do asseio.
+assembleia|f|Reunião deliberativa.|congresso|Convocou a assembleia.
+assemelhar|v|Parecer.|parecer|Assemelha-se ao pai.
+assenhorear|v|Apoderar-se.|apoderar|Assenhoreou-se das terras.
+assentada|f|Sessão; de uma vez.|vez|Leu tudo de uma assentada.
+assentado|a|Firmado; ajuizado.|estabelecido|Ficou assentado assim.
+assentamento|m|Registro; povoado.|registro|Consultou o assentamento.
+assentar|v|Fixar; anotar.|fixar|Assentou os tijolos.
+assente|a|Firme, decidido.|assentado|É ponto assente.
+assentimento|m|Concordância.|anuência|Acenou em assentimento.
+assento|m|Lugar de sentar.|banco|Ofereceu o assento.
+assepsia|f|Limpeza contra germes.|esterilização|Cuidou da assepsia.
+asserção|f|Afirmação.|assertiva|Fez uma asserção ousada.
+assessor|m|Auxiliar.|ajudante|O assessor escreveu a nota.
+assessorar|v|Auxiliar com conselho.|aconselhar|Assessorava o ministro.
+assestar|v|Apontar.|apontar|Assestou a luneta.
+assexuado|a|Sem sexo.||Há reprodução assexuada.
+assiduidade|f|Frequência constante.|pontualidade|Elogiou a assiduidade.
+assim|d|Deste modo.||Faça assim.
+assimetria|f|Falta de simetria.|desigualdade|Notou a assimetria.
+assimétrico|a|Sem simetria.|desigual|Era um rosto assimétrico.
+assimilação|f|Ato de absorver.|absorção|A assimilação é lenta.
+assimilar|v|Absorver, entender.|absorver|Assimilou a lição.
+assinalar|v|Marcar; destacar.|marcar|Assinalou o trecho.
+assinante|s|Quem assina um serviço.|subscritor|É assinante da revista.
+assinar|v|Pôr o nome.|firmar|Assinou a carta.
+assinatura|f|Nome escrito; pagamento periódico.|firma|Falsificou a assinatura.
+assistência|f|Ajuda; público.|auxílio|Prestou assistência.
+assistente|s|Auxiliar.|ajudante|O assistente anotou.
+assistir|v|Ver; ajudar.|presenciar|Assistiu à peça.
+assoalhar|v|Pôr piso; divulgar.|soalhar|Assoalharam a sala.
+assoalho|m|Piso de tábuas.|soalho|O assoalho rangia.
+assoar|v|Limpar o nariz.||Assoou o nariz.
+assoberbado|a|Sobrecarregado.|atarefado|Andava assoberbado.
+assoberbar|v|Sobrecarregar.|sobrecarregar|As contas o assoberbavam.
+assobiar|v|Fazer som soprando.|silvar|Assobiava uma moda.
+assobio|m|Som agudo de sopro.|silvo|Ouviu um assobio.
+assombração|f|Fantasma.|aparição|Tinha medo de assombração.
+assombrar|v|Espantar.|pasmar|A notícia o assombrou.
+assombroso|a|Espantoso.|prodigioso|Tinha memória assombrosa.
+assomo|m|Impulso, sinal.|ímpeto|Num assomo de raiva.
+assonância|f|Repetição de vogais.||O verso tem assonância.
+assoprar|v|Soprar.|soprar|Assoprou a vela.
+assoreamento|m|Acúmulo de terra no rio.||O assoreamento fechou o canal.
+assossegar|v|Sossegar.|acalmar|Não assossegava um minuto.
+assunção|f|Ato de assumir; subida ao céu.||A festa da Assunção.
+assuntar|v|Prestar atenção, sondar.|sondar|Ficou assuntando a conversa.
+assunto|m|Tema.|tema|Mudou de assunto.
+assustadiço|a|Que se assusta fácil.|medroso|Era um potro assustadiço.
+assustar|v|Dar susto.|amedrontar|O trovão assustou o gato.
+astenia|f|Fraqueza.|debilidade|Queixava-se de astenia.
+asterisco|m|Sinal em forma de estrela.||Marcou com asterisco.
+asteroide|m|Pequeno corpo do espaço.|planetoide|Um asteroide passou perto.
+astigmatismo|m|Defeito que embaça a visão.||Usava óculos por astigmatismo.
+astral|a|Dos astros.|sideral|Fez o mapa astral.
+astro|m|Corpo celeste; artista famoso.|estrela|O sol é um astro.
+astrolábio|m|Instrumento antigo de navegação.||O piloto usou o astrolábio.
+astrologia|f|Crença na influência dos astros.||Lia sobre astrologia.
+astrólogo|m|Quem lê os astros.||O astrólogo previu.
+astronauta|s|Quem viaja ao espaço.|cosmonauta|A astronauta flutuou.
+astronomia|f|Ciência dos astros.||Estudava astronomia.
+astrônomo|m|Cientista dos astros.||O astrônomo viu o cometa.
+astucioso|a|Cheio de astúcia.|ardiloso|Era um plano astucioso.
+astuto|a|Esperto.|sagaz|A raposa é astuta.
+ata|f|Registro de uma reunião.||Lavrou a ata.
+atabaque|m|Tambor tocado com as mãos.||O atabaque soou.
+atacado|m|Venda em grande quantidade.||Vende por atacado.
+atacante|s|Quem ataca.|agressor|O atacante chutou.
+atacar|v|Investir contra.|agredir|Atacaram ao amanhecer.
+atado|a|Amarrado; tímido.|amarrado|Tinha as mãos atadas.
+atadura|f|Faixa de curativo.|ligadura|Trocou a atadura.
+atafona|f|Moinho movido por animais.|azenha|Moeram na atafona.
+atafulhar|v|Encher demais.|abarrotar|Atafulhou a mala.
+atanazar|v|Atormentar.|apoquentar|Vivia a atanazar a irmã.
+atapetar|v|Cobrir de tapete.|alcatifar|Folhas atapetavam o chão.
+ataque|m|Investida; crise.|investida|Sofreu um ataque.
+atar|v|Amarrar.|ligar|Atou o feixe.
+atarantar|v|Confundir.|desnortear|A gritaria o atarantou.
+atarraxar|v|Apertar com rosca.|enroscar|Atarraxou a tampa.
+atarracado|a|Baixo e grosso.|achaparrado|Era um homem atarracado.
+ataúde|m|Caixão.|féretro|Baixaram o ataúde.
+atavismo|m|Volta de traço dos antepassados.|hereditariedade|Explicou por atavismo.
+atazanar|v|Atormentar.|atanazar|Pare de me atazanar.
+até|d|Indica o limite; também.||Leu até o fim.
+atear|v|Pôr fogo.|incendiar|Atearam fogo à palha.
+ateísmo|m|Descrença em Deus.|descrença|Discutiu o ateísmo.
+ateliê|m|Oficina de artista.|estúdio|Trabalhava no ateliê.
+atenção|f|Cuidado, concentração.|concentração|Leu com atenção.
+atencioso|a|Gentil, cuidadoso.|cortês|Era um atendente atencioso.
+atender|v|Dar atenção; responder.|acolher|Atendeu o telefone.
+ateneu|m|Escola ou academia literária.|liceu|Estudou num ateneu.
+ateniense|a|De Atenas.||Era um filósofo ateniense.
+atentado|m|Ataque criminoso.|agressão|Escapou do atentado.
+atentar|v|Reparar; atacar.|reparar|Atente para o detalhe.
+atenuante|a|Que diminui a culpa.||Havia uma atenuante.
+aterragem|f|Pouso.|aterrissagem|A aterragem foi suave.
+aterrissagem|f|Pouso de avião.|pouso|A aterrissagem demorou.
+aterrissar|v|Pousar.|pousar|O avião aterrissou.
+aterro|m|Terra com que se nivela.||Construíram num aterro.
+aterrorizar|v|Encher de terror.|apavorar|Aterrorizou a vila.
+atestado|m|Documento que comprova.|certidão|Trouxe o atestado.
+atestar|v|Provar, declarar.|certificar|A carta atesta o fato.
+ateu|m|Quem não crê em Deus.|descrente|Declarava-se ateu.
+atilho|m|Fio para atar.|cordel|Prendeu com um atilho.
+átimo|m|Instante.|instante|Sumiu num átimo.
+atinente|a|Relativo.|referente|No que é atinente ao caso.
+atingir|v|Alcançar.|alcançar|Atingiu a meta.
+atípico|a|Fora do comum.|incomum|Foi um ano atípico.
+atirado|a|Lançado; ousado.|ousado|Era um moço atirado.
+atirador|m|Quem atira.||O atirador mirou.
+atirar|v|Lançar; disparar.|arremessar|Atirou a pedra.
+atitude|f|Modo de agir.|postura|Mudou de atitude.
+ativar|v|Pôr em ação.|acionar|Ativou o alarme.
+atividade|f|Ação, ocupação.|ocupação|Vivia em atividade.
+ativista|s|Quem milita por uma causa.|militante|O ativista discursou.
+ativo|a|Que age.|diligente|Era um velho ativo.
+atlântico|a|Do oceano Atlântico.||Vivia na costa atlântica.
+atlas|m|Livro de mapas.||Abriu o atlas.
+atleta|s|Quem pratica esporte.|desportista|A atleta venceu.
+atlético|a|Forte, de atleta.|robusto|Tinha corpo atlético.
+atmosfera|f|Ar da Terra; clima.|ambiente|O livro tem atmosfera sombria.
+atmosférico|a|Da atmosfera.||Mediu a pressão atmosférica.
+ato|m|Ação; parte de uma peça.|feito|Foi um ato de coragem.
+atoarda|f|Boato.|rumor|Corriam atoardas.
+atochar|v|Encher à força.|entulhar|Atochou o saco.
+atoleiro|m|Lamaçal; situação difícil.|lodaçal|O carro caiu no atoleiro.
+atoleimado|a|Tolo.|aparvalhado|Tinha um riso atoleimado.
+atol|m|Ilha em anel com lagoa.||Naufragou num atol.
+atolar|v|Prender na lama.|encalhar|A carroça atolou.
+atômico|a|Do átomo.|nuclear|Falava da era atômica.
+átomo|m|A menor parte de um elemento.|partícula|Tudo é feito de átomos.
+atonal|a|Música sem tom definido.||Ouviu uma peça atonal.
+atonia|f|Falta de força.|frouxidão|Caiu em atonia.
+átono|a|Sem acento tônico.||É uma sílaba átona.
+ator|m|Quem representa.|intérprete|O ator esqueceu a fala.
+atordoado|a|Zonzo.|tonto|Acordou atordoado.
+atormentado|a|Aflito.|angustiado|Era um espírito atormentado.
+atracar|v|Encostar o barco; agarrar.|ancorar|O navio atracou.
+atração|f|O que atrai.|fascínio|Sentia atração pelo mar.
+atraente|a|Que atrai.|sedutor|Fez uma oferta atraente.
+atraiçoar|v|Trair.|trair|A voz o atraiçoou.
+atrapalhado|a|Confuso.|desajeitado|Ficou atrapalhado.
+atrapalhar|v|Estorvar.|estorvar|O barulho atrapalhava.
+atrás|d|Na parte de trás.|detrás|Olhou para atrás da porta.
+atrasado|a|Fora do horário.|retardado|O trem está atrasado.
+atrasar|v|Chegar ou fazer tarde.|retardar|A chuva atrasou a saída.
+atraso|m|Demora.|demora|Pediu desculpa pelo atraso.
+atrativo|m|O que atrai.|encanto|O lugar tem seus atrativos.
+atravancar|v|Obstruir.|entulhar|Caixas atravancavam o corredor.
+através|d|De um lado a outro.||Olhou através do vidro.
+atravessado|a|Posto de través; de mau gênio.|enviesado|Tinha um olhar atravessado.
+atrever-se|v|Ousar.|ousar|Não se atreveu a falar.
+atrevimento|m|Ousadia.|audácia|Teve o atrevimento de rir.
+atribuição|f|Função, encargo.|competência|Não era sua atribuição.
+atribuir|v|Dar, imputar.|imputar|Atribuíram-lhe o poema.
+atribulação|f|Aflição.|tribulação|Passou por atribulações.
+atribular|v|Afligir.|atormentar|A dívida o atribulava.
+atributo|m|Qualidade própria.|predicado|A paciência é seu atributo.
+atriz|f|Mulher que representa.|intérprete|A atriz chorou em cena.
+atrocidade|f|Crueldade extrema.|barbaridade|O livro narra atrocidades.
+atrofia|f|Definhamento.|definhamento|Sofria atrofia muscular.
+atropelar|v|Passar por cima.||O carro quase o atropelou.
+atropelo|m|Confusão, pressa.|tropel|Saíram em atropelo.
+atuação|f|Ato de atuar.|desempenho|Elogiaram a atuação.
+atual|a|De agora.|presente|O tema é atual.
+atualidade|f|O tempo presente.|presente|Falou da atualidade.
+atualizar|v|Pôr em dia.|modernizar|Atualizou a lista.
+atualmente|d|Hoje em dia.|agora|Atualmente mora longe.
+atuar|v|Agir; representar.|agir|Atuou como árbitro.
+atum|m|Peixe grande do mar.||Abriu uma lata de atum.
+audição|f|Sentido de ouvir; recital.|ouvido|Perdeu parte da audição.
+audiência|f|Sessão de um juiz; público.|sessão|Marcaram a audiência.
+audível|a|Que se ouve.|perceptível|A voz mal era audível.
+auditor|m|Quem examina contas.||O auditor achou o erro.
+auditoria|f|Exame de contas.||Pediram uma auditoria.
+auditório|m|Sala de público.|plateia|O auditório lotou.
+auê|m|Confusão.|alvoroço|Fizeram um auê.
+auge|m|O ponto mais alto.|apogeu|Estava no auge.
+aula|f|Lição.|lição|Deu uma aula.
+aulicismo|m|Modos de cortesão.|bajulação|Desprezava o aulicismo.
+aumentar|v|Tornar maior.|ampliar|Aumentou o volume.
+aumento|m|Acréscimo.|acréscimo|Pediu aumento.
+aura|f|Atmosfera em torno de alguém; brisa.|halo|Tinha uma aura de mistério.
+auréola|f|Círculo de luz.|halo|O santo tinha auréola.
+aureolar|v|Cercar de glória.|nimbar|A fama o aureolou.
+auricular|a|Do ouvido.||Usava fone auricular.
+aurífero|a|Que tem ouro.||Era um rio aurífero.
+ausência|f|Falta.|falta|Notaram sua ausência.
+ausentar-se|v|Sair, faltar.|afastar-se|Ausentou-se um mês.
+auspiciar|v|Prognosticar.|augurar|O começo auspiciava sucesso.
+auspício|m|Presságio; proteção.|augúrio|Começou sob bons auspícios.
+austral|a|Do sul.|meridional|Cruzou os mares austrais.
+austríaco|a|Da Áustria.||Leu um autor austríaco.
+autarquia|f|Órgão público autônomo.||Trabalhava numa autarquia.
+autenticar|v|Declarar verdadeiro.|reconhecer|Autenticou a cópia.
+autenticidade|f|Qualidade do verdadeiro.|legitimidade|Duvidou da autenticidade.
+autismo|m|Modo diferente de desenvolvimento e convívio.||O livro trata do autismo.
+auto|m|Peça teatral antiga; registro judicial.||Encenaram um auto de Natal.
+autobiografia|f|Vida contada pelo próprio.|memórias|Publicou a autobiografia.
+autocracia|f|Governo de um só.|despotismo|Lutou contra a autocracia.
+autocrata|m|Governante absoluto.|déspota|O autocrata caiu.
+autodidata|s|Quem aprende sozinho.||Era um autodidata.
+autodomínio|m|Controle de si.|autocontrole|Manteve o autodomínio.
+autódromo|m|Pista de corridas.||Foram ao autódromo.
+autografar|v|Assinar uma obra.|assinar|Autografou o livro.
+autógrafo|m|Assinatura do autor.|assinatura|Pediu um autógrafo.
+autômato|m|Máquina que imita gente.|robô|Agia como um autômato.
+automático|a|Que funciona sozinho.|mecânico|Fez um gesto automático.
+automóvel|m|Carro.|carro|Comprou um automóvel.
+autonomia|f|Independência.|liberdade|Queria autonomia.
+autônomo|a|Independente.|livre|Era um trabalhador autônomo.
+autópsia|f|Exame de um cadáver.|necropsia|Pediram a autópsia.
+autor|m|Quem criou.|criador|Quem é o autor?
+autoral|a|Do autor.||Pagou direitos autorais.
+autoria|f|Qualidade de autor.|paternidade|Assumiu a autoria.
+autoridade|f|Poder; especialista.|mando|Falava com autoridade.
+autorização|f|Licença.|permissão|Pediu autorização.
+autorizar|v|Permitir.|consentir|Autorizou a publicação.
+autorretrato|m|Retrato de si mesmo.||Pintou um autorretrato.
+autossuficiente|a|Que se basta.|independente|Julgava-se autossuficiente.
+autuar|v|Registrar infração ou processo.|multar|Autuaram o motorista.
+auxiliar|v|Ajudar.|socorrer|Auxiliou o ferido.
+auxílio|m|Ajuda.|socorro|Pediu auxílio.
+aval|m|Garantia; aprovação.|fiança|Deu o seu aval.
+avacalhar|v|Desmoralizar.|achincalhar|Avacalharam a cerimônia.
+avalanche|f|Queda de neve; grande quantidade.|alude|Veio uma avalanche de cartas.
+avaliação|f|Exame de valor.|estimativa|Fez a avaliação.
+avalista|s|Fiador de um título.|fiador|O avalista pagou.
+avalizar|v|Garantir.|afiançar|Avalizou o empréstimo.
+avançado|a|Adiantado.|adiantado|Era de idade avançada.
+avançar|v|Ir adiante.|progredir|Avançou na leitura.
+avanço|m|Progresso.|progresso|Foi um grande avanço.
+avantajar|v|Superar.|exceder|Avantajou-se aos colegas.
+avante|d|Para a frente.|adiante|Avante, companheiros!
+avaria|f|Estrago.|dano|O barco sofreu avaria.
+avariar|v|Estragar.|danificar|A chuva avariou a carga.
+avatar|m|Transformação; imagem que representa alguém.|encarnação|Escolheu um avatar.
+ave|f|Animal de penas e asas.|pássaro|Uma ave cantou.
+aveia|f|Cereal de grãos leves.||Tomou mingau de aveia.
+avelã|f|Fruto seco redondo.||Fez creme de avelã.
+aveleira|f|Árvore da avelã.||A aveleira dava sombra.
+aveludado|a|Macio como veludo.|sedoso|Tinha voz aveludada.
+avenca|f|Planta de folhas delicadas.||Regava a avenca.
+avença|f|Acordo, ajuste.|ajuste|Fizeram uma avença.
+avenida|f|Rua larga.|alameda|Desceu a avenida.
+avental|m|Pano que protege a roupa.||Vestiu o avental.
+aventura|f|Fato arriscado e emocionante.|peripécia|Viveu uma aventura.
+aventurar|v|Arriscar.|arriscar|Aventurou-se no mar.
+aventureiro|a|Que busca aventuras.|audaz|Era um espírito aventureiro.
+averbar|v|Anotar em registro.|registrar|Averbou o divórcio.
+averiguação|f|Investigação.|apuração|Fez uma averiguação.
+averiguar|v|Verificar.|apurar|Averiguou o boato.
+avermelhado|a|Puxado a vermelho.|rubro|O céu ficou avermelhado.
+avestruz|m|Grande ave que corre.||O avestruz disparou.
+avezado|a|Acostumado.|habituado|Era avezado às lides.
+aviação|f|Arte de voar.|aeronáutica|Amava a aviação.
+aviado|a|Pronto, despachado.|despachado|Já estava aviado.
+aviador|m|Quem pilota avião.|piloto|O aviador pousou.
+aviamento|m|Material de costura.||Comprou aviamentos.
+avião|m|Aeronave.|aeronave|Perdeu o avião.
+aviar|v|Preparar, despachar.|despachar|Aviou a receita.
+avicultura|f|Criação de aves.||Vivia da avicultura.
+ávido|a|Muito desejoso.|sôfrego|Era ávido de saber.
+aviltamento|m|Degradação.|humilhação|Denunciou o aviltamento.
+aviltante|a|Que humilha.|degradante|Aceitou um acordo aviltante.
+avinagrar|v|Azedar.|azedar|O vinho avinagrou.
+avinhado|a|Com cheiro de vinho.||Tinha o hálito avinhado.
+avir|v|Conciliar.|harmonizar|Que se avenham.
+avisado|a|Prudente.|sensato|Era um homem avisado.
+avisar|v|Informar.|prevenir|Avisou que chegaria tarde.
+aviso|m|Comunicado; conselho.|recado|Deixou um aviso.
+avizinhar|v|Aproximar.|achegar|O inverno se avizinhava.
+avo|m|Parte de um todo dividido.||Recebeu um doze avos.
+avó|f|Mãe do pai ou da mãe.||A avó contava histórias.
+avô|m|Pai do pai ou da mãe.||O avô lia o jornal.
+avoado|a|Distraído.|aéreo|Era meio avoado.
+avoengo|a|Dos avós.|ancestral|Guardava bens avoengos.
+avocar|v|Chamar a si.|atrair|Avocou a causa.
+avolumar|v|Aumentar de volume.|crescer|As queixas se avolumaram.
+avulso|a|Solto, separado.|isolado|Comprou um número avulso.
+avultado|a|Grande.|volumoso|Deixou dívidas avultadas.
+avultar|v|Sobressair, crescer.|destacar-se|Seu nome avulta entre todos.
+axila|f|Parte sob o braço.|sovaco|Pôs o termômetro na axila.
+axioma|m|Verdade aceita sem prova.|postulado|Partiu de um axioma.
+azagaia|f|Lança curta.|zagaia|O caçador atirou a azagaia.
+azálea|f|Arbusto de flores vistosas.||A azálea floriu.
+azar|m|Má sorte.|infortúnio|Que azar!
+azarado|a|Sem sorte.|desditoso|Sou muito azarado.
+azedar|v|Ficar azedo.|talhar|O leite azedou.
+azeite|m|Óleo de azeitona.|óleo|Regou com azeite.
+azeitona|f|Fruto da oliveira.||Comeu azeitonas.
+azêmola|f|Besta de carga.|mula|Seguia com a azêmola.
+azenha|f|Moinho de água.|moinho|A azenha girava.
+azeviche|m|Mineral negro e brilhante.||Tinha olhos de azeviche.
+azevinho|m|Planta de folhas espinhosas e bagas vermelhas.||Enfeitou com azevinho.
+azia|f|Queimação no estômago.|acidez|Teve azia.
+aziago|a|De má sorte.|funesto|Foi um dia aziago.
+ázimo|a|Sem fermento.||Comeram pão ázimo.
+azimute|m|Ângulo de direção.||Tomou o azimute.
+azinhaga|f|Caminho estreito entre muros.|vereda|Seguiu pela azinhaga.
+azinheira|f|Árvore de folhas duras.||Descansou sob a azinheira.
+azo|m|Ocasião.|ensejo|Deu azo a boatos.
+azorrague|m|Açoite de várias correias.|chicote|Brandia o azorrague.
+azoto|m|Nitrogênio.|nitrogênio|O ar tem muito azoto.
+azougado|a|Inquieto, vivo.|irrequieto|Era um menino azougado.
+azougue|m|Mercúrio; pessoa muito viva.|mercúrio|A moça era um azougue.
+azucrinar|v|Importunar.|atazanar|Não me azucrine.
+azulado|a|Puxado a azul.|cerúleo|A luz era azulada.
+azular|v|Ficar azul; fugir.|fugir|Azulou pelo mato.
+azulejar|v|Cobrir de azulejos.|ladrilhar|Azulejaram a cozinha.
+azulejo|m|Placa de cerâmica pintada.|ladrilho|A parede tinha azulejos.
+analfabetismo|m|Não saber ler nem escrever.||Combateu o analfabetismo.
+ancoragem|f|Ato de ancorar.|fundeio|Pagaram a ancoragem.
+andaluz|a|Da Andaluzia.||Montava um cavalo andaluz.
+andança|f|Caminhada, aventura.|peripécia|Contou suas andanças.
+andejo|a|Que não para quieto.|errante|Era um rapaz andejo.
+angra|f|Pequena baía.|enseada|O barco se abrigou numa angra.
+angustioso|a|Que causa angústia.|aflitivo|Foi uma espera angustiosa.
+anilado|a|Azulado.|azulado|Admirou o mar anilado.
+anilina|f|Corante.|tinta|Tingiu com anilina.
+anistiar|v|Perdoar por lei.|indultar|Anistiaram os presos.
+anquinha|f|Armação que dava volume atrás da saia.||A dama usava anquinhas.
+antemural|m|Defesa avançada.|baluarte|A serra era um antemural.
+antevéspera|f|Dois dias antes.||Viajou na antevéspera.
+anticlerical|a|Contrário ao poder do clero.||Era um jornal anticlerical.
+antiestético|a|Feio.|feio|Era um muro antiestético.
+antigualha|f|Coisa velha.|velharia|Colecionava antigualhas.
+antilhano|a|Das Antilhas.||Lia um poeta antilhano.
+antipático|a|Que causa aversão.|desagradável|Era um sujeito antipático.
+antraz|m|Infecção grave da pele.|carbúnculo|O gado morreu de antraz.
+antropocêntrico|a|Que põe o homem no centro.||É uma visão antropocêntrica.
+antúrio|m|Planta de flor em forma de coração.||Regou o antúrio.
+anuário|m|Livro publicado todo ano.|almanaque|Consultou o anuário.
+anuidade|f|Pagamento por ano.||Pagou a anuidade.
+apagador|m|Objeto de apagar.||Passou o apagador na lousa.
+apalpadela|f|Toque para sentir.||Foi às apalpadelas no escuro.
+aparatoso|a|Cheio de pompa.|pomposo|Foi uma festa aparatosa.
+apartidário|a|Sem partido.|neutro|Era um movimento apartidário.
+apelante|s|Quem recorre.|recorrente|O apelante perdeu.
+apiedar|v|Ter pena.|compadecer|Apiedou-se do cão.
+aplicado|a|Dedicado.|estudioso|Era um aluno aplicado.
+apocalíptico|a|Do fim do mundo.|catastrófico|Era um cenário apocalíptico.
+apólogo|m|Fábula com coisas que falam.|fábula|Leu o apólogo da agulha.
+apóstata|s|Quem abandona a fé.|renegado|Chamaram-no de apóstata.
+apostatar|v|Abandonar a fé.|renegar|Apostatou na velhice.
+apostema|m|Abscesso.|abscesso|O apostema rebentou.
+apresentável|a|Que se pode mostrar.|decente|Vestiu-se para ficar apresentável.
+aprestos|m|Preparativos, apetrechos.|preparativos|Reuniu os aprestos da viagem.
+arcádico|a|Da poesia pastoril.|bucólico|É um soneto arcádico.
+areento|a|Cheio de areia.|arenoso|Era um chão areento.
+aresto|m|Decisão de tribunal.|acórdão|Citou o aresto.
+arquejante|a|Ofegante.|ofegante|Chegou arquejante.
+arranchar|v|Alojar.|acampar|Arrancharam junto ao rio.
+arranhadura|f|Risco na pele.|arranhão|Tinha uma arranhadura.
+arrebentação|f|Onde as ondas quebram.|rebentação|Passaram a arrebentação.
+arrivismo|m|Ambição de subir a qualquer custo.|oportunismo|Criticava o arrivismo.
+arrolamento|m|Lista de bens.|inventário|Fez o arrolamento.
+arromba|f|Usado em "de arromba": excelente.||Foi uma festa de arromba.
+aspersório|m|Instrumento de borrifar água benta.|hissope|O padre ergueu o aspersório.
+áspide|f|Cobra venenosa.|víbora|Cleópatra e a áspide.
+assadeira|f|Forma de assar.||Untou a assadeira.
+atacadista|s|Quem vende em quantidade.||Comprou do atacadista.
+ater-se|v|Limitar-se.|cingir-se|Ateve-se aos fatos.
+atiçador|m|Ferro de mexer o fogo.||Pegou o atiçador.
+atiradeira|f|Estilingue.|estilingue|Carregava uma atiradeira.
+atoalhado|m|Tecido felpudo de toalha.||Cobriu a mesa com atoalhado.
+atravessador|m|Intermediário que lucra.|intermediário|O atravessador ficou com o lucro.
+atufar|v|Inchar; mergulhar.|intumescer|O vento atufava as velas.
+áugure|m|Adivinho romano.|adivinho|O áugure leu o voo das aves.
+aurícula|f|Cavidade do coração.||O sangue entra na aurícula.
+auriga|m|Cocheiro antigo.|cocheiro|O auriga guiava o carro.
+autobiográfico|a|Sobre a própria vida.||É um romance autobiográfico.
+auto-de-fé|m|Cerimônia da Inquisição.||Queimaram livros num auto-de-fé.
+automatismo|m|Ato feito sem pensar.||Respondeu por automatismo.
+aventuroso|a|Cheio de aventuras.|arriscado|Teve uma vida aventurosa.
+azeitonado|a|Cor de azeitona.|esverdeado|Tinha a pele azeitonada.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
