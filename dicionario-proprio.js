@@ -20513,6 +20513,76 @@ roséola|f|Manchas avermelhadas na pele.||A criança teve roséola.
 rubente|a|Avermelhado.|rubro|Era um céu rubente.
 rumoroso|a|Barulhento; que dá o que falar.|estrepitoso|Foi um caso rumoroso.
 rurícola|a|Que vive no campo.|camponês|É um povo rurícola.
+sabatina|f|Prova ou interrogatório sobre a lição.|arguição|Passou pela sabatina.
+sabatinar|v|Interrogar sobre um assunto.|arguir|Vão sabatinar o candidato.
+sabiá|m|Pássaro de belo canto.||O sabiá cantou na palmeira.
+sabido|a|Conhecido; esperto.|esperto|É um menino sabido.
+sacal|a|Chato, maçante.|enfadonho|Que livro sacal!
+saçaricar|v|Dançar e andar animado.|rebolar|Saiu a saçaricar.
+sacarina|f|Adoçante.||Pôs sacarina no café.
+sacho|m|Pequena enxada.|enxadinha|Capinou com o sacho.
+saci|m|Menino de uma perna só das lendas.||O saci sumiu no redemoinho.
+sacolejar|v|Sacudir.|chacoalhar|O ônibus começa a sacolejar.
+sacripanta|s|Patife.|velhaco|Fora, sacripanta!
+sacrossanto|a|Sagrado em alto grau.|santíssimo|É seu sacrossanto descanso.
+sacudida|f|Ato de sacudir.|chacoalhão|Deu uma sacudida no tapete.
+sadismo|m|Prazer em fazer sofrer.|crueldade|O conto tem sadismo.
+safadeza|f|Ato de safado.|velhacaria|Foi pura safadeza.
+sáfaro|a|Estéril, inculto.|árido|É um solo sáfaro.
+sáfico|a|De Safo; tipo de verso.||Escreveu em verso sáfico.
+saído|a|Atrevido; que saiu.|atrevido|Que menino saído!
+saladeira|f|Vasilha de salada.||Pôs na saladeira.
+salame|m|Embutido curado.||Cortou salame.
+salarial|a|Do salário.||Houve reajuste salarial.
+salitre|m|Sal que se forma em paredes.||A parede tem salitre.
+saloio|a|Camponês, rústico.|rústico|Tinha ar saloio.
+salomônico|a|Sábio e justo como Salomão.|equitativo|Deu uma decisão salomônica.
+salseiro|m|Confusão; chuvarada.|banzé|Armou um salseiro.
+saltador|s|Quem salta.||O saltador bateu o recorde.
+salubridade|f|Condição saudável.|higiene|A salubridade da cidade.
+salvadorenho|a|De El Salvador.||Leu um poeta salvadorenho.
+sambaqui|m|Monte antigo de conchas.||Visitou um sambaqui.
+sambar|v|Dançar samba.||Sabe sambar.
+sambista|s|Quem faz ou dança samba.||O sambista compôs.
+samovar|m|Chaleira russa.||O chá no samovar.
+sanável|a|Que se pode corrigir.|remediável|É um erro sanável.
+sanfoneiro|s|Quem toca sanfona.|acordeonista|O sanfoneiro animou.
+sanguinolento|a|Sujo de sangue.|sangrento|É um relato sanguinolento.
+sanhaço|m|Passarinho azulado.||O sanhaço bicou o mamão.
+sapataria|f|Loja de sapatos.||Foi à sapataria.
+sapecar|v|Chamuscar; dar com força.|chamuscar|Foi sapecar um beijo.
+sapeca|a|Travesso.|levado|É um menino sapeca.
+saponáceo|m|Pasta de arear.||Esfregou com saponáceo.
+sapucaia|f|Árvore de fruto em forma de pote.||A sapucaia floriu.
+saracotear|v|Menear o corpo; andar sem parar.|rebolar|Saiu a saracotear.
+sarapintado|a|Cheio de pintas.|malhado|É um ovo sarapintado.
+sardento|a|Com sardas.||É um menino sardento.
+sarnento|a|Com sarna.||Era um cão sarnento.
+sarrabulho|m|Guisado de miúdos; confusão.|salseiro|Armou um sarrabulho.
+sarraceno|a|Árabe, na linguagem antiga.|mouro|O cavaleiro lutou contra os sarracenos.
+satânico|a|Do diabo; muito cruel.|diabólico|Deu um riso satânico.
+sátrapa|m|Governador persa; tirano.|déspota|Agia como um sátrapa.
+saturação|f|Estado de cheio demais.|excesso|Houve saturação.
+saturnino|a|Sombrio, melancólico.|taciturno|Tem humor saturnino.
+sazonal|a|De certa época do ano.||É um prato sazonal.
+sabe-tudo|s|Quem acha que sabe tudo.||Que sabe-tudo!
+saboneteira|f|Onde se põe o sabonete.||Quebrou a saboneteira.
+saburra|f|Camada que cobre a língua doente.||Tinha saburra na língua.
+saburroso|a|Coberto de saburra.||Está com a língua saburrosa.
+safena|f|Veia da perna.||Fez ponte de safena.
+sagitário|m|Signo do arqueiro.||É de Sagitário.
+sagração|f|Cerimônia de consagrar.|consagração|A sagração do rei.
+salema|f|Saudação oriental.|salamaleque|Fez uma salema.
+saltitante|a|Que anda aos pulinhos.|buliçoso|Saiu saltitante.
+sangradouro|m|Saída de água de um açude.|vertedouro|A água saiu pelo sangradouro.
+sansão|m|Homem de grande força.||É um sansão.
+são-bernardo|m|Cão grande de socorro.||O são-bernardo cavou a neve.
+sapear|v|Espiar curioso.|bisbilhotar|Ficou a sapear.
+sapoti|m|Fruta doce de casca marrom.||Comeu sapoti.
+saquinho|m|Saco pequeno.||Um saquinho de chá.
+saracoteio|m|Meneio animado.|requebro|O saracoteio da dança.
+saracura|f|Ave de brejo.||A saracura cantou.
+saxônio|a|Do antigo povo saxão.|saxão|Um rei saxônio.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
