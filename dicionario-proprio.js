@@ -3798,6 +3798,596 @@ grazinar|v|Falar muito e alto, como aves.|tagarelar|As comadres grazinavam no po
 greda|f|Argila.|barro|A estrada de greda ficava lisa na chuva.
 gurizada|f|Grupo de meninos.|meninada|A gurizada correu atrás do balão.
 gustativo|a|Relativo ao paladar.||A memória gustativa trouxe a infância.
+hábil|a|Que faz bem feito e com facilidade.|destro|Era um hábil consertador de relógios.
+habilidade|f|Capacidade de fazer algo bem.|destreza|Tinha habilidade com as mãos.
+habilitar|v|Tornar apto ou autorizado.|capacitar|O curso o habilitou a ensinar.
+habitação|f|Lugar onde se mora.|moradia|Faltava habitação na cidade.
+habitante|s|Quem mora num lugar.|morador|A vila tinha cem habitantes.
+habitual|a|De costume.|costumeiro|Sentou no lugar habitual.
+habituar|v|Acostumar.|acostumar|Habituou-se ao frio.
+halo|m|Círculo de luz em volta de algo.|auréola|A lua tinha um halo pálido.
+harém|m|Parte da casa reservada às mulheres em antigos palácios do Oriente.||O sultão vivia cercado pelo harém.
+harmonioso|a|Em que tudo combina bem.|equilibrado|Formavam um conjunto harmonioso.
+harmonizar|v|Fazer combinar.|conciliar|Harmonizou as cores da sala.
+harpa|f|Instrumento grande de cordas.||A harpa soava no salão.
+haste|f|Vara fina; caule.|talo|A flor pendia da haste.
+haver|v|Existir; acontecer.|existir|Há um segredo nesta casa.
+haveres|m|Os bens de alguém.|posses|Perdeu todos os haveres no incêndio.
+hebdomadário|m|Jornal que sai uma vez por semana.|semanário|Escrevia num hebdomadário da capital.
+hélice|f|Peça de pás que gira para mover navio ou avião.||A hélice começou a rodar.
+hemisfério|m|Metade de uma esfera, como a Terra.||Moramos no hemisfério sul.
+hemorragia|f|Perda de sangue.|sangramento|O médico estancou a hemorragia.
+hera|f|Trepadeira sempre verde.||A hera cobria o muro da mansão.
+herança|f|O que se recebe de quem morreu.|legado|Recebeu de herança uma biblioteca.
+herbário|m|Coleção de plantas secas.||Guardava folhas num herbário.
+herdade|f|Grande propriedade rural.|quinta|Passou a infância numa herdade.
+herdeiro|m|Quem recebe a herança.|sucessor|Era o único herdeiro.
+hérnia|f|Parte de um órgão que sai do lugar.||Operou uma hérnia.
+herói|m|Quem age com grande coragem; personagem principal.|protagonista|O herói do romance era um carteiro.
+heroico|a|Próprio de herói.|bravo|Fez um esforço heroico.
+heroísmo|m|Coragem extraordinária.|bravura|Salvar a criança foi um ato de heroísmo.
+heterogêneo|a|Feito de partes diferentes.|variado|Era um grupo heterogêneo.
+hiante|a|Aberto como uma boca.|escancarado|Parou diante do abismo hiante.
+hidra|f|Serpente lendária de muitas cabeças.||Hércules venceu a hidra.
+hierarquia|f|Ordem de postos, do mais alto ao mais baixo.|escalão|Respeitava a hierarquia do quartel.
+hilariante|a|Muito engraçado.|cômico|Contou um caso hilariante.
+hilaridade|f|Vontade de rir; riso geral.|riso|O tombo causou hilaridade.
+hino|m|Canto solene de louvor.|cântico|Cantaram o hino de pé.
+hipnotizar|v|Deixar em transe; fascinar.|fascinar|O fogo parecia hipnotizá-lo.
+hipocrisia|f|Fingimento de virtudes que não se tem.|falsidade|Detestava a hipocrisia.
+hipoteca|f|Bem dado como garantia de uma dívida.||A casa estava sob hipoteca.
+hipótese|f|Suposição ainda não provada.|suposição|Levantou a hipótese de roubo.
+histeria|f|Agitação nervosa descontrolada.|descontrole|O boato causou histeria.
+história|f|O que se passou; narrativa.|relato|A avó contava histórias à noite.
+historiador|m|Quem estuda a história.||O historiador vasculhou os arquivos.
+homenagear|v|Prestar honra.|honrar|Homenagearam a professora.
+homenagem|f|Demonstração de respeito.|tributo|O poema é uma homenagem ao pai.
+homicida|s|Quem mata alguém.|assassino|Prenderam o homicida.
+homogêneo|a|Igual em todas as partes.|uniforme|A massa ficou homogênea.
+homônimo|a|Que tem o mesmo nome.||Há duas ruas homônimas.
+honestidade|f|Qualidade de quem não engana.|integridade|Admirava a honestidade do vendedor.
+honesto|a|Que não mente nem rouba.|íntegro|Foi honesto e devolveu o troco.
+honorário|a|Título de honra, sem função.||Era presidente honorário do clube.
+honorários|m|Pagamento de profissionais liberais.|remuneração|Cobrou altos honorários.
+honra|f|Dignidade, bom nome.|dignidade|Defendeu a honra da família.
+honradez|f|Caráter de quem é honrado.|probidade|Sua honradez era conhecida.
+honroso|a|Que traz honra.|digno|Recebeu um convite honroso.
+horizontal|a|Deitado, paralelo ao chão.||Traçou uma linha horizontal.
+horripilante|a|De arrepiar.|apavorante|Contou um caso horripilante.
+horror|m|Medo ou repulsa intensos.|pavor|Tinha horror a baratas.
+horrorizar|v|Causar horror.|aterrorizar|A notícia horrorizou o bairro.
+horta|f|Terreno onde se plantam verduras.||Cuidava da horta cedo.
+hortaliça|f|Verdura de horta.|verdura|Vendia hortaliças na feira.
+horto|m|Pequeno jardim ou viveiro.|viveiro|Comprou mudas no horto.
+hosana|f|Canto de louvor.|louvor|O povo gritava hosanas.
+hospedar|v|Receber como hóspede.|alojar|Hospedou o primo por um mês.
+hóspede|s|Quem se abriga na casa de outro.|visitante|O hóspede chegou tarde.
+hospedeiro|m|Quem hospeda; ser que abriga um parasita.|anfitrião|O hospedeiro serviu a ceia.
+hospitaleiro|a|Que recebe bem.|acolhedor|Era um povo hospitaleiro.
+hóstia|f|Pão fino da comunhão.||O padre ergueu a hóstia.
+hostil|a|Que age como inimigo.|agressivo|Lançou um olhar hostil.
+hotel|m|Casa que aluga quartos a viajantes.|pousada|Dormiu num hotel simples.
+humanidade|f|O conjunto das pessoas; bondade.|compaixão|Tratou o preso com humanidade.
+humanitário|a|Que busca o bem das pessoas.|filantrópico|Partiu em missão humanitária.
+humano|a|Próprio das pessoas; bondoso.|compassivo|Errar é humano.
+humildade|f|Qualidade de quem não se acha superior.|modéstia|Ouviu a crítica com humildade.
+humilhação|f|Vergonha causada por rebaixamento.|vexame|Nunca esqueceu a humilhação.
+humilhante|a|Que rebaixa.|vergonhoso|Sofreu uma derrota humilhante.
+humor|m|Disposição de ânimo; graça.|ânimo|Acordou de bom humor.
+húngaro|a|Da Hungria.||Leu um autor húngaro.
+ialorixá|f|Sacerdotisa de candomblé.|mãe de santo|A ialorixá acolheu a visitante.
+iate|m|Barco de passeio.||O milionário tinha um iate.
+ibérico|a|De Portugal e Espanha.||Estudou os povos ibéricos.
+içar|v|Levantar puxando por cabos.|erguer|Içaram as velas.
+iceberg|m|Grande bloco de gelo que boia no mar.||O navio bateu num iceberg.
+ícone|m|Imagem sagrada; símbolo.|símbolo|Ela virou ícone da cidade.
+ictérico|a|De pele amarelada por doença.|amarelado|Tinha o rosto ictérico.
+ida|f|Ato de ir.|partida|Na ida, choveu.
+idade|f|Tempo de vida; época.|época|Aprendeu a ler em tenra idade.
+ideal|m|O modelo perfeito; o que se busca.|sonho|Lutou por um ideal.
+idealizar|v|Imaginar como perfeito.|sublimar|Idealizava a vida no campo.
+ideia|f|O que se forma na mente.|pensamento|Teve uma ideia brilhante.
+idear|v|Imaginar, planejar.|conceber|Ideou um jardim no telhado.
+identidade|f|O que faz alguém ser quem é.||Escondeu a própria identidade.
+identificar|v|Reconhecer quem ou o que é.|reconhecer|Identificou a letra do irmão.
+ideologia|f|Conjunto de ideias de um grupo.|doutrina|Discutiam ideologia à mesa.
+idílio|m|Amor ingênuo e feliz; poema do campo.|romance|Viveram um breve idílio de verão.
+idioma|m|Língua de um povo.|língua|Aprendeu o idioma em um ano.
+idiota|a|Sem inteligência.|tolo|Fez uma pergunta idiota.
+idólatra|a|Que adora ídolos; que admira sem limites.|adorador|Era um fã idólatra.
+idolatrar|v|Adorar em excesso.|venerar|Idolatrava o irmão mais velho.
+ídolo|m|Imagem adorada; pessoa muito admirada.|deus|O ídolo de pedra olhava o vale.
+idoso|a|De muita idade.|velho|O idoso contava casos na praça.
+iglu|m|Casa de blocos de gelo.||Dormiram num iglu.
+ignorância|f|Falta de saber; grosseria.|desconhecimento|Confessou sua ignorância no assunto.
+ignorante|a|Que não sabe.|inculto|Era ignorante das leis.
+igreja|f|Templo cristão.|templo|O sino da igreja tocou.
+igualar|v|Tornar igual.|nivelar|A morte iguala ricos e pobres.
+igualdade|f|Estado de quem tem os mesmos direitos ou medidas.|paridade|Lutavam por igualdade.
+iguaria|f|Comida fina e saborosa.|manjar|Serviram iguarias raras.
+ilegal|a|Contra a lei.|ilícito|O comércio era ilegal.
+ilegível|a|Que não se consegue ler.|indecifrável|A assinatura era ilegível.
+ilegítimo|a|Que não é reconhecido por lei ou justiça.|indevido|O golpe criou um governo ilegítimo.
+iletrado|a|Que não sabe ler ou tem pouca instrução.|analfabeto|O avô iletrado sabia tudo sobre chuva.
+ilha|f|Terra cercada de água.||O náufrago chegou a uma ilha.
+ilharga|f|O lado do corpo.|flanco|Levou a mão à ilharga.
+ilhéu|m|Morador de ilha.|insulano|O ilhéu conhecia cada maré.
+ilhota|f|Ilha pequena.|ilhéu|Remaram até uma ilhota.
+ilícito|a|Proibido.|ilegal|Enriqueceu por meios ilícitos.
+ilimitado|a|Sem limite.|infinito|Deu-lhe confiança ilimitada.
+ilógico|a|Sem lógica.|incoerente|Era um medo ilógico.
+iluminação|f|Luz de um lugar; inspiração.|clarão|A iluminação da praça era fraca.
+ilusionista|s|Quem faz truques que iludem.|mágico|O ilusionista sumiu com a moeda.
+ilustração|f|Desenho que acompanha um texto; cultura.|gravura|Gostava das ilustrações do livro.
+ilustrar|v|Enfeitar com imagens; esclarecer com exemplos.|exemplificar|Contou um caso para ilustrar a ideia.
+ilustre|a|Notável, famoso.|célebre|Receberam um visitante ilustre.
+imagem|f|Figura, representação.|figura|Guardava a imagem do mar na memória.
+imaginação|f|Capacidade de criar na mente.|fantasia|A criança tinha muita imaginação.
+imaginário|a|Que só existe na mente.|fictício|Conversava com um amigo imaginário.
+imane|a|Enorme.|descomunal|Uma onda imane cobriu o cais.
+imaturo|a|Que ainda não amadureceu.|verde|Era um rapaz imaturo.
+imbricado|a|Sobreposto como telhas; muito ligado.|entrelaçado|As duas histórias estão imbricadas.
+imediato|a|Que acontece na hora.|instantâneo|Teve alívio imediato.
+imemorial|a|Tão antigo que ninguém lembra o começo.|ancestral|Era um costume imemorial.
+imensidão|f|Extensão enorme.|vastidão|Perdeu o olhar na imensidão do mar.
+imensurável|a|Que não se pode medir.|incalculável|Sentiu uma dor imensurável.
+imerecido|a|Que não se mereceu.|injusto|Recebeu um castigo imerecido.
+imersão|f|Mergulho.|mergulho|A imersão no livro durou a tarde.
+imigrante|s|Quem vem morar em outro país.||O avô era imigrante italiano.
+imitação|f|Ato de copiar.|cópia|A joia era uma imitação.
+imitar|v|Fazer como outro faz.|copiar|O papagaio imitava a avó.
+imoderado|a|Sem moderação.|excessivo|Tinha um gosto imoderado por doces.
+imodesto|a|Sem modéstia.|vaidoso|Fez um comentário imodesto.
+imolar|v|Sacrificar.|sacrificar|Imolou o próprio sossego pelos filhos.
+imoral|a|Contra a moral.|indecente|Achou a proposta imoral.
+imortal|a|Que não morre; que nunca será esquecido.|eterno|Deixou versos imortais.
+imóvel|a|Sem se mexer.|parado|Ficou imóvel atrás da cortina.
+impaciência|f|Falta de paciência.|ansiedade|Olhava o relógio com impaciência.
+impacto|m|Choque; efeito forte.|choque|O impacto da notícia foi grande.
+imparcial|a|Que não toma partido.|neutro|O juiz deve ser imparcial.
+impecável|a|Sem defeito.|perfeito|Vestia um terno impecável.
+impedimento|m|O que atrapalha ou proíbe.|obstáculo|A chuva não foi impedimento.
+impender|v|Estar para acontecer; caber a alguém.|incumbir|Impendia-lhe dar a notícia.
+impenetrável|a|Que não se atravessa nem se entende.|fechado|Tinha um rosto impenetrável.
+impensado|a|Feito sem pensar.|irrefletido|Foi um gesto impensado.
+imperador|m|Quem governa um império.|soberano|O imperador saudou o povo.
+imperar|v|Reinar, predominar.|dominar|O silêncio imperava na casa.
+imperceptível|a|Que quase não se nota.|sutil|Fez um aceno imperceptível.
+imperdoável|a|Que não se pode perdoar.|indesculpável|Esquecer a data foi imperdoável.
+imperfeição|f|Defeito.|falha|A xícara tinha uma pequena imperfeição.
+imperfeito|a|Com falhas.|defeituoso|Era um mundo imperfeito.
+imperial|a|Do império ou do imperador.|régio|Viram a coroa imperial.
+império|m|Estado governado por um imperador; domínio.|reino|O império caiu em poucos anos.
+impermeável|a|Que não deixa passar água.||Vestiu um casaco impermeável.
+imperscrutável|a|Que não se pode sondar.|insondável|Olhava com olhos imperscrutáveis.
+impertinente|a|Atrevido, inconveniente.|insolente|Fez uma pergunta impertinente.
+imperturbável|a|Que nada perturba.|sereno|Continuou a ler, imperturbável.
+impiedade|f|Falta de piedade ou de fé.|crueldade|Julgou com impiedade.
+implantar|v|Introduzir, estabelecer.|instaurar|Implantaram novas regras.
+implícito|a|Que se entende sem ser dito.|subentendido|Havia uma ameaça implícita na frase.
+importância|f|Valor, peso de algo.|relevância|Não dava importância a boatos.
+importar|v|Ter importância; trazer de fora.|interessar|Pouco importa o que digam.
+importuno|a|Que incomoda.|inoportuno|Chegou um visitante importuno.
+imposição|f|Ordem que obriga.|exigência|Não aceitou imposições.
+impossível|a|Que não pode ser.|inviável|Parecia impossível dormir.
+imposto|m|Dinheiro que o governo cobra.|tributo|O imposto subiu.
+impostor|m|Quem se passa por outro.|farsante|O médico era um impostor.
+impostura|f|Fraude, fingimento.|embuste|A carta era uma impostura.
+imprecação|f|Praga rogada.|maldição|Saiu lançando imprecações.
+imprecisão|f|Falta de exatidão.|vagueza|O relato tinha imprecisões.
+imprensa|f|Os jornais e jornalistas; máquina de imprimir.||A imprensa noticiou o caso.
+impressão|f|Efeito que algo causa; ato de imprimir.|sensação|Tive a impressão de ser seguido.
+impressionante|a|Que impressiona.|notável|Fez um progresso impressionante.
+impresso|m|Papel impresso.|folheto|Recebeu um impresso na rua.
+imprevisível|a|Que não se pode prever.|incerto|O mar é imprevisível.
+imprevisto|m|Algo que não se esperava.|contratempo|Um imprevisto atrasou a viagem.
+imprimir|v|Estampar em papel; marcar.|estampar|Imprimiu o primeiro capítulo.
+improcedente|a|Sem fundamento.|infundado|A queixa foi julgada improcedente.
+impróprio|a|Que não convém.|inadequado|Era uma hora imprópria.
+improvável|a|Que dificilmente acontece.|duvidoso|Fizeram uma amizade improvável.
+improvisar|v|Fazer sem preparo.|inventar|Improvisou um jantar com o que havia.
+improviso|m|O que se faz na hora.|repente|Falou de improviso.
+imprudência|f|Falta de cuidado.|descuido|Nadar ali foi uma imprudência.
+imprudente|a|Que age sem cautela.|temerário|Foi imprudente contar o segredo.
+impudente|a|Sem vergonha.|descarado|Deu uma resposta impudente.
+impudor|m|Falta de pudor.|descaramento|Mentia com impudor.
+impulsionar|v|Empurrar, estimular.|impelir|O vento impulsionava o barco.
+impulsivo|a|Que age sem pensar.|precipitado|Era impulsivo nas compras.
+impunidade|f|Falta de castigo.||A impunidade revoltava a todos.
+impureza|f|O que suja ou estraga.|sujeira|Filtrou a água para tirar as impurezas.
+impuro|a|Com mistura ou sujeira.|contaminado|O ar estava impuro.
+imundície|f|Muita sujeira.|sujidade|A cela era uma imundície.
+imundo|a|Muito sujo.|sórdido|Dormia num quarto imundo.
+imune|a|Protegido contra algo.|isento|Ninguém é imune à saudade.
+imutável|a|Que não muda.|invariável|A rotina era imutável.
+inábil|a|Sem habilidade.|desajeitado|Foi inábil na conversa.
+inacabado|a|Que não foi terminado.|incompleto|Deixou um romance inacabado.
+inacessível|a|Que não se alcança.|inalcançável|O ninho ficava num ponto inacessível.
+inalar|v|Aspirar pelo nariz.|aspirar|Inalou o vapor das ervas.
+inalienável|a|Que não se pode tirar nem vender.|intransferível|A liberdade é um direito inalienável.
+inalterável|a|Que não se altera.|imutável|Manteve a calma inalterável.
+inanimado|a|Sem vida ou sem sentidos.|inerte|O corpo jazia inanimado.
+inatacável|a|Que não se pode criticar.|irrepreensível|Sua conduta era inatacável.
+inativo|a|Parado, sem atividade.|ocioso|O vulcão está inativo.
+inato|a|Que nasce com a pessoa.|congênito|Tinha um talento inato para o desenho.
+inaudível|a|Que não se ouve.||Murmurou algo quase inaudível.
+inaugurar|v|Abrir ou usar pela primeira vez.|estrear|Inauguraram a biblioteca.
+incapacidade|f|Falta de capacidade.|inaptidão|Lamentava a incapacidade de dizer não.
+incapaz|a|Que não consegue.|inapto|Era incapaz de mentir.
+incendiar|v|Pôr fogo; inflamar os ânimos.|inflamar|O discurso incendiou a praça.
+incêndio|m|Fogo que destrói.|fogo|O incêndio consumiu o arquivo.
+incenso|m|Resina que se queima para perfumar.||O cheiro de incenso enchia a capela.
+incentivar|v|Animar a fazer.|estimular|O professor o incentivou a escrever.
+incentivo|m|Estímulo.|estímulo|Recebeu um incentivo da família.
+incerto|a|Duvidoso.|duvidoso|O futuro era incerto.
+incessante|a|Que não para.|contínuo|A chuva era incessante.
+inchaço|m|Parte que cresceu e ficou saliente.|tumefação|O gelo diminuiu o inchaço.
+inchar|v|Aumentar de volume.|intumescer|O pé inchou depois da queda.
+incidente|m|Fato inesperado e desagradável.|contratempo|O jantar acabou sem incidentes.
+incidir|v|Cair sobre; acontecer.|recair|A luz incidia sobre a página.
+incinerar|v|Queimar até virar cinza.|queimar|Incinerou as cartas.
+incisão|f|Corte.|talho|O médico fez uma pequena incisão.
+incivil|a|Sem educação.|descortês|Teve um modo incivil.
+inclemente|a|Que não tem clemência.|rigoroso|O inverno foi inclemente.
+inclinação|f|Declive; tendência.|propensão|Tinha inclinação para a música.
+inclinar|v|Curvar para um lado.|pender|Inclinou a cabeça para ouvir.
+ínclito|a|Ilustre.|egrégio|Saudaram o ínclito visitante.
+incluir|v|Pôr dentro, abranger.|abranger|Incluiu o amigo nos planos.
+incoerente|a|Sem coerência.|desconexo|Seu relato era incoerente.
+incógnita|f|O que não se sabe.|mistério|O destino dele é uma incógnita.
+incógnito|a|Sem se dar a conhecer.|anônimo|O rei viajava incógnito.
+incolor|a|Sem cor.||A água é incolor.
+incômodo|m|Aquilo que perturba.|transtorno|Desculpe o incômodo.
+incomparável|a|Sem igual.|ímpar|Era de uma beleza incomparável.
+incompatível|a|Que não combina.|inconciliável|Tinham gênios incompatíveis.
+incompetente|a|Que não sabe fazer o que deve.|inepto|O gerente era incompetente.
+incompleto|a|Que falta parte.|inacabado|A coleção estava incompleta.
+inconcebível|a|Que não se pode imaginar.|impensável|Era inconcebível vender a casa.
+inconciliável|a|Que não se pode pôr de acordo.|incompatível|Eram ideias inconciliáveis.
+incondicional|a|Sem condições.|absoluto|Deu-lhe apoio incondicional.
+inconformado|a|Que não aceita.|revoltado|Ficou inconformado com a perda.
+inconfundível|a|Que não se confunde.|característico|Tinha um riso inconfundível.
+inconsciente|a|Sem sentidos ou sem perceber.|desacordado|Ficou inconsciente por alguns minutos.
+inconsequente|a|Que age sem pensar no resultado.|leviano|Foi uma atitude inconsequente.
+inconsistente|a|Sem firmeza.|frágil|O argumento era inconsistente.
+inconstante|a|Que muda muito.|volúvel|Tinha um humor inconstante.
+incontável|a|Que não se pode contar.|inumerável|Viu incontáveis estrelas.
+incontestável|a|Que não se discute.|indiscutível|A prova era incontestável.
+incontrolável|a|Que não se controla.|irrefreável|Teve um riso incontrolável.
+inconveniente|a|Que não convém; que incomoda.|impróprio|Fez um comentário inconveniente.
+incorporar|v|Juntar a um todo.|integrar|Incorporou a palavra ao seu vocabulário.
+incorreto|a|Errado.|errado|A data estava incorreta.
+incorrigível|a|Que não se corrige.|impenitente|Era um sonhador incorrigível.
+incorruptível|a|Que não se deixa corromper.|íntegro|O juiz era incorruptível.
+incremento|m|Aumento.|acréscimo|Houve um incremento nas vendas.
+incriminar|v|Apontar como culpado.|acusar|A carta o incriminava.
+incrível|a|Difícil de acreditar; ótimo.|inacreditável|Foi uma coincidência incrível.
+incumbência|f|Tarefa confiada.|encargo|Cumpriu a incumbência.
+incumbir|v|Encarregar.|encarregar|Incumbiu o filho de avisar.
+incurável|a|Sem cura.||Era um romântico incurável.
+incursão|f|Entrada rápida em um lugar.|investida|Fez uma incursão pelo sótão.
+indagação|f|Pergunta, investigação.|questionamento|Ficou a indagação no ar.
+indecente|a|Contrário ao pudor.|obsceno|Fez um gesto indecente.
+indecisão|f|Dificuldade de decidir.|hesitação|A indecisão custou-lhe o emprego.
+indeciso|a|Que não sabe o que escolher.|hesitante|Ficou indeciso entre dois livros.
+indecoroso|a|Sem decoro.|vergonhoso|Fez uma proposta indecorosa.
+indefectível|a|Que nunca falta.|infalível|Trazia o indefectível guarda-chuva.
+indefensável|a|Que não se pode defender.|injustificável|Sua atitude era indefensável.
+indefeso|a|Sem defesa.|desprotegido|O filhote estava indefeso.
+indefinido|a|Sem limites ou clareza.|vago|Sentia um mal-estar indefinido.
+indenizar|v|Pagar por um prejuízo.|ressarcir|Indenizaram os moradores.
+independência|f|Liberdade para agir por si.|autonomia|Conquistou a independência.
+indescritível|a|Que não se consegue descrever.|inenarrável|Sentiu uma alegria indescritível.
+indesejável|a|Que não se quer.|inoportuno|Era um hóspede indesejável.
+indestrutível|a|Que não se destrói.|inquebrável|Uniu-os uma amizade indestrutível.
+indeterminado|a|Sem definição exata.|incerto|Partiu por tempo indeterminado.
+indevido|a|Que não é justo ou apropriado.|impróprio|Fez uso indevido do nome.
+índex|m|Lista; dedo indicador.|índice|O livro foi parar no índex dos proibidos.
+indicar|v|Apontar, sugerir.|apontar|Indicou o caminho com o dedo.
+índice|m|Lista do que há num livro; sinal.|sumário|Procurou o capítulo no índice.
+indígena|a|Próprio dos povos nativos.|nativo|Estudava as línguas indígenas.
+indigência|f|Pobreza extrema.|miséria|Vivia na indigência.
+indigestão|f|Mal-estar por comida mal digerida.||Teve uma indigestão.
+indigesto|a|Difícil de digerir; maçante.|pesado|Era um livro indigesto.
+indignação|f|Revolta contra a injustiça.|revolta|Falou com indignação.
+indigno|a|Que não merece; vergonhoso.|desprezível|Sentia-se indigno do elogio.
+índigo|m|Azul-arroxeado.|anil|O céu ficou cor de índigo.
+indireta|f|Crítica disfarçada.|alusão|Mandou uma indireta.
+indisciplina|f|Falta de disciplina.|rebeldia|Foi punido por indisciplina.
+indiscrição|f|Falta de reserva.|inconfidência|Perdoe a minha indiscrição.
+indiscutível|a|Que não se discute.|inquestionável|Era um talento indiscutível.
+indispor|v|Causar mal-estar ou inimizade.|incompatibilizar|A fofoca o indispôs com o irmão.
+indisposição|f|Leve mal-estar.|enjoo|Faltou por uma indisposição.
+indistinto|a|Que não se distingue bem.|confuso|Ouviu vozes indistintas.
+indivíduo|m|Uma pessoa.|sujeito|Um indivíduo de chapéu o seguia.
+indivisível|a|Que não se divide.|inseparável|A dupla era indivisível.
+indócil|a|Difícil de controlar; impaciente.|rebelde|O potro estava indócil.
+índole|f|Natureza de uma pessoa.|temperamento|Era de boa índole.
+indolência|f|Preguiça, moleza.|apatia|O calor trazia indolência.
+indomado|a|Ainda não dominado.|selvagem|Montou um cavalo indomado.
+indubitável|a|Sem dúvida.|certo|Era um fato indubitável.
+indulgente|a|Que perdoa facilmente.|tolerante|A avó era indulgente demais.
+indumentária|f|Roupa, traje.|vestuário|Estudou a indumentária da época.
+indústria|f|Atividade que transforma matérias em produtos.||A indústria mudou a vila.
+induzir|v|Levar a fazer ou pensar.|instigar|O silêncio o induziu a erro.
+ineficaz|a|Que não funciona.|inútil|O remédio foi ineficaz.
+inegável|a|Que não se pode negar.|evidente|A semelhança era inegável.
+inenarrável|a|Que não se consegue contar.|indescritível|Viveu um sofrimento inenarrável.
+inequívoco|a|Claro, sem dúvida.|evidente|Deu um sinal inequívoco.
+inerte|a|Sem movimento.|imóvel|Ficou inerte na poltrona.
+inestimável|a|De valor grande demais para calcular.|precioso|Sua ajuda foi inestimável.
+inexato|a|Que não é exato.|impreciso|A conta estava inexata.
+inexistente|a|Que não existe.||Procurava uma rua inexistente.
+inexperiente|a|Sem experiência.|novato|O marujo era inexperiente.
+inexplicável|a|Que não se explica.|misterioso|Sentiu um medo inexplicável.
+inexpugnável|a|Que não se toma à força.|invencível|A fortaleza parecia inexpugnável.
+inextinguível|a|Que não se apaga.|eterno|Tinha uma sede inextinguível de saber.
+infalível|a|Que não falha.|certeiro|A receita era infalível.
+infamar|v|Desonrar.|difamar|Tentaram infamar o seu nome.
+infame|a|Vergonhoso, desprezível.|vil|Foi uma mentira infame.
+infância|f|Primeira fase da vida.|meninice|Lembrava a infância no sítio.
+infante|m|Criança; filho de rei.|príncipe|O infante dormia no berço.
+infantil|a|De criança; imaturo.|pueril|Teve uma reação infantil.
+infecção|f|Doença causada por micróbios.||A ferida pegou infecção.
+infecto|a|Contaminado, repugnante.|imundo|Dormiam num porão infecto.
+infectar|v|Contaminar.|contaminar|A água suja infectou o corte.
+infelicidade|f|Desgraça, falta de alegria.|desventura|Contou a sua infelicidade.
+inferior|a|Que está abaixo.|menor|Morava no andar inferior.
+infernal|a|Insuportável.|terrível|Fazia um calor infernal.
+infestar|v|Encher de algo nocivo.|assolar|Os ratos infestavam o porão.
+infidelidade|f|Falta de fidelidade.|traição|Descobriu a infidelidade.
+infiel|a|Que trai.|desleal|Foi infiel à promessa.
+infiltrar|v|Entrar aos poucos.|penetrar|A água se infiltrou na parede.
+infindável|a|Que não acaba.|interminável|A noite parecia infindável.
+infinidade|f|Quantidade enorme.|multidão|Havia uma infinidade de cartas.
+inflamado|a|Exaltado; com inflamação.|exaltado|Fez um discurso inflamado.
+inflar|v|Encher de ar.|inchar|Inflou o peito.
+influência|f|Poder de afetar os outros.|ascendência|Sofreu a influência do mestre.
+influir|v|Ter efeito sobre.|influenciar|O clima influiu na decisão.
+informar|v|Dar notícia.|avisar|Informou a hora da partida.
+informe|a|Sem forma definida.|disforme|Viu uma massa informe no escuro.
+infração|f|Quebra de uma regra.|transgressão|Pagou pela infração.
+infrutífero|a|Que não dá resultado.|inútil|Foi uma busca infrutífera.
+infundado|a|Sem fundamento.|improcedente|Era um medo infundado.
+infusão|f|Líquido em que se deixaram ervas.|chá|Bebeu uma infusão de camomila.
+ingenuidade|f|Falta de malícia.|candura|Acreditou por ingenuidade.
+ingerir|v|Engolir.|tragar|Ingeriu o remédio.
+ingratidão|f|Falta de reconhecimento.||A ingratidão o magoou.
+ingrediente|m|O que entra numa mistura.|componente|Faltava um ingrediente.
+ingressar|v|Entrar.|entrar|Ingressou na escola aos sete anos.
+iniciar|v|Começar.|principiar|Iniciou a leitura à noite.
+inigualável|a|Sem igual.|incomparável|Tinha um sabor inigualável.
+inimaginável|a|Que não se imagina.|impensável|Viu uma riqueza inimaginável.
+inimizade|f|Relação de inimigos.|hostilidade|A inimizade durou anos.
+ininterrupto|a|Sem interrupção.|contínuo|Choveu de modo ininterrupto.
+injeção|f|Aplicação de líquido com agulha.||Tinha medo de injeção.
+injuriar|v|Ofender.|insultar|Injuriou o vizinho.
+injusto|a|Que não é justo.|parcial|Foi um castigo injusto.
+inocência|f|Falta de culpa ou de malícia.|pureza|Provou sua inocência.
+inocular|v|Introduzir no corpo ou no espírito.|infundir|Inoculou a dúvida no amigo.
+inodoro|a|Sem cheiro.||O gás era inodoro.
+inofensivo|a|Que não causa mal.|inócuo|A cobra era inofensiva.
+inominável|a|Tão ruim que não tem nome.|abominável|Cometeu um ato inominável.
+inoperante|a|Que não funciona.|ineficaz|A lei ficou inoperante.
+inoportuno|a|Fora de hora.|importuno|Ligou num momento inoportuno.
+inovar|v|Trazer novidade.|renovar|O autor quis inovar.
+inquérito|m|Investigação.|sindicância|Abriram um inquérito.
+inquestionável|a|Que não se discute.|indiscutível|Era um mérito inquestionável.
+inquietação|f|Falta de sossego.|desassossego|Sentia uma inquietação estranha.
+inquietar|v|Tirar o sossego.|perturbar|A demora o inquietava.
+inquilino|m|Quem aluga uma casa.|locatário|O inquilino atrasou o aluguel.
+inquisição|f|Antigo tribunal religioso; interrogatório duro.||Foi julgado pela inquisição.
+insatisfação|f|Descontentamento.|desgosto|Mostrou sua insatisfação.
+inscrever|v|Gravar; matricular.|registrar|Inscreveu o nome na lista.
+inscrição|f|Palavras gravadas; matrícula.|legenda|A pedra tinha uma inscrição.
+insensatez|f|Falta de juízo.|loucura|Foi pura insensatez.
+insensível|a|Que não sente.|indiferente|Foi insensível ao choro.
+inseparável|a|Que não se separa.|unido|Eram amigos inseparáveis.
+inserir|v|Pôr dentro.|introduzir|Inseriu a carta no envelope.
+insídia|f|Cilada, traição.|perfídia|Caiu na insídia do rival.
+insígnia|f|Sinal de um cargo.|emblema|Ostentava as insígnias de capitão.
+insignificante|a|Sem importância.|ínfimo|Era um detalhe insignificante.
+insinuação|f|O que se diz sem dizer.|alusão|Não gostou da insinuação.
+insistente|a|Que insiste.|teimoso|Ouviu batidas insistentes.
+insociável|a|Que evita o convívio.|arredio|O velho era insociável.
+insofismável|a|Que não se pode contestar.|indiscutível|Era uma prova insofismável.
+insolação|f|Mal causado por sol demais.||Teve uma insolação.
+insolência|f|Atrevimento desrespeitoso.|atrevimento|Foi punido pela insolência.
+insolúvel|a|Que não se dissolve ou não se resolve.||Parecia um problema insolúvel.
+insônia|f|Dificuldade de dormir.|vigília|A insônia o fazia ler.
+inspeção|f|Exame atento.|vistoria|A casa passou por inspeção.
+inspecionar|v|Examinar.|vistoriar|Inspecionou cada gaveta.
+inspiração|f|Ideia que surge; ato de puxar o ar.|estro|Esperava a inspiração.
+instabilidade|f|Falta de firmeza.|inconstância|A instabilidade do tempo adiou a viagem.
+instalar|v|Pôr no lugar.|alojar|Instalou-se no quarto dos fundos.
+instância|f|Pedido insistente; grau da justiça.|insistência|A instâncias do amigo, aceitou.
+instantâneo|a|Que acontece num instante.|imediato|A resposta foi instantânea.
+instaurar|v|Dar início, estabelecer.|implantar|Instauraram a ordem.
+instável|a|Que não é firme.|inconstante|O tempo estava instável.
+instintivo|a|Feito por instinto.|espontâneo|Fez um gesto instintivo.
+instinto|m|Impulso natural.|intuição|O instinto a avisou.
+instituir|v|Criar, fundar.|estabelecer|Instituíram um prêmio.
+instruir|v|Ensinar.|educar|Instruiu o aprendiz.
+instrumento|m|Objeto para fazer algo ou música.|ferramenta|Afinava o instrumento.
+insubmisso|a|Que não se submete.|rebelde|Tinha um espírito insubmisso.
+insubordinado|a|Que desobedece.|rebelde|O marujo era insubordinado.
+insucesso|m|Falta de êxito.|fracasso|Não desanimou com o insucesso.
+insuficiente|a|Que não basta.|escasso|A comida era insuficiente.
+insuflar|v|Soprar para dentro; incitar.|instigar|Insuflou a revolta.
+insulano|m|Habitante de ilha.|ilhéu|O insulano vivia da pesca.
+insultar|v|Ofender.|injuriar|Insultou o juiz.
+insulto|m|Ofensa.|afronta|Engoliu o insulto.
+insuportável|a|Que não se aguenta.|intolerável|O calor era insuportável.
+intacto|a|Sem ter sido tocado ou estragado.|ileso|A carta chegou intacta.
+íntegra|f|O texto inteiro.|totalidade|Leu o discurso na íntegra.
+integrar|v|Fazer parte de um todo.|incorporar|Passou a integrar o clube.
+integridade|f|Estado do que é inteiro; honestidade.|retidão|Era um homem de integridade.
+íntegro|a|Honesto; inteiro.|probo|Era um juiz íntegro.
+inteirar|v|Informar; completar.|informar|Inteirou o irmão das novidades.
+inteireza|f|Qualidade do que é inteiro ou reto.|integridade|Admiravam a inteireza do seu caráter.
+intelecto|m|A inteligência.|mente|Tinha um intelecto vivo.
+intelectual|a|Da inteligência.|mental|Fez um esforço intelectual.
+inteligência|f|Capacidade de entender.|intelecto|Resolveu tudo com inteligência.
+inteligível|a|Que se entende.|compreensível|A fala mal era inteligível.
+intemerato|a|Puro, sem mancha.|impoluto|Tinha uma fama intemerata.
+intenção|f|O que se pretende.|propósito|Não tinha a intenção de ofender.
+intendente|m|Administrador.|gerente|O intendente cuidava das provisões.
+intensidade|f|Grau de força.|força|A chuva caiu com intensidade.
+intento|m|Propósito.|desígnio|Conseguiu o seu intento.
+intentona|f|Tentativa louca de revolta.|motim|A intentona fracassou.
+intercâmbio|m|Troca entre pessoas ou países.|troca|Fez um intercâmbio.
+interceptar|v|Parar no caminho.|deter|Interceptaram a carta.
+interessante|a|Que desperta atenção.|curioso|Contou um caso interessante.
+interesse|m|Curiosidade ou proveito.|atenção|Ouviu com interesse.
+interferir|v|Meter-se e alterar.|intervir|Não quis interferir.
+interino|a|Provisório no cargo.|provisório|Era o diretor interino.
+interior|m|A parte de dentro; longe da capital.|íntimo|Morava no interior.
+interjeição|f|Palavra que exprime emoção.|exclamação|"Ai" é uma interjeição.
+interlocutor|m|Quem conversa com alguém.||O interlocutor nem piscava.
+interlúdio|m|Intervalo entre partes.|intervalo|O verão foi um interlúdio feliz.
+intermediar|v|Servir de meio entre dois.|mediar|Intermediou a venda.
+intermediário|m|Quem fica entre dois lados.|mediador|Serviu de intermediário.
+interminável|a|Que parece não ter fim.|infindável|A espera foi interminável.
+intermitente|a|Que para e volta.|descontínuo|Havia uma febre intermitente.
+internar|v|Pôr num hospital ou colégio.|recolher|Internaram o doente.
+interno|a|De dentro.|interior|Sentiu uma luta interna.
+interpor|v|Pôr entre.|intercalar|Interpôs-se entre os dois.
+interpretar|v|Explicar o sentido; representar um papel.|explicar|Interpretou o sonho.
+intérprete|s|Quem traduz ou representa.|tradutor|O intérprete explicou ao rei.
+interrogação|f|Pergunta.|pergunta|Fez um ar de interrogação.
+interromper|v|Parar o que estava em curso.|cortar|Interrompeu a leitura.
+interrupção|f|Parada.|pausa|Falou sem interrupção.
+interstício|m|Fresta entre duas partes.|fenda|A luz passava pelos interstícios.
+intervalo|m|Espaço de tempo ou lugar entre coisas.|pausa|Leu no intervalo.
+intervir|v|Entrar no meio para agir.|interferir|Teve de intervir na briga.
+intestino|a|Interno, dentro de um grupo.|interno|O reino sofria lutas intestinas.
+intimar|v|Ordenar com autoridade.|notificar|Foi intimado a depor.
+íntimo|a|Muito próximo; do fundo do ser.|profundo|Era um amigo íntimo.
+intitular|v|Dar título.|denominar|Intitulou o livro de Ventos.
+intocável|a|Que não se pode tocar.|sagrado|O diário era intocável.
+intolerância|f|Recusa de aceitar o diferente.|fanatismo|Fugiu da intolerância.
+intolerável|a|Que não se tolera.|insuportável|Era uma dor intolerável.
+intoxicar|v|Envenenar.|envenenar|A fumaça o intoxicou.
+intransponível|a|Que não se atravessa.|invencível|Havia um muro intransponível.
+intratável|a|De gênio difícil.|ríspido|Acordou intratável.
+introduzir|v|Fazer entrar; apresentar algo novo.|inserir|Introduziu a chave.
+intróito|m|Começo, introdução.|prólogo|Após um breve intróito, leu a carta.
+intrometer|v|Meter-se onde não é chamado.|imiscuir-se|Não se intrometa.
+intrometido|a|Que se mete na vida alheia.|enxerido|O vizinho era intrometido.
+intruso|m|Quem entra sem direito.|penetra|O cão latiu para o intruso.
+intuição|f|Saber sem raciocinar.|pressentimento|Seguiu a intuição.
+intuito|m|Intenção.|propósito|Veio com o intuito de ajudar.
+intumescer|v|Inchar.|inchar|As veias intumesceram.
+inumano|a|Desumano.|cruel|Deram-lhe um tratamento inumano.
+inumerável|a|Que não se pode contar.|incontável|Havia inumeráveis livros.
+inútil|a|Sem serventia.|vão|Foi um esforço inútil.
+inutilidade|f|Falta de utilidade.||Percebeu a inutilidade do protesto.
+invalidar|v|Tornar sem valor.|anular|Invalidaram o testamento.
+inválido|a|Sem valor; incapacitado.|nulo|O documento era inválido.
+invariável|a|Que não varia.|constante|Tinha um humor invariável.
+invasão|f|Entrada à força.|incursão|A invasão pegou a cidade dormindo.
+invencível|a|Que não se vence.|imbatível|Sentia um sono invencível.
+invenção|f|Coisa criada ou imaginada.|criação|A história era pura invenção.
+inventar|v|Criar o que não existia.|criar|Inventou um jogo novo.
+inventário|m|Lista de bens.|rol|Fizeram o inventário da herança.
+inventivo|a|Criativo.|engenhoso|Era um menino inventivo.
+inverno|m|Estação mais fria.||O inverno chegou cedo.
+inverossímil|a|Que não parece verdade.|improvável|Contou uma desculpa inverossímil.
+inverso|a|Contrário.|oposto|Seguiu no sentido inverso.
+inverter|v|Virar ao contrário.|trocar|Inverteram os papéis.
+investida|f|Ataque.|assalto|Resistiram à investida.
+investigar|v|Procurar descobrir.|apurar|Investigou o sumiço.
+investir|v|Atacar; aplicar dinheiro ou esforço.|arremeter|O touro investiu contra a cerca.
+inviável|a|Que não se pode realizar.|impossível|O plano era inviável.
+invicto|a|Nunca vencido.|invencido|O time seguia invicto.
+invocar|v|Chamar em auxílio; alegar.|evocar|Invocou os santos.
+involuntário|a|Sem querer.|instintivo|Deu um sorriso involuntário.
+invulgar|a|Que não é comum.|raro|Tinha uma memória invulgar.
+invulnerável|a|Que não se pode ferir.||Sentia-se invulnerável.
+iodo|m|Substância usada para desinfetar.||Passou iodo no corte.
+ir|v|Mover-se para um lugar.|dirigir-se|Vai à biblioteca aos sábados.
+ira|f|Raiva intensa.|cólera|Conteve a ira.
+iracundo|a|Que se irrita facilmente.|colérico|O velho iracundo ameaçou com a bengala.
+íris|f|A parte colorida do olho.||A íris dela era cor de mel.
+irmandade|f|Laço entre irmãos; associação religiosa.|confraria|Entrou para uma irmandade.
+irônico|a|Que diz o contrário para zombar.|sarcástico|Deu um sorriso irônico.
+irracional|a|Sem razão.|ilógico|Era um medo irracional.
+irradiar|v|Espalhar em raios.|emanar|Seu rosto irradiava alegria.
+irreal|a|Que não é real.|fantástico|A névoa dava um ar irreal à rua.
+irrealizável|a|Que não se pode realizar.|utópico|Era um sonho irrealizável.
+irreconhecível|a|Que não se reconhece.||Voltou irreconhecível.
+irrefletido|a|Feito sem pensar.|impensado|Foi um ato irrefletido.
+irrefreável|a|Que não se freia.|incontrolável|Sentiu um desejo irrefreável.
+irregular|a|Fora da regra ou desigual.|desigual|Tinha um sono irregular.
+irrelevante|a|Sem importância.|insignificante|O detalhe era irrelevante.
+irremediável|a|Sem remédio.|irreparável|Foi um erro irremediável.
+irrepreensível|a|Sem nada a censurar.|impecável|Teve um comportamento irrepreensível.
+irresistível|a|A que não se resiste.|tentador|O cheiro do bolo era irresistível.
+irresoluto|a|Que não se decide.|indeciso|Parou irresoluto à porta.
+irresponsável|a|Que não responde por seus atos.|leviano|Foi uma atitude irresponsável.
+irreverente|a|Que não mostra respeito solene.|atrevido|Tinha um humor irreverente.
+irreversível|a|Que não volta atrás.|definitivo|O dano era irreversível.
+irrevogável|a|Que não se pode anular.|definitivo|Tomou uma decisão irrevogável.
+irrisório|a|Tão pequeno que faz rir.|ridículo|Vendeu por um preço irrisório.
+irritadiço|a|Que se irrita fácil.|irascível|Andava irritadiço de sono.
+irrupção|f|Entrada repentina e violenta.|invasão|A irrupção das águas assustou a vila.
+isca|f|O que se usa para atrair o peixe; chamariz.|chamariz|Pôs a isca no anzol.
+isentar|v|Livrar de uma obrigação.|dispensar|Isentaram o velho do imposto.
+islã|m|A religião muçulmana.||Estudava a história do islã.
+isolado|a|Separado dos outros.|afastado|Morava num sítio isolado.
+isolamento|m|Estado de quem está separado.|solidão|O isolamento o fez escrever.
+israelita|a|Do antigo povo de Israel; judeu.|judeu|Leu a história israelita.
+istmo|m|Faixa estreita de terra entre dois mares.||Cruzaram o istmo a pé.
+itálico|m|Letra inclinada.|grifo|A citação está em itálico.
+item|m|Cada parte de uma lista.|artigo|Riscou o último item.
+iterativo|a|Que se repete.|repetido|Era um gesto iterativo.
+itinerante|a|Que vai de lugar em lugar.|ambulante|Chegou um circo itinerante.
+itinerário|m|O caminho de uma viagem.|roteiro|Traçou o itinerário no mapa.
+hostilidade|f|Atitude de inimigo.|animosidade|Sentiu a hostilidade do grupo.
+idiotice|f|Tolice.|estupidez|Arrependeu-se da idiotice.
+iluminura|f|Pintura delicada em livros antigos.||O manuscrito tinha iluminuras douradas.
+imbatível|a|Que ninguém vence.|invencível|Era imbatível no xadrez.
+impagável|a|Que não se pode pagar; muito engraçado.|hilariante|A cara dele foi impagável.
+impiedoso|a|Sem piedade.|cruel|O sol impiedoso queimava.
+impopular|a|Que o povo não aprova.|detestado|Tomou uma medida impopular.
+impotente|a|Sem poder para agir.|incapaz|Sentiu-se impotente diante do fogo.
+impraticável|a|Que não se pode fazer ou passar.|inviável|A estrada ficou impraticável.
+impune|a|Sem castigo.||O crime ficou impune.
+inadiável|a|Que não se pode adiar.|urgente|Tinha um compromisso inadiável.
+inane|a|Vazio, sem valor.|fútil|Era uma conversa inane.
+inapelável|a|Que não admite recurso.|definitivo|A decisão era inapelável.
+inatingível|a|Que não se atinge.|inalcançável|Era um ideal inatingível.
+incalculável|a|Enorme demais para calcular.|imenso|O prejuízo foi incalculável.
+inconfessável|a|Que não se pode admitir.|vergonhoso|Guardava um desejo inconfessável.
+incontido|a|Que não se consegue segurar.|irreprimível|Teve uma alegria incontida.
+incredulidade|f|Dificuldade em acreditar.|ceticismo|Ouviu com incredulidade.
+increpar|v|Repreender com força.|censurar|O pai o increpou pela demora.
+indene|a|Sem dano.|ileso|A casa saiu indene da enchente.
+indiferentismo|m|Falta de interesse.|apatia|Criticou o indiferentismo geral.
+indultar|v|Perdoar uma pena.|perdoar|O rei indultou o preso.
+inépcia|f|Falta de aptidão.|incompetência|Perdeu o cargo por inépcia.
+inesgotável|a|Que não acaba.|infindável|Tinha paciência inesgotável.
+inexpressivo|a|Sem expressão.|apagado|Tinha um rosto inexpressivo.
+inexprimível|a|Que não se exprime.|indizível|Sentiu uma ternura inexprimível.
+infecundo|a|Que não produz.|estéril|Arava um solo infecundo.
+inimitável|a|Que não se imita.|único|Tinha um jeito inimitável de contar.
+inoculação|f|Introdução de um germe no corpo.|vacinação|A inoculação evitou a doença.
+inolvidável|a|Que não se esquece.|inesquecível|Foi uma noite inolvidável.
+instilar|v|Introduzir aos poucos.|infundir|Instilou o ciúme no amigo.
+insubstituível|a|Que não se substitui.|único|Era um amigo insubstituível.
+insuperável|a|Que não se supera.|invencível|A dificuldade parecia insuperável.
+intraduzível|a|Que não se traduz.||Há palavras intraduzíveis.
+introspectivo|a|Voltado para si.|reservado|Era um menino introspectivo.
+ínvio|a|Sem caminho.|intransitável|Cruzaram matas ínvias.
+inviolável|a|Que não se pode violar.|sagrado|O segredo é inviolável.
+invisibilidade|f|Qualidade do que não se vê.||O herói tinha o dom da invisibilidade.
+irisar|v|Colorir como o arco-íris.||O sol irisava as gotas.
+irreconciliável|a|Que não se reconcilia.|inconciliável|Tornaram-se inimigos irreconciliáveis.
+irrecusável|a|Que não se pode recusar.|tentador|Fez uma proposta irrecusável.
+irreprimível|a|Que não se segura.|incontido|Sentiu um riso irreprimível.
+irrequietude|f|Falta de sossego.|inquietação|A irrequietude do menino cansava a todos.
+irrigar|v|Regar uma terra.|regar|Irrigavam a horta com a água do rio.
+isópode|m|Pequeno crustáceo, como o tatuzinho-de-jardim.||Achou um isópode sob a pedra.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
