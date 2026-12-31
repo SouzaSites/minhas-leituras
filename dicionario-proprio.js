@@ -18959,6 +18959,261 @@ matacão|m|Pedra grande arredondada.|rochedo|Sentou num matacão.
 mata-rato|m|Veneno para ratos; cigarro ruim.|raticida|Comprou mata-rato.
 materialista|a|Que só vê o material.|interesseiro|É muito materialista.
 mazurca|f|Dança polonesa.||Tocaram uma mazurca.
+meado|m|O meio de um período.|metade|Em meados do ano.
+mear|v|Chegar à metade.|dividir|O mês vai mear.
+mecânica|f|Estudo do movimento; funcionamento.||Entende de mecânica.
+mediação|f|Intervenção para acordo.|intermediação|Pediu mediação.
+mediana|f|Linha ou valor central.||Calculou a mediana.
+medicação|f|Remédios usados.|tratamento|Tomou a medicação.
+medicamento|m|Remédio.|fármaco|Esqueceu o medicamento.
+medicinal|a|Que cura.|curativo|São ervas medicinais.
+mediterrâneo|a|Do mar Mediterrâneo.||O clima é mediterrâneo.
+médium|s|Quem se diz intermediário de espíritos.||A médium psicografou.
+medusa|f|Água-viva; monstro de cabelos de cobra.|água-viva|A Medusa petrificava.
+meeiro|s|Quem divide a colheita com o dono.|parceiro|Trabalhava como meeiro.
+mefítico|a|De cheiro podre.|fétido|Saía um ar mefítico.
+megafone|m|Aparelho que aumenta a voz.|alto-falante|Falou no megafone.
+megalomania|f|Mania de grandeza.||O plano é pura megalomania.
+megalomaníaco|a|Que tem mania de grandeza.||Era um rei megalomaníaco.
+meia-idade|f|Entre a juventude e a velhice.|maturidade|É um homem de meia-idade.
+meia-lua|f|Forma de lua pela metade.|crescente|Sentaram em meia-lua.
+meia-noite|f|Zero hora.||Leu até meia-noite.
+meio-dia|m|Doze horas.||Almoça ao meio-dia.
+meio-termo|m|Posição entre dois extremos.|equilíbrio|Buscou o meio-termo.
+melaço|m|Calda grossa da cana.|melado|Comeu queijo com melaço.
+melancia|f|Fruta grande de polpa vermelha.||Cortou a melancia.
+melanina|f|Substância que colore a pele.||A melanina escurece a pele.
+melão|m|Fruta amarela e doce.||Comeu melão.
+melar|v|Sujar de doce; estragar.|lambuzar|Vai melar os dedos.
+melhora|f|Progresso.|melhoria|Houve melhora.
+melhoramento|m|Melhoria.|aperfeiçoamento|Fizeram melhoramentos.
+melhoria|f|Mudança para melhor.|avanço|Notou a melhoria.
+melódico|a|Da melodia.||A frase é melódica.
+melomania|f|Paixão por música.||Tem melomania.
+meloso|a|Doce e enjoativo.|açucarado|É um romance meloso.
+membrudo|a|De membros fortes.|robusto|Era um homem membrudo.
+memento|m|Lembrança, lembrete.|lembrete|É um memento da infância.
+memorizar|v|Guardar de cor.|decorar|Vou memorizar o poema.
+menagem|f|Prisão sob palavra; torre principal.||Subiu à torre de menagem.
+mendacidade|f|Hábito de mentir.|falsidade|Ficou provada a mendacidade.
+meninada|f|Grupo de crianças.|criançada|A meninada gritava.
+menopausa|f|Fim das menstruações.||Entrou na menopausa.
+menoscabar|v|Desprezar.|depreciar|Não convém menoscabar.
+menoscabo|m|Desprezo.|desdém|Tratou com menoscabo.
+mensalidade|f|Pagamento por mês.||Pagou a mensalidade.
+mensurar|v|Medir.|avaliar|Difícil mensurar.
+mentalidade|f|Modo de pensar.|visão|Mudou a mentalidade.
+mentol|m|Substância refrescante da hortelã.||A pomada tem mentol.
+mercantil|a|Do comércio.|comercial|Era uma cidade mercantil.
+merceeiro|s|Dono de mercearia.|vendeiro|O merceeiro anotou.
+mercurial|a|De humor instável.|volúvel|Tem gênio mercurial.
+merecedor|a|Que merece.|digno|É merecedor do prêmio.
+merecido|a|Justo.|justo|Teve um prêmio merecido.
+merendar|v|Lanchar.|lanchar|Vamos merendar.
+merengue|m|Doce de claras; dança.|suspiro|Fez torta com merengue.
+meritíssimo|a|Tratamento dado a juiz.||Meritíssimo juiz.
+merluza|f|Peixe do mar.||Fritou merluza.
+mesa-redonda|f|Debate entre várias pessoas.|debate|Participou de uma mesa-redonda.
+mescla|f|Mistura.|miscelânea|É uma mescla de gêneros.
+messiânico|a|De salvador esperado.||Há um tom messiânico.
+mestre-cuca|m|Cozinheiro.|chef|Virou mestre-cuca.
+mestre-sala|m|Par da porta-bandeira.||O mestre-sala girou.
+metabolismo|m|Transformações no corpo.||Tem metabolismo lento.
+metafísico|a|Além do físico.|transcendente|É uma dúvida metafísica.
+metafórico|a|Em sentido figurado.|figurado|É linguagem metafórica.
+metalinguagem|f|Linguagem que fala de si.||O romance usa metalinguagem.
+metalurgia|f|Trabalho com metais.||Trabalha na metalurgia.
+metalúrgico|s|Operário dos metais.||O metalúrgico entrou em greve.
+metamorfosear|v|Transformar.|transmutar|O sono vem metamorfosear o herói.
+meteorologia|f|Estudo do tempo.||A meteorologia previu chuva.
+meteórico|a|Muito rápido e brilhante.|fulgurante|Teve ascensão meteórica.
+metido|a|Intrometido ou convencido.|convencido|É um sujeito metido.
+metonímia|f|Trocar um nome por outro ligado.||"Ler Machado" é metonímia.
+metragem|f|Medida em metros.||Qual a metragem?
+metralhadora|f|Arma de tiro rápido.||Soou a metralhadora.
+metropolitano|a|Da metrópole.|urbano|É a região metropolitana.
+mexicano|a|Do México.||Viu um filme mexicano.
+mexilhão|m|Molusco de concha escura.|marisco|Comeu mexilhões.
+mezinha|f|Remédio caseiro.|tisana|A avó fazia mezinhas.
+micose|f|Doença causada por fungo.||Tratou a micose.
+microcosmo|m|Mundo em miniatura.||A vila é um microcosmo.
+microfone|m|Aparelho que capta a voz.||Falou ao microfone.
+microscópico|a|Muito pequeno.|minúsculo|É um ser microscópico.
+mídia|f|Meios de comunicação.|imprensa|Saiu na mídia.
+migrante|s|Quem muda de região.|retirante|O migrante chegou.
+migratório|a|Que migra.||São aves migratórias.
+mil|a|Dez vezes cem.|milhar|Li mil páginas.
+milagroso|a|Que faz milagres.|miraculoso|É um remédio milagroso.
+milanês|a|De Milão.||Pediu um bife à milanesa.
+milésimo|a|Que ocupa o lugar mil.||Fez o milésimo gol.
+milha|f|Medida de cerca de 1,6 km.||Andou uma milha.
+milhafre|m|Ave de rapina.|gavião|O milhafre pairava.
+milhão|m|Mil vezes mil.||Vendeu um milhão.
+milhar|m|Conjunto de mil.|mil|Vieram aos milhares.
+miligrama|m|Milésima parte do grama.||Tomou um miligrama.
+milímetro|m|Milésima parte do metro.||Errou por um milímetro.
+militância|f|Atuação por uma causa.|ativismo|Tem anos de militância.
+milonga|f|Música e dança do Sul.||Tocou uma milonga.
+mimese|f|Imitação da realidade na arte.|imitação|Aristóteles fala em mimese.
+mimetismo|m|Imitar o ambiente.|camuflagem|O mimetismo protege o bicho.
+mindinho|m|O menor dedo.||Feriu o mindinho.
+mineração|f|Extração de minérios.||A mineração mudou a serra.
+mínima|f|Figura musical; menor temperatura.||A mínima foi de dez graus.
+minimalista|a|Que usa o mínimo.|enxuto|É um conto minimalista.
+minimizar|v|Reduzir a importância.|atenuar|Não dá para minimizar.
+minissérie|f|Série curta.||Vi a minissérie.
+ministério|m|Pasta do governo; ofício religioso.||Trabalha no ministério.
+minoritário|a|Da minoria.||É sócio minoritário.
+minúscula|f|Letra pequena.||Escreveu em minúsculas.
+miopia|f|Dificuldade de ver longe.||Tem miopia.
+miraculoso|a|Milagroso.|milagroso|Teve uma cura miraculosa.
+mirim|a|Pequeno; de criança.|infantil|É um leitor mirim.
+misantropia|f|Aversão às pessoas.||Caiu na misantropia.
+misógino|a|Que despreza mulheres.||É um personagem misógino.
+missal|m|Livro da missa.||Abriu o missal.
+míssil|m|Projétil guiado.|foguete|Lançaram um míssil.
+mitológico|a|Da mitologia.|mítico|É um ser mitológico.
+mitra|f|Chapéu alto de bispo.||O bispo pôs a mitra.
+mobiliário|m|Conjunto de móveis.|mobília|O mobiliário é antigo.
+mobilização|f|Reunião para agir.|convocação|Houve mobilização.
+mocambo|m|Cabana; refúgio de escravizados.|quilombo|Fugiu para o mocambo.
+moçárabe|a|Do cristão que vivia sob domínio árabe.||Estudou a arte moçárabe.
+mocotó|m|Pé de boi cozinhado.||Tomou caldo de mocotó.
+modal|a|Do modo.||"Poder" é verbo modal.
+moderador|s|Quem controla o debate.|mediador|O moderador interveio.
+modernidade|f|Qualidade do moderno.|atualidade|O tema é a modernidade.
+modernismo|m|Movimento artístico que rompeu com o passado.||A Semana de 22 lançou o modernismo.
+modernista|a|Do modernismo.||Leu um poema modernista.
+modernizar|v|Atualizar.|renovar|Vão modernizar o acervo.
+modificação|f|Mudança.|alteração|Fez modificações.
+modismo|m|Moda passageira.|onda|É só modismo.
+modista|f|Costureira de moda.|costureira|A modista fez o vestido.
+modorrento|a|Sonolento.|sonolento|Era uma tarde modorrenta.
+modular|v|Variar o tom.|entoar|Sabe modular a voz.
+moio|m|Antiga medida de cereais.||Colheu um moio de trigo.
+molécula|f|Menor parte de uma substância.||A molécula de água.
+moleira|f|Parte mole no crânio do bebê.|fontanela|Cuidado com a moleira.
+moleiro|s|Quem cuida de moinho.||O moleiro moía o trigo.
+molejo|m|Jogo de corpo; efeito das molas.|ginga|Tem molejo.
+moliço|m|Plantas aquáticas usadas como adubo.||Recolhia moliço.
+momo|m|Rei do carnaval.||O rei Momo chegou.
+monacal|a|De monge.|monástico|Levava vida monacal.
+monástico|a|Dos mosteiros.|monacal|Seguia a regra monástica.
+monda|f|Retirada de ervas daninhas.|capina|Fez a monda.
+mono|m|Macaco.|símio|O mono saltava.
+monocromático|a|De uma só cor.||É um quadro monocromático.
+monocultura|f|Plantio de um só produto.||A cana era monocultura.
+monogamia|f|Ter um só cônjuge.||Discute a monogamia.
+monógamo|a|Que tem um só par.||O cisne é monógamo.
+monografia|f|Trabalho sobre um só tema.|tese|Escreveu a monografia.
+monograma|m|Letras entrelaçadas.||O lenço tem monograma.
+monólito|m|Bloco único de pedra.|rocha|O monólito se ergue.
+monologar|v|Falar sozinho.||Passou a monologar.
+monopolizar|v|Tomar só para si.|açambarcar|Quer monopolizar a conversa.
+monossílabo|m|Palavra de uma sílaba.||Respondia por monossílabos.
+monoteísmo|m|Crença num só Deus.||Estuda o monoteísmo.
+monsenhor|m|Título dado a padre.||O monsenhor abençoou.
+monstruosidade|f|Coisa horrível.|atrocidade|Foi uma monstruosidade.
+montagem|f|Ato de montar.|instalação|Fez a montagem.
+montanhismo|m|Esporte de subir montanhas.|alpinismo|Pratica montanhismo.
+montanhoso|a|Cheio de montanhas.|serrano|É uma região montanhosa.
+montão|m|Monte grande.|pilha|Um montão de livros.
+montepio|m|Fundo de pensão.||A viúva recebia o montepio.
+montículo|m|Monte pequeno.|outeiro|Um montículo de terra.
+montra|f|Vitrine.|vitrine|Olhou a montra.
+mora|f|Atraso no pagamento.|demora|Pagou juros de mora.
+moralidade|f|Conduta de acordo com a moral.|decência|Questionou a moralidade.
+moralismo|m|Rigor moral exagerado.||Criticou o moralismo.
+moralista|a|Que prega moral.|puritano|É um tom moralista.
+morbidez|f|Qualidade de mórbido.||Há morbidez no conto.
+morbo|m|Doença.|mal|O morbo se espalhou.
+mordida|f|Ato de morder.|dentada|Levou uma mordida.
+morfeia|f|Antigo nome da hanseníase.|lepra|Sofria de morfeia.
+morfina|f|Remédio forte contra dor.||Tomou morfina.
+morfologia|f|Estudo das formas das palavras.||A morfologia estuda os radicais.
+morgado|m|Herdeiro único de bens.|primogênito|Era o morgado da casa.
+mortadela|f|Embutido de carne.||Fez sanduíche de mortadela.
+mortalidade|f|Número de mortes.||A mortalidade caiu.
+mortificação|f|Sofrimento que se impõe.|penitência|Praticava mortificação.
+mortuário|a|Dos mortos.|fúnebre|Levou-o à capela mortuária.
+moscatel|m|Vinho de uva perfumada.||Tomou moscatel.
+mossa|f|Amassado, marca; abalo.|dano|A crítica não fez mossa.
+mostruário|m|Conjunto de amostras.|catálogo|Viu o mostruário.
+motivação|f|O que leva a agir.|estímulo|Perdeu a motivação.
+motoqueiro|s|Quem anda de moto.|motociclista|O motoqueiro parou.
+motorista|s|Quem dirige.|condutor|O motorista esperou.
+motriz|a|Que move.|propulsora|É a força motriz.
+mourão|m|Estaca de cerca.|estaca|Fincou o mourão.
+movimentação|f|Agitação.|circulação|Há movimentação.
+movimentar|v|Pôr em movimento.|agitar|Vamos movimentar o clube.
+moxa|f|Erva queimada na acupuntura.||Fez sessão com moxa.
+mozarela|f|Queijo branco macio.|muçarela|Pediu mozarela.
+muamba|f|Contrabando.|contrabando|Trouxe muamba.
+muar|a|De mula.||Usava gado muar.
+mucosa|f|Revestimento úmido do corpo.||Irritou a mucosa.
+mulherio|m|Grupo de mulheres.||O mulherio se reuniu.
+multar|v|Aplicar multa.|autuar|Vão multar o carro.
+multicolor|a|De muitas cores.|colorido|É uma colcha multicolor.
+multilíngue|a|Em várias línguas.|poliglota|É um site multilíngue.
+multimídia|a|Que usa vários meios.||É um projeto multimídia.
+multimilionário|a|Riquíssimo.|ricaço|Morreu multimilionário.
+multiplicidade|f|Grande variedade.|diversidade|A multiplicidade de vozes.
+mumificar|v|Transformar em múmia.|embalsamar|Os egípcios sabiam mumificar.
+mundana|a|Do mundo, sem fé.|profana|Leva vida mundana.
+municipal|a|Do município.||É a biblioteca municipal.
+munícipe|s|Morador do município.|cidadão|O munícipe reclamou.
+múnus|m|Encargo, função.|encargo|Exercia o múnus de juiz.
+murar|v|Cercar com muro.|cercar|Vão murar o terreno.
+múrice|m|Molusco que dava a púrpura.||A tinta vinha do múrice.
+murta|f|Arbusto de flores brancas.||A murta perfumava.
+muscular|a|Dos músculos.||Sente dor muscular.
+musicalidade|f|Qualidade musical.|ritmo|O verso tem musicalidade.
+musicar|v|Pôr música.||Vão musicar o poema.
+musicólogo|s|Estudioso da música.||A musicóloga analisou.
+mutável|a|Que muda.|instável|É uma regra mutável.
+mutilação|f|Corte de parte do corpo.|amputação|Sofreu mutilação.
+muxoxo|m|Estalo de desdém.||Deu um muxoxo.
+mealheiro|m|Cofrinho.|cofre|Quebrou o mealheiro.
+mecanizar|v|Passar a usar máquinas.|automatizar|Vão mecanizar a colheita.
+meditativo|a|Que medita.|pensativo|Tinha um ar meditativo.
+mefistofélico|a|Diabólico.|satânico|Deu um riso mefistofélico.
+melissa|f|Erva calmante.|erva-cidreira|Tomou chá de melissa.
+melodramático|a|Exageradamente sentimental.|sentimentalista|É um final melodramático.
+memorialista|s|Quem escreve memórias.||Nava foi um grande memorialista.
+mendicância|f|Ato de pedir esmolas.||Vivia da mendicância.
+menisco|m|Cartilagem do joelho.||Rompeu o menisco.
+menoridade|f|Idade antes dos dezoito.||Na menoridade, teve tutor.
+mentalizar|v|Imaginar com concentração.|visualizar|Tente mentalizar o lugar.
+mercadejar|v|Comerciar.|negociar|Passou a mercadejar.
+mercancia|f|Comércio.|negócio|Vivia da mercancia.
+mestiçagem|f|Mistura de povos.|miscigenação|O ensaio trata da mestiçagem.
+mexeriqueiro|a|Fofoqueiro.|linguarudo|É um vizinho mexeriqueiro.
+mexida|f|Mudança; confusão.|alteração|Deu uma mexida no texto.
+miliciano|s|Membro de milícia.|soldado|O miliciano atirou.
+minerva|f|Voto de desempate.||Deu o voto de minerva.
+minuano|m|Vento frio do Sul.||Soprava o minuano.
+miscigenação|f|Mistura de povos.|mestiçagem|Estudou a miscigenação.
+mistagogo|m|Quem inicia em mistérios.||O mistagogo guiou o ritual.
+mistificação|f|Engano, farsa.|embuste|Era uma mistificação.
+mísula|f|Peça que apoia uma sacada.||A imagem fica numa mísula.
+mitificar|v|Transformar em mito.|idealizar|Não convém mitificar o autor.
+mitomania|f|Mania de mentir.||Sofre de mitomania.
+mitômano|s|Quem mente por compulsão.||O narrador é um mitômano.
+momentoso|a|Importante.|grave|É um assunto momentoso.
+monarquista|a|A favor do rei.||Era um jornal monarquista.
+moralizar|v|Impor bons costumes.||Quer moralizar o bairro.
+mordacidade|f|Ironia cortante.|causticidade|Escreve com mordacidade.
+mordedura|f|Marca de mordida.|dentada|Tratou a mordedura.
+morticínio|m|Matança.|carnificina|O morticínio chocou.
+moscadeira|f|Árvore da noz-moscada.||A moscadeira dá a noz.
+mosquetão|m|Fuzil curto; gancho.||Prendeu no mosquetão.
+mosquiteiro|m|Véu contra mosquitos.|cortinado|Armou o mosquiteiro.
+mostrengo|m|Monstro; coisa feia.|monstro|Que mostrengo!
+mouraria|f|Antigo bairro mouro.||Passeou pela Mouraria.
+muezim|m|Quem chama à oração na mesquita.|almuadem|O muezim chamou.
+mureta|f|Muro baixo.|muro|Sentou na mureta.
+musculatura|f|Conjunto de músculos.||Fortaleceu a musculatura.
+musgoso|a|Coberto de musgo.|limoso|Sentou no muro musgoso.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
