@@ -20165,6 +20165,155 @@ quinteiro|s|Quem cuida de uma quinta.|caseiro|O quinteiro abriu o portão.
 quíntuplo|a|Cinco vezes maior.||Gastou o quíntuplo.
 quixotismo|m|Idealismo que ignora a realidade.||Riam do seu quixotismo.
 quizilento|a|Que se irrita à toa.|rabugento|É um velho quizilento.
+rabugice|f|Mau humor constante.|ranzinzice|Aturou sua rabugice.
+racial|a|De raça.|étnico|Discute a questão racial.
+racionalismo|m|Confiança só na razão.||O racionalismo marcou o século.
+racionalizar|v|Tornar racional; justificar.||Tentou racionalizar o medo.
+racista|a|Que discrimina pela raça.||Condenou a fala racista.
+raçudo|a|Que tem garra.|valente|É um time raçudo.
+radar|m|Aparelho que detecta objetos.||O radar apontou o navio.
+radiador|m|Peça que esfria o motor ou aquece a sala.||O radiador ferveu.
+radicalismo|m|Posição extrema.|extremismo|Fugiu do radicalismo.
+radícula|f|Raiz pequenina.||Brotou a radícula.
+radioatividade|f|Emissão de energia por certos átomos.||Marie Curie estudou a radioatividade.
+radiodifusão|f|Transmissão por rádio.||A era da radiodifusão.
+radiografar|v|Tirar chapa por raios X.||Vão radiografar o braço.
+radiologia|f|Estudo dos raios na medicina.||Trabalha na radiologia.
+radiologista|s|Médico de radiografias.||O radiologista avaliou.
+radionovela|f|Novela pelo rádio.||A avó ouvia radionovela.
+ralado|a|Passado no ralador; esfolado.||Pôs coco ralado.
+ralador|m|Utensílio de ralar.||Limpou o ralador.
+rali|m|Corrida de resistência.||Venceu o rali.
+ramerrão|m|Rotina monótona.|mesmice|Cansou do ramerrão.
+ramificação|f|Divisão em ramos.|derivação|O rio tem ramificações.
+randevu|m|Encontro marcado.|encontro|Tinham um randevu.
+ranheta|a|Rabugento.|ranzinza|É um tio ranheta.
+ranho|m|Muco do nariz.|muco|Limpou o ranho.
+ranking|m|Classificação por posição.|classificação|Lidera o ranking.
+ranzinza|a|Que implica com tudo.|rabugento|É um leitor ranzinza.
+rapacidade|f|Ganância de roubar.|cobiça|Denunciou a rapacidade.
+rapadura|f|Doce duro de cana.||Chupou rapadura.
+rapagão|m|Rapaz grande e forte.|mocetão|Virou um rapagão.
+rapapé|m|Cumprimento exagerado.|mesura|Fez rapapés ao chefe.
+rapar|v|Raspar; cortar rente.|raspar|Foi rapar a barba.
+rapazola|m|Rapaz ainda muito novo.|garoto|Era um rapazola.
+rapinagem|f|Roubalheira.|saque|Houve rapinagem.
+rapsódia|f|Canto épico; peça musical livre.||Macunaíma é uma rapsódia.
+rapsodo|m|Cantor de poemas na Grécia.|aedo|O rapsodo recitava Homero.
+raptor|s|Quem rapta.|sequestrador|O raptor pediu resgate.
+raquete|f|Peça de rebater a bola.||Pegou a raquete.
+raquitismo|m|Doença que enfraquece os ossos.||Sofreu de raquitismo.
+rarefeito|a|Pouco denso.|tênue|O ar é rarefeito no alto.
+rasar|v|Passar rente; nivelar.|roçar|A andorinha vem rasar a água.
+raspa|f|Lasca tirada raspando.|apara|Raspas de limão.
+raspagem|f|Ato de raspar.||Fez a raspagem da parede.
+raspão|m|Toque de leve.|arranhão|A bala pegou de raspão.
+ratão|m|Roedor grande de rio.||O ratão nadava.
+raticida|m|Veneno para rato.||Guardou o raticida.
+ratificação|f|Confirmação.|confirmação|Aguardam a ratificação.
+ravióli|m|Massa recheada.||Comeu ravióli.
+razia|f|Invasão que saqueia.|saque|A razia arrasou a vila.
+razoabilidade|f|Bom senso.|sensatez|Agiu com razoabilidade.
+razoado|m|Exposição de argumentos.|arrazoado|Apresentou um razoado.
+reabertura|f|Nova abertura.||A reabertura da biblioteca.
+reabilitação|f|Recuperação.|recuperação|Fez reabilitação.
+reabilitar|v|Recuperar a saúde ou o bom nome.|recuperar|Quis reabilitar o autor.
+reacender|v|Acender de novo.|reavivar|A carta veio reacender a paixão.
+readaptar|v|Adaptar de novo.||Precisou se readaptar.
+readmitir|v|Admitir de novo.||Vão readmitir o funcionário.
+readquirir|v|Obter de novo.|recuperar|Quis readquirir a casa.
+reafirmar|v|Afirmar outra vez.|confirmar|Vou reafirmar o que disse.
+reagente|m|Substância que provoca reação.||Pingou o reagente.
+reajustar|v|Ajustar de novo; subir o preço.||Vão reajustar o salário.
+reajuste|m|Novo acerto de valor.|correção|Houve reajuste.
+realização|f|Ato de realizar; conquista.|feito|Foi uma grande realização.
+realizado|a|Feito; satisfeito.|satisfeito|Sentiu-se realizado.
+realizável|a|Que pode ser feito.|viável|É um plano realizável.
+reaparecer|v|Surgir de novo.|ressurgir|O personagem vai reaparecer.
+reaproveitar|v|Usar de novo.|reutilizar|Vou reaproveitar o papel.
+reaquecer|v|Esquentar de novo.||Vá reaquecer a sopa.
+reator|m|Aparelho onde ocorre reação.||O reator nuclear.
+reavivar|v|Tornar vivo de novo.|reanimar|A foto vem reavivar a memória.
+rebaixamento|m|Ato de baixar de nível.|descida|O time evitou o rebaixamento.
+rebenque|m|Pequeno chicote.|chibata|Levava um rebenque.
+rebocador|m|Barco que puxa outros.||O rebocador puxou o navio.
+recarga|f|Nova carga.||Fez a recarga.
+recém-casado|a|Que casou há pouco.||É um casal recém-casado.
+recém-nascido|s|Bebê de poucos dias.|neném|O recém-nascido dormia.
+recensão|f|Resenha crítica.|resenha|Publicou uma recensão.
+recenseamento|m|Contagem da população.|censo|Fez o recenseamento.
+recepcionar|v|Receber visitas.|acolher|Vai recepcionar os convidados.
+recepcionista|s|Quem atende na chegada.||O recepcionista avisou.
+receptação|f|Compra de coisa roubada.||Responde por receptação.
+receptador|s|Quem guarda coisa roubada.||Prenderam o receptador.
+receptividade|f|Boa acolhida.|acolhimento|Houve receptividade.
+receptor|m|Quem ou o que recebe.|destinatário|O receptor do recado.
+recessão|f|Queda da economia.|retração|O país entrou em recessão.
+reciclagem|f|Reaproveitamento.||Há reciclagem de papel.
+reciclar|v|Reaproveitar.|reaproveitar|Vamos reciclar.
+recifense|a|Do Recife.||É um poeta recifense.
+recitativo|m|Canto falado da ópera.||Ouviu o recitativo.
+reclame|m|Anúncio, propaganda antiga.|anúncio|Leu o reclame no jornal.
+recolhido|a|Retirado, quieto.|reservado|É um homem recolhido.
+recomeço|m|Novo começo.|reinício|Foi um recomeço.
+recomendável|a|Que se aconselha.|aconselhável|É recomendável.
+reconciliação|f|Volta à paz.|reatamento|Houve reconciliação.
+reconquista|f|Nova conquista.|retomada|A reconquista da cidade.
+reconstrução|f|Ato de reconstruir.|restauração|A reconstrução demorou.
+recorrência|f|Repetição.|reiteração|Há recorrência do tema.
+recorrente|a|Que se repete.|reiterado|É um sonho recorrente.
+recreativo|a|De diversão.|divertido|É um clube recreativo.
+recriminação|f|Censura.|censura|Houve recriminações.
+recrutamento|m|Alistamento, seleção.|alistamento|Abriu o recrutamento.
+recuperação|f|Retorno ao bom estado.|restabelecimento|Desejou boa recuperação.
+recurvado|a|Curvado.|arqueado|Tem o bico recurvado.
+recurvar|v|Curvar muito.|arquear|O peso vai recurvar o galho.
+redescobrir|v|Descobrir de novo.||Vale redescobrir os clássicos.
+redivivo|a|Que voltou a viver.|ressuscitado|É um Quixote redivivo.
+redondamente|d|Totalmente.|completamente|Enganou-se redondamente.
+reduzido|a|Diminuído.|pequeno|O preço é reduzido.
+rabeira|f|Último lugar; parte de trás.|traseira|Chegou na rabeira.
+rabelaisiano|a|De humor farto e grosso, como o de Rabelais.||É um riso rabelaisiano.
+rabelho|m|Peça do arado onde se segura.||Segurou o rabelho.
+rabo-de-cavalo|m|Cabelo preso atrás.||Fez um rabo-de-cavalo.
+racionamento|m|Controle do consumo.||Houve racionamento de água.
+radicalizar|v|Levar ao extremo.||Não convém radicalizar.
+radiouvinte|s|Quem ouve rádio.|ouvinte|Saudou o radiouvinte.
+rajado|a|Com riscas.|listrado|É um gato rajado.
+ralação|f|Trabalho duro.|labuta|Foi uma ralação.
+ralear|v|Tornar ralo.|rarear|A mata começa a ralear.
+ramalhar|v|Sussurrar das folhas.|sussurrar|As árvores começam a ramalhar.
+ranhoso|a|Sujo de ranho.||Era um menino ranhoso.
+rani|f|Rainha da Índia.||A rani recebeu a corte.
+rascante|a|Áspero ao paladar ou ao ouvido.|áspero|É uma voz rascante.
+rascar|v|Raspar, arranhar.|raspar|O som parece rascar o ouvido.
+rascunhar|v|Fazer um esboço.|esboçar|Vou rascunhar a carta.
+raspadeira|f|Instrumento de raspar.||Usou a raspadeira.
+rastrilho|m|Ancinho; grade de fortaleza.|ancinho|Passou o rastrilho.
+ratice|f|Esquisitice engraçada.|excentricidade|Riu de suas ratices.
+reabastecer|v|Abastecer de novo.|reprover|Vão reabastecer o navio.
+reabsorver|v|Absorver de novo.||O corpo vai reabsorver o líquido.
+reagrupar|v|Juntar de novo.|reunir|As tropas vão se reagrupar.
+realimentar|v|Alimentar de novo.||A dúvida vai realimentar o ciúme.
+reaparição|f|Volta a aparecer.|retorno|A reaparição do fantasma.
+reaprender|v|Aprender de novo.||Preciso reaprender a descansar.
+reaproximar|v|Aproximar de novo.|reconciliar|O livro veio reaproximar os irmãos.
+reassumir|v|Assumir de novo.|retomar|Vai reassumir o cargo.
+reativar|v|Pôr a funcionar de novo.|reacender|Vão reativar o clube.
+rebatizar|v|Dar novo nome.|renomear|Vão rebatizar a rua.
+rebentação|f|Onde as ondas quebram.|arrebentação|Nadou além da rebentação.
+reboar|v|Ecoar.|retumbar|O trovão começa a reboar.
+recambiar|v|Mandar de volta.|devolver|Vão recambiar a carga.
+recauchutar|v|Renovar pneu; reformar.||Vão recauchutar o pneu.
+recebedor|s|Quem recebe.|destinatário|O recebedor assinou.
+recém-chegado|a|Que chegou há pouco.|novato|O recém-chegado sorriu.
+rechaço|m|Ato de repelir.|repulsa|Sofreu rechaço.
+récita|f|Apresentação de teatro ou poesia.|espetáculo|Foi à récita.
+reconfortante|a|Que consola e anima.|consolador|É uma leitura reconfortante.
+reconforto|m|Consolo.|alento|Achou reconforto nos livros.
+redondilha|f|Verso de cinco ou sete sílabas.||Camões fez redondilhas.
+reduplicar|v|Dobrar, repetir.|redobrar|Vai reduplicar o esforço.
+redutor|a|Que reduz ou simplifica demais.|simplista|É uma leitura redutora.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
