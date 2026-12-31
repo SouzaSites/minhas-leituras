@@ -133,7 +133,7 @@ async function consultarPalavra() {
   const campo = document.getElementById('voc-palavra'), palavra = Vocab.limpar(campo?.value), meu = ++form.pedido, este = form;
   if (!palavra) return mostrarErro('voc-erro', 'Escreva a palavra.');
   document.getElementById('voc-erro').hidden = true;
-  if (!navigator.onLine) return mostrarResultado('<p class="voc-aviso">Você está sem internet, e a consulta precisa de conexão. Salve a palavra como pendente e pesquise depois.</p>');
+  if (!navigator.onLine && !Vocab.doApp(palavra)) return mostrarResultado('<p class="voc-aviso">Você está sem internet, e a consulta precisa de conexão. Salve a palavra como pendente e pesquise depois.</p>');
   mostrarResultado(`<p class="voc-carregando" role="status">Consultando “${esc(palavra)}”…</p>`);
   const r = await Vocab.consultar(palavra);
   if (form !== este || meu !== form.pedido || !document.getElementById('voc-form')) return;

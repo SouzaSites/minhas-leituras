@@ -212,6 +212,8 @@ const Vocab = (() => {
     return { lista: lista.map(({ r, ...s }) => s), combina };
   }
 
+  const doApp = p => (typeof DicionarioProprio !== 'undefined' && DicionarioProprio.achar(chave(p))) || null;
+
   /* { estado: 'ok'|'nao'|'erro', palavra, sentidos, sinonimos, fonte, base, de, forma }.
      `de` é o que se digitou quando o verbete mostrado é o de outra palavra (flexão). */
   async function consultar(palavra, buscar = fetch) {
@@ -219,6 +221,11 @@ const Vocab = (() => {
     if (!nome) return { estado: 'nao', sentidos: [] };
     // vários títulos num pedido só; devolve o primeiro que tem definição
     const wiki = async (...titulos) => {
+      // o dicionário do app vem primeiro: responde na hora, sem internet
+      for (const titulo of titulos) {
+        const s = doApp(titulo);
+        if (s) return { titulo, sentidos: [s], sinonimos: s.sinonimos, base: '', doApp: true };
+      }
       const j = await pedir('https://pt.wiktionary.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&format=json&formatversion=2&origin=*&titles=' + encodeURIComponent(titulos.join('|')), buscar);
       const paginas = j.query?.pages || [];
       for (const titulo of titulos) {
@@ -249,7 +256,7 @@ const Vocab = (() => {
       // "futuro do subjuntivo do verbo namorar" não é significado de namorar, se há significados
       const deVerdade = lido.sentidos.filter(s => !/^forma/i.test(s.classe));
       if (deVerdade.length) lido = { ...lido, sentidos: deVerdade };
-      return { estado: 'ok', ...lido, palavra: de ? lido.titulo : nome, de, forma, fonte: fonteDe('wikcionario', lido.titulo) };
+      return { estado: 'ok', ...lido, palavra: de ? lido.titulo : nome, de, forma, fonte: lido.doApp ? { nome: 'Dicionário do app' } : fonteDe('wikcionario', lido.titulo) };
     } catch (e) { return { estado: 'erro', ocupado: !!e.ocupado, palavra: nome, sentidos: [] }; }
   }
 
@@ -261,7 +268,7 @@ const Vocab = (() => {
       ['Priberam', `https://dicionario.priberam.org/${encodeURIComponent(p)}`]];
   };
 
-  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, comparar, candidatos, organizar };
+  return { STATUS_VOCAB, FONTES, limpar, chave, idDe, lista, achar, pendente, fraseEm, guardar, excluir, revisar, juntarRegistro, fila, doAno, limparWiki, lerWikcionario, lerDicionarioAberto, consultar, comparar, candidatos, organizar, doApp };
 })();
 
 if (typeof module !== 'undefined') module.exports = Vocab;
