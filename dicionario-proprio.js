@@ -5028,6 +5028,691 @@ dragona|f|Enfeite de ombro em uniforme.||As dragonas brilhavam.
 duelar|v|Lutar em duelo.|digladiar|Duelaram ao amanhecer.
 duplicidade|f|Falsidade de quem age com duas caras.|falsidade|Descobriu a duplicidade do sócio.
 duradoiro|a|Que dura muito.|durável|Foi uma paz duradoira.
+maca|f|Cama estreita para carregar doentes.|padiola|Levaram o ferido numa maca.
+maçã|f|Fruta redonda de casca vermelha ou verde.||Mordeu uma maçã enquanto lia.
+macabro|a|Ligado à morte de um jeito assustador.|fúnebre|Contou uma história macabra.
+macacão|m|Roupa de calça e blusa numa peça só.||O mecânico vestiu o macacão.
+macaco|m|Animal ágil, parente do homem.|símio|O macaco roubou o chapéu.
+maçada|f|Coisa aborrecida.|chatice|Que maçada preencher tantos papéis!
+maçaneta|f|Peça que se gira para abrir a porta.||A maçaneta girou devagar.
+maçante|a|Que aborrece.|enfadonho|Foi uma palestra maçante.
+maçar|v|Aborrecer; bater com maço.|importunar|Não quero maçá-lo com detalhes.
+macarrão|m|Massa em fios ou tubos.|massa|Fez macarrão no domingo.
+maçarico|m|Aparelho que solta chama forte para soldar.||Cortou o ferro com um maçarico.
+macerar|v|Amolecer no líquido; castigar o corpo.|amassar|Macerou as ervas em álcool.
+machado|m|Ferramenta de lâmina pesada para cortar madeira.||O machado caiu sobre o tronco.
+macho|a|Do sexo masculino.|masculino|Nasceu um filhote macho.
+machucar|v|Ferir.|ferir|Machucou o dedo na porta.
+maciço|a|Compacto, sem partes ocas.|compacto|A mesa era de madeira maciça.
+macieira|f|Árvore da maçã.||A macieira floriu.
+maciez|f|Qualidade do que é macio.|suavidade|Sentiu a maciez do veludo.
+macio|a|Suave ao toque.|fofo|O travesseiro era macio.
+maço|m|Conjunto de coisas amarradas; martelo grande.|feixe|Tirou um maço de cartas da gaveta.
+macular|v|Manchar.|enodoar|O boato maculou seu nome.
+madeira|f|A parte dura do tronco das árvores.||A casa era de madeira.
+madeixa|f|Mecha de cabelo.|mecha|Uma madeixa caiu sobre o olho.
+madrasta|f|A mulher do pai em relação aos filhos dele.||A madrasta a criou como filha.
+madre|f|Freira que dirige um convento.|superiora|A madre abriu o portão.
+madrigal|m|Pequeno poema ou canto amoroso.||Cantou um madrigal à amada.
+madrinha|f|Mulher que apresenta a criança no batismo ou apoia alguém.|protetora|A madrinha lhe deu o primeiro livro.
+maduro|a|Pronto para colher; ajuizado.|sazonado|A fruta estava madura.
+mãe|f|Mulher que tem ou cria um filho.|genitora|A mãe esperava na janela.
+maestria|f|Perícia de mestre.|destreza|Tocou com maestria.
+maestro|m|Quem rege uma orquestra.|regente|O maestro ergueu a batuta.
+má-fé|f|Intenção de enganar.|dolo|Agiu de má-fé.
+magia|f|Arte de fazer coisas extraordinárias; encanto.|feitiçaria|A noite tinha uma magia própria.
+mágica|f|Truque que parece impossível.|truque|O menino aprendeu uma mágica.
+mágico|a|Encantador; de magia.|encantado|Foi um instante mágico.
+magistério|m|Profissão de professor.|ensino|Dedicou a vida ao magistério.
+magistrado|m|Juiz ou alta autoridade.|juiz|O magistrado ouviu as partes.
+magistral|a|Digno de mestre.|primoroso|Fez uma atuação magistral.
+magnata|m|Pessoa muito rica e poderosa.|ricaço|Um magnata comprou o jornal.
+magnético|a|Que atrai como ímã.|atraente|Tinha um olhar magnético.
+magnetismo|m|Força de atração.|fascínio|Seu magnetismo prendia a plateia.
+magnificência|f|Grandeza e luxo.|esplendor|A magnificência do salão o calou.
+magnitude|f|Grandeza, importância.|dimensão|Não via a magnitude do problema.
+mago|m|Feiticeiro, sábio das lendas.|bruxo|O mago leu as estrelas.
+magoar|v|Ferir os sentimentos.|ofender|Não queria magoar a amiga.
+magote|m|Ajuntamento de gente.|bando|Um magote de curiosos se formou.
+magreza|f|Falta de carnes.|esqualidez|Sua magreza assustou a mãe.
+magro|a|Sem gordura; escasso.|esguio|Era um rapaz magro.
+maio|m|Quinto mês do ano.||Casaram-se em maio.
+maiô|m|Roupa de banho feminina.||Vestiu o maiô e entrou no mar.
+maionese|f|Molho de ovo e óleo.||Fez salada com maionese.
+maior|a|Que supera em tamanho ou importância.|superior|Era o maior da turma.
+maioria|f|A maior parte.||A maioria concordou.
+maioridade|f|Idade em que se responde por si.||Alcançou a maioridade.
+mais|d|Em maior quantidade.||Quero ler mais um capítulo.
+maiúscula|f|Letra grande.||Nomes começam com maiúscula.
+majestade|f|Grandeza que impõe respeito; título de rei.|imponência|A majestade dos montes o comoveu.
+majestoso|a|Grandioso.|imponente|Viram um castelo majestoso.
+major|m|Posto militar acima de capitão.||O major passou a tropa em revista.
+mal|d|De modo errado; quase não.||Dormiu mal.
+mala|f|Caixa com alça para levar roupas.|valise|Fez a mala às pressas.
+malabarismo|m|Arte de equilibrar objetos; manobra hábil.||Fazia malabarismos para pagar as contas.
+malandro|a|Esperto que evita trabalhar.|vadio|O malandro dormia na praça.
+malária|f|Febre transmitida por mosquito.|maleita|Contraiu malária na selva.
+malbaratar|v|Gastar mal.|desperdiçar|Malbaratou o talento.
+malcriado|a|Sem educação.|atrevido|O menino malcriado mostrou a língua.
+maldição|f|Praga que traz desgraça.|praga|Falavam de uma maldição na família.
+maldito|a|Amaldiçoado; detestável.|execrável|Maldita chuva!
+maldoso|a|Que tem maldade.|malévolo|Fez um comentário maldoso.
+maleável|a|Que se molda facilmente.|flexível|Era um caráter maleável.
+maledicência|f|Hábito de falar mal.|difamação|A maledicência destruiu amizades.
+malefício|m|Dano; feitiço para o mal.|prejuízo|Os malefícios do fumo são conhecidos.
+maléfico|a|Que causa mal.|nocivo|Teve uma influência maléfica.
+mal-estar|m|Sensação de desconforto.|indisposição|Sentiu um mal-estar súbito.
+malévolo|a|Que quer o mal.|maldoso|Lançou um sorriso malévolo.
+malfeitor|m|Quem comete crimes.|bandido|Os malfeitores fugiram.
+malgrado|s|Apesar de.||Malgrado a chuva, saiu.
+malha|f|Tecido de fios entrelaçados; rede.|trama|Vestiu uma malha de lã.
+malhar|v|Bater com malho; criticar.|bater|O ferreiro malhava o ferro.
+malho|m|Martelo pesado.|marreta|Ergueu o malho.
+mal-humorado|a|De mau humor.|carrancudo|Acordou mal-humorado.
+malícia|f|Esperteza maldosa; duplo sentido.|astúcia|Perguntou sem malícia.
+malicioso|a|Cheio de malícia.|maroto|Deu um sorriso malicioso.
+maligno|a|Que faz muito mal; grave.|nocivo|Era um tumor maligno.
+malogrado|a|Que fracassou.|frustrado|Foi um plano malogrado.
+malograr|v|Fracassar.|falhar|A fuga malogrou.
+malquerer|v|Querer mal.|detestar|Malqueria o vizinho sem razão.
+malsão|a|Doentio.|insalubre|Tinha uma curiosidade malsã.
+malta|f|Bando de gente, sobretudo à toa.|corja|A malta invadiu a taverna.
+maltratar|v|Tratar com violência.|judiar|Não maltrate os animais.
+maluco|a|Doido.|louco|Teve uma ideia maluca.
+malva|f|Planta de flores arroxeadas.||Fez um chá de malva.
+malvado|a|Cruel.|perverso|O malvado riu do choro.
+mama|f|Peito que produz leite.|seio|O filhote procurava a mama.
+mamão|m|Fruta alaranjada de sementes pretas.||Comeu mamão no café.
+mamar|v|Sugar o leite.||O bezerro mamava.
+mameluco|m|Filho de branco e indígena; antigo soldado do Egito.||Os mamelucos guiavam os viajantes.
+mamífero|m|Animal que mama quando filhote.||A baleia é um mamífero.
+mana|f|Irmã, de modo carinhoso.|irmã|Minha mana chega hoje.
+manada|f|Grupo de animais grandes.|rebanho|Uma manada cruzou o rio.
+manancial|m|Nascente; fonte abundante.|fonte|O livro é um manancial de ideias.
+manar|v|Brotar.|jorrar|Da pedra manava água.
+mancar|v|Andar puxando uma perna.|coxear|Saiu mancando.
+mancha|f|Marca de sujeira ou cor.|nódoa|Havia uma mancha no lençol.
+manchar|v|Sujar; desonrar.|macular|O vinho manchou a página.
+manchete|f|Título grande de jornal.||A manchete assustou a cidade.
+manco|a|Que manca.|coxo|O cavalo estava manco.
+mancomunar|v|Combinar às escondidas.|conluiar|Mancomunou-se com o inimigo.
+mandado|m|Ordem escrita de um juiz.|ordem|Trouxeram um mandado.
+mandamento|m|Ordem, preceito.|preceito|Citou os dez mandamentos.
+mandar|v|Ordenar; enviar.|ordenar|Mandou uma carta ao pai.
+mandarim|m|Alto funcionário da antiga China.||O mandarim recebeu o presente.
+mandatário|m|Quem age em nome de outros.|representante|O mandatário assinou o acordo.
+mandato|m|Poder dado por tempo certo.||Cumpriu o mandato.
+mandíbula|f|O osso de baixo da boca.|queixada|Cerrou a mandíbula.
+mandinga|f|Feitiço.|bruxaria|Dizia que era mandinga.
+mandioca|f|Raiz comestível.|aipim|Fritou mandioca.
+mando|m|Poder de mandar.|autoridade|Perdeu o mando da casa.
+maneira|f|Modo.|jeito|Falou de maneira gentil.
+maneiro|a|Fácil de manejar; na gíria, legal.|leve|Era um barco maneiro de conduzir.
+manejar|v|Usar com as mãos, lidar.|manusear|Manejava bem o facão.
+manejo|m|Modo de usar ou administrar.|manuseio|Aprendeu o manejo do arco.
+manequim|m|Boneco de loja; modelo.||O manequim usava um vestido azul.
+manga|f|Fruta doce; parte da roupa que cobre o braço.||Arregaçou a manga.
+mangar|v|Zombar.|caçoar|Não mangue de mim.
+mangue|m|Terreno alagado de água salobra.|manguezal|Os caranguejos sumiam no mangue.
+mangueira|f|Árvore da manga; tubo de água.||Sentou à sombra da mangueira.
+manha|f|Choro fingido; esperteza.|astúcia|Conhecia as manhas do irmão.
+manhã|f|Período entre o amanhecer e o meio-dia.||Saiu pela manhã.
+manhoso|a|Cheio de manhas.|matreiro|O gato manhoso pediu colo.
+mania|f|Costume exagerado.|vício|Tinha mania de arrumar livros por cor.
+maníaco|a|Que tem uma obsessão.|obsessivo|Era maníaco por limpeza.
+manicômio|m|Antigo hospital de doentes mentais.|hospício|O conto se passa num manicômio.
+manifestação|f|Demonstração pública.|expressão|Houve uma manifestação de carinho.
+manifestar|v|Mostrar, declarar.|expressar|Manifestou o desejo de partir.
+manifesto|a|Evidente.|patente|Era um erro manifesto.
+manilha|f|Tubo de barro ou concreto; pulseira.|bracelete|Trocaram a manilha do esgoto.
+maninho|a|Que não produz.|estéril|Era um terreno maninho.
+manivela|f|Peça que se gira à mão para mover algo.||Girou a manivela do poço.
+manjar|m|Comida deliciosa.|iguaria|Aquele doce era um manjar.
+manjedoura|f|Lugar onde os animais comem.|cocho|O feno estava na manjedoura.
+manjericão|m|Erva perfumada de tempero.||Pôs manjericão no molho.
+mano|m|Irmão, de modo carinhoso.|irmão|O mano mais velho protegia todos.
+manobra|f|Movimento ou artimanha.|artifício|Foi uma manobra política.
+manobrar|v|Conduzir com habilidade.|manipular|Manobrou o barco entre as pedras.
+manopla|f|Luva de ferro de armadura.|guante|O cavaleiro tirou a manopla.
+mansão|f|Casa grande e luxuosa.|palacete|A mansão estava vazia.
+mansidão|f|Calma, brandura.|doçura|Respondeu com mansidão.
+manta|f|Cobertor.|coberta|Enrolou-se na manta.
+manteiga|f|Gordura tirada do leite.||Passou manteiga no pão.
+manter|v|Conservar, sustentar.|conservar|Manteve a calma.
+mantilha|f|Véu de renda sobre a cabeça.|véu|A dama ajeitou a mantilha.
+mantimento|m|Alimento guardado.|provisão|Levaram mantimentos para um mês.
+manto|m|Capa longa; o que cobre.|capa|Um manto de neve cobria a serra.
+manual|m|Livro de instruções.|guia|Leu o manual.
+manufatura|f|Fabricação à mão ou em série.|fabricação|A manufatura de tecidos cresceu.
+manuscrito|m|Texto escrito à mão.|original|Guardava o manuscrito do romance.
+manusear|v|Pegar e mexer com as mãos.|manejar|Manuseou o mapa com cuidado.
+manutenção|f|Cuidado para conservar.|conservação|O relógio pedia manutenção.
+mão|f|Parte do corpo na ponta do braço.||Apertou a mão do visitante.
+mapa|m|Desenho de um lugar visto de cima.|carta|Abriu o mapa sobre a mesa.
+maquete|f|Modelo em miniatura de uma obra.|miniatura|Montou a maquete da casa.
+maquiar|v|Pintar o rosto; disfarçar.|disfarçar|Maquiaram os números.
+máquina|f|Aparelho que faz um trabalho.|engenho|A máquina de escrever fazia barulho.
+maquinação|f|Plano secreto e mal-intencionado.|trama|Descobriu as maquinações do primo.
+maquinal|a|Feito sem pensar.|automático|Fez um gesto maquinal.
+maquinar|v|Planejar em segredo.|tramar|Maquinava uma vingança.
+maquinista|s|Quem conduz a locomotiva.||O maquinista apitou.
+mar|m|Grande extensão de água salgada.|oceano|O mar estava calmo.
+maracujá|m|Fruta azeda de muitas sementes.||Tomou suco de maracujá.
+maravilhar|v|Encantar.|deslumbrar|Maravilhou-se com o mar.
+maravilhoso|a|Admirável.|esplêndido|Foi um dia maravilhoso.
+marca|f|Sinal deixado.|sinal|A xícara deixou uma marca.
+marcar|v|Pôr sinal; combinar.|assinalar|Marcou a página.
+marcha|f|Caminhada ritmada; andamento.|caminhada|A marcha durou o dia todo.
+marchar|v|Andar em passo de tropa.|desfilar|Marcharam até a praça.
+marcial|a|De guerra, de militar.|bélico|Tocaram uma música marcial.
+marco|m|Sinal de limite; fato importante.|baliza|Aquele livro foi um marco.
+março|m|Terceiro mês do ano.||As chuvas vinham em março.
+maré|f|Subida e descida do mar.||A maré alta cobriu a areia.
+marear|v|Enjoar no mar.|enjoar|Mareou logo na partida.
+marechal|m|O mais alto posto do exército.||A rua leva o nome de um marechal.
+maresia|f|Cheiro e umidade do mar.||Sentiu a maresia.
+marfim|m|Material branco das presas do elefante.||A tecla era de marfim.
+margarida|f|Flor de pétalas brancas e miolo amarelo.||Desfolhou uma margarida.
+margem|f|Beira; espaço em branco da página.|beira|Anotou na margem.
+marginal|a|Que fica à margem.|secundário|Era um tema marginal.
+marido|m|Homem casado, em relação ao cônjuge.|esposo|O marido chegou tarde.
+marinha|f|Força naval.|armada|Serviu na marinha.
+marinheiro|m|Quem trabalha em navio.|marujo|O marinheiro contava casos.
+marinho|a|Do mar.|marítimo|Estudava a vida marinha.
+marionete|f|Boneco movido por fios.|títere|A marionete dançou.
+mariposa|f|Borboleta noturna.|traça|A mariposa rodeava a lâmpada.
+marisco|m|Animal do mar de concha, que se come.||Cataram mariscos nas pedras.
+marital|a|Do casamento ou do marido.|conjugal|Viviam em crise marital.
+marítimo|a|Do mar.|naval|Era uma rota marítima.
+marmanjo|m|Homem adulto, em tom de brincadeira.|homenzarrão|Um marmanjo daquele chorando!
+marmelada|f|Doce de marmelo; trapaça.|trapaça|O jogo foi uma marmelada.
+marmita|f|Vasilha para levar comida.||Abriu a marmita no almoço.
+mármore|m|Pedra lisa usada em esculturas.||A mesa era de mármore.
+marola|f|Onda pequena.|onda|A marola balançou o barco.
+maroto|a|Travesso, malicioso.|brejeiro|Deu um olhar maroto.
+marquês|m|Título de nobreza entre duque e conde.||O marquês abriu o baile.
+marquise|f|Cobertura que avança sobre a calçada.||Esperou sob a marquise.
+marra|f|Teimosia, pose.|empáfia|Fez na marra.
+marrar|v|Dar cabeçadas, como o touro.|chifrar|O bode marrou a porteira.
+marreta|f|Martelo grande.|malho|Quebrou a parede com a marreta.
+marrom|a|Da cor de terra.|castanho|Usava um casaco marrom.
+marta|f|Animal de pele muito valorizada.||A gola era de marta.
+martelar|v|Bater com martelo; insistir.|bater|A frase martelava na sua cabeça.
+martelo|m|Ferramenta de bater pregos.||Pegou o martelo.
+mártir|s|Quem sofre ou morre por uma causa.||Foi tido como mártir.
+martírio|m|Grande sofrimento.|suplício|A espera foi um martírio.
+martirizar|v|Fazer sofrer muito.|torturar|A dúvida o martirizava.
+marujo|m|Marinheiro.|marinheiro|O marujo subiu ao mastro.
+marulhar|v|Fazer o som das ondas.|murmurar|O rio marulhava.
+marulho|m|O som das ondas.|murmúrio|Adormeceu com o marulho.
+mas|s|Porém.|porém|Quis ir, mas choveu.
+mascar|v|Mastigar sem engolir.|mastigar|O boi mascava capim.
+máscara|f|Peça que cobre o rosto; disfarce.|disfarce|Caiu a máscara do impostor.
+mascarar|v|Esconder sob disfarce.|disfarçar|Mascarava o medo com risos.
+mascate|m|Vendedor ambulante.|ambulante|O mascate trazia tecidos.
+mascavo|a|Açúcar escuro, não refinado.||Usou açúcar mascavo.
+mascote|f|Animal ou figura que traz sorte.|amuleto|O cão era a mascote do navio.
+másculo|a|Próprio de homem.|viril|Falava num tom másculo.
+masmorra|f|Prisão subterrânea.|calabouço|Jogaram-no na masmorra.
+massa|f|Mistura mole; multidão.|multidão|Sovou a massa.
+massacre|m|Matança.|chacina|O livro narra um massacre.
+massagem|f|Ato de apertar os músculos para aliviar.||Fez massagem nos pés.
+mastigar|v|Triturar com os dentes.|mascar|Mastigou devagar.
+mastim|m|Cão grande de guarda.|cão|Um mastim guardava o portão.
+mastro|m|Haste que sustenta velas ou bandeira.|haste|A bandeira subiu no mastro.
+mata|f|Terreno coberto de árvores.|bosque|Entraram na mata.
+matadouro|m|Lugar onde se abatem animais.|abatedouro|O cheiro vinha do matadouro.
+matagal|m|Mato denso.|brenha|O quintal virou um matagal.
+matança|f|Morte de muitos.|carnificina|A matança horrorizou a vila.
+matar|v|Tirar a vida.|assassinar|Não matava nem aranha.
+mate|m|Erva do chimarrão; fim de jogo no xadrez.||Tomava mate na varanda.
+matemática|f|Ciência dos números e formas.||Gostava de matemática.
+matéria|f|Aquilo de que algo é feito; assunto.|substância|A matéria do livro é a memória.
+material|m|O que se usa para fazer algo.||Comprou material de desenho.
+maternal|a|De mãe.|materno|Deu um abraço maternal.
+maternidade|f|Condição de mãe; hospital de partos.||Visitou a irmã na maternidade.
+matilha|f|Bando de cães ou lobos.|alcateia|Uma matilha latia ao longe.
+matinal|a|Da manhã.|matutino|Fazia a caminhada matinal.
+matiz|m|Tom de cor; nuance.|tonalidade|O céu tinha vários matizes.
+matizar|v|Colorir com vários tons.|colorir|Flores matizavam o campo.
+mato|m|Vegetação sem cultivo.|matagal|O mato cresceu.
+matraca|f|Instrumento barulhento; pessoa que fala sem parar.|tagarela|Aquela menina é uma matraca.
+matreiro|a|Esperto, difícil de enganar.|sagaz|O velho matreiro desconfiou.
+matriarca|f|Mulher que chefia a família.||A matriarca decidia tudo.
+matrícula|f|Inscrição numa escola.|inscrição|Fez a matrícula.
+matrimonial|a|Do casamento.|conjugal|Tinham planos matrimoniais.
+matrimônio|m|Casamento.|casamento|Contraíram matrimônio.
+matriz|f|Fonte, molde; sede principal.|origem|A igreja matriz ficava na praça.
+matrona|f|Senhora respeitável e madura.|dama|Uma matrona vigiava o salão.
+maturidade|f|Fase ou estado de quem amadureceu.|madureza|Escreveu na maturidade.
+matutar|v|Pensar muito.|cismar|Matutava uma saída.
+matutino|a|Da manhã.|matinal|Lia o jornal matutino.
+matuto|a|Da roça, de poucos modos; desconfiado.|caipira|O matuto coçou o queixo.
+mau|a|Ruim, que faz o mal.|ruim|Era um mau sinal.
+mausoléu|m|Túmulo monumental.|jazigo|Visitaram o mausoléu.
+máxima|f|Frase que resume uma regra.|sentença|Repetia uma máxima do pai.
+máximo|a|O maior possível.|supremo|Fez o máximo esforço.
+meada|f|Fios enrolados.|novelo|Perdeu o fio da meada.
+meandro|m|Curva de rio; volta complicada.|sinuosidade|Perdeu-se nos meandros da lei.
+mecânico|m|Quem conserta máquinas.||O mecânico trocou a peça.
+mecanismo|m|Conjunto de peças que funcionam juntas.|engrenagem|O mecanismo do relógio parou.
+mecenas|m|Quem patrocina artistas.|patrono|O poeta achou um mecenas.
+mecha|f|Porção de cabelo; pavio.|madeixa|Cortou uma mecha de lembrança.
+meda|f|Monte de feixes de palha ou trigo.|monte|Dormiu junto a uma meda de feno.
+medalha|f|Peça de metal dada como prêmio ou lembrança.||Ganhou uma medalha.
+medalhão|m|Joia oval que guarda retrato.||Abriu o medalhão.
+média|f|Valor do meio; café com leite.||Lia em média um livro por mês.
+mediador|m|Quem ajuda dois lados a se entender.|árbitro|Serviu de mediador.
+mediano|a|Nem grande nem pequeno.|regular|Era um aluno mediano.
+mediante|s|Por meio de.|por|Entrou mediante convite.
+mediar|v|Intervir para acordo.|interceder|Mediou a briga.
+medicar|v|Dar remédio.|tratar|Medicaram o doente.
+medicina|f|Ciência de curar.||Estudava medicina.
+médico|m|Quem cuida da saúde.|doutor|Chamaram o médico.
+medida|f|Tamanho; providência.|dimensão|Tomou as medidas necessárias.
+medieval|a|Da Idade Média.||Visitou um castelo medieval.
+médio|a|Do meio.|mediano|Era de estatura média.
+medíocre|a|Sem destaque, fraco.|vulgar|Era um romance medíocre.
+mediocridade|f|Falta de qualidade ou brilho.|vulgaridade|Temia a mediocridade.
+medir|v|Calcular o tamanho.|avaliar|Mediu as palavras.
+meditabundo|a|Pensativo.|cismador|Andava meditabundo.
+meditação|f|Reflexão profunda.|contemplação|Passou a tarde em meditação.
+medo|m|Receio diante do perigo.|temor|Tinha medo do escuro.
+medrar|v|Crescer, prosperar.|vicejar|A planta medrou.
+medroso|a|Que tem medo.|temeroso|O cão era medroso.
+medula|f|Parte de dentro dos ossos; o essencial.|âmago|Sentiu frio até a medula.
+meia|f|Peça que cobre o pé.||Calçou as meias.
+meiguice|f|Doçura no trato.|ternura|Sorriu com meiguice.
+meio|m|O centro; o modo de conseguir algo.|centro|Parou no meio da ponte.
+meirinho|m|Antigo oficial de justiça.||O meirinho leu a ordem.
+mel|m|Doce feito pelas abelhas.||Adoçou o chá com mel.
+melado|a|Pegajoso de doce.|pegajoso|Ficou com os dedos melados.
+melancólico|a|Tristonho.|nostálgico|Era um fim de tarde melancólico.
+melena|f|Cabelo comprido e solto.|cabeleira|Sacudiu as melenas.
+melhor|a|Mais bom.|superior|Era o melhor amigo.
+melhorar|v|Tornar ou ficar melhor.|aprimorar|O doente melhorou.
+meliante|m|Malandro, ladrão.|gatuno|O meliante fugiu.
+melindre|m|Sensibilidade exagerada; escrúpulo.|suscetibilidade|Deixou os melindres de lado.
+melindroso|a|Delicado, que exige cuidado.|delicado|Era um assunto melindroso.
+melodioso|a|De som agradável.|harmonioso|Tinha voz melodiosa.
+melro|m|Pássaro preto de bico amarelo.||O melro cantou no pomar.
+membrana|f|Pele fina que envolve ou separa.|película|A asa tem uma membrana.
+membro|m|Parte do corpo; integrante.|integrante|Era membro do clube.
+memorando|m|Aviso escrito curto.|nota|Recebeu um memorando.
+memorável|a|Digno de lembrança.|inesquecível|Foi uma noite memorável.
+memória|f|Capacidade de lembrar.|lembrança|Tinha boa memória.
+memorial|m|Monumento ou relato de lembrança.|monumento|Ergueram um memorial.
+menção|f|Referência.|alusão|Não fez menção ao caso.
+mencionar|v|Citar.|referir|Mencionou o livro.
+mendicante|a|Que pede esmolas.|pedinte|Eram frades mendicantes.
+mendigar|v|Pedir esmola; implorar.|esmolar|Mendigava atenção.
+mendigo|m|Quem vive de esmolas.|pedinte|Um mendigo dormia na escada.
+menear|v|Mover de um lado a outro.|balançar|Meneou a cabeça em negativa.
+meneio|m|Movimento do corpo.|gesto|Fez um meneio gracioso.
+menestrel|m|Cantor e poeta da Idade Média.|trovador|O menestrel cantou no castelo.
+menina|f|Criança do sexo feminino.|garota|A menina pulava corda.
+menino|m|Criança do sexo masculino.|garoto|O menino correu.
+menor|a|Mais pequeno.|inferior|Era o irmão menor.
+menos|d|Em menor quantidade.||Falava menos que antes.
+menosprezo|m|Pouco caso.|desdém|Olhou com menosprezo.
+mensageiro|m|Quem leva recados.|emissário|O mensageiro chegou a cavalo.
+mensagem|f|Recado.|recado|Deixou uma mensagem.
+mensal|a|De cada mês.||Pagava a taxa mensal.
+menta|f|Erva de sabor refrescante.|hortelã|Tomou chá de menta.
+mental|a|Da mente.|intelectual|Fez um cálculo mental.
+mente|f|Pensamento, inteligência.|intelecto|Tinha a mente aberta.
+mentecapto|a|Louco, tolo.|insensato|Chamaram-no de mentecapto.
+mentir|v|Dizer o que não é verdade.|enganar|Não sabia mentir.
+mentiroso|a|Que mente.|falso|Era um boato mentiroso.
+mentor|m|Quem orienta.|guia|O professor foi seu mentor.
+menu|m|Lista de pratos.|cardápio|Leu o menu.
+mequetrefe|m|Sujeito sem importância.|joão-ninguém|Um mequetrefe quis dar ordens.
+meramente|d|Apenas.|somente|Era meramente um boato.
+mercado|m|Lugar de comprar e vender.|feira|Foi ao mercado cedo.
+mercador|m|Comerciante.|negociante|O mercador abriu a tenda.
+mercadoria|f|Coisa que se vende.|artigo|A mercadoria chegou de navio.
+mercante|a|Do comércio.|comercial|Servia na marinha mercante.
+mercê|f|Favor, graça.|benefício|Ficou à mercê do vento.
+mercearia|f|Pequena loja de alimentos.|venda|Comprou sal na mercearia.
+mercenário|a|Que age só por dinheiro.|interesseiro|Contrataram soldados mercenários.
+mercúrio|m|Metal líquido usado em termômetros.||O mercúrio subiu.
+merecer|v|Ser digno de algo.||Merecia um descanso.
+merecimento|m|Mérito.|valor|Venceu por merecimento.
+merenda|f|Lanche.|lanche|Levou a merenda na sacola.
+meretriz|f|Prostituta.|prostituta|O romance retrata a vida de uma meretriz.
+mergulho|m|Ato de entrar na água.|imersão|Deu um mergulho no lago.
+meridiano|m|Linha imaginária de um polo a outro.||Cruzaram o meridiano.
+meridional|a|Do sul.|austral|Viajou pela Europa meridional.
+meritório|a|Que merece louvor.|louvável|Foi um esforço meritório.
+mérito|m|O que torna alguém digno.|valor|Reconheceram o seu mérito.
+mero|a|Simples.|puro|Foi mero acaso.
+mês|m|Cada uma das doze partes do ano.||Passou um mês fora.
+mesa|f|Móvel de tampo e pernas.||Pôs o livro na mesa.
+mesada|f|Dinheiro dado todo mês.||Gastou a mesada em livros.
+mesclar|v|Misturar.|misturar|O autor mescla sonho e realidade.
+mesmice|f|Repetição sem novidade.|monotonia|Cansou-se da mesmice.
+mesmo|a|Igual, o próprio.|idêntico|Era o mesmo homem.
+mesquita|f|Templo muçulmano.||Visitou uma mesquita.
+messe|f|Colheita.|ceifa|A messe foi farta.
+messias|m|Salvador esperado.|salvador|O povo esperava um messias.
+mestiço|a|Filho de pais de origens diferentes.||Orgulhava-se de ser mestiço.
+mestre|m|Quem ensina ou domina um ofício.|professor|O mestre corrigia os versos.
+mesura|f|Cumprimento cerimonioso.|reverência|Fez uma mesura exagerada.
+meta|f|Objetivo.|alvo|Sua meta era ler vinte livros.
+metade|f|Cada uma de duas partes iguais.|meio|Leu a metade.
+metafísica|f|Parte da filosofia que estuda o que vai além do físico.||Discutiam metafísica.
+metáfora|f|Comparação sem a palavra "como".|imagem|"Mar de gente" é uma metáfora.
+metal|m|Material duro e brilhante, como o ferro.||A caixa era de metal.
+metálico|a|De metal; som agudo.||Ouviu um ruído metálico.
+metamorfose|f|Transformação completa.|transformação|A lagarta sofre metamorfose.
+meteorito|m|Pedra vinda do espaço.||Acharam um meteorito.
+meteoro|m|Risco de luz de um corpo que entra no ar.|estrela cadente|Um meteoro cruzou o céu.
+meter|v|Pôr dentro.|enfiar|Meteu a mão no bolso.
+meticuloso|a|Muito cuidadoso com detalhes.|minucioso|Era um leitor meticuloso.
+metódico|a|Que age com ordem.|sistemático|Era metódico nas anotações.
+método|m|Modo ordenado de fazer.|sistema|Criou um método de estudo.
+metralha|f|Muitos tiros ou pedaços de metal.||Fugiram sob a metralha.
+métrica|f|Medida dos versos.||Cuidava da métrica do soneto.
+métrico|a|Da medida em metros ou da métrica.||Usavam o sistema métrico.
+metro|m|Unidade de medida de comprimento.||Recuou um metro.
+metrô|m|Trem que anda debaixo da cidade.||Lia no metrô.
+metrópole|f|Cidade grande; país que tinha colônias.|capital|Mudou-se para a metrópole.
+meu|s|Que pertence a mim.||Este é o meu livro.
+mexer|v|Mover.|remexer|Mexeu o café.
+mexericar|v|Fazer fofoca.|bisbilhotar|Viviam a mexericar.
+mexerico|m|Fofoca.|intriga|Não dava ouvidos a mexericos.
+mezanino|m|Piso intermediário.|sobreloja|A biblioteca ficava no mezanino.
+miado|m|A voz do gato.||Um miado veio do telhado.
+miar|v|Fazer o som do gato.||O gato miou à porta.
+miasma|m|Vapor fétido.|fedor|Do pântano subiam miasmas.
+mica|f|Mineral brilhante em lâminas.||A areia brilhava de mica.
+micróbio|m|Ser vivo que só se vê no microscópio.|germe|Os micróbios causam doenças.
+microscópio|m|Aparelho que amplia o muito pequeno.||Olhou a gota no microscópio.
+miçanga|f|Conta pequena de enfeite.|conta|Fez um colar de miçangas.
+migalha|f|Pedacinho de pão; sobra.|farelo|Os pássaros catavam migalhas.
+migração|f|Mudança de um lugar para outro.|êxodo|Estudou a migração das aves.
+migrar|v|Mudar de região.|emigrar|As andorinhas migram.
+milagre|m|Fato extraordinário atribuído a Deus.|prodígio|Sobreviver foi um milagre.
+milenar|a|De mil anos ou mais.|antiquíssimo|É uma arte milenar.
+milênio|m|Período de mil anos.||Passou um milênio.
+milharal|m|Plantação de milho.||Esconderam-se no milharal.
+milho|m|Planta de espigas com grãos amarelos.||Assou milho na fogueira.
+milícia|f|Grupo armado.|tropa|A milícia cercou a vila.
+milionário|m|Quem tem milhões.|ricaço|Um milionário comprou o quadro.
+militante|a|Que atua por uma causa.|ativista|Era militante da leitura.
+militar|a|Das forças armadas.|marcial|Seguiu a carreira militar.
+mimar|v|Tratar com excesso de agrado.|paparicar|A avó mimava o neto.
+mímica|f|Expressão por gestos.|pantomima|Explicou por mímica.
+mimo|m|Agrado; presente delicado.|presente|Trouxe um mimo da viagem.
+mimoso|a|Delicado e bonito.|gracioso|Colheu uma flor mimosa.
+mina|f|Lugar de extrair minério; fonte.|jazida|O avô trabalhou numa mina.
+minar|v|Enfraquecer por dentro.|corroer|A dúvida minava sua confiança.
+mineiro|m|Quem trabalha em minas.||O mineiro desceu ao poço.
+mineral|m|Substância da natureza, sem vida.||O quartzo é um mineral.
+minério|m|Rocha da qual se tira metal.||O trem levava minério.
+mingau|m|Comida cremosa de farinha e leite.|papa|Tomou mingau quente.
+míngua|f|Falta.|escassez|Morreu à míngua.
+minguante|a|Que diminui.|decrescente|Havia lua minguante.
+minguar|v|Diminuir.|escassear|As provisões minguaram.
+minhoca|f|Verme que vive na terra.||Cavou para achar minhocas.
+miniatura|f|Versão muito pequena.|maquete|Colecionava miniaturas.
+mínimo|a|O menor possível.|ínfimo|Não deu a mínima atenção.
+ministrar|v|Dar, fornecer.|lecionar|Ministrava aulas à noite.
+ministro|m|Auxiliar do governo; pastor.|secretário|O ministro renunciou.
+minorar|v|Diminuir um mal.|atenuar|Tentou minorar o sofrimento.
+minoria|f|A menor parte.||Só uma minoria votou contra.
+minúcia|f|Detalhe pequeno.|pormenor|Contou com minúcias.
+minúsculo|a|Muito pequeno.|diminuto|Achou um inseto minúsculo.
+minuta|f|Rascunho de um documento.|rascunho|Redigiu a minuta da carta.
+minuto|m|Sessenta segundos.||Espere um minuto.
+miolo|m|A parte de dentro.|interior|Comeu o miolo do pão.
+míope|a|Que vê mal de longe; sem visão.||O menino míope apertava os olhos.
+miosótis|m|Pequena flor azul.|não-me-esqueças|Colheu um miosótis.
+mira|f|Pontaria; objetivo.|alvo|Errou a mira.
+mirabolante|a|Exagerado e fantasioso.|extravagante|Contou um plano mirabolante.
+miradouro|m|Lugar alto de onde se vê longe.|mirante|Subiram ao miradouro.
+mirante|m|Ponto alto para admirar a vista.|belvedere|Do mirante via-se o mar.
+mirar|v|Olhar; apontar.|fitar|Mirou-se no espelho.
+miríade|f|Quantidade enorme.|multidão|Havia uma miríade de estrelas.
+mirra|f|Resina perfumada.||Os magos levaram mirra.
+mirrado|a|Pequeno e seco.|franzino|Era um arbusto mirrado.
+mirrar|v|Secar, encolher.|definhar|A planta mirrou ao sol.
+miscelânea|f|Mistura de coisas variadas.|mistura|O caderno era uma miscelânea.
+miséria|f|Pobreza extrema.|penúria|Caiu na miséria.
+misericórdia|f|Compaixão que perdoa.|piedade|Pediu misericórdia.
+misericordioso|a|Que perdoa e ajuda.|compassivo|Foi misericordioso com o devedor.
+mísero|a|Pobre, pequeno.|insignificante|Deu um mísero tostão.
+missa|f|Culto católico.||Foi à missa.
+missão|f|Tarefa importante.|incumbência|Cumpriu a missão.
+missionário|m|Quem leva uma fé a outros lugares.||O missionário aprendeu a língua.
+missiva|f|Carta.|epístola|Recebeu uma longa missiva.
+misterioso|a|Que tem mistério.|enigmático|Chegou um homem misterioso.
+misticismo|m|Crença na união com o divino.|espiritualidade|O poeta tendia ao misticismo.
+místico|a|Espiritual, misterioso.|espiritual|Sentiu algo místico.
+mistificar|v|Enganar.|ludibriar|Mistificaram o público.
+misto|a|Misturado.|híbrido|Sentiu um misto de alegria e medo.
+mistura|f|Reunião de coisas diferentes.|mescla|Fez uma mistura.
+misturar|v|Juntar coisas diferentes.|mesclar|Misturou as tintas.
+mítico|a|De mito.|lendário|Falava de uma cidade mítica.
+mito|m|Narrativa antiga que explica o mundo; inverdade.|lenda|Estudou o mito de Orfeu.
+mitologia|f|Conjunto de mitos.||Amava a mitologia grega.
+miúdo|a|Pequeno.|diminuto|Tinha letra miúda.
+mixórdia|f|Mistura confusa.|confusão|O sótão era uma mixórdia.
+mnemônico|a|Que ajuda a memória.||Usou um truque mnemônico.
+mó|f|Pedra de moinho.||A mó moía o trigo.
+mobília|f|Os móveis de uma casa.|mobiliário|A mobília era antiga.
+mobiliar|v|Pôr móveis.|guarnecer|Mobiliou a sala.
+mobilidade|f|Facilidade de se mover.||Perdeu a mobilidade.
+mobilizar|v|Reunir para agir.|convocar|Mobilizou os vizinhos.
+moça|f|Mulher jovem.|jovem|A moça lia no banco.
+moção|f|Proposta numa assembleia.|proposta|Aprovaram a moção.
+mocidade|f|Juventude.|juventude|Recordou a mocidade.
+mocho|m|Coruja; banco sem encosto.|coruja|Um mocho piou.
+mochila|f|Bolsa levada nas costas.||Guardou o livro na mochila.
+moço|m|Rapaz.|jovem|Um moço cedeu o lugar.
+moda|f|O gosto de uma época.|costume|Saiu de moda.
+modalidade|f|Modo, tipo.|categoria|Há várias modalidades.
+modelar|v|Dar forma.|moldar|Modelou o barro.
+modelo|m|Exemplo a seguir.|padrão|Era um modelo de paciência.
+moderação|f|Falta de excesso.|comedimento|Bebia com moderação.
+moderar|v|Conter.|refrear|Moderou a voz.
+moderno|a|Atual.|atual|Comprou um relógio moderno.
+modéstia|f|Falta de vaidade.|humildade|Falou com modéstia.
+módico|a|Pequeno, barato.|moderado|Cobrava um preço módico.
+modificar|v|Mudar.|alterar|Modificou o final.
+modinha|f|Canção sentimental antiga.|cantiga|Cantava modinhas.
+modo|m|Maneira.|jeito|Olhou de um modo estranho.
+modorra|f|Sonolência.|torpor|A tarde dava modorra.
+modulação|f|Variação de tom.|inflexão|Falava com bela modulação.
+módulo|m|Parte de um conjunto.|unidade|O curso tem quatro módulos.
+moeda|f|Peça de metal usada como dinheiro.||Achou uma moeda antiga.
+moela|f|Estômago musculoso das aves.||Cozinhou a moela.
+moenda|f|Máquina de esmagar cana.||A moenda rangia.
+moer|v|Triturar.|triturar|Moeu o café.
+mofa|f|Zombaria.|troça|Falou em tom de mofa.
+mofar|v|Criar mofo; zombar.|embolorar|Os livros mofaram.
+mofo|m|Bolor.|bolor|O quarto cheirava a mofo.
+mogno|m|Madeira nobre avermelhada.||A estante era de mogno.
+moído|a|Triturado; muito cansado.|exausto|Chegou moído.
+moinho|m|Máquina de moer movida por vento ou água.||O moinho girava.
+moita|f|Planta baixa e cerrada.|touceira|Escondeu-se na moita.
+mola|f|Peça elástica; o que move.|impulso|A curiosidade é a mola do saber.
+molambo|m|Trapo.|farrapo|Vestia molambos.
+molar|m|Dente de trás.|dente|Doía-lhe um molar.
+moldar|v|Dar forma.|modelar|A vida o moldou.
+molde|m|Forma que dá feitio.|modelo|Fez um molde de gesso.
+moldura|f|Armação em volta de um quadro.|caixilho|A moldura era dourada.
+mole|a|Que cede ao toque.|macio|A massa ficou mole.
+moleque|m|Menino travesso.|garoto|O moleque fugiu rindo.
+molestar|v|Incomodar, fazer mal.|importunar|Os mosquitos o molestavam.
+moléstia|f|Doença.|enfermidade|Sofria de uma moléstia rara.
+moleza|f|Falta de firmeza ou de ânimo.|indolência|O calor dá moleza.
+molhado|a|Com líquido.|úmido|O banco estava molhado.
+molhar|v|Umedecer.|umedecer|Molhou o pincel.
+molhe|m|Paredão que protege o porto.|quebra-mar|Pescavam no molhe.
+molho|m|Caldo que acompanha a comida; feixe.|caldo|Pôs molho na massa.
+molusco|m|Animal de corpo mole, como o polvo.||O caracol é um molusco.
+momentâneo|a|Que dura um instante.|passageiro|Foi um alívio momentâneo.
+momento|m|Instante.|instante|Esperou o momento certo.
+momice|f|Careta, trejeito.|careta|Fazia momices para o bebê.
+monarca|m|Rei.|soberano|O monarca abdicou.
+monarquia|f|Governo de um rei.|reinado|A monarquia caiu.
+monastério|m|Mosteiro.|convento|Recolheu-se a um monastério.
+monção|f|Vento que traz chuvas; ocasião.|temporal|Chegou a monção.
+monco|m|Muco do nariz.|ranho|Limpou o monco.
+monetário|a|Do dinheiro.|financeiro|Houve reforma monetária.
+monge|m|Religioso que vive em mosteiro.|frade|O monge rezava.
+monitor|m|Quem orienta ou vigia.|instrutor|O monitor guiou o grupo.
+monja|f|Religiosa de mosteiro.|freira|A monja acendeu a vela.
+monólogo|m|Fala de uma só pessoa.|solilóquio|A peça abre com um monólogo.
+monopólio|m|Domínio exclusivo.|exclusividade|Tinha o monopólio do sal.
+monotonia|f|Falta de variedade.|mesmice|A monotonia o cansava.
+monótono|a|Sempre igual.|enfadonho|A chuva era monótona.
+monstro|m|Ser assustador; pessoa cruel.|aberração|Sonhou com um monstro.
+monstruoso|a|Horrível; enorme.|descomunal|Foi um crime monstruoso.
+monta|f|Importância, valor.|vulto|Era assunto de pouca monta.
+montanha|f|Grande elevação de terra.|serra|Subiram a montanha.
+montante|m|Total; lado de onde o rio vem.|soma|Pagou o montante.
+montar|v|Subir no cavalo; armar peças.|cavalgar|Montou a barraca.
+montaria|f|Animal de sela.|cavalgadura|Descansou a montaria.
+monte|m|Morro; pilha.|morro|Fez um monte de folhas.
+montês|a|Dos montes.|montanhês|Caçavam o gato montês.
+monumental|a|Grandioso.|colossal|Era uma obra monumental.
+monumento|m|Obra que lembra um fato ou pessoa.|memorial|Visitou o monumento.
+moqueca|f|Ensopado de peixe.||Serviu moqueca.
+mor|a|Maior, principal.|principal|Era o capitão-mor.
+morada|f|Casa.|residência|Voltou à antiga morada.
+moradia|f|Lugar de morar.|habitação|Buscava moradia.
+morador|m|Quem mora.|habitante|Os moradores reclamaram.
+moral|f|Regras do certo e errado; lição de uma história.|ética|A fábula tem uma moral.
+morango|m|Fruta vermelha pequena.||Colheu morangos.
+morar|v|Viver num lugar.|residir|Morava no sótão.
+moratória|f|Adiamento de um pagamento.|prorrogação|Pediram moratória.
+mórbido|a|Doentio.|doentio|Tinha curiosidade mórbida.
+morcego|m|Mamífero que voa à noite.||Um morcego entrou pela janela.
+mordaça|f|O que tapa a boca; censura.||Puseram-lhe uma mordaça.
+morder|v|Apertar com os dentes.|abocanhar|Mordeu o lábio.
+mordiscar|v|Morder de leve.|roer|Mordiscava o lápis.
+mordomia|f|Regalia, conforto.|regalia|Vivia cheio de mordomias.
+mordomo|m|Chefe dos criados.|criado|O mordomo serviu o chá.
+moreno|a|De pele ou cabelo escuro.|trigueiro|Era uma moça morena.
+morgue|f|Necrotério.|necrotério|Levaram o corpo à morgue.
+mormaço|m|Calor abafado com céu nublado.|abafamento|Havia um mormaço pesado.
+morno|a|Pouco quente; sem vivacidade.|tépido|Bebeu leite morno.
+morosidade|f|Lentidão.|vagar|A morosidade da justiça o revoltava.
+moroso|a|Lento.|vagaroso|Foi um processo moroso.
+morrer|v|Deixar de viver.|falecer|Morreu em paz.
+morrinha|f|Preguiça; chuva fina; mau cheiro.|moleza|Que morrinha nesta tarde!
+morro|m|Elevação de terra.|colina|A casa ficava no morro.
+morsa|f|Grande animal marinho de presas.||A morsa descansava no gelo.
+morsegar|v|Mordiscar.|mordiscar|O cão morsegava o chinelo.
+mortal|a|Que morre; que mata.|letal|Levou um golpe mortal.
+mortalha|f|Pano que envolve o morto.|sudário|Envolveram-no na mortalha.
+mortandade|f|Grande número de mortes.|matança|A peste causou mortandade.
+morte|f|Fim da vida.|óbito|Falava da morte sem medo.
+morteiro|m|Arma que lança bombas; rojão.||Soltaram morteiros na festa.
+mortífero|a|Que mata.|letal|Era um veneno mortífero.
+mortificar|v|Fazer sofrer; envergonhar.|atormentar|O remorso o mortificava.
+morto|a|Que morreu.|falecido|Achou um pássaro morto.
+mosaico|m|Desenho feito de pedacinhos.||O piso era um mosaico.
+mosca|f|Inseto voador comum.||Uma mosca pousou na página.
+mosquete|m|Antiga arma de fogo.|arcabuz|O soldado carregou o mosquete.
+mosqueteiro|m|Soldado armado de mosquete.||Os três mosqueteiros juraram.
+mosquito|m|Pequeno inseto que pica.|pernilongo|O mosquito não o deixava dormir.
+mostarda|f|Semente e molho picante.||Passou mostarda no pão.
+mosteiro|m|Casa de monges.|convento|Hospedou-se no mosteiro.
+mosto|m|Suco de uva antes de virar vinho.||O mosto fermentava.
+mostra|f|Exposição; sinal.|exibição|Deu mostras de cansaço.
+mostrador|m|A face do relógio; balcão de exibir.||O mostrador estava rachado.
+mostrar|v|Fazer ver.|exibir|Mostrou o retrato.
+mote|m|Tema de um poema; lema.|tema|A saudade foi o mote.
+motejar|v|Zombar.|troçar|Motejavam do poeta.
+motejo|m|Zombaria.|chacota|Ouviu motejos.
+motel|m|Hotel de beira de estrada ou para encontros.||Pararam num motel.
+motim|m|Revolta.|rebelião|Houve um motim no navio.
+motivar|v|Dar motivo ou ânimo.|animar|O prêmio o motivou.
+motivo|m|Razão.|causa|Chorou sem motivo.
+moto|f|Veículo de duas rodas com motor.|motocicleta|Partiu de moto.
+motor|m|Máquina que move.||O motor falhou.
+mouco|a|Surdo.|surdo|Fez ouvidos moucos.
+mouro|m|Árabe do norte da África, nas histórias antigas.||Os mouros ergueram o castelo.
+móvel|m|Objeto de mobília.||Espanou os móveis.
+mover|v|Mudar de lugar.|deslocar|Não moveu um dedo.
+movediço|a|Que se move, instável.|instável|Pisou em areia movediça.
+movimento|m|Mudança de posição.|deslocamento|Fez um movimento brusco.
+mucama|f|Antiga criada escravizada que servia a casa.||O romance descreve a vida de uma mucama.
+muco|m|Secreção pegajosa.|ranho|O nariz produz muco.
+muçulmano|a|Da religião do islã.|islâmico|Era um reino muçulmano.
+muda|f|Planta nova para replantar; troca de penas.|broto|Ganhou uma muda de roseira.
+mudança|f|Ato de mudar.|alteração|A mudança de casa cansou.
+mudar|v|Transformar ou trocar de lugar.|alterar|Mudou de cidade.
+mudez|f|Incapacidade ou recusa de falar.|silêncio|Sua mudez preocupava.
+mudo|a|Que não fala.|calado|Ficou mudo de espanto.
+mugido|m|A voz do boi.||Ouviu-se um mugido.
+mugir|v|Fazer o som do boi.||A vaca mugiu.
+muito|d|Em grande quantidade.|bastante|Choveu muito.
+mula|f|Animal filho de jumento e égua.|besta|A mula carregava a carga.
+mulato|a|Termo antigo, hoje visto como ofensivo, para filho de branco e negro.|pardo|O romance antigo usa a palavra mulato.
+muleta|f|Apoio para quem não anda bem; desculpa.|apoio|Andava de muletas.
+mulher|f|Pessoa adulta do sexo feminino.||A mulher abriu a porta.
+multa|f|Pena em dinheiro.|penalidade|Pagou a multa da biblioteca.
+multidão|f|Muita gente junta.|turba|Sumiu na multidão.
+multiplicar|v|Aumentar muito.|proliferar|As dúvidas se multiplicaram.
+múltiplo|a|Vários.|diverso|Tem múltiplos sentidos.
+múmia|f|Corpo antigo conservado.||O museu exibia uma múmia.
+mundial|a|Do mundo todo.|global|Foi uma guerra mundial.
+mundo|m|A Terra; o universo.|planeta|Queria conhecer o mundo.
+mungir|v|Ordenhar.|ordenhar|Mungia as cabras cedo.
+munição|f|Balas; argumentos.||Acabou a munição.
+município|m|Território de uma prefeitura.|cidade|O município era pobre.
+munificência|f|Grande generosidade.|liberalidade|Agradeceu a munificência do protetor.
+munir|v|Prover do necessário.|abastecer|Muniu-se de paciência.
+muque|m|Força do braço, músculo.|bíceps|Mostrou o muque.
+mural|m|Pintura ou quadro na parede.|painel|Pintaram um mural.
+muralha|f|Muro alto e forte.|paredão|A muralha cercava a cidade.
+murchar|v|Perder o viço.|fenecer|A flor murchou.
+murcho|a|Sem viço ou ânimo.|abatido|Voltou murcho.
+murmurar|v|Falar baixinho.|sussurrar|Murmurou uma prece.
+muro|m|Parede que cerca.|parede|Pulou o muro.
+murro|m|Soco.|soco|Deu um murro na mesa.
+musa|f|Inspiradora do artista.|inspiração|Ela foi a musa do poeta.
+musculoso|a|De músculos fortes.|forte|Era um ferreiro musculoso.
+músculo|m|Parte do corpo que faz os movimentos.||Doía-lhe um músculo.
+museu|m|Lugar que guarda e expõe obras.|pinacoteca|Passou a tarde no museu.
+musgo|m|Planta miúda e macia que cobre pedras.|limo|As pedras tinham musgo.
+música|f|Arte dos sons.|melodia|Ouvia música ao ler.
+musical|a|Da música.|melodioso|Tinha um ouvido musical.
+musicista|s|Quem toca ou compõe.|músico|A musicista afinou o violino.
+músico|m|Quem faz música.|instrumentista|O músico guardou a flauta.
+musselina|f|Tecido leve e transparente.||Vestia musselina branca.
+mutação|f|Mudança.|transformação|O vírus sofreu mutação.
+mutilar|v|Cortar uma parte do corpo ou de um todo.|decepar|Mutilaram o texto.
+mutirão|m|Trabalho feito em grupo, de graça.||Limparam a praça num mutirão.
+mútuo|a|De um para o outro.|recíproco|Tinham respeito mútuo.
+macilento|a|Magro e pálido.|descarnado|Voltou macilento da prisão.
+madeirame|m|Conjunto das madeiras de uma construção.|vigamento|O madeirame do telhado rangia.
+madressilva|f|Trepadeira de flores perfumadas.||A madressilva cobria a cerca.
+mandão|a|Que gosta de mandar.|autoritário|A irmã era mandona.
+manear|v|Mover com a mão; prender as patas.|manejar|Maneava o laço com perícia.
+maneio|m|Balanço do corpo.|meneio|Andava num maneio elegante.
+maneta|a|Sem uma das mãos.||O velho maneta tocava gaita.
+margear|v|Seguir pela margem.|ladear|O trem margeava o rio.
+marmóreo|a|Como mármore; frio e branco.|níveo|Tinha o rosto marmóreo.
+matricial|a|Que serve de origem.|originário|Era a ideia matricial da obra.
+maturar|v|Amadurecer.|sazonar|Deixou o plano maturar.
+melindrar|v|Ofender de leve.|magoar|Melindrou-se com a brincadeira.
+melodrama|m|Drama exagerado.||A cena virou um melodrama.
+meninice|f|Infância.|infância|Lembrou a meninice.
+meseta|f|Planalto pequeno.|planalto|Atravessaram a meseta.
+mestria|f|Grande perícia.|maestria|Narra com mestria.
+minarete|m|Torre de mesquita.|torre|Do minarete vinha o chamado.
+minguado|a|Pequeno, escasso.|parco|Recebia um salário minguado.
+miudeza|f|Coisa pequena.|ninharia|Vendia miudezas.
+monocórdio|a|Sempre no mesmo tom.|monótono|Lia em voz monocórdia.
+monóculo|m|Lente para um só olho.||O barão ajeitou o monóculo.
+montanhês|m|Habitante das montanhas.|serrano|O montanhês conhecia os atalhos.
+multicor|a|De muitas cores.|colorido|Voava um pássaro multicor.
+multiforme|a|De muitas formas.|variado|É um talento multiforme.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
