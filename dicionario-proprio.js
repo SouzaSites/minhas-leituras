@@ -17887,6 +17887,168 @@ guarda-comida|m|Armário de guardar alimentos.||Guardou o pão no guarda-comida.
 gurupés|m|Mastro inclinado na proa.||A vela do gurupés rasgou.
 gusano|m|Verme que rói madeira.||O gusano furou o casco.
 guzerá|a|Raça de gado vinda da Índia.||Cria gado guzerá.
+habilidoso|a|Que tem jeito.|jeitoso|É uma artesã habilidosa.
+habilitação|f|Aptidão legal; carteira de motorista.|aptidão|Tirou a habilitação.
+habilitado|a|Que tem permissão ou preparo.|apto|Está habilitado a dirigir.
+habitacional|a|De moradia.||É um conjunto habitacional.
+hábitat|m|Ambiente natural de um ser.||O mangue é o hábitat do caranguejo.
+habitável|a|Que dá para morar.||A casa está habitável.
+haitiano|a|Do Haiti.||Leu um autor haitiano.
+haltere|m|Peso de ginástica.||Levantou os halteres.
+hangar|m|Galpão de aviões.||O avião está no hangar.
+hanseníase|f|Doença da pele e dos nervos.||A hanseníase tem cura.
+haraquiri|m|Suicídio ritual japonês.||O samurai fez haraquiri.
+haras|m|Fazenda de criar cavalos.|coudelaria|Visitou um haras.
+harmônica|f|Gaita de boca.|gaita|Tocou harmônica.
+harmônico|a|Em harmonia.|equilibrado|É um conjunto harmônico.
+harmônio|m|Pequeno órgão.||Tocou harmônio na capela.
+harpia|f|Monstro com asas; ave de rapina grande.||A harpia voava alto.
+harpista|s|Quem toca harpa.||A harpista se apresentou.
+hasta|f|Venda pública.|leilão|O imóvel foi à hasta pública.
+hastear|v|Erguer a bandeira.|içar|Vão hastear a bandeira.
+haxixe|m|Droga feita da maconha.||O personagem fumava haxixe.
+hebraico|a|Dos hebreus.||Estudou a escrita hebraica.
+hebreu|s|Povo antigo de Israel.|israelita|Os hebreus saíram do Egito.
+hectare|m|Medida de terra de dez mil metros quadrados.||Comprou um hectare.
+hedonismo|m|Busca do prazer acima de tudo.||O livro critica o hedonismo.
+hedonista|a|Que vive pelo prazer.||É um herói hedonista.
+hein|d|Expressão de quem pergunta ou se admira.|hã|Gostou, hein?
+helênico|a|Da Grécia antiga.|grego|Estudou a cultura helênica.
+helenismo|m|Cultura grega espalhada pelo mundo antigo.||A aula foi sobre o helenismo.
+helicóptero|m|Aeronave de hélice no alto.||Ouviu um helicóptero.
+heliocêntrico|a|Que põe o Sol no centro.||Defendeu o sistema heliocêntrico.
+heliotrópio|m|Planta que se volta para o sol.||Havia heliotrópios no vaso.
+heliporto|m|Lugar de pouso de helicópteros.||Desceu no heliporto.
+hem|d|Expressão de dúvida ou pergunta.|hein|Que dia, hem?
+hemácia|f|Célula vermelha do sangue.|glóbulo vermelho|As hemácias levam oxigênio.
+hematoma|m|Mancha de sangue sob a pele.|roxo|Ficou um hematoma.
+hemiciclo|m|Espaço em meia-lua.|semicírculo|Sentaram no hemiciclo.
+hemistíquio|m|Metade de um verso.||A pausa divide os hemistíquios.
+hemofilia|f|Doença em que o sangue não coagula bem.||Tem hemofilia.
+hepático|a|Do fígado.||Teve um problema hepático.
+hepatite|f|Inflamação do fígado.||Vacinou-se contra hepatite.
+heptágono|m|Figura de sete lados.||Desenhou um heptágono.
+heptassílabo|m|Verso de sete sílabas.|redondilha|O poema usa heptassílabos.
+heráldica|f|Estudo dos brasões.||Entende de heráldica.
+heráldico|a|De brasão.||Tinha um leão heráldico.
+herbáceo|a|Com jeito de erva.||É uma planta herbácea.
+herbicida|m|Produto que mata mato.||Evita herbicida.
+herbívoro|a|Que come plantas.||O boi é herbívoro.
+hercúleo|a|De força enorme.|titânico|Fez um esforço hercúleo.
+hereditariedade|f|Passagem de traços de pais a filhos.||Estudou a hereditariedade.
+hereditário|a|Que passa de pais a filhos.|genético|É um mal hereditário.
+herético|a|De heresia.|heterodoxo|Era um livro herético.
+hermafrodita|a|Que tem os dois sexos.||O caracol é hermafrodita.
+hermenêutica|f|Arte de interpretar textos.|interpretação|Estudou hermenêutica.
+heroína|f|Mulher de coragem; protagonista; droga.|protagonista|A heroína foge de casa.
+herpes|f|Vírus que causa bolhinhas.||Apareceu um herpes no lábio.
+hesitar|v|Ficar na dúvida.|vacilar|Não vá hesitar.
+heterodoxo|a|Que foge do padrão.|herético|Tem ideias heterodoxas.
+heterônimo|m|Autor inventado, com estilo próprio.||Caeiro é um heterônimo de Pessoa.
+heterossexual|a|Atraído pelo sexo oposto.||Ele é heterossexual.
+heureca|d|Grito de quem descobre algo.||Heureca, achei!
+hexágono|m|Figura de seis lados.||O favo tem forma de hexágono.
+hexâmetro|m|Verso antigo de seis medidas.||Homero usa o hexâmetro.
+hibernação|f|Sono longo no inverno.||O urso entra em hibernação.
+hibernal|a|Do inverno.|invernal|Fazia um frio hibernal.
+hibisco|m|Flor grande e vistosa.||Fez chá de hibisco.
+hidratação|f|Reposição de água.||Cuide da hidratação.
+hidratante|m|Creme que umedece a pele.||Passou hidratante.
+hidratar|v|Repor água.||Não esqueça de se hidratar.
+hidráulico|a|Do movimento da água.||É um sistema hidráulico.
+hidravião|m|Avião que pousa na água.||Um hidravião pousou no rio.
+hídrico|a|Da água.||Há uma crise hídrica.
+hidrofobia|f|Raiva; horror à água.|raiva|O cão tinha hidrofobia.
+hidrogênio|m|O gás mais leve.||A água tem hidrogênio.
+hidrografia|f|Rios e águas de uma região.||Estudou a hidrografia local.
+hidroterapia|f|Tratamento com água.||Faz hidroterapia.
+hiena|f|Animal que come carniça e parece rir.||A hiena rondava.
+hierárquico|a|Da hierarquia.||Falou com o superior hierárquico.
+hierarquizar|v|Ordenar por importância.|classificar|Vá hierarquizar as tarefas.
+hieróglifo|m|Sinal da escrita egípcia.||Decifrou um hieróglifo.
+hífen|m|Tracinho que une palavras.|traço de união|"Guarda-chuva" leva hífen.
+higiene|f|Limpeza que protege a saúde.|asseio|Cuida da higiene.
+higiênico|a|Limpo, de higiene.|asseado|Não é higiênico.
+higienizar|v|Limpar bem.|assear|Vá higienizar as mãos.
+higrômetro|m|Aparelho que mede a umidade.||Consultou o higrômetro.
+hindu|a|Da Índia ou do hinduísmo.|indiano|Visitou um templo hindu.
+hinduísmo|m|Religião mais antiga da Índia.||Estuda o hinduísmo.
+hinário|m|Livro de hinos.||Abriu o hinário.
+hipérbato|m|Inversão da ordem das palavras.||O hipérbato enfeita o verso.
+hiperbólico|a|Exagerado.|desmedido|Fez um elogio hiperbólico.
+hipertensão|f|Pressão alta.||Trata a hipertensão.
+hipertrofia|f|Crescimento exagerado.||O treino causa hipertrofia.
+hípico|a|De cavalos.|equestre|Foi a um clube hípico.
+hipismo|m|Esporte com cavalos.|equitação|Pratica hipismo.
+hipnose|f|Estado parecido com sono, induzido.||Tentou a hipnose.
+hipnótico|a|Que dá sono ou fascina.|fascinante|O ritmo é hipnótico.
+hipnotismo|m|Prática de hipnotizar.||Estudou hipnotismo.
+hipocondria|f|Mania de doença.||Sofre de hipocondria.
+hipoderme|f|Camada mais funda da pele.||A injeção vai na hipoderme.
+hipodérmico|a|Sob a pele.|subcutâneo|Usou uma agulha hipodérmica.
+hipódromo|m|Lugar de corrida de cavalos.||Foi ao hipódromo.
+hipopótamo|m|Grande animal dos rios africanos.||O hipopótamo bocejou.
+hipotecar|v|Dar em garantia.|empenhar|Teve de hipotecar o sítio.
+hipotenusa|f|Maior lado do triângulo retângulo.||Calculou a hipotenusa.
+hipotermia|f|Queda perigosa da temperatura do corpo.||Morreu de hipotermia.
+hipotético|a|Suposto.|suposto|É um caso hipotético.
+hispânico|a|Da Espanha ou dos países de língua espanhola.||Estuda literatura hispânica.
+histérico|a|Fora de si.|descontrolado|Deu um grito histérico.
+histologia|f|Estudo dos tecidos do corpo.||Fez prova de histologia.
+historiar|v|Contar em ordem os fatos.|narrar|Vai historiar o movimento.
+histórico|a|Da História; marcante.|memorável|Foi um dia histórico.
+historiografia|f|A escrita da História.||Estudou a historiografia.
+hoje|d|Neste dia.|atualmente|Volta hoje.
+holandês|a|Da Holanda.||Admira a pintura holandesa.
+hombridade|f|Honradez, caráter.|dignidade|Agiu com hombridade.
+homem|m|Ser humano; adulto masculino.||Um homem bateu à porta.
+homeopatia|f|Tratamento com doses muito diluídas.||Usa homeopatia.
+homicídio|m|Morte causada por outro.|assassinato|Julgaram o homicídio.
+homofonia|f|Som igual de palavras diferentes.||"Cem" e "sem" têm homofonia.
+homogeneidade|f|Igualdade entre as partes.|uniformidade|O texto tem homogeneidade.
+homologar|v|Confirmar oficialmente.|ratificar|Vão homologar o acordo.
+homólogo|a|Que corresponde.|equivalente|Falou com o ministro homólogo.
+homossexual|a|Atraído pelo mesmo sexo.||O personagem é homossexual.
+honrado|a|Digno.|probo|É um comerciante honrado.
+hóquei|m|Jogo com tacos.||Joga hóquei.
+hora|f|Sessenta minutos.||Leu por uma hora.
+horário|m|Hora marcada.|expediente|Qual é o horário?
+hormônio|m|Substância que regula o corpo.||O hormônio regula o sono.
+horóscopo|m|Previsão pelos signos.||Leu o horóscopo.
+horripilar|v|Causar arrepio de medo.|arrepiar|O uivo vai horripilar você.
+horrível|a|Muito ruim ou feio.|péssimo|O tempo está horrível.
+horroroso|a|Horrível.|medonho|Usava um chapéu horroroso.
+hortelã|f|Erva cheirosa e refrescante.|menta|Fez chá de hortelã.
+hortênsia|f|Flor em cachos azuis ou rosas.||As hortênsias floriram.
+hospedagem|f|Acolhida de hóspedes.|alojamento|Pagou a hospedagem.
+hospedaria|f|Pensão simples.|estalagem|Dormiu numa hospedaria.
+hospital|m|Casa de tratar doentes.||Foi ao hospital.
+hospitalar|a|De hospital.||Saiu da rotina hospitalar.
+hospitalidade|f|Boa acolhida.|acolhimento|Agradeceu a hospitalidade.
+hospitalizar|v|Internar.|internar|Precisaram hospitalizar o avô.
+hostilizar|v|Tratar como inimigo.|antagonizar|Passaram a hostilizar o novato.
+hotelaria|f|Ramo dos hotéis.||Trabalha com hotelaria.
+hoteleiro|a|De hotel.||É da rede hoteleira.
+humanismo|m|Corrente que põe o ser humano no centro.||Estudou o humanismo.
+humanista|s|Adepto do humanismo.||Erasmo foi um humanista.
+humanizar|v|Tornar mais humano.|civilizar|A arte vem humanizar.
+humo|m|Parte fértil do solo, de restos vegetais.|húmus|A terra tem muito humo.
+humorismo|m|Arte de fazer rir.|comicidade|Escreve com humorismo.
+humorístico|a|De humor.|cômico|É um jornal humorístico.
+hurra|m|Grito de alegria.|viva|Deram três hurras.
+hégira|f|Fuga de Maomé que abre o calendário islâmico.||A hégira foi em 622.
+hendecassílabo|m|Verso de onze sílabas.||Escreveu em hendecassílabos.
+hidrômetro|m|Relógio da água.||Leu o hidrômetro.
+hipersensível|a|Sensível demais.|melindroso|É um leitor hipersensível.
+historicidade|f|Caráter de fato real.|veracidade|Discute a historicidade do herói.
+historieta|f|História curta.|anedota|Contou uma historieta.
+holograma|m|Imagem que parece ter volume.||Apareceu um holograma.
+honorabilidade|f|Boa reputação.|honradez|Defendeu a honorabilidade.
+honraria|f|Distinção, prêmio.|distinção|Recusou a honraria.
+horticultura|f|Cultivo de hortas e jardins.||Estuda horticultura.
+huguenote|s|Protestante francês antigo.||Os huguenotes fugiram.
+humorista|s|Quem faz humor.|comediante|A humorista lançou um livro.
+huno|s|Povo guerreiro antigo da Ásia.||Átila liderou os hunos.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
