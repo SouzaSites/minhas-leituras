@@ -21233,6 +21233,112 @@ urente|a|Que queima.|ardente|Um sol urente.
 ursino|a|De urso.||Um andar ursino.
 urucu|m|Semente que tinge de vermelho.|colorau|Pintou-se com urucu.
 usineiro|s|Dono de usina.||O usineiro vendeu a safra.
+vacilo|m|Descuido, falha.|deslize|Foi um vacilo meu.
+vacinação|f|Ato de vacinar.|imunização|Começou a vacinação.
+vacum|a|Do gado de bois e vacas.|bovino|Criava gado vacum.
+vadiação|f|Vida sem ocupação.|ociosidade|Caiu na vadiação.
+vagamente|d|De modo incerto.|imprecisamente|Lembro vagamente.
+valado|m|Vala que cerca terreno.|fosso|Saltou o valado.
+valdevinos|m|Vadio, estroina.|boêmio|Era um valdevinos.
+valência|f|Capacidade de combinação; valor.|valor|A valência do átomo.
+valimento|m|Influência, proteção.|prestígio|Tinha valimento na corte.
+valsar|v|Dançar valsa.||Saíram a valsar.
+valva|f|Cada peça da concha.||A ostra tem duas valvas.
+vampirismo|m|Ato de vampiro; exploração.|exploração|O tema do vampirismo.
+vaquejada|f|Festa de derrubar boi.||Foi à vaquejada.
+vaquinha|f|Coleta em grupo.|rateio|Fizeram uma vaquinha.
+varadouro|m|Lugar de pôr barcos em terra.||Puxou o barco ao varadouro.
+varapau|m|Pau comprido; pessoa muito alta.|cajado|Era um varapau.
+varejista|a|Que vende a varejo.||Comércio varejista.
+variabilidade|f|Capacidade de variar.|mutabilidade|A variabilidade do clima.
+variz|f|Veia dilatada.||Operou uma variz.
+vatapá|m|Prato baiano de creme.||Comeu vatapá.
+vaticano|m|Sede do papa.||Visitou o Vaticano.
+vazamento|m|Escape de líquido ou segredo.|fuga|Houve um vazamento.
+vedete|f|Estrela de teatro; destaque.|estrela|Era a vedete do show.
+veicular|v|Transmitir, divulgar.|divulgar|Vão veicular o anúncio.
+velha|f|Mulher idosa.|anciã|A velha contava casos.
+velhote|s|Velho simpático.|ancião|O velhote sorriu.
+velocípede|m|Triciclo de criança.|triciclo|Andava de velocípede.
+vencido|a|Derrotado; com prazo passado.|derrotado|Saiu vencido.
+vendeta|f|Vingança entre famílias.|vingança|Jurou vendeta.
+venera|f|Concha; insígnia.|concha|A venera do peregrino.
+veneziano|a|De Veneza.||Um mercador veneziano.
+venezuelano|a|Da Venezuela.||Leu um autor venezuelano.
+vênus|f|Planeta; mulher muito bela.||Vênus brilha ao entardecer.
+veraneio|m|Férias de verão.|vilegiatura|Casa de veraneio.
+verdete|m|Crosta verde no cobre.|azinhavre|A moeda com verdete.
+vergalhão|m|Barra de ferro.||Usou vergalhão na laje.
+vermelhidão|f|Cor vermelha na pele.|rubor|Sentiu a vermelhidão.
+verminose|f|Doença de vermes.||Tratou a verminose.
+versal|f|Letra maiúscula.|maiúscula|O título em versal.
+versatilidade|f|Capacidade variada.|flexibilidade|Mostrou versatilidade.
+versificação|f|Arte do verso.|métrica|Estuda versificação.
+vertebral|a|Da coluna.||A coluna vertebral.
+vespeiro|m|Ninho de vespas; assunto perigoso.||Mexeu num vespeiro.
+véstia|f|Jaqueta curta.|jaqueta|A véstia do vaqueiro.
+veterinária|f|Medicina dos animais.||Estuda veterinária.
+vetor|m|Transmissor de doença; grandeza com direção.||O mosquito é vetor.
+vetustez|f|Antiguidade.|ancianidade|A vetustez do casarão.
+vexatório|a|Que envergonha.|humilhante|Uma situação vexatória.
+viajado|a|Que conhece muitos lugares.|corrido|É um homem viajado.
+viário|a|Das estradas.|rodoviário|A malha viária.
+vice|s|Segundo no cargo.|substituto|O vice assumiu.
+vice-rei|m|Governador em nome do rei.||O vice-rei do Brasil.
+vice-versa|d|Ao contrário também.|inversamente|Do livro ao filme e vice-versa.
+vicentino|a|Relativo a Gil Vicente.||O teatro vicentino.
+vicunha|f|Animal dos Andes de lã fina.||Lã de vicunha.
+vidoeiro|m|Bétula.|bétula|O vidoeiro branco.
+vidraria|f|Objetos de vidro.||A vidraria do laboratório.
+vidrilho|m|Conta de vidro.|miçanga|Um vestido de vidrilhos.
+vienense|a|De Viena.||Uma valsa vienense.
+viger|v|Estar em vigor.|vigorar|A lei passa a viger.
+vilarejo|m|Pequeno povoado.|aldeia|Nasceu num vilarejo.
+vinagrete|m|Molho de vinagre.||Fez um vinagrete.
+vindo|a|Que chegou.|chegado|Seja bem-vindo.
+virada|f|Mudança; volta.|reviravolta|Que virada!
+virado|a|Voltado; prato mexido com farinha.|voltado|Virado para o mar.
+vira-lata|a|Cão sem raça.|rafeiro|Adotou um vira-lata.
+víscera|f|Órgão interno.|entranha|As vísceras do animal.
+visceral|a|Profundo, das entranhas.|entranhado|Um ódio visceral.
+visco|m|Planta parasita; cola de pegar ave.|grude|O visco no carvalho.
+vitalizar|v|Dar vida.|animar|A leitura vai vitalizar a mente.
+vitória-régia|f|Planta aquática gigante.||A vitória-régia boiava.
+vitríolo|m|Ácido forte.||Palavras de vitríolo.
+vivenciar|v|Viver uma experiência.|experimentar|Quis vivenciar a cena.
+vocálico|a|Das vogais.||Um som vocálico.
+vocalista|s|Cantor de um grupo.|cantor|O vocalista entrou.
+vocativo|m|Palavra que chama.||Em "João, leia", João é vocativo.
+você|d|A pessoa com quem se fala.|tu|Você já leu?
+vôlei|m|Jogo de bola sobre a rede.||Joga vôlei.
+voleio|m|Golpe na bola no ar.||Marcou de voleio.
+votante|s|Quem vota.|eleitor|Cada votante assinou.
+vulgata|f|Tradução latina da Bíblia.||Citou a Vulgata.
+vulnerabilidade|f|Fragilidade.|fraqueza|Mostrou vulnerabilidade.
+vacaria|f|Curral de vacas.||Ordenhou na vacaria.
+vagonete|m|Vagão pequeno de mina.||O vagonete descia a mina.
+vaguidão|f|Falta de precisão.|imprecisão|A vaguidão da frase.
+validez|f|Qualidade de válido.|validade|Contestou a validez.
+varandim|m|Varanda estreita.|sacada|Debruçou no varandim.
+varredura|f|Ato de varrer; busca completa.|busca|Fez uma varredura.
+vaza|f|Rodada de cartas ganha.||Fez duas vazas.
+velatura|f|Camada fina de tinta.||A velatura do quadro.
+velejador|s|Quem veleja.||O velejador voltou.
+venalidade|f|Corrupção.|corrupção|A venalidade do cargo.
+veranico|m|Calor fora de época.||Um veranico de maio.
+veranista|s|Quem veraneia.|banhista|Os veranistas partiram.
+vermífugo|m|Remédio contra vermes.||Tomou vermífugo.
+versejador|s|Fazedor de versos fracos.|poetastro|Um versejador qualquer.
+vertedouro|m|Saída de água de represa.|sangradouro|A água no vertedouro.
+verve|f|Vivacidade ao falar.|brilho|Escreve com verve.
+viático|m|Dinheiro de viagem; comunhão a doente.||Levaram o viático ao enfermo.
+vinhateiro|s|Cultivador de vinhas.|viticultor|O vinhateiro provou.
+vira-casaca|s|Quem muda de lado.|traidor|Chamaram-no de vira-casaca.
+virtuosidade|f|Grande domínio técnico.|perícia|A virtuosidade do estilo.
+vis-à-vis|d|Frente a frente.|defronte|Sentaram vis-à-vis.
+víspora|f|Jogo parecido com bingo.|loto|Jogavam víspora.
+vitualha|f|Mantimento.|víveres|Faltavam vitualhas.
+vivificante|a|Que dá vida.|revigorante|Um ar vivificante.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
