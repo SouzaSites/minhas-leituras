@@ -8417,6 +8417,427 @@ revirar|v|Virar muitas vezes.|remexer|Revirou a casa.
 revivescer|v|Voltar a ter vida.|renascer|A praça revivesceu.
 revoar|v|Voar de volta ou em círculos.|esvoaçar|As andorinhas revoavam.
 revulsão|f|Perturbação forte.|abalo|Sentiu uma revulsão no estômago.
+ria|f|Braço de mar que entra pela terra.||O barco subiu a ria.
+riacho|m|Rio pequeno.|córrego|Beberam no riacho.
+riba|f|Margem alta de um rio.|ribanceira|A casa ficava sobre a riba.
+ribanceira|f|Margem alta e íngreme.|barranco|O carro caiu na ribanceira.
+ribeira|f|Curso de água pequeno; sua margem.|riacho|Lavavam roupa na ribeira.
+ribeirinho|a|Que vive na beira do rio.|marginal|Os povos ribeirinhos pescavam.
+ribeiro|m|Riacho.|riacho|Um ribeiro atravessava o sítio.
+ricaço|m|Homem muito rico.|magnata|Um ricaço comprou a biblioteca.
+rico|a|Que tem muitos bens; farto.|abastado|Era um mercador rico.
+ricochetear|v|Bater e desviar.|saltar|A pedra ricocheteou na água.
+ridicularizar|v|Zombar, tornar ridículo.|escarnecer|Ridicularizaram o poeta.
+ridículo|a|Que merece riso.|grotesco|Fez um papel ridículo.
+rifa|f|Sorteio por bilhetes.|sorteio|Comprou um número da rifa.
+rifão|m|Ditado popular.|provérbio|Como diz o rifão, quem espera alcança.
+rifar|v|Sortear por bilhetes.|sortear|Rifaram uma bicicleta.
+rifle|m|Arma de fogo de cano longo.|fuzil|Carregava um rifle.
+rigidez|f|Dureza; severidade.|rigor|A rigidez do pai o assustava.
+rígido|a|Duro; severo.|inflexível|Tinha horários rígidos.
+rigoroso|a|Muito exigente; intenso.|severo|Foi um inverno rigoroso.
+rijo|a|Duro, forte.|robusto|O velho ainda estava rijo.
+rim|m|Órgão que filtra o sangue.||Doía-lhe o rim.
+rima|f|Repetição de sons no fim dos versos.||A rima era perfeita.
+rimar|v|Ter o mesmo som no final; combinar.|combinar|"Amor" rima com "flor".
+rímel|m|Pintura para os cílios.||As lágrimas borraram o rímel.
+rincão|m|Lugar distante e escondido.|recanto|Vivia num rincão do sul.
+rinchar|v|Relinchar.|relinchar|O cavalo rinchou.
+ringue|m|Local de luta.|arena|Subiu ao ringue.
+rinha|f|Briga de galos; briga.|briga|O menino fugiu da rinha.
+rio|m|Curso de água que corre para o mar ou outro rio.||O rio transbordou.
+ripa|f|Tira fina de madeira.|sarrafo|A cerca era de ripas.
+riqueza|f|Abundância de bens.|fortuna|A riqueza não o mudou.
+rir|v|Soltar risada.|gargalhar|Riu até chorar.
+risada|f|Riso alto.|gargalhada|Ouviu-se uma risada.
+risca|f|Linha; repartido do cabelo.|traço|Penteou o cabelo com risca.
+riscar|v|Fazer riscos; apagar com traço.|rabiscar|Riscou o nome.
+risco|m|Traço; perigo.|perigo|Correu o risco.
+risível|a|Que provoca riso.|ridículo|Era um argumento risível.
+riso|m|Ato de rir.|risada|Conteve o riso.
+risonho|a|Que ri; alegre.|sorridente|Tinha um rosto risonho.
+riste|m|Usado em "em riste": erguido e apontado.||Falava com o dedo em riste.
+ritmado|a|Com ritmo.|cadenciado|Ouviu passos ritmados.
+ritmo|m|Cadência.|compasso|Lia no seu próprio ritmo.
+rito|m|Conjunto de cerimônias.|ritual|Cumpriram o rito.
+ritual|m|Ordem de uma cerimônia; hábito sagrado.|rito|O café era seu ritual.
+rival|s|Adversário, concorrente.|competidor|Venceu o rival.
+rivalidade|f|Disputa entre rivais.|concorrência|Havia rivalidade entre as vilas.
+rivalizar|v|Competir.|competir|Rivalizava com o mestre.
+rixa|f|Briga antiga.|desavença|Tinham uma rixa de família.
+rizoma|m|Caule que cresce por baixo da terra.||O gengibre é um rizoma.
+roaz|a|Que rói.|roedor|Falava do tempo roaz.
+robe|m|Roupão.|roupão|Abriu a porta de robe.
+robô|m|Máquina que executa tarefas.|autômato|O robô limpava o chão.
+roborar|v|Fortalecer, confirmar.|corroborar|Os fatos roboravam a tese.
+robustecer|v|Tornar forte.|fortalecer|O campo o robusteceu.
+robusto|a|Forte.|vigoroso|Era um menino robusto.
+roca|f|Vara onde se prende o fio para fiar.||Sentava junto à roca.
+roça|f|Terreno plantado; o campo.|lavoura|Voltou da roça.
+roçar|v|Tocar de leve; cortar o mato.|raspar|A manga roçou a vela.
+rochedo|m|Rocha grande.|penhasco|As ondas batiam no rochedo.
+rocha|f|Massa de pedra.|pedra|Escalou a rocha.
+rochoso|a|Cheio de rochas.|pedregoso|Era um litoral rochoso.
+rocinante|m|Cavalo velho e magro, como o de Dom Quixote.|pangaré|Montava um rocinante.
+rocio|m|Orvalho.|orvalho|O rocio molhava as flores.
+rococó|a|Muito enfeitado, ao estilo do século dezoito.|rebuscado|A sala tinha móveis rococó.
+roda|f|Peça redonda que gira; círculo de pessoas.|círculo|Sentaram em roda.
+rodada|f|Cada volta de um jogo ou de bebidas.|turno|Pagou uma rodada.
+rodado|a|Que tem roda larga; já muito usado.||Usava uma saia rodada.
+rodapé|m|Faixa no pé da parede ou da página.||Leu a nota de rodapé.
+rodar|v|Girar.|girar|A terra roda.
+rodear|v|Dar a volta; cercar.|circundar|Árvores rodeavam a casa.
+rodeio|m|Volta para não dizer direto; festa com cavalos.|circunlóquio|Falou sem rodeios.
+rodela|f|Fatia redonda.|fatia|Cortou o tomate em rodelas.
+rodilha|f|Pano torcido para apoiar peso na cabeça.||Pôs o pote sobre a rodilha.
+rodízio|m|Revezamento.|revezamento|Fizeram um rodízio.
+rodo|m|Peça de puxar água do chão.||Passou o rodo.
+rodopio|m|Giro rápido.|volta|Deu um rodopio.
+rodovia|f|Estrada de rodagem.|estrada|A rodovia estava vazia.
+roedor|m|Animal de dentes que roem, como o rato.||O esquilo é um roedor.
+roer|v|Cortar com os dentes aos poucos.|corroer|O rato roía o papel.
+rogar|v|Pedir com súplica.|suplicar|Rogou que ficasse.
+rogo|m|Súplica.|pedido|Atendeu aos rogos da mãe.
+roído|a|Comido aos poucos.|corroído|Achou um livro roído.
+rojão|m|Fogo de artifício que estoura.|foguete|Soltaram rojões.
+rol|m|Lista.|relação|Estava no rol dos favoritos.
+rola|f|Pequena ave parecida com a pomba.||Uma rola arrulhava.
+rolar|v|Girar avançando.|rebolar|A pedra rolou morro abaixo.
+roldana|f|Roda com sulco para corda.|polia|A roldana gemia.
+roldão|m|Confusão; usado em "de roldão".|tropel|Entraram de roldão.
+roleta|f|Jogo de roda numerada; catraca.|catraca|Passou pela roleta.
+rolha|f|Peça que tampa a garrafa.|tampa|A rolha saltou.
+roliço|a|Redondo e cheio.|rechonchudo|Tinha braços roliços.
+rolo|m|Coisa enrolada em cilindro.|cilindro|Desenrolou um rolo de papel.
+romã|f|Fruta de muitas sementes vermelhas.||Abriu uma romã.
+romagem|f|Romaria.|peregrinação|Fizeram uma romagem.
+romance|m|História longa em prosa; caso de amor.|novela|Terminou o romance.
+romancista|s|Quem escreve romances.|escritor|A romancista autografou o livro.
+romanesco|a|Próprio de romance.|fantasioso|Viveu uma aventura romanesca.
+romano|a|De Roma.||Visitou ruínas romanas.
+romântico|a|Sentimental, sonhador.|sonhador|Era um rapaz romântico.
+romantismo|m|Movimento artístico dos sentimentos; sentimentalismo.||Estudou o romantismo.
+romaria|f|Viagem a um lugar santo.|peregrinação|Iam em romaria.
+romeiro|m|Quem vai em romaria.|peregrino|Os romeiros cantavam.
+romper|v|Partir, rasgar; acabar uma relação.|quebrar|Rompeu o silêncio.
+rompimento|m|Quebra.|ruptura|Sofreu com o rompimento.
+roncar|v|Fazer ruído ao dormir.|ressonar|O cão roncava.
+ronceiro|a|Lento, preguiçoso.|vagaroso|Ia num passo ronceiro.
+ronco|m|Ruído de quem ronca; som surdo.|ronqueira|Ouvia o ronco do motor.
+ronda|f|Volta de vigilância.|patrulha|O guarda fazia a ronda.
+rondar|v|Andar em volta, vigiando.|espreitar|Um vulto rondava a casa.
+ronha|f|Sarna; manha.|manha|O velho tinha muita ronha.
+ronrom|m|Ruído do gato contente.||Ouvia o ronrom no colo.
+ronronar|v|Fazer ronrom.||O gato ronronava.
+roque|m|Jogada do xadrez com rei e torre.||Fez o roque.
+rosa|f|Flor perfumada de várias cores.||Deu-lhe uma rosa.
+rosácea|f|Vitral redondo de igreja.|vitral|A luz atravessava a rosácea.
+rosado|a|Cor de rosa.|róseo|Tinha as faces rosadas.
+rosário|m|Colar de contas para rezar.|terço|Desfiava o rosário.
+rosbife|m|Carne de boi assada e mal passada.||Fatiou o rosbife.
+rosca|f|Volta em espiral; pão em forma de anel.|espiral|Apertou a rosca.
+roseira|f|Arbusto que dá rosas.||Podou a roseira.
+róseo|a|Cor de rosa.|rosado|O céu estava róseo.
+rosmaninho|m|Planta perfumada.|alecrim|O ar cheirava a rosmaninho.
+rosnar|v|Fazer o ruído ameaçador de cão bravo; resmungar.|resmungar|O cão rosnou.
+rosto|m|A cara.|face|Cobriu o rosto.
+rota|f|Caminho, rumo.|trajeto|Mudaram a rota.
+rotação|f|Giro em torno de si.|giro|A rotação da Terra dura um dia.
+rotativo|a|Que gira ou se reveza.|alternado|Era um cargo rotativo.
+roteiro|m|Plano de viagem; texto de filme.|guia|Leu o roteiro.
+rotina|f|Hábito repetido.|costume|Fugiu da rotina.
+rotineiro|a|De rotina.|habitual|Era um exame rotineiro.
+roto|a|Rasgado.|esfarrapado|Usava sapatos rotos.
+rótulo|m|Etiqueta.|etiqueta|Leu o rótulo.
+rotundo|a|Redondo; categórico.|categórico|Recebeu um rotundo não.
+roubar|v|Tirar o que é de outro.|furtar|Roubaram o quadro.
+roubo|m|Ato de roubar.|furto|Denunciou o roubo.
+rouco|a|De voz áspera.|enrouquecido|Ficou rouco de gritar.
+roupa|f|Peça de vestir.|vestimenta|Trocou de roupa.
+roupagem|f|Vestes; aparência.|aparência|Deu nova roupagem à lenda.
+roupão|m|Veste longa de casa.|robe|Vestiu o roupão.
+roupeiro|m|Armário de roupas.|guarda-roupa|Abriu o roupeiro.
+rouxinol|m|Pássaro de canto muito bonito.||O rouxinol cantava à noite.
+roxo|a|Da cor violeta.|violáceo|Ficou roxo de frio.
+rua|f|Caminho entre casas na cidade.|via|Morava na mesma rua.
+rubi|m|Pedra preciosa vermelha.||O anel tinha um rubi.
+rublo|m|Moeda da Rússia.||Pagou em rublos.
+rubor|m|Vermelhidão no rosto.|vermelhidão|O rubor a denunciou.
+ruborizar|v|Ficar corado.|corar|Ruborizou-se com o elogio.
+rubrica|f|Assinatura curta; indicação em texto de teatro.|visto|Pôs a rubrica na folha.
+rubricar|v|Assinar abreviado.|assinar|Rubricou cada página.
+rubro|a|Vermelho vivo.|escarlate|O céu ficou rubro.
+ruço|a|Pardacento; desbotado, grisalho.|desbotado|Vestia um casaco ruço.
+rude|a|Grosseiro, sem polimento.|tosco|Foi rude com o visitante.
+rudeza|f|Grosseria.|aspereza|Falou com rudeza.
+rudimentar|a|Básico, pouco desenvolvido.|primitivo|Usava ferramentas rudimentares.
+rudimento|m|Primeira noção.|noção|Aprendeu os rudimentos do latim.
+rueiro|a|Que vive na rua.|andejo|O menino era rueiro.
+ruela|f|Rua estreita.|viela|Perdeu-se numa ruela.
+rufar|v|Tocar tambor com batidas rápidas.|tamborilar|Os tambores rufaram.
+rufião|m|Valentão que vive de explorar outros.|valentão|O rufião provocava brigas.
+ruflar|v|Agitar as asas com ruído.|farfalhar|O pássaro ruflou as asas.
+rufo|m|Toque rápido de tambor; franzido.|rufar|Ouviu-se o rufo.
+ruga|f|Dobra na pele.|prega|Tinha rugas na testa.
+rugido|m|A voz do leão.|urro|O rugido fez tremer a jaula.
+rugir|v|Soltar rugido; bramar.|urrar|O leão rugiu.
+rugoso|a|Cheio de rugas.|enrugado|A casca era rugosa.
+ruído|m|Barulho.|barulho|Um ruído o acordou.
+ruidoso|a|Barulhento.|barulhento|Era um bar ruidoso.
+ruim|a|Mau.|mau|Foi um dia ruim.
+ruína|f|Destroços; queda.|destruição|Visitaram as ruínas.
+ruindade|f|Maldade.|maldade|Fez aquilo por ruindade.
+ruinoso|a|Que arruína.|desastroso|Foi um negócio ruinoso.
+ruir|v|Desabar.|desmoronar|O muro ruiu.
+ruivo|a|De cabelo avermelhado.||A menina era ruiva.
+rum|m|Bebida de cana.||Os piratas bebiam rum.
+rumar|v|Seguir numa direção.|dirigir-se|Rumaram ao norte.
+ruminar|v|Mastigar de novo; pensar muito.|remoer|Ruminava a resposta.
+rumo|m|Direção.|direção|Perdeu o rumo.
+rumorejar|v|Fazer ruído suave.|sussurrar|As folhas rumorejavam.
+ruptura|f|Quebra, rompimento.|rompimento|Houve uma ruptura.
+rural|a|Do campo.|campestre|Vivia na zona rural.
+rusga|f|Pequena briga.|desentendimento|Tiveram uma rusga.
+russo|a|Da Rússia.||Lia um romance russo.
+rústico|a|Do campo; simples, sem acabamento.|campestre|Usava uma mesa rústica.
+rutilante|a|Que brilha muito.|cintilante|Viu estrelas rutilantes.
+rutilar|v|Brilhar intensamente.|cintilar|A espada rutilava.
+sábado|m|O dia depois de sexta.||Lia no sábado de manhã.
+sabão|m|Produto para lavar.||Lavou com sabão.
+sabedor|a|Que sabe algo.|ciente|Era sabedor de tudo.
+sabedoria|f|Grande saber e bom juízo.|saber|O avô tinha sabedoria.
+saber|v|Ter conhecimento.|conhecer|Não sabia a resposta.
+sabichão|a|Que se acha muito sábio.|sabe-tudo|O sabichão errou.
+sábio|a|Que sabe muito e age bem.|douto|Deu um conselho sábio.
+sabonete|m|Sabão perfumado.||Pegou o sabonete.
+sabor|m|Gosto.|paladar|A fruta tinha bom sabor.
+saborear|v|Comer ou viver com prazer.|degustar|Saboreou cada página.
+saboroso|a|Gostoso.|apetitoso|Fez um caldo saboroso.
+sabotagem|f|Estrago feito de propósito.|boicote|Houve sabotagem.
+sabotar|v|Atrapalhar de propósito.|boicotar|Sabotou o plano.
+sabre|m|Espada curta de um só gume.|espada|O oficial ergueu o sabre.
+sabugo|m|Miolo da espiga; base da unha.||Roeu as unhas até o sabugo.
+sabujo|m|Cão de caça; bajulador.|bajulador|O sabujo farejou a pista.
+saca|f|Saco grande.|fardo|Carregou uma saca de café.
+sacada|f|Varanda pequena.|balcão|Acenou da sacada.
+sacar|v|Puxar para fora; tirar dinheiro.|extrair|Sacou a carteira.
+sacarose|f|O açúcar comum.|açúcar|A cana tem sacarose.
+saca-rolhas|m|Peça para abrir garrafa.||Procurou o saca-rolhas.
+sacerdócio|m|Ofício de padre; missão nobre.|ministério|Ensinar era um sacerdócio.
+sacerdote|m|Quem celebra o culto.|padre|O sacerdote abençoou.
+sacha|f|Ato de capinar.|capina|Era tempo da sacha.
+saciar|v|Matar a fome ou o desejo.|fartar|Saciou a sede.
+saciedade|f|Estado de quem está satisfeito.|fartura|Comeu até a saciedade.
+saco|m|Bolsa de pano ou papel.|sacola|Encheu o saco de pães.
+sacola|f|Bolsa para carregar.|bolsa|Pôs os livros na sacola.
+sacramento|m|Rito sagrado da Igreja.||O batismo é um sacramento.
+sacrário|m|Lugar onde se guarda o sagrado.|tabernáculo|A lâmpada ardia junto ao sacrário.
+sacrificar|v|Oferecer ou abrir mão.|imolar|Sacrificou o sono.
+sacrifício|m|Renúncia difícil; oferta a um deus.|renúncia|Fez sacrifícios pelos filhos.
+sacrilégio|m|Ofensa ao sagrado.|profanação|Riscar o livro era sacrilégio.
+sacrílego|a|Que ofende o sagrado.|profano|Cometeu um ato sacrílego.
+sacristão|m|Quem cuida da igreja.||O sacristão tocou o sino.
+sacristia|f|Sala da igreja onde se guardam os paramentos.||O padre esperava na sacristia.
+sacro|a|Sagrado.|sagrado|Ouvia música sacra.
+sacudidela|f|Sacudida rápida.|abanão|Deu uma sacudidela no tapete.
+sacudir|v|Agitar com força.|chacoalhar|Sacudiu o casaco.
+sádico|a|Que sente prazer em fazer sofrer.|cruel|O vilão era sádico.
+safado|a|Sem vergonha; gasto.|descarado|O safado fugiu rindo.
+safanão|m|Empurrão ou puxão forte.|solavanco|Soltou-se com um safanão.
+safar|v|Tirar de apuro.|livrar|Safou-se por pouco.
+safári|m|Expedição para ver ou caçar animais.|expedição|Fez um safári.
+safira|f|Pedra preciosa azul.||Tinha olhos como safiras.
+safo|a|Livre de apuro; esperto.|esperto|Era um rapaz safo.
+safra|f|Colheita.|colheita|A safra foi boa.
+saga|f|Longa história de uma família ou herói.|epopeia|Leu a saga inteira.
+sagacidade|f|Esperteza para perceber.|perspicácia|Resolveu o caso com sagacidade.
+sagrar|v|Consagrar.|consagrar|Sagraram-no cavaleiro.
+sagu|m|Bolinhas de amido usadas em doce.||Fez sagu com vinho.
+saguão|m|Sala de entrada.|átrio|Esperou no saguão.
+saia|f|Roupa que desce da cintura.||Usava uma saia longa.
+saibo|m|Sabor.|gosto|Tinha um saibo amargo.
+saibro|m|Areia grossa com barro.|cascalho|A quadra era de saibro.
+saída|f|Lugar ou ato de sair; solução.|solução|Não via saída.
+saio|m|Antiga veste curta.||O soldado vestia um saio.
+saiote|m|Saia curta ou de baixo.|anágua|Vestiu o saiote.
+sair|v|Ir para fora.|partir|Saiu sem avisar.
+sal|m|Tempero branco.||Faltou sal.
+sala|f|Cômodo principal.|salão|Lia na sala.
+salada|f|Prato de verduras; mistura confusa.|mistura|Fez uma salada.
+salamaleque|m|Cumprimento exagerado.|mesura|Deixou de salamaleques.
+salamandra|f|Pequeno animal parecido com lagarto; lareira de ferro.||A salamandra se escondeu.
+salão|m|Sala grande.|sala|O baile foi no salão.
+salário|m|Pagamento pelo trabalho.|ordenado|Recebeu o salário.
+saldar|v|Pagar o que falta.|quitar|Saldou a dívida.
+saldo|m|O que sobra numa conta.|resto|O saldo era pequeno.
+saleiro|m|Vasilha de sal.||Passe o saleiro.
+salgadinho|m|Petisco salgado.|petisco|Serviram salgadinhos.
+salgado|a|Com sal; caro.|caro|O preço estava salgado.
+salgar|v|Pôr sal.||Salgou a carne.
+salgueiro|m|Árvore de galhos caídos.|chorão|Sentou sob o salgueiro.
+saliência|f|Parte que se destaca.|relevo|Agarrou-se a uma saliência.
+salientar|v|Destacar.|realçar|Salientou a importância.
+saliente|a|Que se destaca; atrevido.|proeminente|Tinha queixo saliente.
+salina|f|Lugar onde se extrai sal.||Os homens trabalhavam na salina.
+salino|a|Que tem sal.|salgado|Sentia o ar salino.
+saliva|f|Líquido da boca.|cuspe|Engoliu a saliva.
+salivar|v|Produzir saliva.||Salivou diante do bolo.
+salmão|m|Peixe de carne rosada.||Comeu salmão.
+salmista|m|Autor de salmos.||Citou o salmista.
+salmo|m|Canto sagrado da Bíblia.||Leu um salmo.
+salmoura|f|Água muito salgada.||Guardou azeitonas na salmoura.
+salobro|a|Com um pouco de sal.|salino|A água do poço era salobra.
+salpicar|v|Espirrar pingos.|respingar|A lama salpicou a roupa.
+salpico|m|Pingo que espirra.|respingo|Havia salpicos de tinta.
+salsa|f|Erva de tempero.||Picou a salsa.
+salsicha|f|Linguiça fina.||Fritou salsichas.
+salso|a|Salgado, do mar.|salgado|O poeta cantou o salso oceano.
+saltar|v|Pular.|pular|Saltou o riacho.
+salteado|a|Fora de ordem.|alternado|Leu capítulos salteados.
+salteador|m|Ladrão de estrada.|bandoleiro|Salteadores atacaram a diligência.
+saltear|v|Atacar para roubar; alternar.|assaltar|Saltearam os viajantes.
+saltério|m|Livro de salmos; antigo instrumento de cordas.||Tocava o saltério.
+saltimbanco|m|Artista de rua.|acrobata|Os saltimbancos chegaram à vila.
+saltitar|v|Dar pulinhos.|pular|O pardal saltitava.
+salto|m|Pulo; parte alta do sapato.|pulo|Deu um salto.
+salubre|a|Bom para a saúde.|saudável|O clima era salubre.
+salva|f|Tiros ou aplausos juntos; bandeja.|bandeja|Ouviu uma salva de palmas.
+salvação|f|Ato de salvar.|redenção|Os livros foram sua salvação.
+salvador|m|Quem salva.|libertador|Chamaram-no de salvador.
+salvados|m|O que se salvou de um desastre.||Recolheram os salvados.
+salvaguarda|f|Proteção.|garantia|A lei é uma salvaguarda.
+salvaguardar|v|Proteger.|resguardar|Salvaguardou os documentos.
+salvamento|m|Ato de salvar.|resgate|O salvamento durou horas.
+salvar|v|Livrar do perigo.|socorrer|Salvou o menino.
+salva-vidas|m|Quem ou o que salva quem se afoga.||O salva-vidas pulou na água.
+salve|s|Saudação.||Salve, amigos!
+sálvia|f|Erva de cheiro usada em chá.||Fez chá de sálvia.
+salvo|s|Exceto.|exceto|Todos foram, salvo ele.
+salvo-conduto|m|Licença para passar sem ser preso.|passe|Obteve um salvo-conduto.
+samambaia|f|Planta de folhas recortadas.||A samambaia pendia na varanda.
+samaritano|m|Quem ajuda com bondade.|benfeitor|Um bom samaritano parou.
+samba|m|Música e dança brasileira.||Tocaram um samba.
+samurai|m|Antigo guerreiro japonês.|guerreiro|O samurai embainhou a espada.
+sanar|v|Curar, resolver.|remediar|Sanou a dúvida.
+sanatório|m|Casa de tratamento de doentes.||O romance se passa num sanatório.
+sanção|f|Aprovação; castigo.|punição|Sofreu sanções.
+sancionar|v|Aprovar uma lei.|ratificar|Sancionaram a lei.
+sandália|f|Calçado aberto.|chinela|Calçou as sandálias.
+sândalo|m|Madeira perfumada.||Acendeu incenso de sândalo.
+sandeu|a|Tolo.|parvo|Não seja sandeu.
+sandice|f|Tolice.|asneira|Que sandice!
+sanduíche|m|Pão recheado.||Fez um sanduíche.
+saneamento|m|Obras de água e esgoto.||A vila não tinha saneamento.
+sanear|v|Tornar limpo e sadio.|higienizar|Sanearam o bairro.
+sanefa|f|Faixa de pano no alto da cortina.||A sanefa era de veludo.
+sanfona|f|Instrumento de fole.|acordeão|Tocou sanfona.
+sangrar|v|Perder sangue.||O corte sangrava.
+sangria|f|Perda de sangue; bebida de vinho com frutas.||Antigamente faziam sangrias nos doentes.
+sangue|m|Líquido vermelho das veias; linhagem.|linhagem|Doou sangue.
+sangue-frio|m|Calma no perigo.|serenidade|Agiu com sangue-frio.
+sanguessuga|f|Verme que suga sangue; explorador.|parasita|Era um sanguessuga da família.
+sanguinário|a|Que gosta de matar.|cruel|O tirano era sanguinário.
+sanguíneo|a|Do sangue; de gênio forte.||Qual é seu tipo sanguíneo?
+sanidade|f|Saúde, sobretudo da mente.|saúde|Duvidou da própria sanidade.
+sanitário|a|Da higiene.|higiênico|Houve controle sanitário.
+sanja|f|Vala de escoamento.|valeta|Limpou a sanja.
+sânscrito|m|Antiga língua da Índia.||O texto foi escrito em sânscrito.
+santidade|f|Qualidade de santo.|pureza|Tinha fama de santidade.
+santificar|v|Tornar santo.|consagrar|Santificavam o domingo.
+santimônia|f|Modos de santo, muitas vezes falsos.|beatice|Falava com santimônia.
+santo|a|Sagrado; muito bom.|sagrado|Era um santo homem.
+santuário|m|Lugar sagrado; refúgio.|templo|O quarto era seu santuário.
+são|a|Com saúde.|sadio|Voltou são e salvo.
+sapa|f|Pá de abrir trincheiras.|pá|Fizeram um trabalho de sapa.
+sapata|f|Base de um alicerce.|alicerce|A parede tem sapata funda.
+sapateiro|m|Quem faz ou conserta sapatos.||O sapateiro pregou a sola.
+sapatilha|f|Sapato leve.||Calçou as sapatilhas.
+sapato|m|Calçado.|calçado|Tirou os sapatos.
+sapé|m|Capim usado para cobrir casas.|colmo|A cabana tinha teto de sapé.
+sapiência|f|Grande saber.|sabedoria|Ouviu com respeito a sua sapiência.
+sapiente|a|Sábio.|douto|Falou o sapiente doutor.
+sapo|m|Animal de pele áspera que salta.||Um sapo coaxava.
+saque|m|Roubo em massa; retirada de dinheiro.|pilhagem|A cidade sofreu saque.
+saquear|v|Roubar à força.|pilhar|Saquearam o palácio.
+saraiva|f|Granizo.|granizo|A saraiva quebrou as telhas.
+saraivada|f|Muitas coisas lançadas de uma vez.|chuva|Levou uma saraivada de perguntas.
+sarampo|m|Doença contagiosa com manchas na pele.||Teve sarampo.
+sarar|v|Curar.|curar|O corte sarou.
+sarau|m|Reunião com música e poesia.|serão|Leu versos no sarau.
+sarça|f|Arbusto espinhoso.|silva|Arranhou-se nas sarças.
+sarcasmo|m|Zombaria amarga.|escárnio|Respondeu com sarcasmo.
+sarcástico|a|Que zomba com amargura.|mordaz|Deu um riso sarcástico.
+sarcófago|m|Caixão de pedra.|ataúde|Abriram o sarcófago.
+sarda|f|Pintinha na pele.||Tinha sardas no nariz.
+sardinha|f|Peixe pequeno do mar.||Comeu sardinhas.
+sargaço|m|Alga marinha.|alga|A praia estava cheia de sargaços.
+sargento|m|Posto militar acima de cabo.||O sargento gritou a ordem.
+sarja|f|Tecido resistente.||Usava calça de sarja.
+sarmento|m|Ramo de videira.|vide|Queimou sarmentos.
+sarna|f|Doença de pele que coça.||O cão pegou sarna.
+sarrafo|m|Tira de madeira.|ripa|Pregou um sarrafo.
+sarro|m|Resíduo que fica no fundo; zombaria.|resíduo|O cachimbo tinha sarro.
+satélite|m|Astro ou aparelho que gira em torno de um planeta.||A Lua é o satélite da Terra.
+sátira|f|Obra que critica zombando.|paródia|Escreveu uma sátira.
+satírico|a|Que critica com humor.|mordaz|Era um poeta satírico.
+satirizar|v|Criticar zombando.|ridicularizar|Satirizou os costumes.
+sátiro|m|Ser mítico meio homem, meio bode.|fauno|O sátiro tocava flauta.
+satisfação|f|Contentamento; explicação.|contentamento|Sentiu satisfação.
+satisfatório|a|Que satisfaz.|suficiente|Deu resposta satisfatória.
+satisfazer|v|Contentar; cumprir.|contentar|Satisfez a curiosidade.
+satisfeito|a|Contente.|contente|Ficou satisfeito.
+saturar|v|Encher até o limite.|abarrotar|O ar estava saturado de perfume.
+saudação|f|Cumprimento.|cumprimento|Respondeu à saudação.
+saudade|f|Falta sentida de alguém ou algo.|nostalgia|Sentia saudade da avó.
+saudar|v|Cumprimentar.|cumprimentar|Saudou os presentes.
+saudável|a|Com saúde; que faz bem.|sadio|Levava vida saudável.
+saúde|f|Bom estado do corpo e da mente.|vigor|Recuperou a saúde.
+saudosismo|m|Apego exagerado ao passado.|nostalgia|Seu saudosismo cansava.
+sauna|f|Banho de vapor.||Fez sauna.
+saúva|f|Formiga que corta folhas.|formiga|As saúvas atacaram a roseira.
+savana|f|Planície de capim com poucas árvores.|campina|O leão cruzava a savana.
+saxofone|m|Instrumento de sopro.||Tocava saxofone.
+sazão|f|Estação; época própria.|época|Chegou a sazão das frutas.
+ribombar|v|Soar forte como trovão.|estrondear|Os canhões ribombavam.
+ribombo|m|Estrondo.|estrondo|Ouviu o ribombo do trovão.
+rícino|m|Planta de cuja semente se tira um óleo purgativo.|mamona|Tomou óleo de rícino.
+ricochete|m|Desvio de algo que bate e volta.|rebote|A bala deu um ricochete.
+rimbombar|v|Ribombar.|retumbar|O trovão rimbombou.
+ripostar|v|Responder a um ataque.|revidar|Ripostou com ironia.
+roble|m|Carvalho.|carvalho|Descansou sob o roble.
+roçado|m|Terreno limpo para plantar.|plantação|Cuidava do roçado.
+rodopiar|v|Girar depressa.|girar|A bailarina rodopiava.
+romancear|v|Contar como romance.|fantasiar|Romanceou a própria vida.
+rompante|m|Explosão de gênio.|ímpeto|Saiu num rompante.
+ronca|f|Zombaria; bravata.|bravata|Fazia muita ronca.
+rostro|m|Bico; ponta.|bico|A nau tinha um rostro de bronze.
+rouquidão|f|Voz rouca.||A rouquidão durou dias.
+rusticidade|f|Simplicidade do campo.|simplicidade|A rusticidade da casa encantava.
+sabujice|f|Bajulação servil.|adulação|Desprezava a sabujice.
+sacarino|a|Doce como açúcar; meloso.|adocicado|Falava num tom sacarino.
+sacerdotisa|f|Mulher que celebra um culto.||A sacerdotisa acendeu o fogo.
+sacramentar|v|Tornar definitivo.|confirmar|Sacramentaram o acordo.
+sadio|a|Com saúde.|saudável|Era um menino sadio.
+sagui|m|Macaco pequeno.||O sagui pulou no galho.
+saimento|m|Cortejo fúnebre.|enterro|O saimento partiu às dez.
+sainete|m|Graça, sabor picante.|graça|A história tinha seu sainete.
+salacidade|f|Sensualidade atrevida.|lascívia|O texto foi censurado pela salacidade.
+salariado|m|Conjunto dos assalariados.|assalariados|O salariado protestou.
+saleta|f|Sala pequena.|sala|Aguardou na saleta.
+salmear|v|Cantar salmos.|salmodiar|Os monges salmeavam.
+salmodiar|v|Cantar em tom uniforme.|entoar|Salmodiava as preces.
+salsugem|f|Lodo salgado; cheiro de mar.|maresia|As pedras tinham salsugem.
+sanativo|a|Que cura.|curativo|Tinha poder sanativo.
+sangrento|a|Com muito sangue.|sanguinolento|Foi uma batalha sangrenta.
+sanhudo|a|Furioso.|raivoso|Fez um ar sanhudo.
+sapador|m|Soldado que abre trincheiras.||Os sapadores avançaram.
+sapateado|m|Dança batendo os pés.||Fez um sapateado.
+sapatear|v|Bater os pés.|bater|Sapateou de raiva.
+sápido|a|Saboroso.|gostoso|Era um prato sápido.
+sarilho|m|Peça de enrolar corda; confusão.|confusão|Meteu-se num sarilho.
+satã|m|O diabo.|diabo|O poema fala de Satã.
+saveiro|m|Barco de vela.|barco|O saveiro partiu cedo.
+sazonar|v|Amadurecer.|maturar|O sol sazonou as uvas.
 `;
   const CLASSES = { a: 'Adjetivo', m: 'Substantivo masculino', f: 'Substantivo feminino', s: 'Substantivo', v: 'Verbo', d: 'Advérbio' };
   const mapa = new Map();
